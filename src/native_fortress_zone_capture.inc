@@ -1,3 +1,32 @@
+// The location header formats selected_ab's language_name, then may shorten
+// it in place. Keep that building's WORD/POS even when two names look alike.
+static std::shared_ptr<const NativeHistoryName> capture_native_location_detail_name(
+        std::string_view source) {
+    dfhack_require_world_read();
+    uint8_t open = 0;
+    uintptr_t building = 0;
+    if (!native_history_copy(native_history_named_global("gamest",
+            "main_interface.location_details.open", sizeof(open)), open) || !open ||
+        !native_history_copy(native_history_named_global("gamest",
+            "main_interface.location_details.selected_ab", sizeof(building)), building) || !building)
+        return {};
+    const auto *layout = native_history_dynamic_layout(building);
+    if (!layout) return {};
+    for (const auto &profile : kNativeHistoryStructureProfiles) {
+        if (std::string_view(layout->name) != profile.name) continue;
+        NativeHistoryName name;
+        if (!capture_native_structure_name(native_history_profile_base(), building, profile, name))
+            return {};
+        const auto english = reconstruct_site_english_name(name);
+        if (!english) return {};
+        const bool shortened = source.size() > 3 && source.ends_with("...") &&
+            english->size() >= source.size() - 1 && english->starts_with(source.substr(0, source.size() - 3));
+        if (*english != source && !shortened) return {};
+        return std::make_shared<const NativeHistoryName>(std::move(name));
+    }
+    return {};
+}
+
 // Places/Zones draws its type, related identity and occupancy separately.
 // Preserve those native roles while the renderer's current building is live.
 static std::optional<NativeFortressZoneCaption> capture_native_fortress_zone_caption(

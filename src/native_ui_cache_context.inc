@@ -318,6 +318,8 @@ public:
         optional(input.caravan_entity_name, [&](const auto &entity) { name(entity); });
         value(input.location_picker_field);
         optional(input.location_picker_box, [&](const auto &box) { rect(box); });
+        if (input.location_picker_field == NativeLocationPickerField::DetailName)
+            optional(input.location_detail_name, [&](const auto &location) { name(location); });
         optional(input.fortress_labor_caption, [&](const auto &caption) {
             value(caption.kind); value(caption.owner); value(caption.authored);
             rect(caption.box); text(caption.source);

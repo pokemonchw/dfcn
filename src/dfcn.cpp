@@ -2477,6 +2477,8 @@ struct NativeFortressZoneCaption {
 };
 static std::optional<NativeFortressZoneCaption> capture_native_fortress_zone_caption(
     uintptr_t caller, uintptr_t source);
+static std::shared_ptr<const NativeHistoryName> capture_native_location_detail_name(
+    std::string_view source);
 static bool native_farm_name_caller(uintptr_t caller);
 static bool native_farm_crop_caller(uintptr_t caller);
 static int capture_native_uniform_member_right(uintptr_t caller, uintptr_t source, int x);
@@ -2581,6 +2583,7 @@ struct NativeDrawnTextRow {
     // caption span during that draw, before a later native grid replaces it.
     NativeLocationPickerField location_picker_field = NativeLocationPickerField::None;
     std::optional<SDL_Rect> location_picker_box{};
+    std::shared_ptr<const NativeHistoryName> location_detail_name{};
     // The live Labor widget and work_detail object identify this field.
     // Player-authored names remain distinct from identically spelled labors.
     std::optional<NativeFortressLaborCaption> fortress_labor_caption{};
@@ -3092,6 +3095,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         capture_native_work_order_condition_caption(native_caller, address);
     auto fortress_zone_caption = character ? std::nullopt :
         capture_native_fortress_zone_caption(native_caller, address);
+    auto location_detail_name = location_picker_field == NativeLocationPickerField::DetailName
+        ? capture_native_location_detail_name(complete_source.empty() ? source : complete_source) : nullptr;
     auto workshop_task_caption = character ? std::nullopt :
         capture_native_workshop_task_caption(native_caller, address);
     auto arena_tree_caption = character ? std::nullopt :
@@ -3239,6 +3244,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         if (row.caravan_entity_name) row.caption_source = true;
         row.location_picker_field = location_picker_field;
         row.location_picker_box = location_picker_box;
+        row.location_detail_name = std::move(location_detail_name);
         row.travel_building_field = travel_building_field;
         if (!character && g_native_world_site_entity_fact)
             row.world_site_entity_fact =

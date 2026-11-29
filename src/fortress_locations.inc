@@ -66,6 +66,12 @@ void Overlay::append_fortress_location_matches(std::vector<std::string> &rows,
             ProceduralFragmentContext::generated_name);
         return target;
     };
+    const auto detail_name = [&](const std::string &source, std::string_view kind,
+                                 const std::shared_ptr<const NativeHistoryName> &name) {
+        auto target = name ? translate_history_name(*name) : std::nullopt;
+        if (!target) target = translate_fortress_location_reference(source, kind);
+        return target ? target : detail_identity(source);
+    };
     const auto render_template = [&](std::string_view key, const std::string &value)
             -> std::optional<std::string> {
         const auto found = history_semantic_templates_.find(std::string(key));
@@ -174,9 +180,8 @@ void Overlay::append_fortress_location_matches(std::vector<std::string> &rows,
             std::string whole = complete;
             switch (kind) {
             case NativeLocationPickerField::DetailName:
-                target = translate_fortress_location_reference(complete,
-                    fortress_location_label_below(context, draw.x, draw.y));
-                if (!target) target = detail_identity(complete);
+                target = detail_name(complete, fortress_location_label_below(context, draw.x, draw.y),
+                    draw.location_detail_name);
                 break;
             case NativeLocationPickerField::DetailKind:
                 target = exact_literal_translation(complete);
@@ -482,15 +487,14 @@ void Overlay::append_fortress_location_matches(std::vector<std::string> &rows,
                 kFortressLocationTextRule, *target);
             if (!heading) continue;
             // The location name and type share the native header column.
-            // Recognize the whole previous name field, retaining its normal
-            // procedural-name translation and the two original header rows.
+            // Use the selected building's name here too when only grid text is available.
             for (int name_y = std::max(panel->y, y - 2); name_y < y; ++name_y) {
                 for (const auto &name : split_text_fields(context[name_y])) {
                     if (name.start != field.start || name.end > right || is_location_kind(name.text))
                         continue;
                     const auto source = complete_source(name, name_y);
-                    auto translated = translate_fortress_location_reference(source, field.text);
-                    if (!translated) translated = translate_identity(source);
+                    const auto translated = detail_name(source, field.text,
+                        capture_native_location_detail_name(source));
                     if (translated) append(name.start, name_y, name.end - name.start,
                         kFortressLocationTextRule, *translated);
                 }
