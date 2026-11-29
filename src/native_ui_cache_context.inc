@@ -324,6 +324,9 @@ public:
         value(input.info_title_right); value(input.civilization_field);
         address(input.civilization_owner.first); address(input.civilization_owner.second);
         value(input.character_relation_right);
+        optional(input.character_inventory, [&](const auto &caption) {
+            value(caption.field); rect(caption.box); address(caption.record); value(caption.unit_id);
+        });
         optional(input.caravan_entity_name, [&](const auto &entity) { name(entity); });
         value(input.location_picker_field);
         optional(input.location_picker_box, [&](const auto &box) { rect(box); });

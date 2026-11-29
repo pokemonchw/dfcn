@@ -2802,6 +2802,9 @@ static void capture_native_owned_caption(graphicst *graphics,
             }
             if constexpr (Character) {
 #ifdef _WIN32
+                if (!top_layer)
+                    row.character_inventory = native_character_inventory_caption(
+                        *graphics, row.address, native_caller);
                 if (character_expulsion_rva(native_caller) == 0x15f838 &&
                         row.complete_source.starts_with("Send to ")) {
                     // The row string is at rsp+3a60. The site's lookup result

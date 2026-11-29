@@ -11,9 +11,25 @@ std::vector<Match> Overlay::find_native_character_matches() const {
     const int sheet_top = static_cast<int>(std::clamp<int64_t>(panel.y, 0, gps_->dimy));
     const int sheet_right = static_cast<int>(std::clamp<int64_t>(
         int64_t(panel.x) + panel.w, sheet_left, gps_->dimx));
-    const int sheet_bottom = static_cast<int>(std::clamp<int64_t>(
+    int sheet_bottom = static_cast<int>(std::clamp<int64_t>(
         int64_t(panel.y) + panel.h, sheet_top, gps_->dimy));
     if (sheet_left == sheet_right || sheet_top == sheet_bottom) return result;
+    const bool inventory_page = native_character_inventory_page(gps_);
+    std::vector<Match> native_items;
+    if (inventory_page) {
+        native_items = native_character_inventory_matches();
+        // The remaining page matcher owns the header and tabs. The native
+        // item writer already supplied every field below them. An empty
+        // inventory still has a viewport: view_sheets adds two header rows
+        // for unit.portrait_texpos before allocating the three-row records.
+        uintptr_t unit = 0;
+        int32_t portrait = 0;
+        if (native_history_material_find_id(native_history_global(0x23e50b0),
+                0x130, g_native_character_active_id, unit) && unit)
+            native_history_copy(native_history_object_field(unit, "unit", 0x142c,
+                sizeof(portrait)), portrait);
+        sheet_bottom = std::min(sheet_bottom, sheet_top + (portrait ? 13 : 11));
+    }
     // Preserve native absolute coordinates and column stride. Only the
     // producer-owned pane supplies source cells or row-discovery candidates;
     // the surrounding full-size strings remain blank addressable storage.
@@ -127,6 +143,11 @@ std::vector<Match> Overlay::find_native_character_matches() const {
                 });
         });
         result.insert(result.end(), text_input_utf8.begin(), text_input_utf8.end());
+        if (inventory_page) {
+            std::erase_if(result, [&](const Match &match) { return match.y >= sheet_bottom; });
+            result.insert(result.end(), std::make_move_iterator(native_items.begin()),
+                std::make_move_iterator(native_items.end()));
+        }
         return result;
     };
     // Character information -> Health renders one wound heading's side,
@@ -343,13 +364,13 @@ std::vector<Match> Overlay::find_native_character_matches() const {
     // weapon is outside the item grammar. Both retain raw source spans.
     std::vector<std::vector<Match>> inventory_rows(
         static_cast<size_t>(gps_->dimy));
-    if (config_.compositional_rules) {
+    if (!inventory_page && config_.compositional_rules) {
         for (Match &match : capture_inventory_rows(
                  screen_rows, quote_rows, character_quote_tabs_y)) {
             inventory_rows[static_cast<size_t>(match.y)].push_back(std::move(match));
         }
     }
-    if (character_quote_tabs_y >= 0 && character_health_tabs_y < 0 &&
+    if (!inventory_page && character_quote_tabs_y >= 0 && character_health_tabs_y < 0 &&
         config_.compositional_rules) {
         const std::string &tabs =
             quote_rows[static_cast<size_t>(character_quote_tabs_y)];

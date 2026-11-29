@@ -113,6 +113,7 @@ static std::vector<NativeHistoryUnboundDraw> captured_native_history_unbound_dra
 static std::optional<NativeActivityDetailDocument> native_activity_detail_document(
     const std::unordered_set<uintptr_t> &visible_words);
 static uintptr_t native_history_profile_base();
+static uintptr_t native_history_global(uintptr_t coordinate);
 static uintptr_t native_current_viewscreen();
 static std::optional<std::string> native_selected_report_title(std::string_view visible);
 static const NativeHistoryName *native_report_squad_name(std::string_view english, uint64_t epoch);
@@ -827,6 +828,7 @@ struct Match {
     std::optional<std::string> native_source{};
     // Reflowed lines already passed through the display-language converter.
     bool language_converted = false;
+    uintptr_t native_inventory_record = 0;
 };
 
 static thread_local const Match *g_display_language_match = nullptr;
@@ -2551,6 +2553,13 @@ struct NativeTalkTargetCaption {
 static std::shared_ptr<const NativeTalkTargetCaption> native_talk_target_caption(
     uintptr_t caller, uintptr_t string_owner);
 #endif
+enum class NativeUnitInventoryField { Item, Location, ContainedItem, ContainedUnit, Deposit, DepositLocation };
+struct NativeUnitInventoryCaption {
+    NativeUnitInventoryField field;
+    SDL_Rect box;
+    uintptr_t record;
+    int32_t unit_id;
+};
 struct NativeDrawnTextRow {
     int x = 0, y = 0;
     std::string source;
@@ -2662,6 +2671,7 @@ struct NativeDrawnTextRow {
     int character_relation_right = -1;
     // A multiline widget reuses the game's shared row buffer on each draw.
     uintptr_t multiline_owner = 0;
+    std::optional<NativeUnitInventoryCaption> character_inventory{};
 };
 #ifdef _WIN32
 static void capture_recenter_draw(NativeDrawnTextRow &row);
@@ -6234,6 +6244,7 @@ private:
     std::vector<Match> capture_inventory_rows(
         const std::vector<std::string> &rows,
         const std::vector<std::string> &context_rows, int tabs_y) const;
+    std::vector<Match> native_character_inventory_matches() const;
     std::optional<std::string> translate_inventory_item_name(
         std::string_view source, int y, int x) const;
     std::optional<std::string> translate_inventory_location(
@@ -44037,7 +44048,7 @@ std::shared_ptr<NativeTooltipPage> Overlay::prepare_frame_layout(SDL_Renderer *r
         // colors and baselines. Relations and groups have independent record
         // layouts. Keep all of them out of the generic field/prose pass.
         const auto independent = [](const Match &match) {
-            return match.layout_reflowed_paragraph ||
+            return match.layout_reflowed_paragraph || match.native_inventory_record ||
                 match.rule == kNativeKnowledgeDocumentRule ||
                 match.rule == kCharacterOverviewQuoteRule ||
                 match.rule == kCharacterRelationRowRule ||

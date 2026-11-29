@@ -905,6 +905,64 @@ std::vector<Match> Overlay::capture_adventure_item_modal(
     return matches;
 }
 
+// view_sheets supplies a complete NativeString and the allocation of the
+// current inventory record before addst writes any glyphs.
+std::vector<Match> Overlay::native_character_inventory_matches() const {
+    std::vector<Match> matches;
+    std::vector<uintptr_t> location_records(gps_->dimy);
+    for (const auto &draw : captured_native_drawn_text_view()) {
+        if (!draw.character_inventory || !draw.draw_clip || draw.source.empty() ||
+                draw.draw_grid != gps_->screen || draw.draw_dimx != gps_->dimx ||
+                draw.draw_dimy != gps_->dimy) continue;
+        const auto &[field, box, record, unit_id] = *draw.character_inventory;
+        if (unit_id != g_native_character_active_id) continue;
+        SDL_Rect clip{};
+        if (!SDL_IntersectRect(&box, &*draw.draw_clip, &clip) ||
+                draw.y < clip.y || draw.y >= clip.y + clip.h ||
+                draw.x < clip.x || draw.x >= clip.x + clip.w ||
+                draw.source.size() > static_cast<size_t>(clip.x + clip.w - draw.x)) continue;
+        const auto &source = draw.complete_source.empty() ? draw.source : draw.complete_source;
+        using Field = NativeUnitInventoryField;
+        const bool location = field == Field::Location || field == Field::DepositLocation;
+        std::optional<std::string> target;
+        switch (field) {
+        case Field::Item: case Field::ContainedItem:
+            target = translate_inventory_item_name(source, draw.y, draw.x);
+            break;
+        case Field::Location: case Field::DepositLocation:
+            target = translate_inventory_location(source, draw.y, draw.x);
+            break;
+        case Field::ContainedUnit:
+            target = draw.unit_identity_target;
+            if (!target) target = translate_unit_identity(source, true);
+            break;
+        case Field::Deposit:
+            target = translate_adventure_deposit_caption(source, draw.y, draw.x);
+            break;
+        }
+        Match line{draw.x, draw.y, static_cast<int>(draw.source.size()),
+            location ? kCharacterInventoryLocationRule : kCharacterInventoryItemRule,
+            target ? std::move(*target) : native_text_to_utf8(source), draw.source};
+        line.native_hover_untranslated = !target;
+        line.native_inventory_record = record;
+        line.native_picture_caption_box = box;
+        line.layout_x = clip.x;
+        line.layout_length = clip.w;
+        line.layout_clip_right = clip.x + clip.w;
+        line.layout_left = true;
+        line.layout_foreground_rgb = draw.foreground_rgb;
+        if (location) location_records[box.y] = record;
+        matches.push_back(std::move(line));
+    }
+    for (auto &line : matches) {
+        if (location_records[line.native_picture_caption_box->y] != line.native_inventory_record) continue;
+        line.layout_y = line.y - 1;
+        line.layout_pixel_y = gps_->tile_pixel_y / 2;
+        line.layout_fixed_baseline = true;
+    }
+    return matches;
+}
+
 // Character and adventure inventories share picture/action-bounded records.
 // The second line can name a body part or a containing item; adventure rows
 // also have a separately colored keyboard shortcut before the complete name.
@@ -1575,13 +1633,19 @@ void Overlay::layout_inventory(SDL_Renderer *renderer) {
         const auto &box = *match->native_picture_caption_box;
         if (match->y != box.y + box.h - 1) continue;
         std::array<int32_t, 9> skin{};
-        auto current = native_picture_caption_rect(
-            *gps_, box.x, box.y + 1, false, nullptr, true, &skin, true,
-            false, -1, true);
-        if (!current) current = native_button_text_rect(
-            *gps_, box.x, box.x + box.w, box.y + 1, true, &skin);
-        if (!current || current->x != box.x || current->y != box.y ||
-            current->w != box.w || current->h != box.h) continue;
+        if (match->native_inventory_record) {
+            // The Items writer paints rectangle[1][2] under its second
+            // line. Restore those overwritten bytes from the live UI skin.
+            skin[7] = native_texture_button_rectangle(*gps_)[1][2];
+        } else {
+            auto current = native_picture_caption_rect(
+                *gps_, box.x, box.y + 1, false, nullptr, true, &skin, true,
+                false, -1, true);
+            if (!current) current = native_button_text_rect(
+                *gps_, box.x, box.x + box.w, box.y + 1, true, &skin);
+            if (!current || current->x != box.x || current->y != box.y ||
+                current->w != box.w || current->h != box.h) continue;
+        }
         NativeBorderRepair repair;
         repair.cells = {match->x, match->y, match->length, 1};
         repair.cell[0] = static_cast<unsigned char>(skin[7] & 0xff);

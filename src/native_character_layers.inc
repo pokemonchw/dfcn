@@ -41,6 +41,62 @@ static std::optional<int32_t> native_character_sub_tab(const graphicst *graphics
     return g_native_character_active_sub_tab;
 }
 
+static bool native_character_inventory_page(const graphicst *graphics) noexcept {
+#ifdef _WIN32
+    // native_character_open already selected an open UNIT sheet. Its
+    // active_sub_tab dispatches directly to case 1 for the item list.
+    return native_character_sub_tab(graphics) == 1;
+#else
+    return false;
+#endif
+}
+
+#ifdef _WIN32
+static std::optional<NativeUnitInventoryCaption> native_character_inventory_caption(
+        const graphicst &gps, uintptr_t source, uintptr_t caller) {
+    if (g_native_character_active_sub_tab != 1) return std::nullopt;
+    const auto base = native_history_profile_base();
+    const auto edition = native_pe_edition();
+    if (!base || !edition || caller < base || (edition > 2 && !native_pe_5317()))
+        return std::nullopt;
+    // The Items arm retains the same locals on the two 53.16 and two
+    // 53.17 PEs. Each addst return identifies one field of the live record.
+    const uintptr_t rva = caller - base + (native_pe_classic() ? 0x70 : 0)
+        - (edition > 2 ? 0x16a0 : 0);
+    using Field = NativeUnitInventoryField;
+    Field field;
+    size_t string_slot, record_slot;
+    switch (rva) {
+    case 0x169ea0: field = Field::Item;            string_slot = 0x3940; record_slot = 0x5f0; break;
+    case 0x169ffe: field = Field::Location;        string_slot = 0x3940; record_slot = 0x5f0; break;
+    case 0x16aeee: field = Field::ContainedItem;   string_slot = 0x3cc0; record_slot = 0x11b8; break;
+    case 0x16b71f: field = Field::ContainedUnit;   string_slot = 0x3ca0; record_slot = 0xea0; break;
+    case 0x16bcc0: field = Field::Deposit;         string_slot = 0x3c60; record_slot = 0x2620; break;
+    case 0x16be51: field = Field::DepositLocation; string_slot = 0x3c80; record_slot = 0x2620; break;
+    default: return std::nullopt;
+    }
+    if (source < string_slot) return std::nullopt;
+    const uintptr_t frame = source - string_slot;
+    uintptr_t sheet = 0, record = 0;
+    int32_t left = 0, right = 0, top = 0;
+    if (frame > UINTPTR_MAX - 0xb268 ||
+            !native_history_copy(frame + 0xb260, sheet) || sheet != g_native_character_owner ||
+            !native_history_copy(frame + record_slot, record) || !record ||
+            !native_history_copy(frame + 0xfc, left) || !native_history_copy(frame + 0x15c, right) ||
+            !native_history_copy(frame + 0xe8, top) ||
+            left < 0 || right >= gps.dimx || right - left <= 16 ||
+            top < 0 || top > gps.dimy - 3) return std::nullopt;
+    const bool nested = field == Field::ContainedItem || field == Field::ContainedUnit;
+    const bool location = field == Field::Location || field == Field::DepositLocation;
+    const int x = left + (nested ? 8 : 7);
+    if (gps.screenx != x || gps.screeny != top + (location ? 2 : 1)) return std::nullopt;
+    // Both branches reserve eight columns at the right for actions. The
+    // native list has already subtracted the scrollbar from right.
+    return NativeUnitInventoryCaption{field, {x, top, right - 8 - x, 3}, record,
+        g_native_character_active_id};
+}
+#endif
+
 static SDL_Rect native_character_read_bounds(const graphicst &graphics) noexcept {
     const SDL_Rect canvas{0, 0, graphics.dimx, graphics.dimy};
     if (!native_character_foreground_view(&graphics)) return canvas;
