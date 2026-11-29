@@ -53,7 +53,40 @@ static std::optional<bool> native_hand_on_nonflight_arm(uintptr_t hand,
     return false;
 }
 
-static std::optional<bool> native_humanoid_caste(uintptr_t caste, uintptr_t flags) {
+static std::optional<bool> native_humanoid_caste(uintptr_t caste, uintptr_t flags, bool learns) {
+    // A dinosaur and its animal-person variant can inherit the same arms,
+    // hands and claws. Read each resolved caste's own identity first.
+    NativeBorrowedVector<uintptr_t> classes;
+    if (!native_history_read_vector(native_history_object_member(caste, "caste_raw",
+            "creature_class", 24), classes)) return std::nullopt;
+    bool humanoid_tracks = false;
+    for (size_t i = 0; i < classes.size(); ++i) {
+        std::string name;
+        if (!native_history_copy_string(native_history_vector_at(classes, i), name)) return std::nullopt;
+        if (name == "ANIMAL_PERSON") return true;
+        if (name == "HUMANOID_TRACKING_SYMBOL") humanoid_tracks = true;
+    }
+
+    // A positively described humanoid can also have wing-arms or no hands.
+    std::string description;
+    if (!native_history_copy_string(native_history_object_member(caste, "caste_raw",
+            "description", sizeof(NativeString)), description)) return std::nullopt;
+    auto subject = std::string_view(description);
+    for (const std::string_view end : {".", ",", " with ", " that ", " which "})
+        subject = subject.substr(0, subject.find(end));
+    while (!subject.empty()) {
+        const size_t space = subject.find(' ');
+        const auto word = subject.substr(0, space);
+        if (word == "humanoid" || word == "human-shaped" || word == "man-shaped" || word == "man-like")
+            return true;
+        if (space == subject.npos) break;
+        subject.remove_prefix(space + 1);
+    }
+
+    // Dinosaur and kangaroo RAWs use HUMANOID limbs for their forelegs.
+    // Only use anatomy to corroborate a learner or humanoid tracks. The
+    // tracking class alone also occurs on ordinary apes.
+    if (!learns && !humanoid_tracks) return false;
     bool grasp = false;
     if (!native_history_page_flag(flags, 0, 8, 173, grasp)) return std::nullopt; // HAS_GRASP
     if (grasp) {
@@ -75,15 +108,7 @@ static std::optional<bool> native_humanoid_caste(uintptr_t caste, uintptr_t flag
             if (independent_hand && head_or_leg) return true;
         }
     }
-    // An explicitly humanoid caste can have wing-arms or lack hands entirely.
-    std::string description;
-    if (!native_history_copy_string(native_history_object_member(caste, "caste_raw",
-            "description", sizeof(NativeString)), description)) return std::nullopt;
-    auto subject = std::string_view(description);
-    for (const std::string_view end : {".", ",", " with ", " that ", " which "})
-        subject = subject.substr(0, subject.find(end));
-    return subject.ends_with(" humanoid") || subject.find(" humanoid ") != subject.npos ||
-        subject.find(" human-shaped ") != subject.npos || subject.find(" man-shaped ") != subject.npos;
+    return false;
 }
 
 // Only the render side reads native memory. Workers borrow one immutable
@@ -182,7 +207,7 @@ static void refresh_native_creature_names() {
                 clear(); return;
             }
             const bool sapient = learns && (!slow || speaks);
-            const auto person = sapient ? std::optional<bool>(true) : native_humanoid_caste(caste, caste_flags);
+            const auto person = sapient ? std::optional<bool>(true) : native_humanoid_caste(caste, caste_flags, learns);
             if (!person) { clear(); return; }
             const auto &species = race.adult[0].empty() ? forms.adult[0] : race.adult[0];
             if (species.empty()) continue;
