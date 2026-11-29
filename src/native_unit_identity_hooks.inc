@@ -384,7 +384,8 @@ static void capture_native_unit_header_english_name(const void *name,
     }
 }
 
-static void capture_native_unit_header_creation_name(const void *name, NativeString *output) {
+template<bool HeaderCreation>
+static void capture_native_original_name_field(const void *name, NativeString *output) {
     NativeInputCallbackScope callback;
     callback.call_native([&] { g_native_unit_identity_hooks.name(name, output); });
     try {
@@ -394,24 +395,25 @@ static void capture_native_unit_header_creation_name(const void *name, NativeStr
         const std::string original(source);
         NativeUnitIdentity snapshot;
         std::array<int32_t, 7> indices;
-        // Creator of and unit+0xa08's language_name are separate draws.
-        // Capture the selected artifact roots directly, including title-only
-        // names that do not follow the two-root personal surname grammar.
+        // The creation header supplies an artifact. A work supplies the
+        // author's selected identity (which may differ from the real figure).
+        // Both callers requested original-language WORDs from this object.
         if (capture_native_history_name(g_native_unit_identity_hooks.base,
                 reinterpret_cast<uintptr_t>(name), snapshot.name, &indices)) {
             snapshot.native_name_words_valid = capture_native_unit_identity_name_words(
                 reinterpret_cast<uintptr_t>(name), snapshot.name,
                 snapshot.native_name_words, &indices);
+            if (!HeaderCreation && !snapshot.native_name_words_valid) return;
             snapshot.native_name = original;
             snapshot.form = NativeUnitIdentityForm::NameOnly;
             publish_native_unit_identity_snapshot(std::move(snapshot),
                 reinterpret_cast<uintptr_t>(output), original,
-                reinterpret_cast<uintptr_t>(name), false, true);
+                HeaderCreation ? reinterpret_cast<uintptr_t>(name) : 0, false, HeaderCreation);
             return;
         }
-        remember_native_unit_identity(reinterpret_cast<uintptr_t>(output), original,
-            native_text_to_utf8(original),
-            reinterpret_cast<uintptr_t>(name), false, true);
+        if (HeaderCreation)
+            remember_native_unit_identity(reinterpret_cast<uintptr_t>(output), original,
+                native_text_to_utf8(original), reinterpret_cast<uintptr_t>(name), false, true);
     } catch (...) {
         // Never unwind across the sheet's native name generator.
     }
@@ -1318,7 +1320,7 @@ static bool install_native_unit_identity_hooks() {
             {0x4c,0x8b,0x8c,0x24,0xb0,0x00,0x00,0x00}},
         // The artifact name follows the separately drawn Creator of prefix.
         {0x15d415, 0xa94030,
-            reinterpret_cast<const void *>(&capture_native_unit_header_creation_name)},
+            reinterpret_cast<const void *>(&capture_native_original_name_field<true>)},
         {0x1330475, 0xa946e0,
             reinterpret_cast<const void *>(&capture_native_unit_identity_english_name)},
         {0x133047c, 0xa94030,
@@ -1500,8 +1502,22 @@ static bool install_native_unit_identity_hooks() {
             reinterpret_cast<const void *>(&capture_native_unit_reference_part<
                 NativeUnitReferencePartKind::Curse>)},
     };
-    if (!native_reference_calls(names, 0) ||
-            !hooks.names.install(hooks.base, names, "Native unit identity name source")) return false;
+    if (!native_reference_calls(names, 0)) return false;
+    // OriginalName calls in Knowledge, the writing preview, item writing
+    // and book pages, in that order. Each row is from its own PE image.
+    static constexpr uintptr_t work_authors[][4] = {
+        {0x1b3bbd, 0x872660, 0xcc6eec, 0xcc74e9}, // Steam 53.16
+        {0x1b3b4d, 0x86fee0, 0xcc3f2c, 0xcc4529}, // Classic 53.16
+        {0x1b5ed5, 0x88bd90, 0xcdebdc, 0xcdf1d9}, // Steam 53.17
+        {0x1b5e65, 0x8893f0, 0xcdb9fc, 0xcdbff9}, // Classic 53.17
+    };
+    const unsigned edition = native_pe_edition();
+    if (edition >= 1 && edition <= std::size(work_authors) &&
+            (edition <= 2 || native_pe_5317()))
+        for (const auto site : work_authors[edition - 1])
+            names.push_back({site, native_pe_rva(0xa94030),
+                reinterpret_cast<const void *>(&capture_native_original_name_field<false>)});
+    if (!hooks.names.install(hooks.base, names, "Native unit identity name source")) return false;
     for (auto &entry : hooks.entries)
         if (!entry.install("Native unit identity formatter")) return false;
     guard.committed = true;

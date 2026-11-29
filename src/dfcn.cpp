@@ -6068,7 +6068,7 @@ private:
         std::string_view gloss;
     };
     enum class ProceduralFragmentContext {
-        general_text, generated_name, non_entity_name, personal_name, native_name_group, native_item_name, book_title,
+        general_text, generated_name, non_entity_name, personal_name, native_person_name, native_name_group, native_item_name, book_title,
         civilization_name, english_site_name
     };
     std::optional<std::string> translate_procedural_fragment(
@@ -6091,6 +6091,7 @@ private:
         std::string_view source, const NativeAdventureHomeCache &home) const;
     std::optional<std::string> translate_deity_spheres(
         std::string_view source) const;
+    std::optional<std::string> translate_written_author(std::string_view source) const;
     std::optional<std::string> translate_legends_name(
         std::string_view source, bool person, bool entity_reference = true) const;
     std::optional<std::string> translate_legends_unnamed_figure(
@@ -11224,7 +11225,8 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
     // In particular, a newly visible figure must not first enumerate every
     // possible textile/material span as if its full identity were equipment.
     // Keep the existing structural validators and shared name renderer below.
-    const bool personal_name = context == ProceduralFragmentContext::personal_name;
+    const bool native_person = context == ProceduralFragmentContext::native_person_name;
+    const bool personal_name = native_person || context == ProceduralFragmentContext::personal_name;
     const bool english_site_name = context == ProceduralFragmentContext::english_site_name;
     const bool non_entity_name = context == ProceduralFragmentContext::non_entity_name || english_site_name;
     const bool civilization_name = context == ProceduralFragmentContext::civilization_name;
@@ -11837,13 +11839,18 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
             const auto given = resolve_native_given_word(given_source);
             if (!given) return std::nullopt;
             auto surname = resolve_native_compound_word(surname_source, given->language_mask);
+            bool title_without_surname = false;
             if (!surname) {
                 // Deities and other figures can have a single-root surname. Both
                 // words must be real T_WORD forms from the same native language;
                 // neither a short spelling nor title case alone proves a name.
                 surname = resolve_native_given_word(surname_source);
-                if (!surname || (given->language_mask & surname->language_mask) == 0)
-                    return std::nullopt;
+                if (native_person && (!surname || !(given->language_mask & surname->language_mask))) {
+                    // With WORD0/1 absent the next group can contain all
+                    // four title roots. Only the single OfX root can follow.
+                    surname = resolve_native_name_group(surname_source, given->language_mask, 4);
+                    title_without_surname = true;
+                }
                 // In untyped screen text, complete UI/prose rules take precedence
                 // over an accidental pair of native/English homonyms. Explicit
                 // phonetic identity fields retain their native-name meaning.
@@ -11860,7 +11867,7 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
             // compound surname, title (up to four roots), and OfX (one root).
             // A title can itself be a compound; requiring one dictionary root
             // rejected complete long names even after their display was recovered.
-            size_t groups = 2;
+            size_t groups = title_without_surname ? 3 : 2;
             for (std::string suffix_source; input >> suffix_source;) {
                 if (++groups > 4 || !native_name_word_shape(suffix_source))
                     return std::nullopt;
@@ -11913,6 +11920,8 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
         }
         return std::nullopt;
     };
+
+    if (native_person) return translate_native_person_name(screen_text);
 
     auto terminal_name_gloss = [&](const std::string &folded, std::string gloss) {
         // A final adjective is a complete surname/epithet, not an unfinished
@@ -17077,11 +17086,13 @@ Overlay::translate_character_preference_paragraph(
 // work-sentence grammar used by written-item descriptions.
 std::optional<std::string> Overlay::translate_written_work_paragraph(
         std::string_view raw_paragraph, bool opens_with_work_title) const {
-    const std::string source = normalize_utterance(raw_paragraph);
+    std::vector<size_t> origins;
+    const bool has_nickname = raw_paragraph.find('`') != std::string_view::npos;
+    const std::string source = normalize_utterance(raw_paragraph, has_nickname ? &origins : nullptr);
     if (!is_written_work_description(source)) return std::nullopt;
     const uint64_t source_context = native_identity_translation_context();
     const std::string cache_key = std::to_string(source_context) +
-        (opens_with_work_title ? "T\x1f" : "\x1f") + source;
+        (opens_with_work_title ? "T\x1f" : "\x1f") + (has_nickname ? std::string(raw_paragraph) : source);
     const auto cached = std::find_if(written_work_paragraph_cache_.begin(),
         written_work_paragraph_cache_.end(), [&](const auto &entry) {
             return entry.first == cache_key;
@@ -17118,6 +17129,8 @@ std::optional<std::string> Overlay::translate_written_work_paragraph(
                 const size_t end = sentence_ends[boundary];
                 if (end <= cursor) continue;
                 const auto sentence = std::string_view(source).substr(cursor, end - cursor);
+                const auto original = origins.empty() ? sentence : raw_paragraph.substr(
+                    origins[cursor], origins[end - 1] + 1 - origins[cursor]);
                 // Knowledge and the writing preview append literal "It" after
                 // the genre/author sentence. Activity records and performance
                 // choices 14/16/19 copy the stored title into the opening.
@@ -17126,20 +17139,20 @@ std::optional<std::string> Overlay::translate_written_work_paragraph(
                 const bool form_pronoun = form_example && sentence.starts_with(work_form_pronoun) &&
                     !(cursor == 0 && opens_with_work_title);
                 if (cursor == 0 && form_example && !form_pronoun) {
-                    target = translate_announcement_combat(sentence, "work-form-opening");
+                    target = translate_announcement_combat(original, "work-form-opening");
                 } else if (written_work_content_sentence_start(sentence)) {
                     // general_ref +0x90 can supply lists, events, art forms
                     // or empty fields. Resolve it before generic name rules.
-                    target = translate_announcement_combat(sentence, "work-sentence");
+                    target = translate_announcement_combat(original, "work-sentence");
                 } else {
                     for (int index : matching_legends_rules(sentence)) {
                         const Rule &rule = rules_[static_cast<size_t>(index)];
                         if (!rule.source.ends_with('.')) continue;
                         if (form_pronoun != rule.source.starts_with(work_form_pronoun)) continue;
-                        target = translate_legends_nested(rule, sentence, 0);
+                        target = translate_legends_nested(rule, original, 0);
                         if (target) break;
                     }
-                    if (!target) target = translate_announcement_combat(sentence, "work-sentence");
+                    if (!target) target = translate_announcement_combat(original, "work-sentence");
                 }
                 if (target) {
                     output += *target;

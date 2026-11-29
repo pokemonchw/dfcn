@@ -1279,7 +1279,7 @@ TranslationResult Overlay::translate_musical_form_paragraph_result(
                     ? exact_literal_translation(provenance->kind == 2
                         ? "Art form: unspecified creator" : "Art form: unspecified origin")
                     : provenance->kind == 2
-                        ? translate_reference(raw_reference)
+                        ? translate_announcement_combat(raw_reference, "$historical-actor")
                         : translate_entity_reference(raw_reference, false, false,
                             provenance->kind == 1 ? 8 : -1);
                 if (!reference) return std::nullopt;
@@ -1302,7 +1302,7 @@ TranslationResult Overlay::translate_musical_form_paragraph_result(
                 const auto raw_deity = trim_view(tail.substr(worship_marker.size()));
                 const auto deity = raw_deity.empty()
                     ? exact_literal_translation("Art form: unspecified deity")
-                    : translate_reference(raw_deity);
+                    : translate_announcement_combat(raw_deity, "$historical-actor");
                 if (!deity) return std::nullopt;
                 result += raw_deity.empty() ? "，" + *deity : "，用于敬拜“" + *deity + "”";
             }

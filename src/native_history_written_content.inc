@@ -1,6 +1,10 @@
 // DF 53.16 written_content. cc6a10/cc7020 select the carrier header;
 // cc5d50..cc697a compose topics, styles, quality and chapters from this
 // record. No complete English work description is called or parsed here.
+static bool capture_native_unit_identity_name_words(uintptr_t address,
+        const NativeHistoryName &name, std::array<std::string, 7> &out,
+        const std::array<int32_t, 7> *captured_indices);
+
 static bool native_history_written_values(uintptr_t address, std::vector<int32_t> &out) {
     NativeBorrowedVector<int32_t> values;
     if (!native_history_copy(address, values) || !values.valid(65536)) return false;
@@ -339,7 +343,12 @@ static bool capture_native_history_written_content(uintptr_t content, NativeHist
                 author_name.kind = NativeHistoryObjectKind::Identity;
                 author_name.id = -1;
                 author_name.subid = -2 - static_cast<int32_t>(out.subjects.size());
-                if (!capture_native_history_name(base, name, author_name.name)) return false;
+                std::array<int32_t, 7> indices;
+                if (!capture_native_history_name(base, name, author_name.name, &indices)) return false;
+                std::array<std::string, 7> roots;
+                if (capture_native_unit_identity_name_words(name, author_name.name, roots, &indices))
+                    for (size_t i = 0; i < roots.size(); ++i)
+                        out.texts[prefix + ".author_root." + std::to_string(i)] = std::move(roots[i]);
                 author_name.name.native_name = spelling;
                 out.fields[prefix + ".author_name_subject"] = {static_cast<int32_t>(out.subjects.size())};
                 out.subjects.push_back(std::move(author_name));

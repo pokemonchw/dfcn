@@ -160,8 +160,8 @@ static bool install_native_unit_identity_hooks() {
         {0x767dd8,0x437660,reinterpret_cast<const void *>(&capture_native_unit_reference_part<NativeUnitReferencePartKind::Curse>),{}},
         {0xfebbe7,0xec58d0,reinterpret_cast<const void *>(&capture_native_unit_header_english_name),{}},
         {0xff3cfb,0xec58d0,reinterpret_cast<const void *>(&capture_native_unit_header_english_name),{}},
-        {0xfd8418,0xebfe90,reinterpret_cast<const void *>(&capture_native_unit_header_creation_name),{}},
-        {0xff1430,0xebfe90,reinterpret_cast<const void *>(&capture_native_unit_header_creation_name),{}},
+        {0xfd8418,0xebfe90,reinterpret_cast<const void *>(&capture_native_original_name_field<true>),{}},
+        {0xff1430,0xebfe90,reinterpret_cast<const void *>(&capture_native_original_name_field<true>),{}},
         {0xd24181,0x24f90,reinterpret_cast<const void *>(&capture_native_conversation_portrait_capitalization),{}},
         // Barter capitalizes the same reference before appending ': '.
         // These are RVAs; the extracted native call VAs include 0x400000.

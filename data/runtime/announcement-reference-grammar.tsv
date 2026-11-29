@@ -27,6 +27,11 @@ reference-kind	{s}	{s1}	$creature	0x140ef0690:0x140ef091d; full named historical
 reference-kind	ghostly {s}	幽灵形态的{s1}	$creature	0x140ef0690:0x140ef08f5+0x140ef091d
 reference-kind	deity	神祇		0x140ef079a; existing deity term
 reference-kind	force	自然之灵		0x140ef07e3; regional FORCE historical figure, shared with relationship caption
+work-named-figure	the deity {s}	神祇{s1}	$person	0x140ef0690; named deity
+work-named-figure	the force {s}	自然之灵{s1}	$person	0x140ef0690; named regional force
+work-named-figure	the ghostly {s} {s}	幽灵形态的{s1}{s2}	$creature,$person	0x140ef0690; ghostly caste and personal name
+work-named-figure	the ghostly {s}	种类未注明的幽灵{s1}	$person	0x140ef0690; ghostly figure with empty caste label
+work-named-figure	the {s} {s}	{s1}{s2}	$creature,$person	0x140ef0690; named historical figure caste and personal name
 work-reference	{s}	{s1}	$sphere	0x140ef14a0 tail-calls shared sphere formatter 0x140756690
 work-reference	{s}	{s1}	$work-title	0x140ee0170:0x140ee021e; existing complete written-content title, including lowercased initial The
 work-reference	the {s} {s}	{s1}{s2}	$item,$book	0x140eec6b0:0x140eec786+0x140eec839; complete artifact type and artifact name

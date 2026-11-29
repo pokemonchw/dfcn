@@ -729,7 +729,7 @@ TranslationResult Overlay::translate_dance_form_paragraph_result(
                     ? exact_literal_translation(provenance->kind == 2
                         ? "Art form: unspecified creator" : "Art form: unspecified origin")
                     : provenance->kind == 2
-                        ? translate_reference(raw_reference)
+                        ? translate_announcement_combat(raw_reference, "$historical-actor")
                         // Native origins name an entity; performance origins
                         // specifically name type 8. Its owned WORD/POS and
                         // entity kind select the existing naming rules.
@@ -859,7 +859,7 @@ TranslationResult Overlay::translate_dance_form_paragraph_result(
                     // The story branch names a figure; a bare field can
                     // also be a history event's own description (+0xd8).
                     std::optional<std::string> work;
-                    if (kind == "的故事") work = translate_reference(acted);
+                    if (kind == "的故事") work = translate_announcement_combat(acted, "$historical-actor");
                     else {
                         if (kind.empty()) work = translate_legends_event(acted, 0, false);
                         if (!work) work = translate_creative_title(acted);

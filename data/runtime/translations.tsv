@@ -17316,6 +17316,7 @@ Announcement combat visitor-statement [visitor-statement-subject]: {s} floods.	{
 Announcement combat visitor-statement [visitor-statement-subject]: {s} reward.	{s1}施予奖赏。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} speaks.	{s1}说话。	l
 Announcement combat work-description [work-sentence,work-description]: {s} {s}	{s1}{s2}	l
+Announcement combat work-named-figure [$creature,$person]: the ghostly {s} {s}	幽灵形态的{s1}{s2}	l
 Announcement combat work-reference [reference-population]: a population of {s}	一群{s1}	l
 Announcement combat work-reference [reference-value]: the worthlessness of {s}	{s1}毫无价值这一观点	l
 Conversation prompt: How will you respond to the request to cease hostilities?	你将如何回应停止敌对行动的请求？	l
@@ -20987,6 +20988,7 @@ Announcement combat threat-victim [$kinship,speech-person]: my {s} {s}	我的{s1
 Announcement combat trade-places [$travel-site,trade-places]: {s}, {s}	{s1}、{s2}	l
 Announcement combat visitor-statement [visitor-statement-object]: {s}.	……{s1}。	l
 Announcement combat visitor-statement-reference [$memorial-actor]: {s}	{s1}	l
+Announcement combat work-named-figure [$creature,$person]: the {s} {s}	{s1}{s2}	l
 Announcement combat work-reference [$name]: the important location {s}	重要地点{s1}	l
 Announcement combat work-reference [reference-kind,$name]: the {s} {s}	{s1}{s2}	l
 Announcement combat work-reference [reference-value]: the value of {s}	{s1}的价值	l
@@ -24284,6 +24286,7 @@ Announcement combat visitor-statement []: were will be speaking.	当时将正在
 Announcement combat visitor-statement-emotion []: feeling caring	心怀关爱	l
 Announcement combat visitor-statement-emotion []: feeling gaiety	感到欢快	l
 Announcement combat visitor-statement-emotion []: feeling guilty	感到内疚	l
+Announcement combat work-named-figure [$person]: the ghostly {s}	种类未注明的幽灵{s1}	l
 Announcement combat work-reference []: a ghostly animated corpse	种类未注明的幽灵形态复活尸体	l
 Announcement distance: a half day's travel to the east-northeast	距此半天路程的东东北方	l
 Announcement distance: a half day's travel to the east-southeast	距此半天路程的东东南方	l
@@ -25613,6 +25616,8 @@ Announcement combat visitor-statement-emotion []: feeling fond	感到喜欢	l
 Announcement combat visitor-statement-emotion []: feeling free	感到自由	l
 Announcement combat visitor-statement-emotion []: feeling love	心怀爱意	l
 Announcement combat visitor-statement-emotion []: in adoration	心怀崇拜	l
+Announcement combat work-named-figure [$person]: the deity {s}	神祇{s1}	l
+Announcement combat work-named-figure [$person]: the force {s}	自然之灵{s1}	l
 Announcement music passage: the exposition of the second theme	第二主题呈示部	w
 Announcement music passage: the synthesis of previous passages	前述乐段综合部	w
 Assume an appropriate identity first if you'd like to pretend.	如果想冒充他人，请先采用合适的身份。	hP

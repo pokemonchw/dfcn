@@ -182,7 +182,9 @@ const auto written_content = [&](const std::string &prefix, int carrier) -> std:
             if (!title) return std::nullopt;
             fields.push_back(Pieces{piece(*title, neutral)}); key += " entitled {b}";
         }
-        if (authored) {
+        if (authored && text(prefix + ".author_name").empty()) {
+            key += ", authored by ";
+        } else if (authored) {
             const auto &raw = text(prefix + ".author_name");
             std::optional<std::string> author;
             const auto author_subject = event.fields.find(prefix + ".author_name_subject");
@@ -191,13 +193,29 @@ const auto written_content = [&](const std::string &prefix, int carrier) -> std:
                 if (index >= 0 && static_cast<size_t>(index) < event.subjects.size()) {
                     const auto &selected = event.subjects[static_cast<size_t>(index)];
                     if (selected.kind == NativeHistoryObjectKind::Identity && selected.id == -1 &&
-                            selected.subid == -2 - index && selected.name.has_name)
-                        author = translate_history_name(selected.name, true);
+                            selected.subid == -2 - index && selected.name.has_name) {
+                        NativeUnitIdentity identity;
+                        identity.form = NativeUnitIdentityForm::NameOnly;
+                        identity.name = selected.name;
+                        identity.native_name = raw;
+                        identity.native_name_words_valid = true;
+                        for (size_t i = 0; i < identity.native_name_words.size(); ++i) {
+                            const auto root = event.texts.find(prefix + ".author_root." + std::to_string(i));
+                            if (root == event.texts.end()) {
+                                identity.native_name_words_valid = false;
+                                break;
+                            }
+                            identity.native_name_words[i] = root->second;
+                        }
+                        if (identity.native_name_words_valid || !identity.name.uses_native_pronunciation())
+                            author = translate_native_unit_identity(identity);
+                    }
                 }
             }
             // Historical captures may contain only the original spelling.
             // Prefer the complete selected identity whenever it is available.
-            if (!author && !raw.empty()) {
+            if (!author) author = translate_written_author(raw);
+            if (!author) {
                 author = translate_procedural_fragment(raw, true, false, {}, ProceduralFragmentContext::generated_name);
                 if (!author) {
                     std::istringstream words(raw); std::string word, value;
@@ -210,7 +228,6 @@ const auto written_content = [&](const std::string &prefix, int carrier) -> std:
                     author = std::move(value);
                 }
             }
-            if (!author && raw.empty()) author = std::string{};
             if (!author) return std::nullopt;
             auto part = piece(*author, neutral);
             for (size_t i = 0; i < document.tokens.size(); ++i) {

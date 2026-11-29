@@ -1011,7 +1011,8 @@ std::optional<std::string> Overlay::translate_item_description_source(
                 [&](char kind, std::string_view part) -> std::optional<std::string> {
                     switch (kind) {
                     case 'a': return translate_legends_participant(part);
-                    case 'n': return translate_legends_actor(part);
+                    case 'n': return written_work_author_rule(rule)
+                        ? translate_written_author(part) : translate_legends_actor(part);
                     case 'p':
                         return written_work_form_rule(rule)
                             ? translate_creative_title(part)
@@ -1376,7 +1377,7 @@ TranslationResult Overlay::translate_item_description_source_display(
                                 std::optional<std::string> translated;
                                 switch (kind) {
                                 case 's': translated = translate_legends_term(part, true); break;
-                                case 'n': translated = translate_legends_actor(part); break;
+                                case 'n': translated = translate_written_author(part); break;
                                 case 'b': translated = translate_legends_book(part); break;
                                 case 'd': translated = std::string(part); break;
                                 case 'c':

@@ -474,11 +474,13 @@ std::optional<std::string> Overlay::translate_legends_name(
     // screen-text grammar on the same input. That grammar still requires
     // recognized native/name components before accepting a person.
     if (person && !single_person) {
-        // Complete same-language native WORD groups keep their pronunciation.
-        // This strict entry has no English/prose fallback or partial result.
+        // A person's first_name is a single field even if its spelling also
+        // consists of two valid WORD roots. Only the following groups have
+        // surname/title roles. The personal grammar also admits an absent
+        // first_name when the complete given-name interpretation fails.
         const auto native = translate_procedural_fragment(name, false, false, {},
-            ProceduralFragmentContext::native_name_group);
-        if (translation_complete_with_native_nicknames(native, name)) return native;
+            ProceduralFragmentContext::native_person_name);
+        if (native) return native;
         // EnglishName may omit its title, first_name or surname independently.
         // Resolve a full surname-only/given+surname/OfX field before the older
         // personal-name path can accept just its native given-name prefix.
@@ -504,6 +506,18 @@ std::optional<std::string> Overlay::translate_legends_name(
 
 static bool written_work_form_rule(const Rule &rule) {
     return rule.source == "It is an example of {p}.";
+}
+
+static bool written_work_author_rule(const Rule &rule) {
+    return rule.source.ends_with(", authored by {n}.");
+}
+
+std::optional<std::string> Overlay::translate_written_author(std::string_view source) const {
+    auto author = translate_legends_name(source, true);
+    // A resolved author's original spelling is valid inside translated prose.
+    if (author && *author == native_text_to_utf8(source))
+        return preserve_native_language_original(*author, *author);
+    return author;
 }
 
 static bool written_work_title_rule(const Rule &rule) {
@@ -1098,7 +1112,8 @@ std::optional<std::string> Overlay::translate_legends_nested(
             if (written_work_title_rule(rule)) mode += ":work-title";
             break;
         case 'n':
-            if (rule.legends_identity && rule.source == "\"{n}\"") mode += ":identity";
+            if (written_work_author_rule(rule)) mode += ":work-author";
+            else if (rule.legends_identity && rule.source == "\"{n}\"") mode += ":identity";
             break;
         case 'p':
             if (written_work_form_rule(rule))
@@ -1202,8 +1217,8 @@ std::optional<std::string> Overlay::translate_legends_nested(
             switch (kind) {
             case 'a': target = translate_legends_participant(part, std::nullopt, depth + 1); break;
             case 'n':
-                target = translate_legends_actor(part, depth + 1,
-                    mode == "n:identity");
+                target = mode == "n:work-author" ? translate_written_author(part)
+                    : translate_legends_actor(part, depth + 1, mode == "n:identity");
                 break;
             case 'p':
                 if (mode == "p:art-form") {

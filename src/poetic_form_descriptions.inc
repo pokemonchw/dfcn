@@ -642,7 +642,11 @@ std::optional<std::string> Overlay::translate_poetic_form_description_unit(
             if (!translated_concept) return std::nullopt;
             return *translated_concept + "这一概念";
         }
-        return translate_generated_reference(text);
+        // The topic selector can append either a sphere noun or a complete
+        // historical-figure reference after its fixed topic alternatives.
+        if (const auto sphere = deity_sphere_translations_.find(std::string(text));
+                sphere != deity_sphere_translations_.end()) return sphere->second;
+        return translate_announcement_combat(text, "$historical-actor");
     };
 
     struct ActionPhrase {
@@ -773,7 +777,7 @@ std::optional<std::string> Overlay::translate_poetic_form_description_unit(
         for (const auto &[english, chinese] : personas) {
             if (text == english) return std::string(chinese);
         }
-        return translate_generated_reference(text);
+        return translate_announcement_combat(text, "$historical-actor");
     };
 
     auto translate_structure_atom = [&](std::string_view raw)
@@ -2098,7 +2102,7 @@ std::optional<std::string> Overlay::translate_poetic_form_description_unit(
             ? exact_literal_translation(creator_origin ?
                 "Art form: unspecified creator" : "Art form: unspecified origin")
             : creator_origin
-                ? translate_generated_reference(value)
+                ? translate_announcement_combat(value, "$historical-actor")
                 : translate_entity_reference(value, false, false,
                     performance_origin ? 8 : -1);
         if (!provenance) return std::nullopt;

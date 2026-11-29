@@ -1256,6 +1256,11 @@ std::optional<std::string> Overlay::translate_announcement_combat(
             const auto event = translate_legends_event(original, 0, false);
             if (translation_complete_with_native_nicknames(event, original))
                 return finish(event);
+            // The named figure and named site suppliers emit the same
+            // "the <kind> <name>". A figure's kind selects a personal name
+            // before the more general place/item alternatives are tried.
+            if (input.starts_with("the ") || input.starts_with("The "))
+                if (auto figure = resolve("work-named-figure", input)) return finish(std::move(figure));
         }
         if (scope == "work-reference-list") {
             // `and` and commas can belong to one known knowledge subject or
