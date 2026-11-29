@@ -32050,6 +32050,14 @@ static std::optional<std::string> translate_arena_equipment_source_phrase(
     if (folded.empty()) return std::nullopt;
     if (const auto *material = magical_material(folded)) return material->noun;
 
+    // Keep the component's RAW adjective with its noun before generic
+    // equipment parsing tries to interpret the same words as a material.
+    if (is_embark_trap_component_source(folded)) {
+        std::vector<size_t> origins;
+        if (auto component = RULESETS.translate_with_origins(native_text_to_utf8(source),
+                "::items::trapcomp", origins)) return component;
+    }
+
     // Construction groups, inventory and split equipment rows share the
     // complete ITEM_TOOL noun. Resolve nest box / display case / scroll
     // roller before generic composition can consume Nest as a building and

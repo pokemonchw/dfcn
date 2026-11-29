@@ -23,6 +23,17 @@ static std::optional<NativeJobItemCaption> native_trade_builtin_material_caption
     return material;
 }
 
+static std::optional<std::string> translate_native_trade_item_adjective(
+        const NativeTradeItemCaption &caption) {
+    const auto adjective = native_text_to_utf8(caption.raw_adjective);
+    if (caption.type == 68) {
+        std::vector<size_t> origins;
+        if (auto prefix = RULESETS.translate_with_origins(adjective + " ",
+                "::items::trapcomp::^prefix", origins)) return prefix;
+    }
+    return RULESETS.translate_equipment_modifier(adjective);
+}
+
 std::optional<std::string> Overlay::translate_native_trade_item_caption(
         const NativeTradeItemCaption &caption) const {
     TranslationStateScope state;
@@ -48,6 +59,12 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
         }
         if (config_.compositional_rules &&
                 !(caption.flags & (0x40000u | 0x08000000u | 0x40u))) {
+            // Stock groups supply the type and caption but no separate RAW adjective.
+            if (caption.type == 68 && !caption.semantic_name) {
+                std::vector<size_t> origins;
+                if (auto component = RULESETS.translate_with_origins(native_text_to_utf8(caption.source),
+                        "::items::trapcomp::caption", origins)) return component;
+            }
             // WOOD establishes the tree sense even when the native caption
             // omits "logs"; BAR/ASH above owns the burnt product instead.
             if (caption.type == 5)
@@ -149,8 +166,7 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
         if (!material) return fallback();
         std::optional<std::string> adjective = std::string{};
         if (!caption.raw_adjective.empty()) {
-            adjective = RULESETS.translate_equipment_modifier(
-                native_text_to_utf8(caption.raw_adjective));
+            adjective = translate_native_trade_item_adjective(caption);
             if (!adjective) adjective = exact_literal_translation(caption.raw_adjective);
             if (!item_description_translation_complete(adjective)) return fallback();
         }
@@ -161,7 +177,10 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
             size = *translated_size;
         }
         std::string label = size + *adjective;
-        if (!grown) label += *material;
+        if (!grown) {
+            if (caption.type == 68) label.insert(0, *material);
+            else label += *material;
+        }
         if (caption.type == 29) {
             if (caption.right) {
                 const auto right = RULESETS.compose_bound_rule("::items::gloves::^handedness", "right ");
@@ -294,12 +313,13 @@ TranslationResult Overlay::translate_native_trade_item_caption_display(
         if (!caption.size_adjective.empty())
             append_field(field(caption.size_adjective,
                 RULESETS.translate_equipment_modifier(trim(caption.size_adjective)), "native-trade-size"));
+        if (caption.type == 68 && !grown && !material_source.empty()) append_field(material);
         if (!caption.raw_adjective.empty()) {
-            auto adjective = RULESETS.translate_equipment_modifier(native_text_to_utf8(caption.raw_adjective));
+            auto adjective = translate_native_trade_item_adjective(caption);
             if (!adjective) adjective = exact_literal_translation(caption.raw_adjective);
             append_field(field(caption.raw_adjective, adjective, "native-trade-adjective"));
         }
-        if (!grown && !material_source.empty()) append_field(material);
+        if (caption.type != 68 && !grown && !material_source.empty()) append_field(material);
         if (caption.type == 29) {
             for (const auto &[selected, native] : {std::pair{caption.right, std::string("right ")},
                     std::pair{caption.left, std::string("left ")}}) {

@@ -87,6 +87,11 @@ name = "seeds::caption"
 [rulesets.rules]
 "{%item_designation:seeds::seed_with_number}" = "{%item_designation:seeds::seed_with_number}"
 
+[[rulesets]]
+name = "trapcomp::caption"
+[rulesets.rules]
+"{%item_designation:trapcomp::with_number}{$number}" = "{%item_designation:trapcomp::with_number}{$number}"
+
 # Knapped rocks decorate only the sharpness adjective. As for complete item
 # designations above, the replacer binding belongs to this base namespace.
 [[rulesets]]

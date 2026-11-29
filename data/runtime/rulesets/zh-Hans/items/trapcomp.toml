@@ -7,6 +7,11 @@ base = "items::trapcomp"
 "{plural}" = "{plural}"
 
 [[rulesets]]
+name = "with_number"
+[rulesets.rules]
+"{::items::trapcomp}{::items::$number}" = "{::items::trapcomp}{::items::$number}"
+
+[[rulesets]]
 name = "default"
 [rulesets.rules]
 "{default::^0}{default::main}" = "{default::^0}{default::main}"
@@ -43,12 +48,12 @@ optional = true
 [[rulesets]]
 name = "singular"
 [rulesets.rules]
-"{^prefix}{^material}{singular::main}" = "{^prefix}{^material}{singular::main}"
+"{^prefix}{^material}{singular::main}" = "{^material}{^prefix}{singular::main}"
 
 [[rulesets]]
 name = "plural"
 [rulesets.rules]
-"{^prefix}{^material}{plural::main}" = "{^prefix}{^material}{plural::main}"
+"{^prefix}{^material}{plural::main}" = "{^material}{^prefix}{plural::main}"
 
 [[rulesets]]
 name = "singular::main"
