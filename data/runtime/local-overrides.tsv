@@ -12442,10 +12442,6 @@ This is an untitled {s}, authored by .	这是一部无题{s}，作者不详。	h
 This is an untitled .	这是一部无题作品，体裁不详。	ht
 This is an untitled , authored by {n}.	这是{n}创作的无题作品，体裁不详。	ht
 This is an untitled , authored by .	这是一部无题作品，体裁和作者不详。	ht
-{b} is an example of {p}.	《{b}》采用“{p}”的形式。	ht
-{b} is an example of poetry.	《{b}》是一首诗。	ht
-{b} is an example of musical composition.	《{b}》是一部音乐作品。	ht
-{b} is an example of choreography.	《{b}》是一部舞蹈作品。	ht
 
 # Complete site/entity footer productions from the image creator's native
 # selected-box builder. X/Y are typed fields owned by the scoped translator.

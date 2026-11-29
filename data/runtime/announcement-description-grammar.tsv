@@ -1210,14 +1210,15 @@ activity-detail-sentence	The performance is at {s}.	表演进行到了{s1}。	ac
 activity-detail-sentence	The performance is at .	表演当前进度未注明。		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
 activity-detail-sentence	The dance has reached the point where its accompaniment is at {s}.	舞蹈进行到此处时，伴奏已进行到{s1}。	activity-detail-position	ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
 activity-detail-sentence	The dance has reached the point where its accompaniment is at .	舞蹈此处的伴奏进度未注明。		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-sentence	{s} is an example of {s}.	《{s1}》是{s2}的作品。	$book,activity-detail-form	ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-sentence	is an example of {s}.	这部未命名的作品属于{s1}。	activity-detail-form	ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-sentence	{s} is an example of .	《{s1}》的艺术形式未注明。	$book	ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-sentence	is an example of .	这部作品的名称和艺术形式未注明。		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-form	musical composition	音乐作品		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-form	poetry	诗歌		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-form	choreography	舞蹈编排		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
-activity-detail-form	{s}	{s1}体	$name	ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
+# These activity and performance openings copy written_content.title, which may be empty.
+work-form-opening	{s} is an example of {s}.	《{s1}》{s2}。	$work-title,work-form-predicate	PE 53.17 Steam 0x26f730/0x889990; classic 0x26d0d0/0x886ff0
+work-form-opening	is an example of {s}.	这部无题作品{s1}。	work-form-predicate	PE 53.17 empty title
+work-form-opening	{s} is an example of .	《{s1}》采用的形式未注明。	$work-title	PE 53.17 unnamed form
+work-form-opening	is an example of .	这部无题作品采用的形式未注明。		PE 53.17 empty title and unnamed form
+work-form-predicate	poetry	是一首诗		PE 53.17 missing poetic form
+work-form-predicate	musical composition	是一部音乐作品		PE 53.17 missing musical form
+work-form-predicate	choreography	是一部舞蹈作品		PE 53.17 missing dance form
+work-form-predicate	{s}	采用“{s1}”的形式	$art-form	PE 53.17 generated form name
 activity-detail-section	simple passage	简单乐段		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
 activity-detail-section	introduction	引子		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c
 activity-detail-section	exposition	呈示部		ELF 53.16 0x15c1200..0x15c4863; data/extracted/activity-detail/decompiled-source.c

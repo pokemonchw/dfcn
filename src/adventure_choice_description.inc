@@ -264,9 +264,12 @@
                     std::optional<std::string> translated;
                     if (performance_choice_type == 17)
                         translated = translate_instrument_description(complete, true, true);
-                    else if (is_written_work_description(complete))
-                        translated = translate_written_work_paragraph(complete);
-                    else if (complete.find(" poetic ") != std::string::npos)
+                    else if (is_written_work_description(complete)) {
+                        const bool opens_with_work_title = begin == 0 &&
+                            (performance_choice_type == 14 || performance_choice_type == 16 ||
+                             performance_choice_type == 19);
+                        translated = translate_written_work_paragraph(complete, opens_with_work_title);
+                    } else if (complete.find(" poetic ") != std::string::npos)
                         translated = translate_poetic_form_description(complete);
                     else {
                         translated = translate_dance_form_paragraph(complete);

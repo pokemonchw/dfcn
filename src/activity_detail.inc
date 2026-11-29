@@ -11,51 +11,12 @@ std::optional<std::string> Overlay::translate_activity_detail_paragraph(
     if (source.empty()) return std::nullopt;
     if (auto target = translate_announcement_combat(source, "activity-detail-sentence"))
         return target;
-    if (auto target = translate_written_work_paragraph(source)) return target;
+    if (auto target = translate_written_work_paragraph(source, true)) return target;
     if (auto target = translate_dance_form_paragraph(source)) return target;
     if (auto target = translate_musical_form_paragraph(source)) return target;
     // Read/copy appends the item's complete native description, including
     // its material, quality, binding and embedded written-content records.
-    if (auto target = translate_item_description_source(source, true)) return target;
-
-    // Performance examples append written-work content directly after their
-    // title/form identity. That identity is not the book's usual "is a ..."
-    // opening. Resolve both it and every following native content sentence.
-    if (source.find(" is an example of ") == std::string::npos &&
-            !source.starts_with("is an example of "))
-        return std::nullopt;
-    std::string output;
-    size_t cursor = 0;
-    while (cursor < source.size()) {
-        while (cursor < source.size() && source[cursor] == ' ') ++cursor;
-        if (cursor == source.size()) break;
-        bool resolved = false;
-        for (size_t end = cursor; end < source.size(); ++end) {
-            size_t limit = end + 1;
-            if ((source[end] == '?' || source[end] == '!') &&
-                    limit < source.size() && source[limit] == '"') ++limit;
-            else if (source[end] != '.') continue;
-            if (limit < source.size() && source[limit] != ' ') continue;
-            const auto sentence = std::string_view(source).substr(cursor, limit - cursor);
-            auto target = translate_announcement_combat(sentence, "activity-detail-sentence");
-            if (!target) target = translate_announcement_combat(sentence, "work-sentence");
-            if (!target) {
-                for (int index : matching_legends_rules(sentence)) {
-                    const auto &rule = rules_[static_cast<size_t>(index)];
-                    if (!rule.source.ends_with('.')) continue;
-                    target = translate_legends_nested(rule, sentence, 0);
-                    if (target) break;
-                }
-            }
-            if (!target) continue;
-            output += *target;
-            cursor = limit;
-            resolved = true;
-            break;
-        }
-        if (!resolved) return std::nullopt;
-    }
-    return output.empty() ? std::nullopt : std::optional<std::string>(std::move(output));
+    return translate_item_description_source(source, true);
 }
 
 void Overlay::append_activity_detail_matches(std::vector<std::string> &screen_rows,

@@ -6155,7 +6155,7 @@ private:
     std::optional<std::string> translate_poetic_form_description_uncached(
         std::string_view description) const;
     std::optional<std::string> translate_written_work_paragraph(
-        std::string_view paragraph) const;
+        std::string_view paragraph, bool opens_with_work_title = false) const;
     std::optional<std::string> translate_activity_detail_paragraph(
         std::string_view paragraph, bool heading = false) const;
     void append_activity_detail_matches(std::vector<std::string> &rows,
@@ -8880,23 +8880,21 @@ static bool written_work_content_sentence_start(std::string_view value) {
         (value.starts_with("The ") && value.find(" chapter covers ") != std::string_view::npos);
 }
 
-static bool is_written_work_description(std::string_view source) {
-    // READ_ITEM submits the same complete work body after these page/writing
-    // carriers (PE cc7020/cc6a10, ELF e71100/e70c20). The strict paragraph
-    // translator below still requires every carrier and following sentence.
-    if (source.starts_with("The written portion consists of ") ||
-            source.starts_with("Written on the item is ") ||
-            source == "There used to be writing on the item.") return true;
-    // Performance choices introduce a work with its form, then append the
-    // same subject/quality/chapter grammar used by written-item descriptions.
-    // Those introductions have no author field.
-    static constexpr std::string_view example = " is an example of ";
-    const size_t example_at = source.find(example);
-    if (example_at != std::string_view::npos && example_at > 0) {
-        const size_t end = source.find('.', example_at + example.size());
-        if (end != std::string_view::npos && end > example_at + example.size())
-            return true;
+static constexpr std::string_view work_form_pronoun = "It is an example of ";
+
+static bool has_written_work_form_example(std::string_view source) {
+    constexpr std::string_view marker = "is an example of ";
+    size_t at = 0;
+    if (!source.starts_with(marker)) {
+        at = source.find(" is an example of ");
+        if (at == std::string_view::npos) return false;
+        ++at;
     }
+    // Both the stored title and the generated form name can be empty.
+    return source.find('.', at + marker.size()) != std::string_view::npos;
+}
+
+static bool is_written_work_genre_intro(std::string_view source) {
     const size_t author = source.find(", authored by ");
     // Untitled works have no book-name field. Identify their native opening
     // separately so "untitled" is not mistaken for part of the work kind.
@@ -8925,6 +8923,15 @@ static bool is_written_work_description(std::string_view source) {
         if (author != std::string_view::npos) break;
     }
     return false;
+}
+
+static bool is_written_work_description(std::string_view source) {
+    // READ_ITEM submits the same work body after a writing carrier. Knowledge
+    // and performance previews introduce it by genre or by artistic form.
+    return source.starts_with("The written portion consists of ") ||
+        source.starts_with("Written on the item is ") ||
+        source == "There used to be writing on the item." ||
+        has_written_work_form_example(source) || is_written_work_genre_intro(source);
 }
 
 static bool is_native_musical_description(std::string_view source) {
@@ -17069,11 +17076,12 @@ Overlay::translate_character_preference_paragraph(
 // Chapter ordinals and their complete historical references share the scoped
 // work-sentence grammar used by written-item descriptions.
 std::optional<std::string> Overlay::translate_written_work_paragraph(
-        std::string_view raw_paragraph) const {
+        std::string_view raw_paragraph, bool opens_with_work_title) const {
     const std::string source = normalize_utterance(raw_paragraph);
     if (!is_written_work_description(source)) return std::nullopt;
     const uint64_t source_context = native_identity_translation_context();
-    const std::string cache_key = std::to_string(source_context) + '\x1f' + source;
+    const std::string cache_key = std::to_string(source_context) +
+        (opens_with_work_title ? "T\x1f" : "\x1f") + source;
     const auto cached = std::find_if(written_work_paragraph_cache_.begin(),
         written_work_paragraph_cache_.end(), [&](const auto &entry) {
             return entry.first == cache_key;
@@ -17105,42 +17113,42 @@ std::optional<std::string> Overlay::translate_written_work_paragraph(
         while (cursor < source.size()) {
             while (cursor < source.size() && source[cursor] == ' ') ++cursor;
             if (cursor == source.size()) break;
-            bool translated = false;
+            std::optional<std::string> target;
             for (; boundary < sentence_ends.size(); ++boundary) {
                 const size_t end = sentence_ends[boundary];
                 if (end <= cursor) continue;
                 const auto sentence = std::string_view(source).substr(cursor, end - cursor);
-                // general_ref +0x90 can supply lists, events, art forms or
-                // empty fields. Its scoped grammar must own those clauses
-                // before generic place/person templates try the same text.
-                if (written_work_content_sentence_start(sentence)) {
-                    if (auto target = translate_announcement_combat(sentence, "work-sentence")) {
-                        output += *target;
-                        translated = true;
-                    }
+                // Knowledge and the writing preview append literal "It" after
+                // the genre/author sentence. Activity records and performance
+                // choices 14/16/19 copy the stored title into the opening.
+                const bool form_example = has_written_work_form_example(sentence) &&
+                    (cursor != 0 || opens_with_work_title || !is_written_work_genre_intro(sentence));
+                const bool form_pronoun = form_example && sentence.starts_with(work_form_pronoun) &&
+                    !(cursor == 0 && opens_with_work_title);
+                if (cursor == 0 && form_example && !form_pronoun) {
+                    target = translate_announcement_combat(sentence, "work-form-opening");
+                } else if (written_work_content_sentence_start(sentence)) {
+                    // general_ref +0x90 can supply lists, events, art forms
+                    // or empty fields. Resolve it before generic name rules.
+                    target = translate_announcement_combat(sentence, "work-sentence");
                 } else {
                     for (int index : matching_legends_rules(sentence)) {
                         const Rule &rule = rules_[static_cast<size_t>(index)];
                         if (!rule.source.ends_with('.')) continue;
-                        if (auto target = translate_legends_nested(rule, sentence, 0)) {
-                            output += *target;
-                            translated = true;
-                            break;
-                        }
+                        if (form_pronoun != rule.source.starts_with(work_form_pronoun)) continue;
+                        target = translate_legends_nested(rule, sentence, 0);
+                        if (target) break;
                     }
-                    if (!translated)
-                        if (auto target = translate_announcement_combat(sentence, "work-sentence")) {
-                            output += *target;
-                            translated = true;
-                        }
+                    if (!target) target = translate_announcement_combat(sentence, "work-sentence");
                 }
-                if (translated) {
+                if (target) {
+                    output += *target;
                     cursor = end;
                     ++boundary;
                     break;
                 }
             }
-            if (!translated) return std::nullopt;
+            if (!target) return std::nullopt;
         }
         return output.empty() ? std::nullopt : std::optional<std::string>(std::move(output));
     };

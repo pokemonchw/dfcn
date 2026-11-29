@@ -10133,7 +10133,6 @@ A tiny furry rodent dwelling in the hollow cracks of rocks. They can be found hi
 Alternatively, you can increase the number of subregions permitted by the parameters, up to the cap.	也可以在上限范围内提高允许的子区域数量。	l
 Alternatively, you can reduce the number of mountain squares and regions required by the parameters.	也可以减少参数要求的山地方格和区域数量。	l
 Although my own insignificant beliefs lie elsewhere, I confess your stunning argument overwhelms me!	虽说我有点不值一提的不同看法，但我承认，你这番精彩的论辩让我心服口服！	hPD
-Announcement combat activity-detail-sentence [$book,activity-detail-form]: {s} is an example of {s}.	《{s1}》是{s2}的作品。	l
 Announcement combat activity-detail-sentence []: There is no specific information for this activity.	这项活动没有具体信息。	l
 Announcement combat activity-detail-sentence [work-reference]: The topic being written about is {s}.	正在撰写的主题是{s1}。	l
 Announcement combat adventure-announcement [$announcement-item]: You maintain possession of the {s}.	你仍控制着{s1}。	l
@@ -10683,6 +10682,7 @@ Announcement combat spoken-sentence [boast-victim,boast-slain-clause]: I am the 
 Announcement combat spoken-sentence [description-institution,$name]: There is {s} there named {s}.	那里有一座名为{s2}的{s1}。	l
 Announcement combat spoken-sentence [dialogue-query-person]: Can you tell me where I can find {s}?	能告诉我到哪里能找到{s1}吗？	l
 Announcement combat travel-role-main [travel-squad-role,$travel-site]: You are a {s} based in {s}.	你是一名{s1}，驻地在{s2}。	l
+Announcement combat work-form-opening [$work-title,work-form-predicate]: {s} is an example of {s}.	《{s1}》{s2}。	l
 As the guild grows in power they may demand a Guildhall of greater value. This can be increased by	[C:7:0:0]随着行会势力增长，他们可能要求提高[C:1:0:1]行会大厅[C:7:0:0]的价值。你可以通过	hq
 Consider your loyalties carefully, adhere to them while they last, and abandon them when you must.	慎重选择效忠的对象，该坚守时坚守，必须放弃时就放弃。	hPD
 DFHack GUI Confirmation prompt: Are you sure you want to convict {n}? This action is irreversible.	确定要将{n}定罪吗？此操作无法撤销。	l
@@ -12885,7 +12885,6 @@ Alternatively, you can reduce the number of high, medium or low drainage squares
 Alternatively, you can reduce the number of high, medium or low rainfall squares required.	也可以减少所需的高、中或低降雨量方格数量。	l
 Alternatively, you can reduce the number of high, medium or low savagery squares required.	也可以减少所需的高、中或低野性方格数量。	l
 Alternatively, you can reduce the number of non-mountain caves required by the parameters.	也可以减少参数要求的非山地洞穴数量。	l
-Announcement combat activity-detail-sentence [activity-detail-form]: is an example of {s}.	这部未命名的作品属于{s1}。	l
 Announcement combat adventure-announcement [$announcement-item]: It won't fit in your {s}.	你的{s1}装不下它。	l
 Announcement combat adventure-announcement [$announcement-item]: You lose hold of the {s}!	你没能抓住{s1}！	l
 Announcement combat adventure-announcement [$announcement-item]: You lose hold of the {s}.	你没能抓住{s1}。	l
@@ -15753,6 +15752,7 @@ Announcement combat visitor-statement [visitor-statement-subject]: {s} will burn
 Announcement combat visitor-statement [visitor-statement-subject]: {s} will flood.	{s1}将泛滥。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} will speak.	{s1}将说话。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} will spoke.	{s1}将已说话。	l
+Announcement combat work-form-opening [work-form-predicate]: is an example of {s}.	这部无题作品{s1}。	l
 DFHack GUI Confirmation prompt: Are you sure you want to restore overlay defaults?	确定要将所有界面覆盖层恢复为默认设置吗？	l
 DFHack GUI Notification settings: Notifies when a squad is stuck on the world map.	小队受困于世界地图时发出通知。	l
 DFHack help: "--keepInventory" Move items back into inventory after transformation	"--keepInventory" 改造后将物品移回库存	l
@@ -18055,7 +18055,6 @@ A tiny yellow bug. It has pincers and a stinging tail which can prove fatal.	一
 Adventure item action: Go below hatch (no climbing/jumping) ({d} level down)	到舱盖下方（不攀爬或跳跃，下方{d}层）	h
 Affects charging, your combat opportunities, and enemy combat opportunities.	影响冲锋，以及你与敌人的战斗机会。	w
 Announcement combat activity-detail-section [activity-detail-section]: a {s}	{s1}	l
-Announcement combat activity-detail-sentence [$book]: {s} is an example of .	《{s1}》的艺术形式未注明。	l
 Announcement combat activity-detail-sentence []: The topic being taught is .	正在讲授的主题未注明。	l
 Announcement combat adventure-announcement [$office]: No {s}? How curious...	没有{s1}？真奇怪……	l
 Announcement combat adventure-announcement [$unit,$unit]: {s} paralyzes {s}!	{s1}使{s2}瘫痪！	l
@@ -18617,6 +18616,7 @@ Announcement combat visitor-statement [visitor-statement-object]: will {s}.	将�
 Announcement combat visitor-statement [visitor-statement-subject]: {s} am .	{s1}……。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} is .	{s1}……。	l
 Announcement combat visitor-statement-emotion []: feeling grim satisfaction	感到冷酷的满足	l
+Announcement combat work-form-opening [$work-title]: {s} is an example of .	《{s1}》采用的形式未注明。	l
 Assign a kill order. The soldiers will attempt to kill a targeted creature.	下达击杀命令。士兵会尝试杀死指定目标生物。	hj
 Assign a patrol order. The soldiers will walk a specified route repeatedly.	下达巡逻命令。士兵会反复沿指定路线行进。	hj
 Conversation prompt: What will you say about the refusal to accept tribute?	关于拒收贡品，你想说些什么？	l
@@ -22446,7 +22446,6 @@ A tiny flying insect that can be seen at night by its glowing tail.	一种在夜
 Adventure action: Tell a story about a civilization or organization	讲述一个政权或组织的故事	l
 After enduring an interrogation by {a}, {a} was released during {e}	在{e1}期间，忍受{a1}的审讯后，{a2}被释放了	ht
 After enduring an interrogation by {a}, {a} was released within {p}	在{p1}，忍受{a1}的审讯后，{a2}被释放了	ht
-Announcement combat activity-detail-sentence []: is an example of .	这部作品的名称和艺术形式未注明。	l
 Announcement combat adventure-announcement [$unit]: {s} has boiled.	{s1}沸腾而死。	l
 Announcement combat adventure-announcement []: A mandate has ended.	一项法令已结束。	l
 Announcement combat adventure-announcement []: An army is invading!	一支军队正在入侵！	l
@@ -24147,7 +24146,6 @@ Affects ability to block melee and ranged attacks with a shield.	影响用盾牌
 After being interrogated by {a}, {a} implicated {a} in the wilds	在荒野中，经过{a1}审讯后，{a2}供出了{a3}	ht
 After enduring an interrogation by {a}, {a} was released at {p}.	在{p1}，忍受{a1}的审讯后，{a2}被释放了。	ht
 After enduring an interrogation by {a}, {a} was released in {p}.	在{p1}，忍受{a1}的审讯后，{a2}被释放了。	ht
-Announcement combat activity-detail-form []: musical composition	音乐作品	l
 Announcement combat activity-detail-section []: previous passage	前一乐段	l
 Announcement combat adventure-announcement [$unit]: You pet {s}.	你抚摸了{s1}。	l
 Announcement combat adventure-announcement [$unit]: {s} focuses!	{s1}集中精神！	l
@@ -24901,6 +24899,7 @@ Announcement combat visitor-statement []: will be speaking to .	将正在说话�
 Announcement combat visitor-statement-emotion []: disillusioned	感到幻灭	l
 Announcement combat visitor-statement-emotion []: feeling empty	感到空虚	l
 Announcement combat visitor-statement-emotion []: in acceptance	心怀接纳	l
+Announcement combat work-form-predicate []: musical composition	是一部音乐作品	l
 Announcement combat work-reference [$event,$digits]: {s} in {s}	{s2}年的{s1}	l
 Announcement music passage: a recapitulation of the first theme	第一主题再现部	w
 Announcement music passage: a series of variations on the theme	主题变奏组	w
@@ -27080,6 +27079,7 @@ Announcement combat visitor-statement-emotion []: optimistic	感到乐观	l
 Announcement combat visitor-statement-emotion []: passionate	充满热情	l
 Announcement combat visitor-statement-emotion []: remorseful	感到懊悔	l
 Announcement combat visitor-statement-emotion []: suspicious	心怀怀疑	l
+Announcement combat work-form-opening []: is an example of .	这部无题作品采用的形式未注明。	l
 Announcement combat work-reference [$term]: the {s} language	{s1}语	l
 Announcement combat work-reference [reference-building]: {s}	{s1}	l
 Announcement combat work-reference [reference-kind]: the {s}	{s1}	l
@@ -29645,7 +29645,6 @@ After being interrogated, {a} implicated {a} in the wilds	在荒野中，经过�
 After enduring an interrogation by {a}, {a} was released.	忍受{a1}的审讯后，{a2}被释放了。	ht
 After enduring an interrogation, {a} was released at {p}.	在{p1}，忍受审讯后，{a1}被释放了。	ht
 After enduring an interrogation, {a} was released in {p}.	在{p1}，忍受审讯后，{a1}被释放了。	ht
-Announcement combat activity-detail-form []: choreography	舞蹈编排	l
 Announcement combat activity-detail-heading []: Preach on	布道（主题未注明）	l
 Announcement combat activity-detail-section []: synthesis	综合部	l
 Announcement combat adventure-announcement []: Greetings.	你好。	l
@@ -30796,6 +30795,8 @@ Announcement combat visitor-statement-emotion []: lonely	感到孤独	l
 Announcement combat visitor-statement-emotion []: shaken	震惊不已	l
 Announcement combat visitor-statement-emotion []: uneasy	感到不安	l
 Announcement combat work-description [$description]: {s}	{s1}	l
+Announcement combat work-form-predicate [$art-form]: {s}	采用“{s1}”的形式	l
+Announcement combat work-form-predicate []: choreography	是一部舞蹈作品	l
 Announcement combat work-reference []: a animated corpse	种类未注明的复活尸体	l
 Announcement combat work-reference []: as a musical form	名称未注明的音乐形式	l
 Announcement distance: nearly a day's travel to the east	距此近一天路程的东方	l
@@ -33985,7 +33986,6 @@ Alcohol, good food, and personal rooms go a long way.	酒、美食和私人房�
 All of that so-called knowledge doesn't mean a thing.	那些所谓的知识，全都毫无意义。	hPD
 Although accounts vary, it is universally agreed that	虽然记载各不相同，但人们普遍认为，	h
 An elusive medium-sized fish found in coastal waters.	一种罕见的中等尺寸鱼类，生活在沿海水域。	lP
-Announcement combat activity-detail-form [$name]: {s}	{s1}体	l
 Announcement combat activity-detail-heading []: Learn	学习	l
 Announcement combat activity-detail-heading []: Teach	讲授	l
 Announcement combat activity-detail-section []: theme	主题段	l
@@ -36543,7 +36543,6 @@ After being interrogated by {a}, {a} implicated {a}	经过{a1}审讯后，{a2}�
 After being interrogated, {a} implicated {a} at {p}	在{p1}，经过审讯后，{a1}供出了{a2}	ht
 After being interrogated, {a} implicated {a} in {p}	在{p1}，经过审讯后，{a1}供出了{a2}	ht
 And remember: Losing is fun, and now it's personal!	记住：[C:2:0:1]输了才好玩，而这次轮到你亲身体验！[C:7:0:0]	hq
-Announcement combat activity-detail-form []: poetry	诗歌	l
 Announcement combat adventure-announcement []: Ack!	啊！	l
 Announcement combat adventure-announcement []: Huh?	嗯？	l
 Announcement combat adventure-announcement []: Who?	谁？	l
@@ -37926,6 +37925,7 @@ Announcement combat visitor-statement []: flooded.	曾泛滥。	l
 Announcement combat visitor-statement []: floods .	泛滥。	l
 Announcement combat visitor-statement []: reward .	施予奖赏。	l
 Announcement combat visitor-statement []: rewards.	施予奖赏。	l
+Announcement combat work-form-predicate []: poetry	是一首诗	l
 Announcement distance: a day's travel to the north	距此一天路程的北方	l
 Announcement distance: a day's travel to the south	距此一天路程的南方	l
 Announcement music passage: a series of variations	变奏组	w
@@ -61298,7 +61298,6 @@ you will need to reclaim the fort to play	但你需要先收复这座要塞，	w
 {a} was wrongfully convicted in the wilds	{a1}在荒野中被错误地定罪了	ht
 {a} were hired as scouts by the attackers	进攻方雇佣{a1}担任斥候	ht
 {a} wove a masterful sewn image to a {i}.	{a1}为{i1}织出了一幅杰作级的刺绣图像。	ht
-{b} is an example of musical composition.	《{b}》是一部音乐作品。	ht
 {b} was authored by {n} in {p} during {e}	在{e1}期间，{n1}在{p1}撰写了《{b1}》	ht
 {b} was authored by {n} in {p} within {p}	在{p2}，{n1}在{p1}撰写了《{b1}》	ht
 {b} was created in {p} by {n} during {e}.	在{e1}期间，{n1}在{p1}创造了{b1}。	ht
@@ -98609,7 +98608,6 @@ wove a masterful sewn image in {p}	在{p1}织出了一幅杰作级的刺绣图�
 {a}'s surprising of {a} during {e}	在{e1}期间，{a1}对{a2}的突袭	htEi
 {a}'s surprising of {a} within {p}	在{p1}，{a1}对{a2}的突袭	htEi
 {b} For The Beginning Practitioner	{b}初学者指南	hbti
-{b} is an example of choreography.	《{b}》是一部舞蹈作品。	ht
 {b} is the property of our people.	{b1}属于我们族人。	hPt
 {b} was authored by {n} during {e}	在{e1}期间，{n1}撰写了《{b1}》	ht
 {b} was authored by {n} within {p}	在{p1}，{n1}撰写了《{b1}》	ht
@@ -116889,7 +116887,6 @@ wove a masterful sewn image.	织出了一幅杰作级的刺绣图像。	h
 {a}'s brawl with {a} in {p}.	在{p1}，{a1}与{a2}的斗殴。	htEi
 {a}, brilliantly led by {a},	由{a2}出色地率领的{a1}	htu
 {a}, inspiringly led by {a},	由{a2}鼓舞士气地率领的{a1}	htu
-{b} is an example of poetry.	《{b}》是一首诗。	ht
 {b} is an {s}, authored by .	《{b}》是一部{s}，作者不详。	ht
 {b} is the symbol of the {s}	{b1}是{s1}的象征。	hPt
 {b}: Principles and Practice	{b}：原理与实践	hbti
@@ -123752,7 +123749,6 @@ writing of a masterpiece.	书写杰作。	hEi
 {a} withdrew from society	{a1}退出了社会交往	ht
 {a} withered in the wilds	{a1}在荒野中衰亡了	ht
 {a}'s happening upon {a}.	{a1}与{a2}的偶遇。	htEi
-{b} is an example of {p}.	《{b}》采用“{p}”的形式。	ht
 {b}: A Brief Introduction	{b}简介	hbti
 {b}: The Definitive Guide	{b}：权威指南	hbti
 {d} dining halls created.	已创建{d1}间餐厅。	wtl

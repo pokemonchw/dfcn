@@ -503,8 +503,7 @@ std::optional<std::string> Overlay::translate_legends_name(
 }
 
 static bool written_work_form_rule(const Rule &rule) {
-    return rule.source == "It is an example of {p}." ||
-        rule.source == "{b} is an example of {p}.";
+    return rule.source == "It is an example of {p}.";
 }
 
 static bool written_work_title_rule(const Rule &rule) {
@@ -1816,6 +1815,8 @@ std::optional<std::string> Overlay::translate_legends_text(
     const auto cycle_revision = active_translation_work->cycle_revision;
     const auto matching_rules = matching_legends_rules(source);
     auto resolve = [&]() -> std::optional<std::string> {
+        if (!link && !figure_biography && has_written_work_form_example(source))
+            if (auto work = translate_written_work_paragraph(source)) return work;
         if (!link && !figure_biography)
             if (auto event = translate_announcement_combat(source, "historical-event-paragraph"))
                 return event;
