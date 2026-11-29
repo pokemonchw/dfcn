@@ -7943,7 +7943,6 @@ Announcement combat conversation-choice [conversation-choice-entity]: Summarize 
 Announcement combat conversation-choice [conversation-choice-place]: Suggest traveling to {s} to find a relative	建议前往{s1}寻找亲属	l
 Announcement combat dialogue-judgement [dialogue-judgement-achiever]: {s} sought out and returned our treasures.	{s1}曾寻获并归还我们的宝物。	l
 Announcement combat dialogue-judgement-predicate []: one of the most loyal soldiers to serve anybody at any time	古往今来最忠诚的士兵之一	l
-Announcement combat embark-revisit-heading [$embark-race-adjective]: A {s} Outpost Revisited: You have returned.	重访{s1}前哨：你回来了。	l
 Announcement combat fortress-announcement [$unit,noble-position]: {s} has been appointed to the position of {s}.	{s1}被任命为{s2}。	l
 Announcement combat fortress-arrival []: Others were too nervous to make the journey to this miserable fortress.	其他人因太过害怕，未敢踏上前往这座悲惨要塞的旅途。	l
 Announcement combat fortress-arrival []: Some migrants have arrived at this miserable place, despite the danger.	一些移民不顾危险，来到了这个悲惨的地方。	l
@@ -12593,6 +12592,7 @@ Announcement combat dialogue-battle-group [conversation-conflict-entity]: the fo
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} brought battle to .	{s1}曾进攻未具名者。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} ended the days of .	{s1}曾终结未具名者的生命。	l
 Announcement combat diplomacy-cause []: a dispute over the ownership of an unknown artifact	对一件不知名造物的所有权存在争议	l
+Announcement combat embark-revisit-label [$embark-race-adjective]: A {s} Outpost Revisited:	重访{s1}前哨：	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Area inaccessible.	{s1}取消了{s2}：无法到达区域。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Cannot reach site.	{s1}取消了{s2}：无法到达地点。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Dangerous terrain.	{s1}取消了{s2}：地形危险。	l
@@ -13223,6 +13223,7 @@ Announcement combat dialogue-judgement [dialogue-judgement-person]: took the lif
 Announcement combat dialogue-judgement-predicate []: famous for your loyalty as a soldier	以忠诚闻名的士兵	l
 Announcement combat dialogue-judgement-predicate []: gives sermons, and may be a preacher	会布道、可能是传道者的人	l
 Announcement combat dialogue-stock [dialogue-stock-item,dialogue-stock-item]: {s} and {s}	{s1}和{s2}	l
+Announcement combat embark-revisit-heading [embark-revisit-label]: {s} You have returned.	{s1}你回来了。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Getting married.	{s1}取消了{s2}：正在结婚。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Invalid officer.	{s1}取消了{s2}：官员无效。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Mortally afraid.	{s1}取消了{s2}：极度恐惧。	l
@@ -13871,7 +13872,6 @@ Announcement combat conversation-conflict-slain-list [conversation-conflict-slai
 Announcement combat dialogue-judgement [dialogue-judgement-person]: reunited {s} with .	未具名者曾让{s1}与未具名者重聚。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} reunited with .	{s1}曾让未具名者与未具名者重聚。	l
 Announcement combat diplomacy-cause []: the adversary's abuse of the aggressor's fallen	对方虐待进攻方的阵亡者	l
-Announcement combat embark-revisit-heading []: An Outpost Revisited: You have returned.	重访前哨：你回来了。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Clay vanished.	{s1}取消了{s2}：黏土不见了。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Getting water.	{s1}取消了{s2}：正在取水。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: No ammunition.	{s1}取消了{s2}：没有弹药。	l
@@ -14196,7 +14196,6 @@ Announcement combat dialogue-judgement [dialogue-judgement-person]: I never like
 Announcement combat dialogue-judgement [dialogue-judgement-person]: reunited with {s}.	未具名者曾让未具名者与{s1}重聚。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} did not name .	{s1}没有为未具名者命名。	l
 Announcement combat diplomatic-event-core [$name,$name]: {s} rejected contact with {s}	{s1}拒绝与{s2}建立联系	l
-Announcement combat embark-revisit-heading []: A Outpost Revisited: You have returned.	重访前哨：你回来了。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Getting food.	{s1}取消了{s2}：正在取食物。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Going to bed.	{s1}取消了{s2}：正在就寝。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Path blocked.	{s1}取消了{s2}：路径受阻。	l
@@ -23090,6 +23089,7 @@ Announcement combat dialogue-query-person [$historical-actor]: {s}	{s1}	l
 Announcement combat diplomatic-meeting-topic []: a peace agreement	和平协议	l
 Announcement combat diplomatic-meeting-topic []: a trade agreement	贸易协议	l
 Announcement combat diplomatic-meeting-topic []: a vague agreement	一项未明确内容的协议	l
+Announcement combat embark-revisit-label []: An Outpost Revisited:	重访前哨：	l
 Announcement combat fortress-announcement []: A mandate has ended.	一项法令已结束。	l
 Announcement combat fortress-announcement []: has been re-elected.	已再次当选。	l
 Announcement combat fortress-announcement []: has ended a mandate.	已结束一项法令。	l
@@ -23619,6 +23619,7 @@ A large arthropod person with two pincers attached to their head.	一种大型�
 A large bird-like monster, even more deadly when found in groups.	一种大型鸟类怪物,在成群结队时更加致命。	lP
 A large person with the powerful jaws and tail of an anteosaurus.	一种大型人形生物，拥有安蒂欧兽般强有力的颌部和尾巴。	lP
 A large river monster, known for building huge wooden fortresses.	一只巨大的河怪，以建造巨大的木质堡垒闻名。	lP
+A new chapter of dwarven history begins here at this place, , "".	矮人历史的新篇章将从这里开始。	wl
 A small feathered dinosaur person with a single claw on each arm.	一种带羽毛的小型恐龙类人形生物，每条手臂都只有一根爪。	lP
 A tiny winged insect, though exceptionally large for a dragonfly.	一种微小的有翅昆虫，但对蜻蜓而言体型大得异乎寻常。	lP
 A very small bipedal herbivorous dinosaur with a bony head crest.	一种很小的双足食草恐龙，长有骨质头冠。	lP
@@ -23677,6 +23678,7 @@ Announcement combat dialogue-judgement-predicate []: a known thug	众所周知�
 Announcement combat dialogue-stock [dialogue-stock-item]: and {s}	{s1}	l
 Announcement combat dialogue-stock [dialogue-stock-item]: {s} and	{s1}	l
 Announcement combat dialogue-trouble-list [dialogue-trouble]: {s}	{s1}	l
+Announcement combat embark-revisit-label []: A Outpost Revisited:	重访前哨：	l
 Announcement combat evasion [subject-pronoun]: {s} scrambles away	{s1}连滚带爬地躲开了	l
 Announcement combat guard-building []: the processed goods market	加工商品市场	l
 Announcement combat historical-artifact [$memorial-artifact]: {s}	{s1}	l
@@ -139753,6 +139755,7 @@ You empty the {i}.	你倒空了{i1}。	hPt
 You feed on victim	你以受害者为食	w
 You feel horrible!	你感觉糟透了！	hP
 You first, coward!	你先来，懦夫！	hPD
+You have returned.	你回来了。	hP
 You have vanished.	你消失了。	hP
 You head-bump {n}.	你用头蹭了蹭{n1}。	hPt
 You hear grinding.	你听到了机械摩擦声。	hP

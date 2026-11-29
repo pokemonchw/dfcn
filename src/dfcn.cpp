@@ -36053,24 +36053,30 @@ void Overlay::prepare_frame() {
             // As with other graphical documents, the last composite can expose
             // only some of an arrival modal's runs. Promote a complete raw-layer
             // document rather than suppressing it without drawing its translation.
-            const bool arrival_heading_visible = std::any_of(prepared_matches_.begin(),
+            const bool arrival_control_visible = std::any_of(prepared_matches_.begin(),
                 prepared_matches_.end(), [](const Match &match) {
-                    return match.source.starts_with("A Dwarven Outpost");
+                    return match.source == "Okay" || match.source == "More" ||
+                        match.source.find("Outpost:") != std::string::npos ||
+                        match.source.find("Outpost Revisited:") != std::string::npos;
                 });
             const bool arrival_complete = std::any_of(prepared_matches_.begin(),
                 prepared_matches_.end(), [](const Match &match) {
                     return match.rule == kEmbarkIntroductionRule && !match.target.empty();
                 });
-            if (arrival_heading_visible && !arrival_complete) {
+            if (arrival_control_visible && !arrival_complete) {
                 for (const auto *raw : {gps_->screen, gps_->top_in_use ? gps_->screen_top : nullptr}) {
                     if (!raw) continue;
-                    std::vector<Match> recovered = find_matches(-1, raw);
+                    std::vector<std::string> rows(gps_->dimy, std::string(gps_->dimx, ' '));
+                    for (int x = 0; x < gps_->dimx; ++x)
+                        for (int y = 0; y < gps_->dimy; ++y) {
+                            const auto ch = raw[(static_cast<size_t>(x) * gps_->dimy + y) * 8];
+                            if (ch) rows[y][x] = static_cast<char>(ch);
+                        }
+                    std::vector<Match> recovered;
+                    append_embark_introduction_matches(rows, recovered, -1, false);
                     if (std::none_of(recovered.begin(), recovered.end(), [](const Match &match) {
                             return match.rule == kEmbarkIntroductionRule && !match.target.empty();
                         })) continue;
-                    std::erase_if(recovered, [](const Match &match) {
-                        return match.rule != kEmbarkIntroductionRule;
-                    });
                     std::erase_if(prepared_matches_, [&](const Match &match) {
                         if (match.rule == kEmbarkIntroductionRule) return true;
                         return std::any_of(recovered.begin(), recovered.end(), [&](const Match &span) {
