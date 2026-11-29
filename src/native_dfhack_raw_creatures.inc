@@ -22,37 +22,68 @@ static bool native_read_creature_names(uintptr_t object, bool caste, NativeCreat
         read(caste ? 0x100 : 0xc0, out.child);
 }
 
+// df.creature.xml, body_part_raw. Both game ABIs store the parent index
+// after the two strings and align the flag array to a pointer boundary.
+struct NativeJuvenileBodyPart {
+    unsigned char token[sizeof(NativeString)], category[sizeof(NativeString)];
+    int16_t parent;
+    native_history_layout::Flags flags;
+};
+
+static std::optional<bool> native_hand_on_nonflight_arm(uintptr_t hand,
+        const NativeBorrowedVector<uintptr_t> &parts) {
+    // A bat has a HAND and a lower arm on each wing. Follow that hand to
+    // the root, since the FLIER flag can be on the upper arm alone.
+    bool arm = false;
+    uintptr_t part = hand;
+    for (size_t depth = 0; depth < parts.size(); ++depth) {
+        bool flies = false;
+        int16_t parent = -1;
+        std::string category;
+        if (!part || !native_history_copy_string(part + offsetof(NativeJuvenileBodyPart, category), category) ||
+                !native_history_copy(part + offsetof(NativeJuvenileBodyPart, parent), parent) ||
+                !native_history_page_flag(part + offsetof(NativeJuvenileBodyPart, flags),
+                    0, 8, 22, flies)) return std::nullopt; // body_part_raw_flags::FLIER
+        if (flies || category == "WING") return false;
+        arm |= category == "ARM_UPPER" || category == "ARM" || category == "ARM_LOWER";
+        if (parent < 0) return arm;
+        if (static_cast<size_t>(parent) >= parts.size()) return false;
+        part = native_history_vector_at(parts, parent);
+    }
+    return false;
+}
+
 static std::optional<bool> native_humanoid_caste(uintptr_t caste, uintptr_t flags) {
     bool grasp = false;
     if (!native_history_page_flag(flags, 0, 8, 173, grasp)) return std::nullopt; // HAS_GRASP
-    if (!grasp) {
-        // Birds also use the HUMANOID_ARMLESS_NECK template. A humanoid
-        // explicitly described as such can lack hands altogether.
-        std::string description;
-        if (!native_history_copy_string(native_history_object_member(caste, "caste_raw",
-                "description", sizeof(NativeString)), description)) return std::nullopt;
-        auto subject = std::string_view(description);
-        for (const std::string_view end : {".", ",", " with ", " that ", " which "})
-            subject = subject.substr(0, subject.find(end));
-        return subject.ends_with(" humanoid") || subject.find(" humanoid ") != subject.npos ||
-            subject.find(" human-shaped ") != subject.npos || subject.find(" man-shaped ") != subject.npos;
+    if (grasp) {
+        NativeBorrowedVector<uintptr_t> parts;
+        if (!native_history_read_vector(native_history_object_member(caste, "caste_raw",
+                "body_info.body_parts", 24), parts)) return std::nullopt;
+        bool independent_hand = false, head_or_leg = false;
+        for (size_t i = 0; i < parts.size(); ++i) {
+            const auto part = native_history_vector_at(parts, i);
+            std::string category;
+            if (!part || !native_history_copy_string(part + offsetof(NativeJuvenileBodyPart, category),
+                    category)) return std::nullopt;
+            if (!independent_hand && category == "HAND") {
+                const auto arm = native_hand_on_nonflight_arm(part, parts);
+                if (!arm) return std::nullopt;
+                independent_hand = *arm;
+            }
+            head_or_leg |= category == "HEAD" || category == "LEG_UPPER" || category == "LEG";
+            if (independent_hand && head_or_leg) return true;
+        }
     }
-    NativeBorrowedVector<uintptr_t> parts;
-    if (!native_history_read_vector(native_history_object_member(caste, "caste_raw",
-            "body_info.body_parts", 24), parts)) return std::nullopt;
-    bool arm = false, hand = false, head_or_leg = false;
-    for (size_t i = 0; i < parts.size(); ++i) {
-        const auto part = native_history_vector_at(parts, i);
-        std::string category;
-        // df.creature.xml: body_part_raw starts with token, then category.
-        if (!part || !native_history_copy_string(part + sizeof(NativeString), category))
-            return std::nullopt;
-        arm |= category == "ARM_UPPER" || category == "ARM" || category == "ARM_LOWER";
-        hand |= category == "HAND";
-        head_or_leg |= category == "HEAD" || category == "LEG_UPPER" || category == "LEG";
-        if (arm && hand && head_or_leg) return true;
-    }
-    return false;
+    // An explicitly humanoid caste can have wing-arms or lack hands entirely.
+    std::string description;
+    if (!native_history_copy_string(native_history_object_member(caste, "caste_raw",
+            "description", sizeof(NativeString)), description)) return std::nullopt;
+    auto subject = std::string_view(description);
+    for (const std::string_view end : {".", ",", " with ", " that ", " which "})
+        subject = subject.substr(0, subject.find(end));
+    return subject.ends_with(" humanoid") || subject.find(" humanoid ") != subject.npos ||
+        subject.find(" human-shaped ") != subject.npos || subject.find(" man-shaped ") != subject.npos;
 }
 
 // Only the render side reads native memory. Workers borrow one immutable
