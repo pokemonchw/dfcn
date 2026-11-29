@@ -94,6 +94,8 @@ struct NativeEmbarkItemFrame {
     const unsigned char *grid = nullptr;
     int width = 0, height = 0;
     bool modal = false;
+    bool animals = false;
+    std::array<std::vector<NativeEmbarkAnimalChoice>, 2> animal_choices;
     std::vector<Row> rows;
 };
 
@@ -101,7 +103,7 @@ struct NativeEmbarkItemFrame {
 // their grid until the game actually writes that grid again.
 static std::array<NativeEmbarkItemFrame, 2> g_native_embark_item_frames;
 
-static const NativeEmbarkItemFrame *native_embark_item_frame(const graphicst *graphics) {
+static const NativeEmbarkItemFrame *native_embark_list_frame(const graphicst *graphics) {
     if (!graphics || !graphics->screen) return nullptr;
     const auto *grid = graphics->screen;
     if (NativeTooltipPageScope::grid_origin(*graphics, 0)) {
@@ -112,6 +114,20 @@ static const NativeEmbarkItemFrame *native_embark_item_frame(const graphicst *gr
         if (frame.grid == grid && frame.width == graphics->dimx &&
                 frame.height == graphics->dimy) return &frame;
     return nullptr;
+}
+
+static const NativeEmbarkItemFrame *native_embark_item_frame(const graphicst *graphics) {
+    const auto *frame = native_embark_list_frame(graphics);
+    return frame && !frame->animals ? frame : nullptr;
+}
+
+static const NativeEmbarkAnimalChoice *native_embark_animal_choice(
+        const graphicst *graphics, bool available, int y) {
+    const auto *frame = native_embark_list_frame(graphics);
+    if (!frame || !frame->animals || frame->modal || y < 8) return nullptr;
+    const auto &rows = frame->animal_choices[available ? 1 : 0];
+    const size_t row = static_cast<size_t>(y - 8) / 3;
+    return row < rows.size() ? &rows[row] : nullptr;
 }
 
 bool Overlay::uses_native_embark_item_text() const {
@@ -183,6 +199,39 @@ void Overlay::replace_native_embark_tab_glyphs(NativeUiLayerGrid &input) {
     }
 }
 
+// Both 53.17 prepare renderers use parallel race/caste/profession vectors.
+// The left list indexes those vectors through the selected-choice list.
+// Capture just the visible tuples on the grid that owns this scroll position.
+static void capture_embark_animal_choices(uintptr_t view, NativeEmbarkItemFrame &frame) {
+    NativeBorrowedVector<int32_t> races, selected;
+    NativeBorrowedVector<int16_t> castes, professions;
+    if (!native_history_copy(view + 0x1208, races) || !races.valid() ||
+            !native_history_copy(view + 0x1220, castes) || !castes.valid() ||
+            !native_history_copy(view + 0x1238, professions) || !professions.valid() ||
+            !native_history_copy(view + 0x1d18, selected) || !selected.valid() ||
+            races.size() != castes.size() || races.size() != professions.size()) return;
+    const int visible = std::max(0, (frame.height - 17) / 3);
+    for (size_t panel = 0; panel < frame.animal_choices.size(); ++panel) {
+        const bool available = panel == 1;
+        const int count = static_cast<int>(available ? races.size() : selected.size());
+        int32_t scroll = 0;
+        if (!native_history_copy(view + (available ? 0x75c : 0x770), scroll)) continue;
+        const int first = std::clamp(scroll, 0, std::max(0, count - visible));
+        auto &rows = frame.animal_choices[panel];
+        for (int at = first; at < std::min(count, first + visible); ++at) {
+            int32_t choice = at;
+            if ((!available && !native_history_copy(reinterpret_cast<uintptr_t>(selected.begin + at), choice)) ||
+                    choice < 0 || static_cast<size_t>(choice) >= races.size()) break;
+            NativeEmbarkAnimalChoice tuple;
+            if (!native_history_copy(reinterpret_cast<uintptr_t>(races.begin + choice), tuple.race) ||
+                    !native_history_copy(reinterpret_cast<uintptr_t>(castes.begin + choice), tuple.caste) ||
+                    !native_history_copy(reinterpret_cast<uintptr_t>(professions.begin + choice), tuple.profession))
+                break;
+            rows.push_back(tuple);
+        }
+    }
+}
+
 static void capture_native_embark_item_frame(const graphicst *graphics) {
     if (!graphics || !graphics->screen) {
         g_native_embark_item_frames = {};
@@ -199,8 +248,9 @@ static void capture_native_embark_item_frame(const graphicst *graphics) {
     int32_t tab = -1;
     if (!view || !native_history_copy(view, table) ||
             table != native_reference_address(base, 0x17490b0) ||
-            !native_history_copy(view + 0x740, tab) || tab != 1) return;
+            !native_history_copy(view + 0x740, tab) || (tab != 1 && tab != 2)) return;
     NativeEmbarkItemFrame captured;
+    captured.animals = tab == 2;
     captured.grid = graphics->screen;
     captured.width = graphics->dimx;
     captured.height = graphics->dimy;
@@ -211,6 +261,11 @@ static void capture_native_embark_item_frame(const graphicst *graphics) {
             frame = std::move(captured);
             return;
         }
+    }
+    if (captured.animals) {
+        capture_embark_animal_choices(view, captured);
+        frame = std::move(captured);
+        return;
     }
     const auto after_call = [](uintptr_t site) {
         return site ? site + 5 : 0;

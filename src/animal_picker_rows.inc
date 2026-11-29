@@ -143,7 +143,19 @@
                     std::string_view name = semantic;
                     const auto quantity = embark_item_quantity_prefix(name);
                     if (!quantity.empty()) name = trim_view(name.substr(quantity.size()));
-                    const auto target = translate_creature_label(name);
+                    std::optional<std::string> target;
+#ifdef _WIN32
+                    if (embark_animals) {
+                        if (const auto *choice = native_embark_animal_choice(gps_, cost.start >= divider_x, y)) {
+                            auto noun = name;
+                            const auto sex = take_unit_sex_suffix(noun);
+                            target = translate_caste_juvenile(noun, choice->race, choice->caste,
+                                choice->profession, true);
+                            if (target) *target += sex;
+                        }
+                    }
+#endif
+                    if (!target) target = translate_creature_label(name);
                     if (!target || target->empty()) continue;
                     // Blank inter-field cells have no font-half metadata.
                     // Every actual glyph must still belong to this exposed

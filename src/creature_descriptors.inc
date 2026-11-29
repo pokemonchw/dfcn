@@ -56,6 +56,44 @@ static std::optional<std::string> translate_raw_use_tagged_name(
     return std::nullopt;
 }
 
+std::string Overlay::translate_juvenile_name(std::string_view species, const std::string &raw_id,
+        std::string_view age) const {
+    // Adult names are excluded from the juvenile index. Use the same species
+    // grammar for static, extension and generated RAWs as on the adult row.
+    auto target = exact_literal_translation("Creature RAW: " + raw_id);
+    if (!target) target = translate_creature_descriptor(species, true);
+    if (!target) target = exact_literal_translation(species);
+    return (target ? *target : native_text_to_utf8(species)) + std::string(age);
+}
+
+std::optional<std::string> Overlay::translate_caste_juvenile(std::string_view source,
+        int race, int caste, int profession, bool allow_clipped) const {
+    if (source.empty() || (profession != 103 && profession != 104)) return std::nullopt;
+    const auto names = g_native_creature_names.load(std::memory_order_acquire);
+    if (!names) return std::nullopt;
+    const auto it = names->juvenile_castes.find({race, caste});
+    if (it == names->juvenile_castes.end()) return std::nullopt;
+    const auto &record = it->second;
+    std::string word = lower_native_name(std::string(source));
+    const bool clipped = allow_clipped && word.ends_with("...");
+    if (clipped) {
+        word.resize(word.size() - 3);
+        while (!word.empty() && (word.back() == ' ' || word.back() == ',')) word.pop_back();
+    }
+    if (word.empty()) return std::nullopt;
+    const auto matches = [&](std::string_view expected) {
+        return clipped ? expected.starts_with(word) : expected == word;
+    };
+    const bool baby = profession == 104;
+    for (const auto &form : baby ? record.baby : record.child) {
+        const bool generic = form == "baby" || form == "babies" || form == "child" || form == "children";
+        if (matches(form) || (generic && matches(lower_native_name(record.caste_name) + " " + form)))
+            return translate_juvenile_name(record.species, record.raw_id,
+                record.person ? (baby ? "婴儿" : "小孩") : "幼崽");
+    }
+    return std::nullopt;
+}
+
 std::optional<std::string> Overlay::translate_creature_descriptor(
         std::string_view source, bool require_species, bool static_only) const {
     std::string normalized;
@@ -113,6 +151,13 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
         if (auto target = lookup(creature_name_kind, value)) return target;
         return lookup(creature_name_kind_adjective, value);
     };
+
+    const auto raw_names = g_native_creature_names.load(std::memory_order_acquire);
+    if (raw_names) {
+        const auto juvenile = raw_names->juveniles.find(lower_native_name(normalized));
+        if (juvenile != raw_names->juveniles.end())
+            return translate_juvenile_name(juvenile->second.species, juvenile->second.raw_id, juvenile->second.age);
+    }
 
     // DF's native animal formatter adds these training roles to the RAW
     // caste name. Resolve their shared purpose wording before an old whole
@@ -490,10 +535,9 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
             // capitalization merely distinguishes its name groups from an
             // unsupported ordinary English creature description. Keep every
             // existing semantic production above ahead of phonetic fallback.
-            if (const auto names = g_native_generated_creature_names.load(
-                    std::memory_order_acquire)) {
-                const auto known = names->find(lower_native_name(key));
-                if (known != names->end() && generated_title_shape(known->second) &&
+            if (raw_names) {
+                const auto known = raw_names->generated.find(lower_native_name(key));
+                if (known != raw_names->generated.end() && generated_title_shape(known->second) &&
                         !known->second.ends_with("..."))
                     // Keep the phonetic branch reachable for generated RAW
                     // names absent from the strict personal-name vocabulary.

@@ -25,7 +25,7 @@ static NativeAnnouncementLogItemFieldResult native_announcement_log_closed_item_
     TranslationWorkScope work;
     NativeAnnouncementLogItemFieldBindings bindings;
     const auto resources = RULESETS.resource_revision();
-    const auto generated = g_native_generated_creature_context.load(std::memory_order_acquire);
+    const auto generated = g_native_creature_name_context.load(std::memory_order_acquire);
     std::string generation;
     const auto scalar = [](std::string &key, const auto &value) {
         key.append(reinterpret_cast<const char *>(&value), sizeof(value));
@@ -171,7 +171,7 @@ static NativeAnnouncementLogItemFieldResult native_announcement_log_closed_item_
         target = parse();
     } catch (const DfhackTranslationNeedsWorld &) { return {}; }
     if (bindings.external_dependency || resources != RULESETS.resource_revision() ||
-            generated != g_native_generated_creature_context.load(std::memory_order_acquire)) return {};
+            generated != g_native_creature_name_context.load(std::memory_order_acquire)) return {};
     // A source binding appearing during a cold proof also sends this field
     // through the original compatibility owner.
     if (!unbound_still_absent(bindings.unbound_queries)) return {};

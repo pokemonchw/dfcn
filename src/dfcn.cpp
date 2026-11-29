@@ -118,7 +118,13 @@ static std::optional<std::string> native_selected_report_title(std::string_view 
 static const NativeHistoryName *native_report_squad_name(std::string_view english, uint64_t epoch);
 #ifdef _WIN32
 struct NativeEmbarkItemFrame;
+struct NativeEmbarkAnimalChoice {
+    int32_t race = -1;
+    int16_t caste = -1, profession = -1;
+};
 static const NativeEmbarkItemFrame *native_embark_item_frame(const graphicst *graphics);
+static const NativeEmbarkAnimalChoice *native_embark_animal_choice(
+    const graphicst *graphics, bool available, int y);
 #endif
 static std::optional<NativeHistoryName> capture_native_editor_name(int32_t expected_context);
 static bool refresh_native_journal_event_sources(const graphicst *graphics);
@@ -4564,6 +4570,10 @@ private:
     std::optional<std::string> translate_item_craftsmanship(std::string_view source) const;
     std::optional<std::string> translate_creature_descriptor(
         std::string_view source, bool require_species = true, bool static_only = false) const;
+    std::string translate_juvenile_name(std::string_view species, const std::string &raw_id,
+        std::string_view age) const;
+    std::optional<std::string> translate_caste_juvenile(std::string_view source, int race,
+        int caste, int profession, bool allow_clipped = false) const;
     std::optional<std::string> translate_creature_label(std::string_view source,
         bool *shortened = nullptr, bool authored_name_slot = false,
         bool static_only = false) const;
@@ -30447,9 +30457,9 @@ static int layout_animal_picker_rows(std::vector<Match> &matches,
                 best_name = name_index;
             }
         }
-        if (best_name != matches.size()) {
-            panels[panel].push_back({best_name, cost_index});
-        }
+        // The native price is a complete column even when a name is clipped
+        // or a mod supplies a label shared by several species.
+        panels[panel].push_back({best_name, cost_index});
     }
 
     int laid_out = 0;
@@ -30460,27 +30470,28 @@ static int layout_animal_picker_rows(std::vector<Match> &matches,
         int cost_x = screen_columns;
         int cost_right = 0;
         for (const AnimalRow &row : rows) {
-            const Match &name = matches[row.name];
             const Match &cost = matches[row.cost];
-            name_x = std::min(name_x, name.x);
+            if (row.name < matches.size()) name_x = std::min(name_x, matches[row.name].x);
             cost_x = std::min(cost_x, cost.x);
             cost_right = std::max(cost_right, cost.x + cost.length);
         }
-        if (name_x >= cost_x || cost_right <= cost_x) continue;
+        if (cost_right <= cost_x) continue;
 
         const int name_width = std::max(1, cost_x - name_x - 2);
         const int cost_width = cost_right - cost_x;
         for (const AnimalRow &row : rows) {
-            Match &name = matches[row.name];
-            name.native_animal_picker_row = true;
-            name.layout_x = name_x;
-            name.layout_length = name_width;
-            name.layout_box_pixel_x = -1;
-            name.layout_box_pixel_width = 0;
-            name.layout_left = true;
-            name.layout_right = false;
-            name.layout_clip_right = cost_x - 2;
-            name.layout_prepared = true;
+            if (row.name < matches.size() && name_x < cost_x) {
+                Match &name = matches[row.name];
+                name.native_animal_picker_row = true;
+                name.layout_x = name_x;
+                name.layout_length = name_width;
+                name.layout_box_pixel_x = -1;
+                name.layout_box_pixel_width = 0;
+                name.layout_left = true;
+                name.layout_right = false;
+                name.layout_clip_right = cost_x - 2;
+                name.layout_prepared = true;
+            }
 
             Match &cost = matches[row.cost];
             cost.native_animal_picker_row = true;
@@ -30682,6 +30693,7 @@ static std::string normalize_arena_equipment_specification(
 }
 
 #ifdef _WIN32
+#include "native_text_abi.h"
 #include "embark_item_list.inc"
 #endif
 

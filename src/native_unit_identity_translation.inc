@@ -223,7 +223,7 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
         const auto resources = RULESETS.resource_revision();
         // GENERATED RAW labels are a separately published vocabulary. Their
         // contents can change without changing the ordinary rule catalogue.
-        const auto generated = g_native_generated_creature_context.load(std::memory_order_acquire);
+        const auto generated = g_native_creature_name_context.load(std::memory_order_acquire);
         value(catalog); value(resources); value(generated);
         value(config_.native_language_original); value(config_.compositional_rules);
         generation.append(config_.language);
@@ -253,6 +253,11 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
             if (!unit.creature_id.empty())
                 if (auto term = exact_literal_translation("Creature RAW: " + unit.creature_id)) return *term;
             return native_text_to_utf8(original);
+        };
+        const auto juvenile_role = [&](std::string_view source) -> std::optional<std::string> {
+            // A bare age word or a juvenile name shared by two RAWs is
+            // unambiguous when the formatter supplies the actual race/caste.
+            return translate_caste_juvenile(source, unit.race, unit.caste, unit.profession);
         };
         const auto entity_name = [&](const NativeHistoryName &name) -> std::optional<std::string> {
             if (name.entity_id >= 0)
@@ -284,6 +289,7 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                         return self(self, source.substr(0, source.size() - suffix.size())) +
                             "（" + std::string(target) + "）";
                 }
+                if (auto target = juvenile_role(source)) return *target;
                 if (auto target = translate_creature_label(source)) return *target;
                 if (auto target = translate_unit_profession(source, false)) return *target;
                 return field_text(source);
@@ -424,6 +430,7 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                 // source type is known even if it happens to equal a custom name.
                 const auto occupation = [&](std::string_view source) -> std::optional<std::string> {
                     if (source.empty()) return std::string{};
+                    if (auto target = juvenile_role(source)) return target;
                     if (auto target = translate_creature_label(source)) return target;
                     return translate_unit_profession(source, false);
                 };
@@ -469,6 +476,7 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                         }
                     }
                 }
+                if (auto target = juvenile_role(unit.native_role)) return *target;
                 if (auto target = translate_creature_label(unit.native_role)) return *target;
                 if (auto target = translate_unit_profession(unit.native_role, false)) return *target;
                 return native_text_to_utf8(unit.native_role);

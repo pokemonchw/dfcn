@@ -1,14 +1,71 @@
-// Capture IDs and their actual name[0] on the render side through existing
-// edition/structure bindings. No Console callback reaches native world memory.
-static void refresh_native_generated_creature_names() {
+// Read the resolved names after COPY_TAGS_FROM, creature variations and world
+// generation. Each number form is a separate native string on both platforms.
+struct NativeCreatureNameForms {
+    std::array<std::string, 3> adult;
+    std::array<std::string, 2> baby, child;
+};
+
+static bool native_read_creature_names(uintptr_t object, bool caste, NativeCreatureNameForms &out) {
+    const auto read = [&]<size_t N>(size_t offset, std::array<std::string, N> &forms) {
+        std::array<unsigned char, sizeof(NativeString) * N> bytes{};
+        const uintptr_t address = native_history_object_field(object,
+            caste ? "caste_raw" : "creature_raw", offset, bytes.size());
+        if (!native_history_copy_bytes(address, bytes.data(), bytes.size())) return false;
+        for (size_t i = 0; i < forms.size(); ++i) {
+            const size_t at = i * sizeof(NativeString);
+            if (!native_history_copy_string_snapshot(address + at, bytes.data() + at, forms[i]))
+                return false;
+        }
+        return true;
+    };
+    return read(0x20, out.adult) && read(caste ? 0xc0 : 0x80, out.baby) &&
+        read(caste ? 0x100 : 0xc0, out.child);
+}
+
+static std::optional<bool> native_humanoid_caste(uintptr_t caste, uintptr_t flags) {
+    bool grasp = false;
+    if (!native_history_page_flag(flags, 0, 8, 173, grasp)) return std::nullopt; // HAS_GRASP
+    if (!grasp) {
+        // Birds also use the HUMANOID_ARMLESS_NECK template. A humanoid
+        // explicitly described as such can lack hands altogether.
+        std::string description;
+        if (!native_history_copy_string(native_history_object_member(caste, "caste_raw",
+                "description", sizeof(NativeString)), description)) return std::nullopt;
+        auto subject = std::string_view(description);
+        for (const std::string_view end : {".", ",", " with ", " that ", " which "})
+            subject = subject.substr(0, subject.find(end));
+        return subject.ends_with(" humanoid") || subject.find(" humanoid ") != subject.npos ||
+            subject.find(" human-shaped ") != subject.npos || subject.find(" man-shaped ") != subject.npos;
+    }
+    NativeBorrowedVector<uintptr_t> parts;
+    if (!native_history_read_vector(native_history_object_member(caste, "caste_raw",
+            "body_info.body_parts", 24), parts)) return std::nullopt;
+    bool arm = false, hand = false, head_or_leg = false;
+    for (size_t i = 0; i < parts.size(); ++i) {
+        const auto part = native_history_vector_at(parts, i);
+        std::string category;
+        // df.creature.xml: body_part_raw starts with token, then category.
+        if (!part || !native_history_copy_string(part + sizeof(NativeString), category))
+            return std::nullopt;
+        arm |= category == "ARM_UPPER" || category == "ARM" || category == "ARM_LOWER";
+        hand |= category == "HAND";
+        head_or_leg |= category == "HEAD" || category == "LEG_UPPER" || category == "LEG";
+        if (arm && hand && head_or_leg) return true;
+    }
+    return false;
+}
+
+// Only the render side reads native memory. Workers borrow one immutable
+// snapshot for both generated identities and juvenile names.
+static void refresh_native_creature_names() {
     static std::mutex mutex;
     static std::array<uintptr_t, 5> stamp{};
     std::lock_guard<std::mutex> lock(mutex);
     const auto clear = [&] {
         stamp = {};
-        const auto previous = g_native_generated_creature_names.exchange({},
+        const auto previous = g_native_creature_names.exchange({},
             std::memory_order_acq_rel);
-        g_native_generated_creature_context.store(0, std::memory_order_release);
+        g_native_creature_name_context.store(0, std::memory_order_release);
         if (previous) g_native_unit_identity_revision.fetch_add(1, std::memory_order_release);
     };
     const uintptr_t address = native_history_page_address(NativeHistoryPageSymbol::Creatures);
@@ -23,19 +80,18 @@ static void refresh_native_generated_creature_names() {
         reinterpret_cast<uintptr_t>(creatures.end),
         creatures.size() ? native_history_vector_at(creatures, 0) : 0,
         creatures.size() ? native_history_vector_at(creatures, creatures.size() - 1) : 0};
-    if (g_native_generated_creature_names.load(std::memory_order_acquire) && current == stamp)
+    if (g_native_creature_names.load(std::memory_order_acquire) && current == stamp)
         return;
-    auto names = std::make_shared<NativeGeneratedCreatureNames>();
-    const auto copy_names = [&](uintptr_t object, std::string_view type,
-                                size_t offset, size_t count) {
-        for (size_t index = 0; index < count; ++index) {
-            std::string name;
-            if (!native_history_copy_string(native_history_object_field(object, type,
-                    offset + index * sizeof(NativeString), sizeof(NativeString)), name))
-                return false;
-            if (!name.empty()) names->insert_or_assign(lower_native_name(name), std::move(name));
-        }
-        return true;
+    auto names = std::make_shared<NativeCreatureNames>();
+    std::unordered_set<std::string> reserved{"child", "children", "baby", "babies"};
+    const auto collect_names = [&](const NativeCreatureNameForms &forms, bool generated) {
+        for (const auto &adult : forms.adult)
+            if (!adult.empty()) reserved.insert(lower_native_name(adult));
+        if (generated)
+            for (const auto group : {std::span<const std::string>(forms.adult),
+                    std::span<const std::string>(forms.baby), std::span<const std::string>(forms.child)})
+                for (const auto &name : group)
+                    if (!name.empty()) names->generated.emplace(lower_native_name(name), name);
     };
     for (size_t index = 0; index < creatures.size(); ++index) {
         const uintptr_t creature = native_history_vector_at(creatures, index);
@@ -47,13 +103,22 @@ static void refresh_native_generated_creature_names() {
             clear();
             return;
         }
-        if (!generated) continue;
-        if (!copy_names(creature, "creature_raw", 0x20, 3) ||
-                !copy_names(creature, "creature_raw", 0x80, 2) ||
-                !copy_names(creature, "creature_raw", 0xc0, 2) ||
-                !copy_names(creature, "creature_raw", 0x100, 1)) {
+        NativeCreatureNameForms race;
+        std::string raw_id;
+        if (!native_read_creature_names(creature, false, race) ||
+                !native_history_copy_string(native_history_object_field(creature, "creature_raw",
+                    0, sizeof(NativeString)), raw_id)) {
             clear();
             return;
+        }
+        collect_names(race, generated);
+        if (generated) {
+            std::string name;
+            if (!native_history_copy_string(native_history_object_field(
+                    creature, "creature_raw", 0x100, sizeof(NativeString)), name)) {
+                clear(); return;
+            }
+            if (!name.empty()) names->generated.emplace(lower_native_name(name), name);
         }
         NativeBorrowedVector<uintptr_t> castes;
         if (!native_history_read_vector(native_history_object_field(
@@ -63,20 +128,80 @@ static void refresh_native_generated_creature_names() {
         }
         for (size_t caste_index = 0; caste_index < castes.size(); ++caste_index) {
             const uintptr_t caste = native_history_vector_at(castes, caste_index);
-            if (!caste || !copy_names(caste, "caste_raw", 0x20, 3) ||
-                    !copy_names(caste, "caste_raw", 0xc0, 2) ||
-                    !copy_names(caste, "caste_raw", 0x100, 2)) {
+            NativeCreatureNameForms forms;
+            bool has_baby = false, has_child = false;
+            const auto caste_flags = native_history_object_field(caste, "caste_raw", 0x6a8, 16);
+            if (!caste_flags || !native_read_creature_names(caste, true, forms) ||
+                    !native_history_page_flag(caste_flags, 0, 8, 97, has_baby) ||  // HAS_BABYSTATE
+                    !native_history_page_flag(caste_flags, 0, 8, 98, has_child)) { // HAS_CHILDSTATE
                 clear();
                 return;
             }
+            collect_names(forms, generated);
+            if (!has_baby && !has_child && race.baby[0].empty() &&
+                    race.child[0].empty() && forms.baby[0].empty() && forms.child[0].empty())
+                continue;
+            // Preserve non-speaking peoples such as kobolds. For a creature
+            // whose only intelligence flag is slow learning, use its body:
+            // a gibbon has front feet, while a troll or manera has arms/hands.
+            bool learns = false, slow = false, speaks = false;
+            if (!native_history_page_flag(caste_flags, 0, 8, 58, learns) ||
+                    (learns && !native_history_page_flag(caste_flags, 0, 8, 72, slow)) ||
+                    (slow && !native_history_page_flag(caste_flags, 0, 8, 57, speaks))) {
+                clear(); return;
+            }
+            const bool sapient = learns && (!slow || speaks);
+            const auto person = sapient ? std::optional<bool>(true) : native_humanoid_caste(caste, caste_flags);
+            if (!person) { clear(); return; }
+            const auto &species = race.adult[0].empty() ? forms.adult[0] : race.adult[0];
+            if (species.empty()) continue;
+            auto &typed = names->juvenile_castes[{static_cast<int32_t>(index),
+                static_cast<int32_t>(caste_index)}];
+            typed.species = species;
+            typed.raw_id = raw_id;
+            typed.caste_name = forms.adult[0].empty() ? species : forms.adult[0];
+            typed.person = *person;
+            const auto remember = [&](const std::string &label, std::string_view age_word) {
+                if (label.empty()) return;
+                const auto key = lower_native_name(label);
+                NativeJuvenileName juvenile{species, raw_id, *person ? age_word : "幼崽"};
+                const auto [it, added] = names->juveniles.try_emplace(key, juvenile);
+                if (!added && it->second != juvenile) reserved.insert(key);
+            };
+            // PE profession 103/104: caste-specific label, then general
+            // label, then singular caste/species + age word in either number.
+            const auto stage = [&](bool present, const auto &general, const auto &specific,
+                                   const std::array<const char *, 2> &suffixes, std::string_view age_word,
+                                   std::array<std::string, 2> &typed_forms) {
+                if (!present && general[0].empty() && specific[0].empty()) return;
+                for (size_t n = 0; n < suffixes.size(); ++n) {
+                    // For the player's own race the generic form is emitted
+                    // without a caste prefix. The unit still owns its IDs.
+                    typed_forms[n] = lower_native_name(!specific[0].empty() ? specific[n] :
+                        !general[0].empty() ? general[n] : std::string(suffixes[n] + 1));
+                    remember(general[0].empty() ? species + suffixes[n] : general[n], age_word);
+                    if (!specific[0].empty()) remember(specific[n], age_word);
+                    else if (general[0].empty() && !forms.adult[0].empty())
+                        remember(forms.adult[0] + suffixes[n], age_word);
+                }
+            };
+            stage(has_baby, race.baby, forms.baby, {" baby", " babies"}, "婴儿", typed.baby);
+            stage(has_child, race.child, forms.child, {" child", " children"}, "小孩", typed.child);
         }
     }
+    for (const auto &key : reserved) names->juveniles.erase(key);
     uint64_t context = 0;
-    for (const auto &[key, name] : *names)
+    for (const auto &[key, name] : names->generated)
         context ^= native_identity_source_fingerprint(key, name);
+    for (const auto &[key, juvenile] : names->juveniles)
+        context ^= native_identity_source_fingerprint(key, juvenile.raw_id + "\t" + juvenile.species + std::string(juvenile.age));
+    for (const auto &[ids, caste] : names->juvenile_castes)
+        context ^= native_identity_source_fingerprint(std::to_string(ids.first) + "/" +
+            std::to_string(ids.second), caste.raw_id + "\t" + caste.species + "\t" + caste.caste_name + (caste.person ? "\t1" : "\t0") +
+            "\t" + caste.baby[0] + "\t" + caste.baby[1] + "\t" + caste.child[0] + "\t" + caste.child[1]);
     stamp = current;
-    g_native_generated_creature_names.store(std::move(names), std::memory_order_release);
-    g_native_generated_creature_context.store(context, std::memory_order_release);
+    g_native_creature_names.store(std::move(names), std::memory_order_release);
+    g_native_creature_name_context.store(context, std::memory_order_release);
     g_native_unit_identity_revision.fetch_add(1, std::memory_order_release);
 }
 

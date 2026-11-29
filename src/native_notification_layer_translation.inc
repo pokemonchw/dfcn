@@ -130,7 +130,7 @@ void Overlay::render_native_announcement_layer(SDL_Renderer *renderer, bool repo
     // Notification grids bypass the generic matcher's RAW refresh. Capture
     // GENERATED species/caste identities here on the render thread, before
     // the complete report translator takes any context-dependent cache key.
-    if (!log) refresh_native_generated_creature_names();
+    if (!log) refresh_native_creature_names();
     CellReadCacheScope cells(*this);
     if (log && announcement_log_prepared_submission_ == g_native_announcement_log_submission)
         prepared_matches_ = std::move(announcement_log_prepared_matches_);

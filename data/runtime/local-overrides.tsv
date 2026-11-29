@@ -1358,10 +1358,10 @@ cows	奶牛	wi
 cow leather	牛皮革	wi
 bull	奶牛	wi
 bulls	奶牛	wi
-cow calf	奶牛犊	wi
-cow calves	奶牛犊	wi
-bull calf	奶牛犊	wi
-bull calves	奶牛犊	wi
+cow calf	奶牛幼崽	wi
+cow calves	奶牛幼崽	wi
+bull calf	奶牛幼崽	wi
+bull calves	奶牛幼崽	wi
 goose	鹅	wi
 geese	鹅	wi
 goose leather	鹅皮革	wi
@@ -6106,7 +6106,7 @@ ogres	食人魔	wi
 ogress	食人魔	wi
 ogresses	食人魔	wi
 Creature RAW: FISH_PIKE	狗鱼	l
-pike fry	狗鱼幼鱼	wi
+pike fry	狗鱼幼崽	wi
 satyr	半羊人	wi
 satyrs	半羊人	wi
 In the midspring of {d}, the hydra Nguzo Gutcankers the Gnarled Stench was struck down by a dwarf in Constructbridges.	在{d}年仲春，扭曲恶臭的九头蛇 Nguzo Gutcankers 在建造桥梁被矮人击倒。	wt
