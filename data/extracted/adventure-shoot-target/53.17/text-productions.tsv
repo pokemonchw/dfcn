@@ -1,0 +1,40 @@
+字段	Steam RVA	官网版 RVA	游戏选择条件	原文或拼接式	汉化处理
+标题	0x89db90	0x89b1f0	类别 4，远程操作为射击	Who or what would you like to shoot?	你想射击谁或什么目标？
+投掷标题	0x89db90	0x89b1f0	相同类别，远程操作为投掷	At whom or what would you like to throw?	你想向谁或什么目标投掷？
+取消按钮	0x89db90	0x89b1f0	打开选择框	Cancel	取消
+选项顺序	0x87e280	0x87b8e0	遍历当前坐标的目标向量，每个目标先生成 +0x38=1 再生成 +0x38=0 的选项	{仔细瞄准行}、{快速射击行}	按原顺序逐行取本选项的数据
+末行	0x87e280	0x87b8e0	生物循环结束，包括没有生物时；地块选项 +0x20=0	{TILE}	完整地块描述
+投掷选项顺序	0x87e280	0x87b8e0	投掷物存在时，为每个目标生成 +0x30=1 和 +0x30=0 两行，最后生成一行光标地块；投掷物缺失时跳过全部构造	{仔细投掷行}、{快速投掷行}、末行 {TILE}	各行按选项类型读取，缺失时无行
+快捷键	0xc511a0	0xc4dfc0	绑定 ID 为 0x52 加当前页可见行序，滚动时从首行重新计数	{KEY}	原生绑定字样及绿色
+缺少快捷键	0x9065e0	0x903bf0	绑定未找到或没有键名	?	保留原生问号
+冲突等级 0	0x7fdfd0	0x7fb630	直接冲突等级为 0	Encounter: 	遭遇战：
+冲突等级 1	0x7fdfd0	0x7fb630	直接冲突等级为 1	Horseplay: 	打闹：
+冲突等级 2	0x7fdfd0	0x7fb630	直接冲突等级为 2	Training: 	训练：
+冲突等级 3	0x7fdfd0	0x7fb630	直接冲突等级为 3	Brawl: 	斗殴：
+冲突等级 4	0x7fdfd0	0x7fb630	直接冲突等级为 4	Non-lethal: 	非致命：
+冲突等级 5	0x7fdfd0	0x7fb630	直接冲突等级为 5	Lethal: 	致命：
+冲突等级 6	0x7fdfd0	0x7fb630	直接冲突等级为 6	No Quarter: 	不留活口：
+盟友	0x7fdfd0	0x7fb630	直接等级为 -1，活动类型为 2，事件类型为 8 且标志位 0 未置位；玩家和目标属于同组，并选得非 -1 的关系等级	Ally: 	盟友：
+无标签冒号	0x7fdfd0	0x7fb630	有直接冲突，等级超出 0 至 6，且不为 -1	: 	：
+无前缀	0x7fdfd0	0x7fb630	目标是玩家，或直接等级为 -1 且没有符合条件的共同活动	∅	空
+无法取得生物	0x8bdfc0	0x8bb620	目标 ID 为 -1、单位向量为空或检索失败，前缀函数同样按 ID 检索	∅	空
+仔细瞄准	0x8bdfc0	0x8bb620	已取得单位，选项 +0x38 非零	Aim carefully and shoot {UNIT}	仔细瞄准并射击{UNIT}
+快速射击	0x8bdfc0	0x8bb620	已取得单位，选项 +0x38 为零	Quickly shoot {UNIT}	快速射击{UNIT}
+仔细投掷	0x8bf5a0	0x8bcc00	已取得单位，选项 +0x30 非零	Aim carefully and throw at {UNIT}	仔细瞄准并投向{UNIT}
+快速投掷	0x8bf5a0	0x8bcc00	已取得单位，选项 +0x30 为零	Quickly throw at {UNIT}	快速投向{UNIT}
+投掷空目标	0x8bf5a0	0x8bcc00	目标 ID 缺失或无匹配单位时输出空；匹配单位但称谓为空时仅输出动作	∅ | Aim carefully and throw at | Quickly throw at	空 | 仔细瞄准并投掷 | 快速投掷
+空单位称谓	0x8bdfc0	0x8bb620	单位存在，称谓函数返回空串	{动作} 	仅动作
+地块	0x8bec70	0x8bc2d0	选项 +0x20 为零；地块前缀虚函数为空	{TILE}	复用完整地块语法
+带动词地块	0x8bec70	0x8bc2d0	共享地块格式函数的 +0x20 非零分支，此窗口的构造器将其置零	Shoot {TILE}	射击{TILE}；地块名为空时仅动词
+投掷地块	0x8bfc00	0x8bd260	本窗口 +0x20 为零，直接输出地块；共享函数的非零分支会输出动词	{TILE} | Throw at {TILE}	{TILE} | 投向{TILE}；有动词且地块名为空时为“投掷”
+玩家	0x1346d40	0x1341a90	单位称谓取玩家分支，射击调用要求首字母大写	You	你
+已有显示名	0x1346d40	0x1341a90	动画有已存名称，或游戏模式 4、5 直接取 first_name	{存储的名称}	使用该单位的称谓和名称来源
+识别的身份	0x1346d40	0x1341a90	选择当前身份或已识破的真实身份；跟随者分支可只给出名字	{NAME} | The {ROLE} | The {ROLE} {NAME}	沿用原生身份、职业、种族及姓名字段
+姓名	0xaadad0	0xaaa930	已选姓名的昵称模式取代名字、追加昵称或取代全名；其余部分取语言词根，缺失名可为空	{FIRST}、{NICKNAME}、{WORD 0..6} 的原生组合	复用角色姓名及昵称规则
+职业	0x13469d0	0x1341720	实际或身份职业、种族与种姓；同族缺省职业为 peasant	{种姓、种族、职业的原生名称}	复用单位职业和生物 RAW 词表
+头衔	0x1346d40	0x1341a90	无身份职业时可取职务，按配偶及性别选词，可回落到中性称谓；有封地时追加领地	{OFFICE}[ of {TERRITORY}]	职务和领地分别使用对应名称
+社会身份	0x1346d40	0x1341a90	奴隶、囚犯关系可更换称谓或接在儿童职业后；自定义职业开启且非空时取自定义值	[child/baby ]slave | [child/baby ]prisoner | {CUSTOM_PROFESSION}	复用单位称谓规则
+描述性身份	0x1346d40	0x1341a90	缺少可显示个人身份，射击调用 article=0、capitalize=true、use_custom=true	[article][stray |fierce |agitated ][ghostly ][{APPEARANCE} ][{CURSE_PREFIX} ]{ROLE}[ {CURSE_NAME}][ corpse]	按单位称谓函数选择的字段组合，省略比较用的 average
+特殊身份	0x1346d40	0x1341a90	关联神祇、力量或单独的幽灵分支	[article]deity | [article]force | [article]ghost	复用单位称谓规则
+地块描述	0xe95210	0xe8ff60	按光标 x、y、z 取得地形；本调用末参数为零，不追加生长物列表	{地貌、材质、构造、植物或液体的完整描述}	见 terrain-productions.tsv
+原生裁短	0x89db90	0x89b1f0	先在 L+10 绘制前缀，再取得正文、比较宽度、调整长度并在保留长度大于 3 时写入三个点	{PREFIX}{BODY} | {PREFIX}{BODY_PREFIX}...	正文取截短前的值，按本行右侧按钮边界显示；超宽按中文字形省略

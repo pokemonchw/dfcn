@@ -245,7 +245,8 @@ public:
     bool row_cacheable(const NativeDrawnTextRow &captured) {
         const auto &input = resolved_row(captured);
 #ifdef _WIN32
-        if (input.recenter_follow) return false;
+        if (input.recenter_follow || (input.ranged_target && input.ranged_target->unit &&
+                !input.ranged_target->unit->ready)) return false;
 #endif
         return !input.trade_item_caption && !input.reclaim_history &&
             !input.world_site_entity_fact && !input.justice_organization &&
@@ -258,6 +259,14 @@ public:
         const auto &input = resolved_row(captured);
 #ifdef _WIN32
         if (input.recenter_follow) { complete = false; return; }
+        optional(input.ranged_target, [&](const auto &caption) {
+            text(caption.body); text(caption.verb); value(caption.tile); value(caption.left); value(caption.right);
+            value(caption.prefix_bytes);
+            optional(caption.unit, [&](const auto &unit) {
+                if (!unit.ready) { complete = false; return; }
+                text(unit.semantic_key); text(unit.target);
+            });
+        });
         value(input.recenter_name);
 #endif
         // These records contain further typed object graphs, not just a

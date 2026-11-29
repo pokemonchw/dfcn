@@ -2521,6 +2521,15 @@ struct NativeEmbarkListItem {
     std::string name;
     std::string builtin_solid_id;
 };
+struct NativeRangedTargetCaption {
+    std::string body;
+    std::string_view verb; // Static literal selected by the option's own fields.
+    bool tile = false;
+    int left = 0, right = 0;
+    size_t prefix_bytes = 0;
+    uintptr_t unit_string = 0;
+    std::optional<NativeUnitIdentitySource> unit;
+};
 #ifdef _WIN32
 struct NativeTalkParticipant {
     std::string source;
@@ -2620,6 +2629,7 @@ struct NativeDrawnTextRow {
     NativeMissionRosterOwner mission_roster_owner{};
     RecenterName recenter_name = RecenterName::Authored;
     std::shared_ptr<const NativeTalkTargetCaption> talk_target{};
+    std::shared_ptr<const NativeRangedTargetCaption> ranged_target{};
     std::shared_ptr<const NativeRecenterFollow> recenter_follow{};
 #endif
     std::optional<NativeJusticeOrganizationCaption> justice_organization{};
@@ -3080,7 +3090,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         uintptr_t native_caller = 0,
         std::optional<std::string> squad_alias_target = std::nullopt,
         std::optional<NativeTradeItemCaption> trade_item_caption = std::nullopt,
-        std::optional<NativeEmbarkListItem> embark_list_item = std::nullopt) {
+        std::optional<NativeEmbarkListItem> embark_list_item = std::nullopt,
+        std::shared_ptr<const NativeRangedTargetCaption> ranged_target = {}) {
     if (native_private_ui_write_active(graphics)) return;
     const bool character = graphics && graphics == g_native_character_write_graphics;
     const bool display = graphics && graphics == g_native_display_write_graphics;
@@ -3270,6 +3281,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         }
         row.talk_target = native_talk_target_caption(native_caller, address);
         if (row.talk_target) row.caption_source = true;
+        row.ranged_target = std::move(ranged_target);
+        if (row.ranged_target) row.caption_source = true;
         capture_recenter_draw(row);
 #endif
         row.justice_organization = std::move(justice_organization);
@@ -20519,6 +20532,7 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
 #include "adventure_conversation_tone.inc"
 #ifdef _WIN32
 #include "adventure_talk_target_rows.inc"
+#include "adventure_ranged_target_rows.inc"
 #endif
         enum class ChoiceKind { Action, Conversation, NativeSite };
         struct ChoicePanel {

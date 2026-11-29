@@ -1,0 +1,993 @@
+edition	image	role	function_rva	instruction_rva	encoding	literal_rva	operand_role	source
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe067	rip-relative	0x164bae0	finite-text-operand-or-substring	Encounter
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe074	rip-relative	0x164bae8	finite-text-operand-or-substring	r
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe0c2	rip-relative	0x164bab0	finite-text-operand-or-substring	Horseplay
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe0cf	rip-relative	0x164bab8	finite-text-operand-or-substring	y
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe11d	inline-immediate-fragment		finite-short-string-fragment	Training
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe16f	rip-relative	0x164bf1c	finite-text-operand-or-substring	Brawl
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe178	rip-relative	0x164bf20	finite-text-operand-or-substring	l
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe1c6	rip-relative	0x164bf28	finite-text-operand-or-substring	Non-lethal
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe1d3	rip-relative	0x164bf30	finite-text-operand-or-substring	al
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe222	rip-relative	0x164bf04	finite-text-operand-or-substring	Lethal
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe22b	rip-relative	0x164bf08	finite-text-operand-or-substring	al
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe27a	rip-relative	0x164bf10	finite-text-operand-or-substring	No Quarter
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe287	rip-relative	0x164bf18	finite-text-operand-or-substring	er
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe57f	rip-relative	0x16d7bc0	finite-text-operand-or-substring	Ally: 
+steam	PE:6aea05a1:02734000	conflict-prefix-renderer	0x7fdfd0	0x7fe588	rip-relative	0x16d7bc4	finite-text-operand-or-substring	: 
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87ca30	0x87ca30	0x87df4b	rip-relative	0x16d7750	finite-text-operand-or-substring	You must 
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87ca30	0x87ca30	0x87df58	rip-relative	0x16d7758	separator	 
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87ca30	0x87ca30	0x87df99	rip-relative	0x1603844	finite-text-operand-or-substring	.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e42d	rip-relative	0x16d7750	finite-text-operand-or-substring	You must 
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e43a	rip-relative	0x16d7758	separator	 
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e47c	rip-relative	0x1603844	finite-text-operand-or-substring	.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e8fb	rip-relative	0x16dbfb0	finite-text-operand-or-substring	There is no furniture, building, or vehicle to interact with here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e905	rip-relative	0x16dbfc0	finite-text-operand-or-substring	iture, building, or vehicle to interact with here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e910	rip-relative	0x16dbfd0	finite-text-operand-or-substring	 or vehicle to interact with here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e91b	rip-relative	0x16dbfe0	finite-text-operand-or-substring	nteract with here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87e926	rip-relative	0x16dbff0	finite-text-operand-or-substring	e.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f059	rip-relative	0x16dc028	finite-text-operand-or-substring	You cannot climb or mount while prone.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f063	rip-relative	0x16dc038	finite-text-operand-or-substring	 or mount while prone.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f06e	rip-relative	0x16dc048	finite-text-operand-or-substring	prone.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f077	rip-relative	0x16dc04c	finite-text-operand-or-substring	e.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f1eb	rip-relative	0x16dc050	finite-text-operand-or-substring	There is nothing to hold here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f1f5	rip-relative	0x16dc060	finite-text-operand-or-substring	 to hold here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f202	rip-relative	0x16dc068	finite-text-operand-or-substring	 here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f20b	rip-relative	0x16dc06c	finite-text-operand-or-substring	e.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f402	rip-relative	0x16dc1a0	finite-text-operand-or-substring	There is nothing to pick up here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f40c	rip-relative	0x16dc1b0	finite-text-operand-or-substring	 to pick up here.
+steam	PE:6aea05a1:02734000	ranged-target-option-population-87e280	0x87e280	0x87f417	rip-relative	0x16dc1c0	finite-text-operand-or-substring	.
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89de99	rip-relative	0x16dece8	finite-text-operand-or-substring	Pick up how many? (0-
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89dea3	rip-relative	0x16decf8	finite-text-operand-or-substring	? (0-
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89deac	rip-relative	0x16decfc	finite-text-operand-or-substring	-
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ded1	rip-relative	0x1631330	separator	)
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89df80	rip-relative	0x1607b1c	finite-text-operand-or-substring	_
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e41b	inline-immediate-fragment		finite-short-string-fragment	Okay
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e525	rip-relative	0x161a44c	finite-text-operand-or-substring	Cancel
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e52e	rip-relative	0x161a450	finite-text-operand-or-substring	el
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e715	rip-relative	0x161a44c	finite-text-operand-or-substring	Cancel
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e71e	rip-relative	0x161a450	finite-text-operand-or-substring	el
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e7e6	rip-relative	0x16dec98	finite-text-operand-or-substring	What do you want to do?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e7f0	rip-relative	0x16deca8	finite-text-operand-or-substring	 to do?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e7f9	rip-relative	0x16decac	finite-text-operand-or-substring	do?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e804	rip-relative	0x16decae	finite-text-operand-or-substring	?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e9cb	rip-relative	0x16decb0	finite-text-operand-or-substring	Where would you like to move?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e9d5	rip-relative	0x16decc0	finite-text-operand-or-substring	like to move?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e9e2	rip-relative	0x16decc8	finite-text-operand-or-substring	move?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89e9eb	rip-relative	0x16deccc	finite-text-operand-or-substring	?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea30	rip-relative	0x17abc10	numeric-string-layout-vector	$
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea3d	rip-relative	0x16dec40	finite-text-operand-or-substring	Who or what would you like to shoot?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea47	rip-relative	0x16dec50	finite-text-operand-or-substring	d you like to shoot?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea52	rip-relative	0x16dec60	finite-text-operand-or-substring	oot?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea81	rip-relative	0x17abc50	numeric-string-layout-vector	(
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea8e	rip-relative	0x16dec68	finite-text-operand-or-substring	At whom or what would you like to throw?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89ea98	rip-relative	0x16dec78	finite-text-operand-or-substring	would you like to throw?
+steam	PE:6aea05a1:02734000	chooser-renderer	0x89db90	0x89eaa3	rip-relative	0x16dec88	finite-text-operand-or-substring	o throw?
+steam	PE:6aea05a1:02734000	adventure_movement_shoot_creaturest-caption	0x8bdfc0	0x8be05f	rip-relative	0x16de820	finite-text-operand-or-substring	Quickly shoot 
+steam	PE:6aea05a1:02734000	adventure_movement_shoot_creaturest-caption	0x8bdfc0	0x8be066	rip-relative	0x16de848	finite-text-operand-or-substring	Aim carefully and shoot 
+steam	PE:6aea05a1:02734000	adventure_movement_shoot_tilest-caption	0x8bec70	0x8bec9b	rip-relative	0x16de830	finite-text-operand-or-substring	Shoot 
+steam	PE:6aea05a1:02734000	adventure_movement_throw_item_at_creaturest-caption	0x8bf5a0	0x8bf63f	rip-relative	0x16de808	finite-text-operand-or-substring	Quickly throw at 
+steam	PE:6aea05a1:02734000	adventure_movement_throw_item_at_creaturest-caption	0x8bf5a0	0x8bf646	rip-relative	0x16de7e8	finite-text-operand-or-substring	Aim carefully and throw at 
+steam	PE:6aea05a1:02734000	adventure_movement_throw_item_at_tilest-caption	0x8bfc00	0x8bfc2b	rip-relative	0x16dee18	finite-text-operand-or-substring	Throw at 
+steam	PE:6aea05a1:02734000	current-key-caption	0x9065e0	0x9067d7	rip-relative	0x16e00a0	finite-text-operand-or-substring	Missing binding displayed: 
+steam	PE:6aea05a1:02734000	current-key-caption	0x9065e0	0x9067e2	rip-relative	0x16e00b0	finite-text-operand-or-substring	displayed: 
+steam	PE:6aea05a1:02734000	current-key-caption	0x9065e0	0x9067f0	rip-relative	0x16e00b8	finite-text-operand-or-substring	d: 
+steam	PE:6aea05a1:02734000	current-key-caption	0x9065e0	0x9067fc	rip-relative	0x16e00ba	separator	 
+steam	PE:6aea05a1:02734000	unit-office-territory	0x9d7a60	0x9d7aea	rip-relative	0x16067b0	finite-text-operand-or-substring	 of 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60a6b	rip-relative	0x16ecb08	finite-text-operand-or-substring	rough 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60a85	rip-relative	0x17a9888	finite-text-operand-or-substring	unknown material
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60c01	rip-relative	0x1608da4	separator	's 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60ca1	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60cf8	rip-relative	0x166972c	finite-text-operand-or-substring	-
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60d52	rip-relative	0x16ecb18	finite-text-operand-or-substring	Reinforced 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60eb2	rip-relative	0x1608da4	separator	's 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60f4f	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60fc4	rip-relative	0x16ecb2c	finite-text-operand-or-substring	 log
+steam	PE:6aea05a1:02734000	construction-material	0xa609d0	0xa60fd3	rip-relative	0x16ecb24	finite-text-operand-or-substring	 block
+steam	PE:6aea05a1:02734000	unit-language-name	0xaadad0	0xaadbdd	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-language-name	0xaadad0	0xaadd53	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-language-name	0xaadad0	0xaadfaf	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-language-name	0xaadad0	0xaae0db	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe954cd	rip-relative	0x1751f90	finite-text-operand-or-substring	Muddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95547	rip-relative	0x1751f80	finite-text-operand-or-substring	Snow-covered 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95573	rip-relative	0x1751fd4	finite-text-operand-or-substring	Mossy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9562e	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95675	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95be7	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95c32	rip-relative	0x16314b4	finite-text-operand-or-substring	Tree
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95cec	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe95cfa	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe960ae	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe960ee	rip-relative	0x1751bd4	finite-text-operand-or-substring	Grass
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96170	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9617e	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9618d	rip-relative	0x1751bcc	finite-text-operand-or-substring	Dry 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9654d	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe965a8	rip-relative	0x1751bf0	finite-text-operand-or-substring	Dry Grass
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9662e	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9663c	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9664b	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9666b	rip-relative	0x1751be0	finite-text-operand-or-substring	Dead Grass
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9667f	rip-relative	0x1751c6c	finite-text-operand-or-substring	Level
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96686	rip-relative	0x1751fc8	finite-text-operand-or-substring	Sculpted
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9669e	rip-relative	0x1751c60	finite-text-operand-or-substring	 Ice Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe966b2	rip-relative	0x1751c78	finite-text-operand-or-substring	Shoddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe966de	rip-relative	0x1751c80	finite-text-operand-or-substring	 Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9676e	rip-relative	0x1751c30	finite-text-operand-or-substring	 Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9679f	rip-relative	0x1751c30	finite-text-operand-or-substring	 Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe967b3	rip-relative	0x1751c20	finite-text-operand-or-substring	Ice Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96843	rip-relative	0x1751c50	finite-text-operand-or-substring	 Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96874	rip-relative	0x1751c50	finite-text-operand-or-substring	 Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96888	rip-relative	0x1751c40	finite-text-operand-or-substring	Ice Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96918	rip-relative	0x1751cd8	finite-text-operand-or-substring	 Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96949	rip-relative	0x1751cd8	finite-text-operand-or-substring	 Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9695d	rip-relative	0x1751cc8	finite-text-operand-or-substring	Ice Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe969ed	rip-relative	0x1751cf8	finite-text-operand-or-substring	 Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96a1e	rip-relative	0x1751cf8	finite-text-operand-or-substring	 Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96a32	rip-relative	0x1751ce8	finite-text-operand-or-substring	Ice Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96ac2	rip-relative	0x1751c98	finite-text-operand-or-substring	 Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96af3	rip-relative	0x1751c98	finite-text-operand-or-substring	 Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96b07	rip-relative	0x1751c88	finite-text-operand-or-substring	Ice Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96b97	rip-relative	0x1751cb8	finite-text-operand-or-substring	 Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96bc8	rip-relative	0x1751cb8	finite-text-operand-or-substring	 Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96bdc	rip-relative	0x1751ca8	finite-text-operand-or-substring	Ice Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96c6c	rip-relative	0x1751d58	finite-text-operand-or-substring	 Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96c9d	rip-relative	0x1751d58	finite-text-operand-or-substring	 Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96cb1	rip-relative	0x1751d48	finite-text-operand-or-substring	Ice Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96d41	rip-relative	0x1751d78	finite-text-operand-or-substring	 Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96d72	rip-relative	0x1751d78	finite-text-operand-or-substring	 Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96d86	rip-relative	0x1751d68	finite-text-operand-or-substring	Ice Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96e16	rip-relative	0x1751d18	finite-text-operand-or-substring	 Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96e47	rip-relative	0x1751d18	finite-text-operand-or-substring	 Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96e5b	rip-relative	0x1751d08	finite-text-operand-or-substring	Ice Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96eeb	rip-relative	0x1751d38	finite-text-operand-or-substring	 Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96f1c	rip-relative	0x1751d38	finite-text-operand-or-substring	 Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96f30	rip-relative	0x1751d28	finite-text-operand-or-substring	Ice Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96fc0	rip-relative	0x1751dd8	finite-text-operand-or-substring	 Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe96ff1	rip-relative	0x1751dd8	finite-text-operand-or-substring	 Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97005	rip-relative	0x1751dc8	finite-text-operand-or-substring	Ice Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97095	rip-relative	0x1751df8	finite-text-operand-or-substring	 Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe970c6	rip-relative	0x1751df8	finite-text-operand-or-substring	 Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe970da	rip-relative	0x1751de8	finite-text-operand-or-substring	Ice Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9716a	rip-relative	0x1751d98	finite-text-operand-or-substring	 Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9719b	rip-relative	0x1751d98	finite-text-operand-or-substring	 Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe971af	rip-relative	0x1751d88	finite-text-operand-or-substring	Ice Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9723f	rip-relative	0x1751db8	finite-text-operand-or-substring	 Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97270	rip-relative	0x1751db8	finite-text-operand-or-substring	 Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97284	rip-relative	0x1751da8	finite-text-operand-or-substring	Ice Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97314	rip-relative	0x1751e50	finite-text-operand-or-substring	 Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97345	rip-relative	0x1751e50	finite-text-operand-or-substring	 Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97359	rip-relative	0x1751e38	finite-text-operand-or-substring	Ice Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe973a9	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe973df	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe973f2	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9740b	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97421	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9743a	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97450	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97469	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9747c	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97495	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe974a8	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe974c1	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe974ca	rip-relative	0x1751f98	finite-text-operand-or-substring	Smooth 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97572	rip-relative	0x1751c80	finite-text-operand-or-substring	 Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97602	rip-relative	0x1751e70	finite-text-operand-or-substring	 Boulder
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97616	rip-relative	0x1751e60	finite-text-operand-or-substring	Driftwood
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe976ac	rip-relative	0x1751e18	finite-text-operand-or-substring	 Pebbles
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97757	rip-relative	0x1751e08	finite-text-operand-or-substring	 Cavern Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97763	rip-relative	0x1751e2c	finite-text-operand-or-substring	Wet 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9780b	rip-relative	0x1751e08	finite-text-operand-or-substring	 Cavern Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9789a	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe978b4	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe978ec	rip-relative	0x1751e24	finite-text-operand-or-substring	Young 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97941	rip-relative	0x1751eb8	finite-text-operand-or-substring	 Sapling
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9795f	rip-relative	0x1751eb0	finite-text-operand-or-substring	Sapling
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe979f5	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97a0f	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97e29	rip-relative	0x1604394	separator	, 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97e84	rip-relative	0x1751ed4	finite-text-operand-or-substring	Shrub
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97e98	rip-relative	0x1751ec8	finite-text-operand-or-substring	Furrowed 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f26	rip-relative	0x1751e8c	finite-text-operand-or-substring	Ashes
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f32	rip-relative	0x1751e80	finite-text-operand-or-substring	Waterfall
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f46	rip-relative	0x1751ea0	finite-text-operand-or-substring	River Source
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f5a	rip-relative	0x1751e94	finite-text-operand-or-substring	Chasm
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f6e	rip-relative	0x1751f30	finite-text-operand-or-substring	Eerie Glowing Pit
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f82	rip-relative	0x17418e4	finite-text-operand-or-substring	Ice
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97f96	rip-relative	0x1751f20	finite-text-operand-or-substring	Glowing Floor
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97faa	rip-relative	0x1751f60	finite-text-operand-or-substring	Glowing Barrier
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97fbe	rip-relative	0x1751f48	finite-text-operand-or-substring	Semi-molten Rock
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97fee	rip-relative	0x1751ef0	finite-text-operand-or-substring	Lava Flow
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe97fff	rip-relative	0x1751ee0	finite-text-operand-or-substring	Magma Flow
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98010	rip-relative	0x1751f10	finite-text-operand-or-substring	Murky Pool
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9803b	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9804a	rip-relative	0x1752280	finite-text-operand-or-substring	Murky Pool Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98064	rip-relative	0x1752278	finite-text-operand-or-substring	River
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98076	rip-relative	0x17522ac	finite-text-operand-or-substring	Brook
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe980f4	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98102	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98120	rip-relative	0x1752298	finite-text-operand-or-substring	 Upward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98134	rip-relative	0x1752230	finite-text-operand-or-substring	Grassy Upward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe981ba	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe981c8	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe981e6	rip-relative	0x1752218	finite-text-operand-or-substring	 Up/Down Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe981fa	rip-relative	0x1752260	finite-text-operand-or-substring	Grassy Up/Down Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98280	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9828e	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe982ac	rip-relative	0x1752248	finite-text-operand-or-substring	 Downward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe982c0	rip-relative	0x1752320	finite-text-operand-or-substring	Grassy Downward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe982d4	rip-relative	0x1751c78	finite-text-operand-or-substring	Shoddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98300	rip-relative	0x1752218	finite-text-operand-or-substring	 Up/Down Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9838d	rip-relative	0x1751c78	finite-text-operand-or-substring	Shoddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe983b9	rip-relative	0x1752248	finite-text-operand-or-substring	 Downward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98449	rip-relative	0x1752248	finite-text-operand-or-substring	 Downward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9845d	rip-relative	0x1751c78	finite-text-operand-or-substring	Shoddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98489	rip-relative	0x1752298	finite-text-operand-or-substring	 Upward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9849d	rip-relative	0x1752310	finite-text-operand-or-substring	Underworld Gate
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9852a	rip-relative	0x1752358	finite-text-operand-or-substring	Ice Up/Down Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9853e	rip-relative	0x1752340	finite-text-operand-or-substring	Ice Downward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98552	rip-relative	0x17522c8	finite-text-operand-or-substring	Ice Upward Stairway
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9857d	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe985fe	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9860c	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9862a	rip-relative	0x17522b8	finite-text-operand-or-substring	 Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9863e	rip-relative	0x17522f8	finite-text-operand-or-substring	Grassy Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98669	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe986ea	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe986f9	rip-relative	0x1751bcc	finite-text-operand-or-substring	Dry 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9870a	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98719	rip-relative	0x1751bcc	finite-text-operand-or-substring	Dry 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98725	rip-relative	0x17522e0	finite-text-operand-or-substring	Dry Grass Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98750	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe987d1	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe987e0	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe987f1	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98800	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9880c	rip-relative	0x17523e8	finite-text-operand-or-substring	Dead Grass Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98837	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe988c2	rip-relative	0x17523d0	finite-text-operand-or-substring	 Upward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe988ed	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98919	rip-relative	0x17523d0	finite-text-operand-or-substring	 Upward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98944	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98953	rip-relative	0x1752418	finite-text-operand-or-substring	Ice Upward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9897e	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98a09	rip-relative	0x1752400	finite-text-operand-or-substring	 Upward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98a34	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98a60	rip-relative	0x1752400	finite-text-operand-or-substring	 Upward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98a8b	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98a9a	rip-relative	0x1752388	finite-text-operand-or-substring	Ice Upward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98ac5	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98b50	rip-relative	0x1752370	finite-text-operand-or-substring	 Upward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98b7b	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98ba7	rip-relative	0x1752370	finite-text-operand-or-substring	 Upward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98bd2	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98be1	rip-relative	0x17523b8	finite-text-operand-or-substring	Ice Upward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98c0c	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98c97	rip-relative	0x17523a0	finite-text-operand-or-substring	 Upward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98cc2	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98cee	rip-relative	0x17523a0	finite-text-operand-or-substring	 Upward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98d19	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98d28	rip-relative	0x17524a8	finite-text-operand-or-substring	Ice Upward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98d53	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98dde	rip-relative	0x1752490	finite-text-operand-or-substring	 Upward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98e09	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98e35	rip-relative	0x1752490	finite-text-operand-or-substring	 Upward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98e60	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98e6f	rip-relative	0x17524d8	finite-text-operand-or-substring	Ice Upward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98e9a	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98f25	rip-relative	0x17524c0	finite-text-operand-or-substring	 Upward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98f50	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98f7c	rip-relative	0x17524c0	finite-text-operand-or-substring	 Upward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98fa7	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98fb6	rip-relative	0x1752448	finite-text-operand-or-substring	Ice Upward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe98fe1	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9906c	rip-relative	0x1752430	finite-text-operand-or-substring	 Upward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99097	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe990c3	rip-relative	0x1752430	finite-text-operand-or-substring	 Upward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe990ee	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe990fd	rip-relative	0x1752478	finite-text-operand-or-substring	Ice Upward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99128	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe991b3	rip-relative	0x1752460	finite-text-operand-or-substring	 Upward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe991de	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9920a	rip-relative	0x1752460	finite-text-operand-or-substring	 Upward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99235	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99244	rip-relative	0x1752568	finite-text-operand-or-substring	Ice Upward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9926f	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe992fa	rip-relative	0x1752550	finite-text-operand-or-substring	 Upward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99325	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99351	rip-relative	0x1752550	finite-text-operand-or-substring	 Upward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9937c	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9938b	rip-relative	0x1752598	finite-text-operand-or-substring	Ice Upward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe993b6	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99441	rip-relative	0x1752580	finite-text-operand-or-substring	 Upward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9946c	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99498	rip-relative	0x1752580	finite-text-operand-or-substring	 Upward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe994c3	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe994d2	rip-relative	0x1752508	finite-text-operand-or-substring	Ice Upward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe994fd	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99588	rip-relative	0x17524f0	finite-text-operand-or-substring	 Upward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe995b3	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe995df	rip-relative	0x17524f0	finite-text-operand-or-substring	 Upward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9960a	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99619	rip-relative	0x1752538	finite-text-operand-or-substring	Ice Upward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99644	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe996cf	rip-relative	0x1752520	finite-text-operand-or-substring	 Upward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe996fa	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99726	rip-relative	0x1752520	finite-text-operand-or-substring	 Upward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99751	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99760	rip-relative	0x1752628	finite-text-operand-or-substring	Ice Upward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9978b	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99816	rip-relative	0x1752610	finite-text-operand-or-substring	 Upward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99841	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9986d	rip-relative	0x1752610	finite-text-operand-or-substring	 Upward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99898	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe998a7	rip-relative	0x1752658	finite-text-operand-or-substring	Ice Upward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe998d2	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9995d	rip-relative	0x1752640	finite-text-operand-or-substring	 Upward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99988	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe999b4	rip-relative	0x1752640	finite-text-operand-or-substring	 Upward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe999df	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe999ee	rip-relative	0x17525c8	finite-text-operand-or-substring	Ice Upward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99a19	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99aa4	rip-relative	0x17525b0	finite-text-operand-or-substring	 Upward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99acf	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99afb	rip-relative	0x17525b0	finite-text-operand-or-substring	 Upward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99b26	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99b35	rip-relative	0x17525f8	finite-text-operand-or-substring	Ice Upward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99b60	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99bff	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99c2b	rip-relative	0x17522b8	finite-text-operand-or-substring	 Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99c56	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99c65	rip-relative	0x17525e0	finite-text-operand-or-substring	Glacial Upward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99c94	rip-relative	0x1751f00	finite-text-operand-or-substring	Unusable 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99d5f	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99d6d	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99d8b	rip-relative	0x17526e8	finite-text-operand-or-substring	 Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99d9f	rip-relative	0x17526d0	finite-text-operand-or-substring	Grassy Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99e25	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99e34	rip-relative	0x1751bcc	finite-text-operand-or-substring	Dry 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99e45	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99e54	rip-relative	0x1751bcc	finite-text-operand-or-substring	Dry 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99e60	rip-relative	0x1752718	finite-text-operand-or-substring	Dry Grass Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99ee6	rip-relative	0x1751c18	finite-text-operand-or-substring	Dense 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99ef5	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99f06	rip-relative	0x1751c10	finite-text-operand-or-substring	Sparse 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99f15	rip-relative	0x1751bfc	finite-text-operand-or-substring	Dead 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99f21	rip-relative	0x17526f8	finite-text-operand-or-substring	Dead Grass Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99fae	rip-relative	0x17521f8	finite-text-operand-or-substring	Glacial Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe99fdf	rip-relative	0x17526e8	finite-text-operand-or-substring	 Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a09a	rip-relative	0x1752688	finite-text-operand-or-substring	 Downward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a0cb	rip-relative	0x1752688	finite-text-operand-or-substring	 Downward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a0df	rip-relative	0x1752670	finite-text-operand-or-substring	Ice Downward Track (N)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a16f	rip-relative	0x17526b8	finite-text-operand-or-substring	 Downward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a1a0	rip-relative	0x17526b8	finite-text-operand-or-substring	 Downward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a1b4	rip-relative	0x17526a0	finite-text-operand-or-substring	Ice Downward Track (S)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a244	rip-relative	0x17527b0	finite-text-operand-or-substring	 Downward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a275	rip-relative	0x17527b0	finite-text-operand-or-substring	 Downward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a289	rip-relative	0x1752798	finite-text-operand-or-substring	Ice Downward Track (E)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a319	rip-relative	0x17527e0	finite-text-operand-or-substring	 Downward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a34a	rip-relative	0x17527e0	finite-text-operand-or-substring	 Downward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a35e	rip-relative	0x17527c8	finite-text-operand-or-substring	Ice Downward Track (W)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a3ee	rip-relative	0x1752750	finite-text-operand-or-substring	 Downward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a41f	rip-relative	0x1752750	finite-text-operand-or-substring	 Downward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a433	rip-relative	0x1752738	finite-text-operand-or-substring	Ice Downward Track (NS)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a4c3	rip-relative	0x1752780	finite-text-operand-or-substring	 Downward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a4f4	rip-relative	0x1752780	finite-text-operand-or-substring	 Downward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a508	rip-relative	0x1752768	finite-text-operand-or-substring	Ice Downward Track (NE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a598	rip-relative	0x1752078	finite-text-operand-or-substring	 Downward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a5c9	rip-relative	0x1752078	finite-text-operand-or-substring	 Downward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a5dd	rip-relative	0x1752060	finite-text-operand-or-substring	Ice Downward Track (NW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a66d	rip-relative	0x17520a8	finite-text-operand-or-substring	 Downward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a69e	rip-relative	0x17520a8	finite-text-operand-or-substring	 Downward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a6b2	rip-relative	0x1752090	finite-text-operand-or-substring	Ice Downward Track (SE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a742	rip-relative	0x1752018	finite-text-operand-or-substring	 Downward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a773	rip-relative	0x1752018	finite-text-operand-or-substring	 Downward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a787	rip-relative	0x1752000	finite-text-operand-or-substring	Ice Downward Track (SW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a817	rip-relative	0x1752048	finite-text-operand-or-substring	 Downward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a848	rip-relative	0x1752048	finite-text-operand-or-substring	 Downward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a85c	rip-relative	0x1752030	finite-text-operand-or-substring	Ice Downward Track (EW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a8ec	rip-relative	0x1752150	finite-text-operand-or-substring	 Downward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a91d	rip-relative	0x1752150	finite-text-operand-or-substring	 Downward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a931	rip-relative	0x1752130	finite-text-operand-or-substring	Ice Downward Track (NSE)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a9c1	rip-relative	0x1752188	finite-text-operand-or-substring	 Downward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9a9f2	rip-relative	0x1752188	finite-text-operand-or-substring	 Downward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9aa06	rip-relative	0x1752168	finite-text-operand-or-substring	Ice Downward Track (NSW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9aa96	rip-relative	0x17520e0	finite-text-operand-or-substring	 Downward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9aac7	rip-relative	0x17520e0	finite-text-operand-or-substring	 Downward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9aadb	rip-relative	0x17520c0	finite-text-operand-or-substring	Ice Downward Track (NEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ab6b	rip-relative	0x1752118	finite-text-operand-or-substring	 Downward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ab9c	rip-relative	0x1752118	finite-text-operand-or-substring	 Downward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9abb0	rip-relative	0x17520f8	finite-text-operand-or-substring	Ice Downward Track (SEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ac40	rip-relative	0x17521d0	finite-text-operand-or-substring	 Downward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ac71	rip-relative	0x17521d0	finite-text-operand-or-substring	 Downward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ac85	rip-relative	0x17521b0	finite-text-operand-or-substring	Ice Downward Track (NSEW)
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ac99	rip-relative	0x17521e8	finite-text-operand-or-substring	Downward Slope
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9acad	rip-relative	0x17521a0	finite-text-operand-or-substring	Open Space
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9acc7	rip-relative	0x1607440	finite-text-operand-or-substring	Unknown
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9acf6	rip-relative	0x1751f78	finite-text-operand-or-substring	Warm 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ad22	rip-relative	0x1751f70	finite-text-operand-or-substring	Damp 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ad96	rip-relative	0x1751f90	finite-text-operand-or-substring	Muddy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ae0b	rip-relative	0x1751f80	finite-text-operand-or-substring	Snow-covered 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9ae37	rip-relative	0x1751fd4	finite-text-operand-or-substring	Mossy 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9af57	rip-relative	0x1751ff0	finite-text-operand-or-substring	Detailed
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9af5e	rip-relative	0x1751fc8	finite-text-operand-or-substring	Sculpted
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9afb7	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b121	rip-relative	0x1751f98	finite-text-operand-or-substring	Smooth 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b128	rip-relative	0x1751fa0	finite-text-operand-or-substring	Straight 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b16d	rip-relative	0x1751fb8	finite-text-operand-or-substring	Exposed 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b17c	rip-relative	0x1751fe0	finite-text-operand-or-substring	Rough-hewn 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b24f	rip-relative	0x17418e4	finite-text-operand-or-substring	Ice
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b2a1	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b369	rip-relative	0x16488dc	finite-text-operand-or-substring	Wall
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b370	rip-relative	0x1751c08	finite-text-operand-or-substring	Cluster
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b386	rip-relative	0x16488dc	finite-text-operand-or-substring	Wall
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b395	rip-relative	0x1648b68	finite-text-operand-or-substring	Fortification
+steam	PE:6aea05a1:02734000	terrain	0xe95210	0xe9b3a4	rip-relative	0x1751fac	finite-text-operand-or-substring	Pillar
+steam	PE:6aea05a1:02734000	unit-role	0x13469d0	0x1346af3	rip-relative	0x16044f0	finite-text-operand-or-substring	s
+steam	PE:6aea05a1:02734000	unit-role	0x13469d0	0x1346c44	rip-relative	0x17a3118	finite-text-operand-or-substring	peasant
+steam	PE:6aea05a1:02734000	unit-role	0x13469d0	0x1346c4b	rip-relative	0x17a3110	finite-text-operand-or-substring	Peasant
+steam	PE:6aea05a1:02734000	unit-role	0x13469d0	0x1346c73	rip-relative	0x16044f0	finite-text-operand-or-substring	s
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1346dbf	rip-relative	0x1607798	finite-text-operand-or-substring	you
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1346dc6	rip-relative	0x1603f10	finite-text-operand-or-substring	You
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13472b0	rip-relative	0x1607c68	finite-text-operand-or-substring	 slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13472ea	rip-relative	0x1607c8c	finite-text-operand-or-substring	slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347345	rip-relative	0x1607c8c	finite-text-operand-or-substring	slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134734d	rip-relative	0x1607c90	finite-text-operand-or-substring	e
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134742b	rip-relative	0x17a3228	finite-text-operand-or-substring	 prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134745f	inline-immediate-fragment		finite-short-string-fragment	prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13474bd	inline-immediate-fragment		finite-short-string-fragment	prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347686	rip-relative	0x1604104	finite-text-operand-or-substring	the 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134768d	rip-relative	0x1608c3c	finite-text-operand-or-substring	The 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13476d2	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13478a5	rip-relative	0x1604104	finite-text-operand-or-substring	the 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13478b9	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13478ce	rip-relative	0x168e354	finite-text-operand-or-substring	force
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13478f3	rip-relative	0x1604104	finite-text-operand-or-substring	the 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347907	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134791c	rip-relative	0x168285c	finite-text-operand-or-substring	deity
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347b64	rip-relative	0x1607c68	finite-text-operand-or-substring	 slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347b9e	rip-relative	0x1607c8c	finite-text-operand-or-substring	slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347bfe	rip-relative	0x1607c8c	finite-text-operand-or-substring	slave
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347c06	rip-relative	0x1607c90	finite-text-operand-or-substring	e
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347cdb	rip-relative	0x17a3228	finite-text-operand-or-substring	 prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347d0f	inline-immediate-fragment		finite-short-string-fragment	prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347d69	inline-immediate-fragment		finite-short-string-fragment	prisoner
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347e23	rip-relative	0x1604104	finite-text-operand-or-substring	the 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347e79	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347ee3	rip-relative	0x17a320c	finite-text-operand-or-substring	stray 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347eea	rip-relative	0x17a3238	finite-text-operand-or-substring	fierce 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347f2e	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347f43	rip-relative	0x17a3218	finite-text-operand-or-substring	agitated 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347f8b	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347fa0	rip-relative	0x16c66f8	finite-text-operand-or-substring	ghost
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347fcf	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1347fe4	rip-relative	0x1619930	finite-text-operand-or-substring	ghostly 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1348016	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1348064	rip-relative	0x16a5e80	finite-text-operand-or-substring	average
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1348093	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13480e7	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x134812e	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x1348153	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13481ac	rip-relative	0x16088a0	finite-text-operand-or-substring	a 
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13481c1	rip-relative	0x16f0be8	finite-text-operand-or-substring	corpse
+steam	PE:6aea05a1:02734000	unit-caption	0x1346d40	0x13481d0	rip-relative	0x175ffa0	finite-text-operand-or-substring	 corpse
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418e7f	rip-relative	0x17387e4	finite-text-operand-or-substring	 roots
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418edf	rip-relative	0x17387ec	finite-text-operand-or-substring	 trunk
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418f2b	rip-relative	0x16d80f0	finite-text-operand-or-substring	thick 
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418f54	rip-relative	0x17387d8	finite-text-operand-or-substring	 branches
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418f96	rip-relative	0x17a6000	finite-text-operand-or-substring	smooth 
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1418fc9	rip-relative	0x17387d8	finite-text-operand-or-substring	 branches
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1419029	rip-relative	0x17387d8	finite-text-operand-or-substring	 branches
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x1419089	rip-relative	0x17387cc	finite-text-operand-or-substring	 twigs
+steam	PE:6aea05a1:02734000	plant-parts	0x1418d00	0x14190ef	rip-relative	0x1738824	finite-text-operand-or-substring	 cap
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eabf7	rip-relative	0x1630b04	finite-text-operand-or-substring	plant
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eac19	rip-relative	0x1631664	finite-text-operand-or-substring	yarn
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eac41	rip-relative	0x1631654	finite-text-operand-or-substring	cloth
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eac61	rip-relative	0x163165c	finite-text-operand-or-substring	silk
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eac81	rip-relative	0x1631674	finite-text-operand-or-substring	bone
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eaca1	rip-relative	0x1631480	finite-text-operand-or-substring	leather
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eacc1	rip-relative	0x163166c	finite-text-operand-or-substring	shell
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eace3	rip-relative	0x1631684	finite-text-operand-or-substring	soap
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14ead05	rip-relative	0x17a98a0	finite-text-operand-or-substring	ivory/tooth
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14ead27	rip-relative	0x1631694	finite-text-operand-or-substring	horn
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14ead49	rip-relative	0x163168c	finite-text-operand-or-substring	pearl
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14ead78	rip-relative	0x1631488	finite-text-operand-or-substring	wood
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14ead7f	rip-relative	0x16c1be4	finite-text-operand-or-substring	wooden
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eaed5	rip-relative	0x1608da4	separator	's 
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eaf69	rip-relative	0x16039f0	separator	 
+steam	PE:6aea05a1:02734000	material-noun	0x14eab90	0x14eafba	rip-relative	0x17a9888	finite-text-operand-or-substring	unknown material
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb6c7	rip-relative	0x1646a70	finite-text-operand-or-substring	Encounter
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb6d4	rip-relative	0x1646a78	finite-text-operand-or-substring	r
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb722	rip-relative	0x1646a80	finite-text-operand-or-substring	Horseplay
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb72f	rip-relative	0x1646a88	finite-text-operand-or-substring	y
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb77d	inline-immediate-fragment		finite-short-string-fragment	Training
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb7cf	rip-relative	0x1646a64	finite-text-operand-or-substring	Brawl
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb7d8	rip-relative	0x1646a68	finite-text-operand-or-substring	l
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb826	rip-relative	0x1646ab0	finite-text-operand-or-substring	Non-lethal
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb833	rip-relative	0x1646ab8	finite-text-operand-or-substring	al
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb882	rip-relative	0x1646abc	finite-text-operand-or-substring	Lethal
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb88b	rip-relative	0x1646ac0	finite-text-operand-or-substring	al
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb8da	rip-relative	0x1646a90	finite-text-operand-or-substring	No Quarter
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fb8e7	rip-relative	0x1646a98	finite-text-operand-or-substring	er
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fbbdf	rip-relative	0x16d2f70	finite-text-operand-or-substring	Ally: 
+classic	PE:6aea11a5:0272d000	conflict-prefix-renderer	0x7fb630	0x7fbbe8	rip-relative	0x16d2f74	finite-text-operand-or-substring	: 
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87a090	0x87a090	0x87b5ab	rip-relative	0x16d2940	finite-text-operand-or-substring	You must 
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87a090	0x87a090	0x87b5b8	rip-relative	0x16d2948	separator	 
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87a090	0x87a090	0x87b5f9	rip-relative	0x15fe7e4	finite-text-operand-or-substring	.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87ba8d	rip-relative	0x16d2940	finite-text-operand-or-substring	You must 
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87ba9a	rip-relative	0x16d2948	separator	 
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87badc	rip-relative	0x15fe7e4	finite-text-operand-or-substring	.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87bf5b	rip-relative	0x16d6fa0	finite-text-operand-or-substring	There is no furniture, building, or vehicle to interact with here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87bf65	rip-relative	0x16d6fb0	finite-text-operand-or-substring	iture, building, or vehicle to interact with here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87bf70	rip-relative	0x16d6fc0	finite-text-operand-or-substring	 or vehicle to interact with here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87bf7b	rip-relative	0x16d6fd0	finite-text-operand-or-substring	nteract with here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87bf86	rip-relative	0x16d6fe0	finite-text-operand-or-substring	e.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c6b9	rip-relative	0x16d7018	finite-text-operand-or-substring	You cannot climb or mount while prone.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c6c3	rip-relative	0x16d7028	finite-text-operand-or-substring	 or mount while prone.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c6ce	rip-relative	0x16d7038	finite-text-operand-or-substring	prone.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c6d7	rip-relative	0x16d703c	finite-text-operand-or-substring	e.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c84b	rip-relative	0x16d7040	finite-text-operand-or-substring	There is nothing to hold here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c855	rip-relative	0x16d7050	finite-text-operand-or-substring	 to hold here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c862	rip-relative	0x16d7058	finite-text-operand-or-substring	 here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87c86b	rip-relative	0x16d705c	finite-text-operand-or-substring	e.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87ca62	rip-relative	0x16d7080	finite-text-operand-or-substring	There is nothing to pick up here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87ca6c	rip-relative	0x16d7090	finite-text-operand-or-substring	 to pick up here.
+classic	PE:6aea11a5:0272d000	ranged-target-option-population-87b8e0	0x87b8e0	0x87ca77	rip-relative	0x16d70a0	finite-text-operand-or-substring	.
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89b4f9	rip-relative	0x16d91c0	finite-text-operand-or-substring	Pick up how many? (0-
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89b503	rip-relative	0x16d91d0	finite-text-operand-or-substring	? (0-
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89b50c	rip-relative	0x16d91d4	finite-text-operand-or-substring	-
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89b531	rip-relative	0x162c030	separator	)
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89b5e0	rip-relative	0x1602a6c	finite-text-operand-or-substring	_
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89ba7b	inline-immediate-fragment		finite-short-string-fragment	Okay
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89bb85	rip-relative	0x161527c	finite-text-operand-or-substring	Cancel
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89bb8e	rip-relative	0x1615280	finite-text-operand-or-substring	el
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89bd75	rip-relative	0x161527c	finite-text-operand-or-substring	Cancel
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89bd7e	rip-relative	0x1615280	finite-text-operand-or-substring	el
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89be46	rip-relative	0x16d9170	finite-text-operand-or-substring	What do you want to do?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89be50	rip-relative	0x16d9180	finite-text-operand-or-substring	 to do?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89be59	rip-relative	0x16d9184	finite-text-operand-or-substring	do?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89be64	rip-relative	0x16d9186	finite-text-operand-or-substring	?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c02b	rip-relative	0x16d9188	finite-text-operand-or-substring	Where would you like to move?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c035	rip-relative	0x16d9198	finite-text-operand-or-substring	like to move?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c042	rip-relative	0x16d91a0	finite-text-operand-or-substring	move?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c04b	rip-relative	0x16d91a4	finite-text-operand-or-substring	?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c090	rip-relative	0x17a6560	numeric-string-layout-vector	$
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c09d	rip-relative	0x16d9b98	finite-text-operand-or-substring	Who or what would you like to shoot?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c0a7	rip-relative	0x16d9ba8	finite-text-operand-or-substring	d you like to shoot?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c0b2	rip-relative	0x16d9bb8	finite-text-operand-or-substring	oot?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c0e1	rip-relative	0x17a65a0	numeric-string-layout-vector	(
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c0ee	rip-relative	0x16d9bc0	finite-text-operand-or-substring	At whom or what would you like to throw?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c0f8	rip-relative	0x16d9bd0	finite-text-operand-or-substring	would you like to throw?
+classic	PE:6aea11a5:0272d000	chooser-renderer	0x89b1f0	0x89c103	rip-relative	0x16d9be0	finite-text-operand-or-substring	o throw?
+classic	PE:6aea11a5:0272d000	adventure_movement_shoot_creaturest-caption	0x8bb620	0x8bb6bf	rip-relative	0x16d9760	finite-text-operand-or-substring	Quickly shoot 
+classic	PE:6aea11a5:0272d000	adventure_movement_shoot_creaturest-caption	0x8bb620	0x8bb6c6	rip-relative	0x16d98d0	finite-text-operand-or-substring	Aim carefully and shoot 
+classic	PE:6aea11a5:0272d000	adventure_movement_shoot_tilest-caption	0x8bc2d0	0x8bc2fb	rip-relative	0x16d9770	finite-text-operand-or-substring	Shoot 
+classic	PE:6aea11a5:0272d000	adventure_movement_throw_item_at_creaturest-caption	0x8bcc00	0x8bcc9f	rip-relative	0x16d9748	finite-text-operand-or-substring	Quickly throw at 
+classic	PE:6aea11a5:0272d000	adventure_movement_throw_item_at_creaturest-caption	0x8bcc00	0x8bcca6	rip-relative	0x16d9728	finite-text-operand-or-substring	Aim carefully and throw at 
+classic	PE:6aea11a5:0272d000	adventure_movement_throw_item_at_tilest-caption	0x8bd260	0x8bd28b	rip-relative	0x16d96f0	finite-text-operand-or-substring	Throw at 
+classic	PE:6aea11a5:0272d000	current-key-caption	0x903bf0	0x903de7	rip-relative	0x16daf38	finite-text-operand-or-substring	Missing binding displayed: 
+classic	PE:6aea11a5:0272d000	current-key-caption	0x903bf0	0x903df2	rip-relative	0x16daf48	finite-text-operand-or-substring	displayed: 
+classic	PE:6aea11a5:0272d000	current-key-caption	0x903bf0	0x903e00	rip-relative	0x16daf50	finite-text-operand-or-substring	d: 
+classic	PE:6aea11a5:0272d000	current-key-caption	0x903bf0	0x903e0c	rip-relative	0x16daf52	separator	 
+classic	PE:6aea11a5:0272d000	unit-office-territory	0x9d5070	0x9d50fa	rip-relative	0x1601758	finite-text-operand-or-substring	 of 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e07b	rip-relative	0x16e7998	finite-text-operand-or-substring	rough 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e095	rip-relative	0x17a3418	finite-text-operand-or-substring	unknown material
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e211	rip-relative	0x1603dc8	separator	's 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e2b1	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e308	rip-relative	0x16645bc	finite-text-operand-or-substring	-
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e362	rip-relative	0x16e79a8	finite-text-operand-or-substring	Reinforced 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e4c2	rip-relative	0x1603dc8	separator	's 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e55f	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e5d4	rip-relative	0x16e79bc	finite-text-operand-or-substring	 log
+classic	PE:6aea11a5:0272d000	construction-material	0xa5dfe0	0xa5e5e3	rip-relative	0x16e79b4	finite-text-operand-or-substring	 block
+classic	PE:6aea11a5:0272d000	unit-language-name	0xaaa930	0xaaaa3d	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-language-name	0xaaa930	0xaaabb3	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-language-name	0xaaa930	0xaaae0f	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-language-name	0xaaa930	0xaaaf3b	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9021d	rip-relative	0x174c520	finite-text-operand-or-substring	Muddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90297	rip-relative	0x174c510	finite-text-operand-or-substring	Snow-covered 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe902c3	rip-relative	0x174c534	finite-text-operand-or-substring	Mossy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9037e	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe903c5	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90937	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90982	rip-relative	0x162c18c	finite-text-operand-or-substring	Tree
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90a3c	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90a4a	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90dfe	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90e3e	rip-relative	0x174c600	finite-text-operand-or-substring	Grass
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90ec0	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90ece	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe90edd	rip-relative	0x174c5f8	finite-text-operand-or-substring	Dry 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9129d	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe912f8	rip-relative	0x174c5c0	finite-text-operand-or-substring	Dry Grass
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9137e	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9138c	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9139b	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe913bb	rip-relative	0x174c5b0	finite-text-operand-or-substring	Dead Grass
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe913cf	rip-relative	0x174c5dc	finite-text-operand-or-substring	Level
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe913d6	rip-relative	0x174c528	finite-text-operand-or-substring	Sculpted
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe913ee	rip-relative	0x174c5d0	finite-text-operand-or-substring	 Ice Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91402	rip-relative	0x174cc50	finite-text-operand-or-substring	Shoddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9142e	rip-relative	0x174cc58	finite-text-operand-or-substring	 Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe914be	rip-relative	0x174cc70	finite-text-operand-or-substring	 Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe914ef	rip-relative	0x174cc70	finite-text-operand-or-substring	 Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91503	rip-relative	0x174cc60	finite-text-operand-or-substring	Ice Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91593	rip-relative	0x174cc20	finite-text-operand-or-substring	 Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe915c4	rip-relative	0x174cc20	finite-text-operand-or-substring	 Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe915d8	rip-relative	0x174cc10	finite-text-operand-or-substring	Ice Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91668	rip-relative	0x174cc40	finite-text-operand-or-substring	 Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91699	rip-relative	0x174cc40	finite-text-operand-or-substring	 Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe916ad	rip-relative	0x174cc30	finite-text-operand-or-substring	Ice Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9173d	rip-relative	0x174ccd0	finite-text-operand-or-substring	 Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9176e	rip-relative	0x174ccd0	finite-text-operand-or-substring	 Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91782	rip-relative	0x174ccc0	finite-text-operand-or-substring	Ice Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91812	rip-relative	0x174ccf0	finite-text-operand-or-substring	 Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91843	rip-relative	0x174ccf0	finite-text-operand-or-substring	 Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91857	rip-relative	0x174cce0	finite-text-operand-or-substring	Ice Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe918e7	rip-relative	0x174cc90	finite-text-operand-or-substring	 Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91918	rip-relative	0x174cc90	finite-text-operand-or-substring	 Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9192c	rip-relative	0x174cc80	finite-text-operand-or-substring	Ice Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe919bc	rip-relative	0x174ccb0	finite-text-operand-or-substring	 Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe919ed	rip-relative	0x174ccb0	finite-text-operand-or-substring	 Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91a01	rip-relative	0x174cca0	finite-text-operand-or-substring	Ice Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91a91	rip-relative	0x174cd50	finite-text-operand-or-substring	 Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91ac2	rip-relative	0x174cd50	finite-text-operand-or-substring	 Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91ad6	rip-relative	0x174cd40	finite-text-operand-or-substring	Ice Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91b66	rip-relative	0x174cd70	finite-text-operand-or-substring	 Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91b97	rip-relative	0x174cd70	finite-text-operand-or-substring	 Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91bab	rip-relative	0x174cd60	finite-text-operand-or-substring	Ice Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91c3b	rip-relative	0x174cd10	finite-text-operand-or-substring	 Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91c6c	rip-relative	0x174cd10	finite-text-operand-or-substring	 Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91c80	rip-relative	0x174cd00	finite-text-operand-or-substring	Ice Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91d10	rip-relative	0x174cd30	finite-text-operand-or-substring	 Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91d41	rip-relative	0x174cd30	finite-text-operand-or-substring	 Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91d55	rip-relative	0x174cd20	finite-text-operand-or-substring	Ice Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91de5	rip-relative	0x174cdd8	finite-text-operand-or-substring	 Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91e16	rip-relative	0x174cdd8	finite-text-operand-or-substring	 Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91e2a	rip-relative	0x174cdc8	finite-text-operand-or-substring	Ice Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91eba	rip-relative	0x174cdf8	finite-text-operand-or-substring	 Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91eeb	rip-relative	0x174cdf8	finite-text-operand-or-substring	 Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91eff	rip-relative	0x174cde8	finite-text-operand-or-substring	Ice Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91f8f	rip-relative	0x174cd90	finite-text-operand-or-substring	 Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91fc0	rip-relative	0x174cd90	finite-text-operand-or-substring	 Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe91fd4	rip-relative	0x174cd80	finite-text-operand-or-substring	Ice Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92064	rip-relative	0x174cdb8	finite-text-operand-or-substring	 Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92095	rip-relative	0x174cdb8	finite-text-operand-or-substring	 Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe920a9	rip-relative	0x174cda0	finite-text-operand-or-substring	Ice Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe920f9	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9212f	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92142	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9215b	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92171	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9218a	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe921a0	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe921b9	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe921cc	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe921e5	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe921f8	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92211	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9221a	rip-relative	0x174c598	finite-text-operand-or-substring	Smooth 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe922c2	rip-relative	0x174cc58	finite-text-operand-or-substring	 Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92352	rip-relative	0x174ce40	finite-text-operand-or-substring	 Boulder
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92366	rip-relative	0x174ce30	finite-text-operand-or-substring	Driftwood
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe923fc	rip-relative	0x174ce60	finite-text-operand-or-substring	 Pebbles
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe924a7	rip-relative	0x174ce50	finite-text-operand-or-substring	 Cavern Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe924b3	rip-relative	0x174ce10	finite-text-operand-or-substring	Wet 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9255b	rip-relative	0x174ce50	finite-text-operand-or-substring	 Cavern Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe925ea	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92604	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9263c	rip-relative	0x174ce08	finite-text-operand-or-substring	Young 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92691	rip-relative	0x174ce20	finite-text-operand-or-substring	 Sapling
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe926af	rip-relative	0x174ce18	finite-text-operand-or-substring	Sapling
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92745	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9275f	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92b79	rip-relative	0x15ff308	separator	, 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92bd4	rip-relative	0x174cebc	finite-text-operand-or-substring	Shrub
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92be8	rip-relative	0x174ceb0	finite-text-operand-or-substring	Furrowed 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92c76	rip-relative	0x174ced4	finite-text-operand-or-substring	Ashes
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92c82	rip-relative	0x174cec8	finite-text-operand-or-substring	Waterfall
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92c96	rip-relative	0x174ce78	finite-text-operand-or-substring	River Source
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92caa	rip-relative	0x174ce6c	finite-text-operand-or-substring	Chasm
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92cbe	rip-relative	0x174ce98	finite-text-operand-or-substring	Eerie Glowing Pit
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92cd2	rip-relative	0x173c5f4	finite-text-operand-or-substring	Ice
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92ce6	rip-relative	0x174ce88	finite-text-operand-or-substring	Glowing Floor
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92cfa	rip-relative	0x174cf38	finite-text-operand-or-substring	Glowing Barrier
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d0e	rip-relative	0x174cf20	finite-text-operand-or-substring	Semi-molten Rock
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d3e	rip-relative	0x174cf58	finite-text-operand-or-substring	Lava Flow
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d4f	rip-relative	0x174cf48	finite-text-operand-or-substring	Magma Flow
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d60	rip-relative	0x174cef0	finite-text-operand-or-substring	Murky Pool
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d8b	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92d9a	rip-relative	0x174cf08	finite-text-operand-or-substring	Murky Pool Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92db4	rip-relative	0x174cefc	finite-text-operand-or-substring	River
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92dc6	rip-relative	0x174cfdc	finite-text-operand-or-substring	Brook
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92e44	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92e52	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92e70	rip-relative	0x174cfc8	finite-text-operand-or-substring	 Upward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92e84	rip-relative	0x174d000	finite-text-operand-or-substring	Grassy Upward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92f0a	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92f18	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92f36	rip-relative	0x174cfe8	finite-text-operand-or-substring	 Up/Down Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92f4a	rip-relative	0x174cf80	finite-text-operand-or-substring	Grassy Up/Down Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92fd0	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92fde	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe92ffc	rip-relative	0x174cf68	finite-text-operand-or-substring	 Downward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93010	rip-relative	0x174cfa8	finite-text-operand-or-substring	Grassy Downward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93024	rip-relative	0x174cc50	finite-text-operand-or-substring	Shoddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93050	rip-relative	0x174cfe8	finite-text-operand-or-substring	 Up/Down Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe930dd	rip-relative	0x174cc50	finite-text-operand-or-substring	Shoddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93109	rip-relative	0x174cf68	finite-text-operand-or-substring	 Downward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93199	rip-relative	0x174cf68	finite-text-operand-or-substring	 Downward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe931ad	rip-relative	0x174cc50	finite-text-operand-or-substring	Shoddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe931d9	rip-relative	0x174cfc8	finite-text-operand-or-substring	 Upward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe931ed	rip-relative	0x174cf98	finite-text-operand-or-substring	Underworld Gate
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9327a	rip-relative	0x174c680	finite-text-operand-or-substring	Ice Up/Down Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9328e	rip-relative	0x174c668	finite-text-operand-or-substring	Ice Downward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe932a2	rip-relative	0x174c6a8	finite-text-operand-or-substring	Ice Upward Stairway
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe932cd	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9334e	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9335c	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9337a	rip-relative	0x174c698	finite-text-operand-or-substring	 Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9338e	rip-relative	0x174c620	finite-text-operand-or-substring	Grassy Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe933b9	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9343a	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93449	rip-relative	0x174c5f8	finite-text-operand-or-substring	Dry 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9345a	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93469	rip-relative	0x174c5f8	finite-text-operand-or-substring	Dry 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93475	rip-relative	0x174c608	finite-text-operand-or-substring	Dry Grass Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe934a0	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93521	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93530	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93541	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93550	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9355c	rip-relative	0x174c650	finite-text-operand-or-substring	Dead Grass Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93587	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93612	rip-relative	0x174c638	finite-text-operand-or-substring	 Upward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9363d	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93669	rip-relative	0x174c638	finite-text-operand-or-substring	 Upward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93694	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe936a3	rip-relative	0x174c738	finite-text-operand-or-substring	Ice Upward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe936ce	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93759	rip-relative	0x174c720	finite-text-operand-or-substring	 Upward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93784	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe937b0	rip-relative	0x174c720	finite-text-operand-or-substring	 Upward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe937db	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe937ea	rip-relative	0x174c768	finite-text-operand-or-substring	Ice Upward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93815	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe938a0	rip-relative	0x174c750	finite-text-operand-or-substring	 Upward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe938cb	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe938f7	rip-relative	0x174c750	finite-text-operand-or-substring	 Upward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93922	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93931	rip-relative	0x174c6d8	finite-text-operand-or-substring	Ice Upward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9395c	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe939e7	rip-relative	0x174c6c0	finite-text-operand-or-substring	 Upward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93a12	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93a3e	rip-relative	0x174c6c0	finite-text-operand-or-substring	 Upward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93a69	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93a78	rip-relative	0x174c708	finite-text-operand-or-substring	Ice Upward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93aa3	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93b2e	rip-relative	0x174c6f0	finite-text-operand-or-substring	 Upward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93b59	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93b85	rip-relative	0x174c6f0	finite-text-operand-or-substring	 Upward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93bb0	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93bbf	rip-relative	0x174c7f8	finite-text-operand-or-substring	Ice Upward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93bea	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93c75	rip-relative	0x174c7e0	finite-text-operand-or-substring	 Upward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93ca0	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93ccc	rip-relative	0x174c7e0	finite-text-operand-or-substring	 Upward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93cf7	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93d06	rip-relative	0x174c828	finite-text-operand-or-substring	Ice Upward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93d31	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93dbc	rip-relative	0x174c810	finite-text-operand-or-substring	 Upward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93de7	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93e13	rip-relative	0x174c810	finite-text-operand-or-substring	 Upward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93e3e	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93e4d	rip-relative	0x174c798	finite-text-operand-or-substring	Ice Upward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93e78	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93f03	rip-relative	0x174c780	finite-text-operand-or-substring	 Upward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93f2e	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93f5a	rip-relative	0x174c780	finite-text-operand-or-substring	 Upward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93f85	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93f94	rip-relative	0x174c7c8	finite-text-operand-or-substring	Ice Upward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe93fbf	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9404a	rip-relative	0x174c7b0	finite-text-operand-or-substring	 Upward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94075	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe940a1	rip-relative	0x174c7b0	finite-text-operand-or-substring	 Upward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe940cc	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe940db	rip-relative	0x174c8b8	finite-text-operand-or-substring	Ice Upward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94106	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94191	rip-relative	0x174c8a0	finite-text-operand-or-substring	 Upward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe941bc	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe941e8	rip-relative	0x174c8a0	finite-text-operand-or-substring	 Upward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94213	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94222	rip-relative	0x174c8e8	finite-text-operand-or-substring	Ice Upward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9424d	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe942d8	rip-relative	0x174c8d0	finite-text-operand-or-substring	 Upward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94303	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9432f	rip-relative	0x174c8d0	finite-text-operand-or-substring	 Upward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9435a	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94369	rip-relative	0x174c858	finite-text-operand-or-substring	Ice Upward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94394	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9441f	rip-relative	0x174c840	finite-text-operand-or-substring	 Upward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9444a	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94476	rip-relative	0x174c840	finite-text-operand-or-substring	 Upward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe944a1	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe944b0	rip-relative	0x174c888	finite-text-operand-or-substring	Ice Upward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe944db	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94566	rip-relative	0x174c870	finite-text-operand-or-substring	 Upward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94591	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe945bd	rip-relative	0x174c870	finite-text-operand-or-substring	 Upward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe945e8	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe945f7	rip-relative	0x174c970	finite-text-operand-or-substring	Ice Upward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94622	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe946ad	rip-relative	0x174c958	finite-text-operand-or-substring	 Upward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe946d8	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94704	rip-relative	0x174c958	finite-text-operand-or-substring	 Upward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9472f	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9473e	rip-relative	0x174c9a0	finite-text-operand-or-substring	Ice Upward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94769	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe947f4	rip-relative	0x174c988	finite-text-operand-or-substring	 Upward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9481f	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9484b	rip-relative	0x174c988	finite-text-operand-or-substring	 Upward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94876	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94885	rip-relative	0x174c918	finite-text-operand-or-substring	Ice Upward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe948b0	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9494f	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9497b	rip-relative	0x174c698	finite-text-operand-or-substring	 Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe949a6	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe949b5	rip-relative	0x174c900	finite-text-operand-or-substring	Glacial Upward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe949e4	rip-relative	0x174cee0	finite-text-operand-or-substring	Unusable 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94aaf	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94abd	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94adb	rip-relative	0x174c948	finite-text-operand-or-substring	 Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94aef	rip-relative	0x174c930	finite-text-operand-or-substring	Grassy Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94b75	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94b84	rip-relative	0x174c5f8	finite-text-operand-or-substring	Dry 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94b95	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94ba4	rip-relative	0x174c5f8	finite-text-operand-or-substring	Dry 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94bb0	rip-relative	0x174ca38	finite-text-operand-or-substring	Dry Grass Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94c36	rip-relative	0x174c5f0	finite-text-operand-or-substring	Dense 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94c45	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94c56	rip-relative	0x174c5e8	finite-text-operand-or-substring	Sparse 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94c65	rip-relative	0x174c564	finite-text-operand-or-substring	Dead 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94c71	rip-relative	0x174ca18	finite-text-operand-or-substring	Dead Grass Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94cfe	rip-relative	0x174d108	finite-text-operand-or-substring	Glacial Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94d2f	rip-relative	0x174c948	finite-text-operand-or-substring	 Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94dea	rip-relative	0x174ca70	finite-text-operand-or-substring	 Downward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94e1b	rip-relative	0x174ca70	finite-text-operand-or-substring	 Downward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94e2f	rip-relative	0x174ca58	finite-text-operand-or-substring	Ice Downward Track (N)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94ebf	rip-relative	0x174c9d0	finite-text-operand-or-substring	 Downward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94ef0	rip-relative	0x174c9d0	finite-text-operand-or-substring	 Downward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94f04	rip-relative	0x174c9b8	finite-text-operand-or-substring	Ice Downward Track (S)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94f94	rip-relative	0x174ca00	finite-text-operand-or-substring	 Downward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94fc5	rip-relative	0x174ca00	finite-text-operand-or-substring	 Downward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe94fd9	rip-relative	0x174c9e8	finite-text-operand-or-substring	Ice Downward Track (E)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95069	rip-relative	0x174cb00	finite-text-operand-or-substring	 Downward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9509a	rip-relative	0x174cb00	finite-text-operand-or-substring	 Downward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe950ae	rip-relative	0x174cae8	finite-text-operand-or-substring	Ice Downward Track (W)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9513e	rip-relative	0x174cb30	finite-text-operand-or-substring	 Downward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9516f	rip-relative	0x174cb30	finite-text-operand-or-substring	 Downward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95183	rip-relative	0x174cb18	finite-text-operand-or-substring	Ice Downward Track (NS)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95213	rip-relative	0x174caa0	finite-text-operand-or-substring	 Downward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95244	rip-relative	0x174caa0	finite-text-operand-or-substring	 Downward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95258	rip-relative	0x174ca88	finite-text-operand-or-substring	Ice Downward Track (NE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe952e8	rip-relative	0x174cad0	finite-text-operand-or-substring	 Downward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95319	rip-relative	0x174cad0	finite-text-operand-or-substring	 Downward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9532d	rip-relative	0x174cab8	finite-text-operand-or-substring	Ice Downward Track (NW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe953bd	rip-relative	0x174cbc8	finite-text-operand-or-substring	 Downward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe953ee	rip-relative	0x174cbc8	finite-text-operand-or-substring	 Downward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95402	rip-relative	0x174cbb0	finite-text-operand-or-substring	Ice Downward Track (SE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95492	rip-relative	0x174cbf8	finite-text-operand-or-substring	 Downward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe954c3	rip-relative	0x174cbf8	finite-text-operand-or-substring	 Downward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe954d7	rip-relative	0x174cbe0	finite-text-operand-or-substring	Ice Downward Track (SW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95567	rip-relative	0x174cb60	finite-text-operand-or-substring	 Downward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95598	rip-relative	0x174cb60	finite-text-operand-or-substring	 Downward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe955ac	rip-relative	0x174cb48	finite-text-operand-or-substring	Ice Downward Track (EW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9563c	rip-relative	0x174cb98	finite-text-operand-or-substring	 Downward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9566d	rip-relative	0x174cb98	finite-text-operand-or-substring	 Downward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95681	rip-relative	0x174cb78	finite-text-operand-or-substring	Ice Downward Track (NSE)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95711	rip-relative	0x174d0a8	finite-text-operand-or-substring	 Downward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95742	rip-relative	0x174d0a8	finite-text-operand-or-substring	 Downward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95756	rip-relative	0x174d088	finite-text-operand-or-substring	Ice Downward Track (NSW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe957e6	rip-relative	0x174d0e0	finite-text-operand-or-substring	 Downward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95817	rip-relative	0x174d0e0	finite-text-operand-or-substring	 Downward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe9582b	rip-relative	0x174d0c0	finite-text-operand-or-substring	Ice Downward Track (NEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe958bb	rip-relative	0x174d038	finite-text-operand-or-substring	 Downward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe958ec	rip-relative	0x174d038	finite-text-operand-or-substring	 Downward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95900	rip-relative	0x174d018	finite-text-operand-or-substring	Ice Downward Track (SEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95990	rip-relative	0x174d070	finite-text-operand-or-substring	 Downward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe959c1	rip-relative	0x174d070	finite-text-operand-or-substring	 Downward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe959d5	rip-relative	0x174d050	finite-text-operand-or-substring	Ice Downward Track (NSEW)
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe959e9	rip-relative	0x174d0f8	finite-text-operand-or-substring	Downward Slope
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe959fd	rip-relative	0x174d120	finite-text-operand-or-substring	Open Space
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95a17	rip-relative	0x1602420	finite-text-operand-or-substring	Unknown
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95a46	rip-relative	0x174c544	finite-text-operand-or-substring	Warm 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95a72	rip-relative	0x174c53c	finite-text-operand-or-substring	Damp 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95ae6	rip-relative	0x174c520	finite-text-operand-or-substring	Muddy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95b5b	rip-relative	0x174c510	finite-text-operand-or-substring	Snow-covered 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95b87	rip-relative	0x174c534	finite-text-operand-or-substring	Mossy 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95ca7	rip-relative	0x174c588	finite-text-operand-or-substring	Detailed
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95cae	rip-relative	0x174c528	finite-text-operand-or-substring	Sculpted
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95d07	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95e71	rip-relative	0x174c598	finite-text-operand-or-substring	Smooth 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95e78	rip-relative	0x174c5a0	finite-text-operand-or-substring	Straight 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95ebd	rip-relative	0x174c558	finite-text-operand-or-substring	Exposed 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95ecc	rip-relative	0x174c578	finite-text-operand-or-substring	Rough-hewn 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95f9f	rip-relative	0x173c5f4	finite-text-operand-or-substring	Ice
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe95ff1	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe960b9	rip-relative	0x1643800	finite-text-operand-or-substring	Wall
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe960c0	rip-relative	0x174c570	finite-text-operand-or-substring	Cluster
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe960d6	rip-relative	0x1643800	finite-text-operand-or-substring	Wall
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe960e5	rip-relative	0x1643790	finite-text-operand-or-substring	Fortification
+classic	PE:6aea11a5:0272d000	terrain	0xe8ff60	0xe960f4	rip-relative	0x174c54c	finite-text-operand-or-substring	Pillar
+classic	PE:6aea11a5:0272d000	unit-role	0x1341720	0x1341843	rip-relative	0x15ff4c8	finite-text-operand-or-substring	s
+classic	PE:6aea11a5:0272d000	unit-role	0x1341720	0x1341994	rip-relative	0x179d2b8	finite-text-operand-or-substring	peasant
+classic	PE:6aea11a5:0272d000	unit-role	0x1341720	0x134199b	rip-relative	0x179d288	finite-text-operand-or-substring	Peasant
+classic	PE:6aea11a5:0272d000	unit-role	0x1341720	0x13419c3	rip-relative	0x15ff4c8	finite-text-operand-or-substring	s
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1341b0f	rip-relative	0x1602790	finite-text-operand-or-substring	you
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1341b16	rip-relative	0x15feed0	finite-text-operand-or-substring	You
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342000	rip-relative	0x1602c3c	finite-text-operand-or-substring	 slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134203a	rip-relative	0x1602c7c	finite-text-operand-or-substring	slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342095	rip-relative	0x1602c7c	finite-text-operand-or-substring	slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134209d	rip-relative	0x1602c80	finite-text-operand-or-substring	e
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134217b	rip-relative	0x179d2c0	finite-text-operand-or-substring	 prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13421af	inline-immediate-fragment		finite-short-string-fragment	prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134220d	inline-immediate-fragment		finite-short-string-fragment	prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13423d6	rip-relative	0x15ff078	finite-text-operand-or-substring	the 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13423dd	rip-relative	0x1603c34	finite-text-operand-or-substring	The 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342422	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13425f5	rip-relative	0x15ff078	finite-text-operand-or-substring	the 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342609	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134261e	rip-relative	0x1691264	finite-text-operand-or-substring	force
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342643	rip-relative	0x15ff078	finite-text-operand-or-substring	the 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342657	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134266c	rip-relative	0x167ddb8	finite-text-operand-or-substring	deity
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13428b4	rip-relative	0x1602c3c	finite-text-operand-or-substring	 slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x13428ee	rip-relative	0x1602c7c	finite-text-operand-or-substring	slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x134294e	rip-relative	0x1602c7c	finite-text-operand-or-substring	slave
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342956	rip-relative	0x1602c80	finite-text-operand-or-substring	e
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342a2b	rip-relative	0x179d2c0	finite-text-operand-or-substring	 prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342a5f	inline-immediate-fragment		finite-short-string-fragment	prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342ab9	inline-immediate-fragment		finite-short-string-fragment	prisoner
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342b73	rip-relative	0x15ff078	finite-text-operand-or-substring	the 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342bc9	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342c33	rip-relative	0x179d2b0	finite-text-operand-or-substring	stray 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342c3a	rip-relative	0x179d2a8	finite-text-operand-or-substring	fierce 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342c7e	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342c93	rip-relative	0x179d240	finite-text-operand-or-substring	agitated 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342cdb	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342cf0	rip-relative	0x16c14b0	finite-text-operand-or-substring	ghost
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342d1f	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342d34	rip-relative	0x1614850	finite-text-operand-or-substring	ghostly 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342d66	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342db4	rip-relative	0x16a0d70	finite-text-operand-or-substring	average
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342de3	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342e37	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342e7e	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342ea3	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342efc	rip-relative	0x1603888	finite-text-operand-or-substring	a 
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342f11	rip-relative	0x16eb740	finite-text-operand-or-substring	corpse
+classic	PE:6aea11a5:0272d000	unit-caption	0x1341a90	0x1342f20	rip-relative	0x1759b28	finite-text-operand-or-substring	 corpse
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413bcf	rip-relative	0x1732b7c	finite-text-operand-or-substring	 roots
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413c2f	rip-relative	0x1732b1c	finite-text-operand-or-substring	 trunk
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413c7b	rip-relative	0x16d35e8	finite-text-operand-or-substring	thick 
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413ca4	rip-relative	0x1732b70	finite-text-operand-or-substring	 branches
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413ce6	rip-relative	0x17a0938	finite-text-operand-or-substring	smooth 
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413d19	rip-relative	0x1732b70	finite-text-operand-or-substring	 branches
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413d79	rip-relative	0x1732b70	finite-text-operand-or-substring	 branches
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413dd9	rip-relative	0x1732b68	finite-text-operand-or-substring	 twigs
+classic	PE:6aea11a5:0272d000	plant-parts	0x1413a50	0x1413e3f	rip-relative	0x1732b60	finite-text-operand-or-substring	 cap
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5947	rip-relative	0x162ba6c	finite-text-operand-or-substring	plant
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5969	rip-relative	0x162c410	finite-text-operand-or-substring	yarn
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5991	rip-relative	0x162c400	finite-text-operand-or-substring	cloth
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e59b1	rip-relative	0x162c408	finite-text-operand-or-substring	silk
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e59d1	rip-relative	0x162c420	finite-text-operand-or-substring	bone
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e59f1	rip-relative	0x162c3e8	finite-text-operand-or-substring	leather
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5a11	rip-relative	0x162c418	finite-text-operand-or-substring	shell
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5a33	rip-relative	0x162c430	finite-text-operand-or-substring	soap
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5a55	rip-relative	0x17a3378	finite-text-operand-or-substring	ivory/tooth
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5a77	rip-relative	0x162c440	finite-text-operand-or-substring	horn
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5a99	rip-relative	0x162c438	finite-text-operand-or-substring	pearl
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5ac8	rip-relative	0x162c3f0	finite-text-operand-or-substring	wood
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5acf	rip-relative	0x16bc8ac	finite-text-operand-or-substring	wooden
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5c25	rip-relative	0x1603dc8	separator	's 
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5cb9	rip-relative	0x15fe96c	separator	 
+classic	PE:6aea11a5:0272d000	material-noun	0x14e58e0	0x14e5d0a	rip-relative	0x17a3418	finite-text-operand-or-substring	unknown material

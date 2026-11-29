@@ -3928,6 +3928,7 @@ static void capture_native_world_site_entity_fact(graphicst *graphics,
 #include "native_site_name_draws.inc"
 #ifdef _WIN32
 #include "native_talk_target_capture.inc"
+#include "native_ranged_target_capture.inc"
 #endif
 #include "native_river_names.inc"
 #include "native_volcano_names.inc"
@@ -4045,6 +4046,7 @@ static void capture_native_clipped_draw(graphicst *graphics, const NativeString 
             original(graphics, source, just, width);
         return;
     }
+    if (draw_native_ranged_target(graphics, source, just, width, caller)) return;
 #endif
     // This call inside textbox::render draws only its owned edit string's
     // temporary copy. It remains input even when native code reaches render
@@ -4718,6 +4720,7 @@ static bool install_native_caption_hooks() {
 #endif
 #ifdef _WIN32
     append_native_talk_target_calls(profile.base, calls);
+    append_native_ranged_target_calls(profile.base, calls);
     if (!append_native_site_name_draw_calls(calls)) return false;
     if (!append_native_river_name_calls(calls)) return false;
     if (!append_native_volcano_name_calls(calls)) return false;
