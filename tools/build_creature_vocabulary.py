@@ -55,7 +55,8 @@ def enabled_lua_keys(source: str, name: str) -> set[str]:
 
 def main() -> None:
     tables = {name: {} for name in ("kind", "spouse", "modifier", "role", "profile",
-                                   "sphere_adjective", "were_alias", "size_prefix", "form_prefix")}
+                                   "sphere_adjective", "were_alias", "size_prefix", "form_prefix",
+                                   "display_modifier", "display_head", "display_fixed_adjective")}
     for number, line in enumerate(SOURCE.read_text(encoding="utf-8").splitlines(), 1):
         if not line or line.startswith("#"):
             continue
@@ -144,6 +145,21 @@ def main() -> None:
     # interaction display names. Keep that split bounded by native identities.
     display_names = tables["display_name"] = {}
     display_adjectives = tables["display_adjective"] = {}
+    arena_conditions = set()
+    modifiers = tables.pop("display_modifier")
+    heads = tables.pop("display_head")
+    fixed_adjectives = tables.pop("display_fixed_adjective")
+    # evil.lua names the cloud before it names the transformed creature.
+    # Use those same cloud adjectives wherever a title selects the same word.
+    cloud_materials = {}
+    for line in MAGICAL_VOCABULARY.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        family, word, noun, _ = line.split("\t")
+        if family == "cloud-adjective":
+            modifiers[word] = noun
+        elif family == "cloud-material":
+            cloud_materials[word] = noun
     interaction_sources = {
         path.stem: path.read_text(encoding="utf-8")
         for path in sorted(INTERACTIONS.glob("*.lua"))
@@ -161,7 +177,7 @@ def main() -> None:
             identity_forms(*forms)
             for form in forms[:2]:
                 display_name(form, tables["kind"][forms[0]])
-            display_adjectives[forms[2].lower()] = tables["kind"][forms[0]]
+            display_adjectives[forms[2].lower()] = fixed_adjectives[forms[2]]
 
     # Resurrection, ghoul and ghost names use native adjective/noun families;
     # their wording comes from the same reviewed creature vocabulary.
@@ -175,10 +191,12 @@ def main() -> None:
         nouns = re.findall(r'\{"([^"]+)","([^"]+)"\}', lua_table(source, noun_table))
         for adjective in adjectives:
             for singular, plural in nouns:
-                target = tables["modifier"][adjective] + tables["kind"][singular]
+                target = modifiers[adjective] + heads[singular]
                 for noun in (singular, plural):
                     display_name(adjective + " " + noun, target)
                 display_adjectives[adjective + " " + singular] = target
+                if adjective_table in ("necromancer_raise_adjectives", "mummy_raise_adjectives"):
+                    arena_conditions.add("Raised " + adjective + " " + singular)
     for name in ("night_troll_wife_names", "night_troll_husband_names"):
         for singular, plural in re.findall(r'\{"([^"]+)","([^"]+)"\}',
                                            lua_table(creature_lua, name)):
@@ -197,21 +215,13 @@ def main() -> None:
     # display names too, including after a complete occupation in reports.
     # A transformed creature is not made from mist/dust: use the material's
     # noun here, rather than its item-material attributive form ending in 制.
-    cloud_terms = {}
-    for line in MAGICAL_VOCABULARY.read_text(encoding="utf-8").splitlines():
-        if not line or line.startswith("#"):
-            continue
-        family, source, noun, _ = line.split("\t")
-        if family in ("cloud-adjective", "cloud-material"):
-            cloud_terms[family, source] = noun
     cloud_adjectives = re.findall(r'"([^"]+)"', lua_table(evil_lua, "cloud_adjs"))
-    cloud_materials = re.findall(r'\{"([^"]+)","[^"]+"\}', lua_table(evil_lua, "cloud_names"))
+    materials = re.findall(r'\{"([^"]+)","[^"]+"\}', lua_table(evil_lua, "cloud_names"))
     for adjective in cloud_adjectives:
-        adjective_target = cloud_terms["cloud-adjective", adjective]
-        for material in cloud_materials:
-            cloud_target = adjective_target + cloud_terms["cloud-material", material]
+        for material in materials:
+            cloud_target = modifiers[adjective] + cloud_materials[material]
             for singular, plural in cloud_zombies:
-                target = cloud_target + tables["kind"][singular]
+                target = "受" + cloud_target + "侵染的" + heads[singular]
                 for noun in (singular, plural):
                     display_name(adjective + " " + material + " " + noun, target)
                 display_adjectives[adjective + " " + material + " " + singular] = target
@@ -246,28 +256,20 @@ def main() -> None:
     names = lua.split("mythical_names={", 1)[1].split("interactions.mythical.default", 1)[0]
     roles = {}
     singular_roles = set(re.findall(r'"([a-z]+)"', names))
+    role_targets = tables.pop("role")
     for word in singular_roles:
         # The vanilla generator pluralizes these particular roles with -s.
-        roles[word] = roles[word + "s"] = tables["role"][word]
-    tables["role"] = roles
-    for name in ("mythical_prefix", "mythical_suffix"):
-        tables[name] = {}
-    for adjective, after in re.findall(r'adj="([^"]+)",adj_after=(true|false)', lua):
-        root = re.sub(r"^(?:of )?(?:the )?", "", adjective)
-        target = tables["modifier"][root]
-        scope = "mythical_suffix" if after == "true" else "mythical_prefix"
-        tables[scope][adjective] = target
+        roles[word] = roles[word + "s"] = role_targets[word]
     # All mythical tiers use the same native adjective directions. Reuse the
     # parsed singular/plural roles without inventing extra title combinations.
-    for role, role_target in roles.items():
-        for adjective, target in tables["mythical_prefix"].items():
-            display_name(adjective + " " + role, target + role_target)
+    for adjective, after in re.findall(r'adj="([^"]+)",adj_after=(true|false)', lua):
+        for role, role_target in roles.items():
+            source = role + " " + adjective if after == "true" else adjective + " " + role
+            target = modifiers[adjective] + role_target
+            display_name(source, target)
             if role in singular_roles:
-                display_adjectives[adjective + " " + role] = target + role_target
-        for adjective, target in tables["mythical_suffix"].items():
-            display_name(role + " " + adjective, target + role_target)
-            if role in singular_roles:
-                display_adjectives[role + " " + adjective] = target + role_target
+                display_adjectives[source] = target
+                arena_conditions.add(source.capitalize())
 
     # Angels use the complete installed sphere vocabulary, not a few names
     # observed in a particular world. Keep parts of speech: global UI `dead`
@@ -303,6 +305,12 @@ def main() -> None:
             lines.append("    {" + json.dumps(source, ensure_ascii=False) + ", " +
                          json.dumps(target, ensure_ascii=False) + "},")
         lines.append("};")
+    # IE_ARENA_NAME uses the singular mythical title or Raised + the actual
+    # resurrection title. Reuse the Chinese display name for either spelling.
+    lines.append("static constexpr std::string_view creature_arena_conditions[] = {")
+    for source in sorted(arena_conditions):
+        lines.append("    " + json.dumps(source) + ",")
+    lines.append("};")
     with atomic_dictionary_output(TARGET) as output:
         output.write("\n".join(lines) + "\n")
     print(f"Generated {TARGET} ({sum(map(len, tables.values()))} scoped forms)")

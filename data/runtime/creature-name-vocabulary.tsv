@@ -247,7 +247,7 @@ modifier	crypt	地穴
 modifier	crystal	水晶
 modifier	crystals	水晶
 modifier	cursed	被诅咒的
-modifier	damned	被诅咒的
+modifier	damned	该死的
 modifier	dark	黑暗
 modifier	darkness	黑暗
 modifier	dawn	黎明
@@ -524,9 +524,9 @@ sphere_adjective	warring	战争
 sphere_adjective	watery	水
 
 # role
-role	adept	行家
-role	ancient	古老者
-role	cleric	祭司
+role	adept	秘法师
+role	ancient	上古之民
+role	cleric	教士
 role	cultist	教徒
 role	elder	长老
 role	follower	追随者
@@ -694,3 +694,238 @@ were_alias	monitor lizard	巨蜥
 size_prefix	giant	巨型
 size_prefix	gigantic	巨型
 form_prefix	were	被兽化诅咒的
+
+# CE_DISPLAY_NAME vocabulary. Cloud adjectives come from magical-material-vocabulary.tsv.
+display_modifier	bark	树皮
+display_modifier	below	地底
+display_modifier	bitter	满怀怨恨的
+display_modifier	bleak	凄凉的
+display_modifier	blue	蓝色
+display_modifier	bone	白骨
+display_modifier	bright	光辉
+display_modifier	brine	盐水
+display_modifier	bronze	青铜
+display_modifier	buried	被掩埋的
+display_modifier	cave	洞穴
+display_modifier	cavern	地窟
+display_modifier	chaos	混沌
+display_modifier	cloud	云
+display_modifier	coffin	棺材里的
+display_modifier	cold	冰冷的
+display_modifier	corrupted	被腐化的
+display_modifier	crescent	新月
+display_modifier	crypt	地下墓室里的
+display_modifier	crystal	水晶
+display_modifier	damned	该死的
+display_modifier	dark	阴森的
+display_modifier	dawn	黎明
+display_modifier	day	白昼
+display_modifier	death	透着死气的
+display_modifier	deep	深地
+display_modifier	diseased	患病的
+display_modifier	dismal	阴郁的
+display_modifier	doomed	在劫难逃的
+display_modifier	dread	恐惧
+display_modifier	dream	梦境
+display_modifier	earth	大地
+display_modifier	empty	空壳般的
+display_modifier	entombed	封在墓中的
+display_modifier	faded	褪色的
+display_modifier	faint	虚弱的
+display_modifier	fallen	陨落的
+display_modifier	fear	恐惧
+display_modifier	fell	凶恶的
+display_modifier	fetid	散发恶臭的
+display_modifier	fire	火焰
+display_modifier	flame	烈焰
+display_modifier	flowing	流动的
+display_modifier	foam	泡沫
+display_modifier	fog	浓雾
+display_modifier	forest	森林
+display_modifier	forlorn	孤苦的
+display_modifier	frozen	被冰封的
+display_modifier	gale	狂风
+display_modifier	gaunt	枯瘦的
+display_modifier	gem	宝石
+display_modifier	golden	黄金
+display_modifier	grass	青草
+display_modifier	grave	坟墓里的
+display_modifier	grim	冷酷的
+display_modifier	hidden	隐匿的
+display_modifier	hollow	空心的
+display_modifier	hurricane	飓风
+display_modifier	ice	冰
+display_modifier	infected	受感染的
+display_modifier	inferno	炼狱
+display_modifier	interred	已下葬的
+display_modifier	iron	铁
+display_modifier	jewel	珠玉
+display_modifier	lava	熔岩
+display_modifier	leaf	叶
+display_modifier	light	光明
+display_modifier	lightning	闪电
+display_modifier	lost	迷失的
+display_modifier	lunar	月华
+display_modifier	maelstrom	漩涡
+display_modifier	magma	岩浆
+display_modifier	marsh	湿地
+display_modifier	mausoleum	陵寝里的
+display_modifier	metal	金属
+display_modifier	mist	迷雾
+display_modifier	moon	明月
+display_modifier	morning	清晨
+display_modifier	mountain	山峰
+display_modifier	muck	污泥
+display_modifier	mud	泥泞
+display_modifier	night	夜色般幽暗的
+display_modifier	nightmare	梦魇
+display_modifier	noon	正午
+display_modifier	ocean	海洋
+display_modifier	of bark	树皮
+display_modifier	of bones	白骨
+display_modifier	of branches	树枝
+display_modifier	of brine	盐水
+display_modifier	of bronze	青铜
+display_modifier	of change	变迁
+display_modifier	of chaos	混沌
+display_modifier	of clouds	云
+display_modifier	of crystal	水晶
+display_modifier	of crystals	水晶
+display_modifier	of darkness	黑暗
+display_modifier	of dawn	黎明
+display_modifier	of death	死亡
+display_modifier	of dread	恐惧
+display_modifier	of dreams	梦境
+display_modifier	of earth	大地
+display_modifier	of eruptions	火山喷发
+display_modifier	of fear	恐惧
+display_modifier	of fire	火焰
+display_modifier	of flames	火焰
+display_modifier	of foam	泡沫
+display_modifier	of fog	浓雾
+display_modifier	of forests	森林
+display_modifier	of gales	狂风
+display_modifier	of gems	宝石
+display_modifier	of gold	黄金
+display_modifier	of grasses	青草
+display_modifier	of ice	冰
+display_modifier	of iron	铁
+display_modifier	of jewels	珠玉
+display_modifier	of lava	熔岩
+display_modifier	of leaves	树叶
+display_modifier	of light	光明
+display_modifier	of lightning	闪电
+display_modifier	of magma	岩浆
+display_modifier	of metal	金属
+display_modifier	of mist	迷雾
+display_modifier	of nightmares	梦魇
+display_modifier	of noon	正午
+display_modifier	of oceans	海洋
+display_modifier	of rains	雨
+display_modifier	of root	根
+display_modifier	of salt	盐
+display_modifier	of seas	海
+display_modifier	of shadow	暗影
+display_modifier	of silver	白银
+display_modifier	of sleep	沉眠
+display_modifier	of stars	星辰
+display_modifier	of steel	钢
+display_modifier	of stone	磐石
+display_modifier	of storms	风暴
+display_modifier	of terror	恐怖
+display_modifier	of the clouds	云
+display_modifier	of the dawn	黎明
+display_modifier	of the eclipse	月蚀
+display_modifier	of the forest	森林
+display_modifier	of the gale	狂风
+display_modifier	of the grave	墓穴
+display_modifier	of the heights	高地
+display_modifier	of the marsh	湿地
+display_modifier	of the moon	明月
+display_modifier	of the mountain	山峰
+display_modifier	of the mud	淤泥
+display_modifier	of the noon	正午
+display_modifier	of the ocean	海洋
+display_modifier	of the peak	峰顶
+display_modifier	of the rain	雨
+display_modifier	of the sea	海
+display_modifier	of the sky	天空
+display_modifier	of the stars	星辰
+display_modifier	of the storm	风暴
+display_modifier	of the sun	太阳
+display_modifier	of the swamp	沼泽
+display_modifier	of the tide	潮汐
+display_modifier	of the trees	树木
+display_modifier	of the waters	水
+display_modifier	of the wind	风
+display_modifier	of tides	潮汐
+display_modifier	of trees	树木
+display_modifier	of volcanoes	火山
+display_modifier	of water	水
+display_modifier	of wind	风
+display_modifier	once-resting	曾经长眠的
+display_modifier	pale	苍白的
+display_modifier	peak	峰顶
+display_modifier	plague	身染瘟疫的
+display_modifier	poisoned	中毒的
+display_modifier	putrid	腐臭的
+display_modifier	rain	雨
+display_modifier	returned	归来的
+display_modifier	ridge	山脊
+display_modifier	risen	复生的
+display_modifier	root	根
+display_modifier	rotten	腐烂的
+display_modifier	ruined	残破的
+display_modifier	sacred	神圣的
+display_modifier	sallow	面色蜡黄的
+display_modifier	salt	盐
+display_modifier	sanctified	受过祝圣的
+display_modifier	sea	海
+display_modifier	sepulcher	墓穴里的
+display_modifier	shadow	暗影
+display_modifier	shining	闪耀的
+display_modifier	shrouded	隐于雾中的
+display_modifier	silver	白银
+display_modifier	sky	天空
+display_modifier	sleeping	沉睡的
+display_modifier	star	星辰
+display_modifier	steel	钢
+display_modifier	stone	磐石
+display_modifier	storm	风暴
+display_modifier	summit	山巅
+display_modifier	sun	太阳
+display_modifier	sunless	不见天日的
+display_modifier	swamp	沼泽
+display_modifier	tainted	受污染的
+display_modifier	terror	恐怖
+display_modifier	tidal	潮汐
+display_modifier	tomb	陵墓里的
+display_modifier	tornado	龙卷风
+display_modifier	tree	树木
+display_modifier	tunnel	隧道
+display_modifier	under	地底
+display_modifier	verdant	苍翠
+display_modifier	void	空洞的
+display_modifier	volcano	火山
+display_modifier	wasting	日渐枯槁的
+display_modifier	water	水
+display_modifier	wind	风
+
+display_head	butcher	屠夫
+display_head	corpse	尸体
+display_head	ghoul	食尸鬼
+display_head	haunt	游魂
+display_head	hunter	猎手
+display_head	husk	躯壳
+display_head	one	死者
+display_head	shade	幽影
+display_head	slayer	杀戮者
+display_head	spirit	亡灵
+display_head	stalker	潜行者
+display_head	thrall	奴仆
+display_head	wraith	怨灵
+display_head	zombie	僵尸
+
+display_fixed_adjective	mummified	木乃伊化的
+display_fixed_adjective	necromantic	死灵术的
+display_fixed_adjective	vampiric	吸血鬼般的

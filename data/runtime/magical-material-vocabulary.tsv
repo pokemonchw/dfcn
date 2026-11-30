@@ -118,21 +118,21 @@ divine-silk	undulating cloth	波动的丝绸	波动的丝
 divine-silk	white cloth	洁白的丝绸	洁白的丝
 divine-silk	wispy cloth	缥缈的丝绸	缥缈的丝
 # Evil-weather materials are also STATE_NAME_ADJ substances in native Lua.
-cloud-adjective	cursed	受诅咒的	受诅咒的
+cloud-adjective	cursed	被诅咒的	被诅咒的
 cloud-adjective	wicked	邪恶的	邪恶的
-cloud-adjective	evil	邪恶的	邪恶的
+cloud-adjective	evil	邪异的	邪异的
 cloud-adjective	creeping	蔓延的	蔓延的
-cloud-adjective	haunting	萦绕的	萦绕的
+cloud-adjective	haunting	萦绕不散的	萦绕不散的
 cloud-adjective	abominable	可憎的	可憎的
 cloud-adjective	devilish	恶魔般的	恶魔般的
-cloud-adjective	fiendish	凶恶的	凶恶的
+cloud-adjective	fiendish	凶邪的	凶邪的
 cloud-adjective	foul	污秽的	污秽的
-cloud-adjective	heinous	邪恶的	邪恶的
+cloud-adjective	heinous	凶恶的	凶恶的
 cloud-adjective	nefarious	邪恶的	邪恶的
-cloud-adjective	profane	亵渎的	亵渎的
-cloud-adjective	vile	卑劣的	卑劣的
+cloud-adjective	profane	亵渎神圣的	亵渎神圣的
+cloud-adjective	vile	污浊的	污浊的
 cloud-adjective	accursed	被诅咒的	被诅咒的
-cloud-adjective	blighted	枯萎的	枯萎的
+cloud-adjective	blighted	染疫的	染疫的
 cloud-adjective	execrable	可憎的	可憎的
 cloud-adjective	infernal	地狱般的	地狱般的
 cloud-adjective	unholy	不洁的	不洁的

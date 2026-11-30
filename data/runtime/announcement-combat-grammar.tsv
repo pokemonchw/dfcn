@@ -646,7 +646,7 @@ ability	Animate corpse	复活尸体		vanilla_procedural/scripts/generators/inter
 ability	Summon bogeymen	召唤夜魔		vanilla_procedural/scripts/generators/interactions/secret.lua:192; existing bogeymen
 ability	Summon nightmare	召唤梦魇		vanilla_procedural/scripts/generators/interactions/secret.lua:202; generated creature nightmare
 ability	Create ghoul	创造食尸鬼		vanilla_procedural/scripts/generators/interactions/secret.lua:213; existing ghoul
-ability	Raise {s}	复生{s1}	$creature	vanilla_procedural/scripts/generators/interactions/secret.lua:163,177; disturbance.lua:63,115; necromancer_raise_adjectives+nouns shared creature vocabulary
+ability	Raise {s}	复生了{s1}	$creature	vanilla_procedural/scripts/generators/interactions/secret.lua:163,177; disturbance.lua:63,115; necromancer_raise_adjectives+nouns shared creature vocabulary
 ability	Curse	诅咒		vanilla_procedural/scripts/generators/interactions/disturbance.lua:94
 ability	Transform	变形		vanilla_procedural/scripts/generators/creatures/shared_info.lua:5689
 ability	Spit glob	吐出团块		vanilla_procedural/scripts/generators/creatures/shared_info.lua:5199; LIQUID_GLOB/SOLID_GLOB

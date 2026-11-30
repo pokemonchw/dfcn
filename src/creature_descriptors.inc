@@ -3,6 +3,15 @@
 // meaning of a creature's generated identity.
 #include "creature_vocabulary.inc"
 
+// Keys are complete, lower-case CE_DISPLAY_NAME fields from the game.
+static std::optional<std::string> interaction_display_name(std::string_view folded,
+        bool adjective = false) {
+    const auto &forms = adjective ? creature_name_display_adjective : creature_name_display_name;
+    const auto found = forms.find(folded);
+    if (found == forms.end()) return std::nullopt;
+    return std::string(found->second);
+}
+
 static const std::unordered_map<std::string_view, std::string_view> &
 vanilla_were_species_translations() {
     return creature_name_were_species;
@@ -103,6 +112,8 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
         normalized += word;
     }
     if (normalized.empty()) return std::nullopt;
+    if (!static_only)
+        if (auto title = interaction_display_name(lower(normalized))) return title;
     if (auto tagged = translate_raw_use_tagged_name(normalized,
             [&](std::string_view name) {
                 return translate_creature_descriptor(name, true, static_only);
@@ -369,24 +380,6 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
         return std::nullopt;
     };
 
-    auto mythical_title = [&](std::string_view value) -> std::optional<std::string> {
-        // Both adjective directions and all tier/number forms come from
-        // interactions/mythical.lua, not the handful seen in one world.
-        for (const auto &[role, target] : creature_name_role) {
-            const std::string suffix = " " + std::string(role);
-            const std::string prefix = std::string(role) + " ";
-            std::optional<std::string> adjective;
-            if (value.ends_with(suffix))
-                adjective = lookup(creature_name_mythical_prefix,
-                    value.substr(0, value.size() - suffix.size()));
-            else if (value.starts_with(prefix))
-                adjective = lookup(creature_name_mythical_suffix,
-                    value.substr(prefix.size()));
-            if (adjective) return *adjective + std::string(target);
-        }
-        return std::nullopt;
-    };
-
     // Memorize subphrases for this record. Long generated owner names must
     // not cause exponential re-parsing at each possible word boundary.
     std::unordered_map<std::string, std::optional<std::string>> memo;
@@ -398,6 +391,7 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
         if (const auto found = memo.find(key); found != memo.end()) return found->second;
         const std::string folded = lower(key);
         auto resolve = [&]() -> std::optional<std::string> {
+            if (auto title = interaction_display_name(folded)) return title;
             // Preserve the established giant/gigantic material wording in
             // every species field. The base still has to be a typed creature;
             // clothing-size words are never accepted as identity modifiers.
@@ -433,7 +427,6 @@ std::optional<std::string> Overlay::translate_creature_descriptor(
             // The same profile is used as the noun in generated physical
             // descriptions (blob, quadruped, humanoid, ...).
             if (auto target = lookup(creature_name_profile, value)) return target;
-            if (auto target = mythical_title(folded)) return target;
             // experiment_description concatenates race_adj and the creator's
             // display name without a space. Generated resurrection and
             // mythical titles share that boundary with fixed identities.

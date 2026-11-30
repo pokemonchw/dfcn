@@ -249,6 +249,12 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
             if (auto target = exact_literal_translation(source)) return *target;
             return native_text_to_utf8(source);
         };
+        const auto curse_text = [&](std::string_view source, bool adjective) {
+            const std::string folded = lower(normalize_utterance(source));
+            if (auto target = interaction_display_name(folded, adjective)) return *target;
+            if (auto target = translate_creature_descriptor(source, false)) return *target;
+            return field_text(source);
+        };
         const auto species_pike = [&](std::string_view original) {
             if (!unit.creature_id.empty())
                 if (auto term = exact_literal_translation("Creature RAW: " + unit.creature_id)) return *term;
@@ -348,8 +354,11 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                     else value = field_text(part.source);
                     break;
                 case NativeUnitReferencePartKind::Curse:
-                    if (auto target = translate_creature_descriptor(part.source, false)) value = *target;
-                    else value = field_text(trim_view(part.source));
+                    // References can emit either NAME field. Generated adjectives
+                    // repeat the singular, while the fixed curses have distinct forms.
+                    if (auto title = interaction_display_name(lower(trim(part.source))))
+                        value = *title;
+                    else value = curse_text(trim_view(part.source), true);
                     break;
                 case NativeUnitReferencePartKind::Appearance: {
                     // 717d30's distinguishing body/voice/RAW feature comes from
@@ -435,44 +444,46 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                     return translate_unit_profession(source, false);
                 };
                 if (unit.curse_named) {
-                    const auto curse_text = [&](std::string_view value) {
-                        if (auto target = translate_creature_descriptor(value, false)) return *target;
-                        return field_text(value);
-                    };
                     const std::string source = normalize_utterance(unit.native_role);
                     std::string_view base(source);
+                    const std::string name = normalize_utterance(unit.curse_name);
+                    const std::string prefix = normalize_utterance(unit.curse_name_prefix);
+                    const auto has_name = [&](std::string_view role) {
+                        const auto folded = lower(std::string(role));
+                        const auto ending = lower(name);
+                        return folded == ending || folded.ends_with(" " + ending);
+                    };
                     std::string suffix;
                     // Corpse follows the actual curse name/prefix in the native
                     // role formatter; keep it outside the typed field boundary.
                     constexpr std::string_view corpse = " corpse";
-                    if (unit.undead && lower(std::string(base)).ends_with(corpse)) {
+                    if (unit.undead && lower(std::string(base)).ends_with(corpse) &&
+                            (name.empty() || has_name(base.substr(0, base.size() - corpse.size())))) {
                         if (const auto status = exact_literal_translation("corpse")) {
                             suffix = "的" + *status;
                             base.remove_suffix(corpse.size());
                         }
                     }
-                    const std::string name = normalize_utterance(unit.curse_name);
-                    const std::string prefix = normalize_utterance(unit.curse_name_prefix);
                     if (!name.empty()) {
-                        if (base == name || base.ends_with(" " + name)) {
+                        if (has_name(base)) {
                             const auto core = occupation(trim_view(
                                 base.substr(0, base.size() - name.size())));
                             if (core) return *core + (core->empty() ? "" : "／") +
-                                curse_text(name) + suffix;
+                                curse_text(name, false) + suffix;
                         }
                     } else if (!prefix.empty()) {
                         size_t at = 0;
                         const std::string folded = lower(std::string(base));
                         for (const std::string_view status : {"stray ", "fierce ", "agitated "})
                             if (folded.starts_with(status)) { at = status.size(); break; }
-                        if (base.substr(at).starts_with(prefix) &&
+                        if (std::string_view(folded).substr(at).starts_with(lower(prefix)) &&
                                 (base.size() == at + prefix.size() ||
                                  base[at + prefix.size()] == ' ')) {
                             const auto outer = at == 0 ? std::optional<std::string>(std::string{}) :
                                 RULESETS.compose_bound_rule("::creatures::caste::name::prefix",
                                     folded.substr(0, at));
                             const auto core = occupation(trim_view(base.substr(at + prefix.size())));
-                            if (outer && core) return *outer + curse_text(prefix) + *core + suffix;
+                            if (outer && core) return *outer + curse_text(prefix, true) + *core + suffix;
                         }
                     }
                 }
@@ -490,14 +501,15 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
             }
             if (unit.ghostly) value += creature_name_status_prefix.at("ghostly");
             if (unit.curse_named && unit.curse_name.empty() && !unit.curse_name_prefix.empty())
-                value += field_text(unit.curse_name_prefix);
+                value += curse_text(unit.curse_name_prefix, true);
             // Only an explicit whole-field override can translate an authored
             // profession. Do not infer its meaning from ordinary role, species,
             // or procedural-name rules; all other custom wording stays literal.
             const auto custom = exact_literal_translation(
                 "Unit custom profession: " + unit.custom_profession);
             value += custom ? *custom : native_text_to_utf8(unit.custom_profession);
-            if (unit.curse_named && !unit.curse_name.empty()) value += field_text(unit.curse_name);
+            if (unit.curse_named && !unit.curse_name.empty())
+                value += "／" + curse_text(unit.curse_name, false);
             if (unit.undead) value += "的尸体";
             return value;
         };

@@ -10214,6 +10214,7 @@ std::optional<std::string> Overlay::translate_creature_label(
 }
 
 std::optional<std::string> Overlay::translate_creature_reference(std::string_view source) const {
+    if (auto title = interaction_display_name(lower(std::string(trim_view(source))))) return title;
     // A known complete RAW label is unambiguous even when its final word
     // also names a material or body part. Generated owners still use the
     // outer-structure disambiguation below.
@@ -10253,11 +10254,18 @@ static std::optional<std::string_view> fixed_arena_condition_translation(
 }
 
 static bool is_generated_arena_condition(std::string_view source) {
-    return source.starts_with("Raised ") ||
-        source.starts_with("Maelstrom ") ||
-        source.starts_with("Chaos ") ||
-        source.ends_with(" of chaos") ||
-        source.ends_with(" of change");
+    return std::binary_search(std::begin(creature_arena_conditions),
+        std::end(creature_arena_conditions), source);
+}
+
+static std::optional<std::string> translate_generated_arena_condition(std::string_view source) {
+    if (!is_generated_arena_condition(source)) return std::nullopt;
+    constexpr std::string_view prefix = "Raised ";
+    const bool raised = source.starts_with(prefix);
+    if (raised) source.remove_prefix(prefix.size());
+    auto title = interaction_display_name(lower(std::string(source)));
+    if (raised && title) return "复生为" + *title;
+    return title;
 }
 
 static bool is_arena_condition(std::string_view source) {
@@ -11509,108 +11517,9 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
         return std::nullopt;
     }
 
-    // Arena night-creature conditions are assembled from a small semantic
-    // grammar rather than one fixed list.  Translating individual words makes
-    // combinations such as ``Raised coffin one`` or ``Maelstrom follower``
-    // visibly split into English and Chinese.  Resolve the complete label so
-    // every built-in combination (and any reordered use of these roles) has a
-    // stable Chinese word order.
-    auto lookup_condition_term = [](std::string_view value, const auto &table)
-        -> std::optional<std::string_view> {
-        const auto found = std::find_if(table.begin(), table.end(),
-            [value](const auto &entry) { return entry.first == value; });
-        if (found == table.end()) return std::nullopt;
-        return found->second;
-    };
-    // Complete union of necromancer_raise_adjectives and
-    // mummy_raise_adjectives from vanilla_procedural.  Keeping the whole
-    // generator vocabulary here prevents each newly rolled world from
-    // exposing a different untranslated combination.
-    static constexpr std::array<std::pair<std::string_view, std::string_view>, 46>
-        raised_adjectives = {{
-            {"night", "夜行"}, {"risen", "再起"},
-            {"sunless", "无日"}, {"dark", "黑暗"},
-            {"pale", "苍白"}, {"returned", "归来"},
-            {"hollow", "空洞"}, {"cold", "冰冷"},
-            {"gaunt", "枯瘦"}, {"doomed", "劫数"},
-            {"death", "死亡"}, {"empty", "空虚"},
-            {"void", "虚无"}, {"fallen", "堕落"},
-            {"fell", "凶恶"}, {"cursed", "受诅咒"},
-            {"damned", "沉沦"}, {"lost", "迷失"},
-            {"ruined", "破败"}, {"dismal", "阴郁"},
-            {"fetid", "腐臭"}, {"rotten", "腐烂"},
-            {"putrid", "腐败"}, {"corrupted", "腐化"},
-            {"bitter", "苦痛"}, {"bleak", "凄凉"},
-            {"frozen", "冰封"}, {"faded", "衰败"},
-            {"faint", "微弱"}, {"sallow", "蜡黄"},
-            {"forlorn", "孤寂"}, {"grim", "阴森"},
-            {"wasting", "枯萎"}, {"crypt", "地穴"},
-            {"tomb", "墓穴"}, {"entombed", "封墓"},
-            {"buried", "埋葬"}, {"once-resting", "曾安息的"},
-            {"sanctified", "圣化"}, {"sacred", "神圣"},
-            {"profane", "亵渎"}, {"mausoleum", "陵墓"},
-            {"coffin", "棺中"}, {"grave", "坟墓"},
-            {"sepulcher", "墓穴"}, {"interred", "安葬"},
-        }};
-    // Complete necromancer_raise_nouns/mummy_raise_nouns vocabulary.
-    static constexpr std::array<std::pair<std::string_view, std::string_view>, 8>
-        raised_roles = {{
-            {"one", "者"}, {"slayer", "杀手"}, {"zombie", "僵尸"},
-            {"stalker", "潜行者"}, {"corpse", "尸体"},
-            {"ghoul", "食尸鬼"}, {"butcher", "屠夫"},
-            {"hunter", "猎手"},
-        }};
-    // Complete mythical_names vocabulary from the same vanilla generator.
-    static constexpr std::array<std::pair<std::string_view, std::string_view>, 12>
-        condition_roles = {{
-            {"follower", "追随者"}, {"worshipper", "信徒"},
-            {"priest", "祭司"}, {"cleric", "祭司"},
-            {"shaman", "萨满"},
-            {"adept", "行家"}, {"lord", "领主"},
-            {"ancient", "古老者"}, {"elder", "长老"},
-            {"servant", "仆从"}, {"master", "大师"},
-            {"cultist", "教徒"},
-        }};
-    if (!name_only && screen_text.starts_with("Raised ")) {
-        const std::string_view form = std::string_view(screen_text).substr(7);
-        const size_t separator = form.find(' ');
-        if (separator != std::string_view::npos) {
-            const auto adjective = lookup_condition_term(
-                form.substr(0, separator), raised_adjectives);
-            const auto role = lookup_condition_term(
-                form.substr(separator + 1), raised_roles);
-            if (adjective && role) {
-                return std::string("复生") + std::string(*adjective) +
-                       std::string(*role);
-            }
-        }
-    }
-    if (!name_only && screen_text.starts_with("Maelstrom ")) {
-        if (auto role = lookup_condition_term(
-                std::string_view(screen_text).substr(10), condition_roles)) {
-            return std::string("漩涡") + std::string(*role);
-        }
-    }
-    if (!name_only && screen_text.starts_with("Chaos ")) {
-        if (auto role = lookup_condition_term(
-                lower(screen_text.substr(6)), condition_roles)) {
-            return std::string("混沌") + std::string(*role);
-        }
-    }
-    static constexpr std::array<std::pair<std::string_view, std::string_view>, 2>
-        condition_domains = {{
-            {" of change", "变革"}, {" of chaos", "混沌"},
-        }};
-    for (const auto &[suffix, domain] : condition_domains) {
-        if (name_only || !screen_text.ends_with(suffix) || screen_text.size() <= suffix.size())
-            continue;
-        const std::string_view role_text(screen_text.data(),
-                                         screen_text.size() - suffix.size());
-        std::string folded_role = lower(std::string(role_text));
-        if (auto role = lookup_condition_term(folded_role, condition_roles)) {
-            return std::string(domain) + std::string(*role);
-        }
-    }
+    // IE_ARENA_NAME uses the same generated title as CE_DISPLAY_NAME.
+    if (!name_only)
+        if (auto title = translate_generated_arena_condition(screen_text)) return title;
 
     // DF forms every cursed creature name by joining "Were" directly to the
     // lower-case species name (Weregila monster, Werewolf, ...).  Resolve that
@@ -23701,12 +23610,11 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
         std::string target;
     };
     std::vector<ArenaConditionLabel> arena_condition_labels;
-    auto translate_condition_label = [this](const std::string &source)
+    auto translate_condition_label = [](const std::string &source)
         -> std::optional<std::string> {
         if (const auto fixed = fixed_arena_condition_translation(source))
             return std::string(*fixed);
-        if (!is_generated_arena_condition(source)) return std::nullopt;
-        return translate_procedural_fragment(source);
+        return translate_generated_arena_condition(source);
     };
     if (arena_conditions_context) {
         for (int row_y = arena_conditions_tab_y + 1; row_y < gps_->dimy; ++row_y) {

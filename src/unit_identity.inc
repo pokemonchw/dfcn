@@ -10,6 +10,8 @@ std::optional<std::string> Overlay::translate_unit_profession(
             [&]() -> std::optional<std::string> {
     const std::string folded = lower(source);
     if (auto role = exact_literal_translation("Unit profession: " + folded)) return role;
+    if (auto title = interaction_display_name(folded)) return title;
+    if (auto prefix = interaction_display_name(folded, true)) return prefix;
     // Only a formatter-owned profession slot proves the role in advance.
     // Untyped callers also probe item prefixes: accepting any dictionary
     // word here made iron + bolts a profession plus Dwarvemon body part,
@@ -78,17 +80,6 @@ std::optional<std::string> Overlay::translate_unit_profession(
         if (role && status) return *role + "（" + *status + "）";
     }
 
-    // The same formatter appends Corpse after the selected RAW/office role
-    // (PE 0x13301cb); preserve that role when resolving the animation suffix.
-    constexpr std::string_view corpse = " corpse";
-    if (folded.ends_with(corpse) && source.size() > corpse.size()) {
-        const auto remainder = std::string_view(source).substr(0, source.size() - corpse.size());
-        auto role = translate_creature_label(remainder);
-        if (!role) role = translate_unit_profession(remainder, typed);
-        const auto status = exact_literal_translation("corpse");
-        if (role && status) return *role + "的" + *status;
-    }
-
     // Native role formatters prepend Ghostly/ghostly to the complete role,
     // including an office's territory: Windows RVA 0x13300de, 0x1332f9c,
     // and 0x132f6d4. Their empty-role branches use Ghost/ghost instead.
@@ -111,9 +102,6 @@ std::optional<std::string> Overlay::translate_unit_profession(
     // field precedes the complete role; it is not an arbitrary creature-kind
     // modifier. Keep the actual fixed/generated third-field vocabulary
     // separate from species adjectives, including an empty remaining role.
-    if (const auto adjective = creature_name_display_adjective.find(folded);
-            adjective != creature_name_display_adjective.end())
-        return std::string(adjective->second);
     for (size_t at = source.rfind(' '); at != std::string::npos;
          at = at == 0 ? std::string::npos : source.rfind(' ', at - 1)) {
         const auto adjective = creature_name_display_adjective.find(
@@ -150,18 +138,6 @@ std::optional<std::string> Overlay::translate_unit_profession(
             return *appearance + "的" + *role;
     }
 
-    // Native identities append necromancer to the current occupation/office.
-    // Keep both meanings, including a custom role resolved in its typed slot,
-    // rather than transliterating the combined title as a generated name.
-    constexpr std::string_view necromancer = " necromancer";
-    if (folded.ends_with(necromancer)) {
-        const auto base = std::string_view(source).substr(0, source.size() - necromancer.size());
-        auto role = translate_creature_label(base);
-        if (!role) role = translate_unit_profession(base, typed);
-        const auto status = exact_literal_translation("Necromancer");
-        if (role && status) return *role + "／" + *status;
-    }
-
     // PE 0x133019d appends the complete CE_DISPLAY_NAME after the selected
     // RAW/species/occupation role. Stored speech and combat reports can
     // outlive the live formatter's typed curse-name capture. Admit only the
@@ -179,6 +155,17 @@ std::optional<std::string> Overlay::translate_unit_profession(
         if (!role) role = translate_unit_profession(base, false);
         if (translation_complete_with_native_nicknames(role, base))
             return *role + "／" + std::string(display->second);
+    }
+
+    // The same formatter appends Corpse after the selected RAW/office role
+    // (PE 0x13301cb); preserve that role when resolving the animation suffix.
+    constexpr std::string_view corpse = " corpse";
+    if (folded.ends_with(corpse) && source.size() > corpse.size()) {
+        const auto remainder = std::string_view(source).substr(0, source.size() - corpse.size());
+        auto role = translate_creature_label(remainder);
+        if (!role) role = translate_unit_profession(remainder, typed);
+        const auto status = exact_literal_translation("corpse");
+        if (role && status) return *role + "的" + *status;
     }
 
     // Preserve the name's case and accents when an office appends a territory.

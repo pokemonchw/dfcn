@@ -37847,7 +37847,7 @@ Affects ability to dodge melee and ranged attacks.	影响闪避近战和远程�
 After enduring an interrogation, {a} was released.	忍受审讯后，{a1}被释放了。	ht
 All active/manual/autosaves there will be deleted!	该世界中的所有当前存档、手动存档和自动存档都会被删除！	hP
 An orange striped person with the head of a tiger.	一种身有橘色斑纹长着狮子头的人形生物	lP
-Announcement combat ability [$creature]: Raise {s}	复生{s1}	l
+Announcement combat ability [$creature]: Raise {s}	复生了{s1}	l
 Announcement combat adventure-announcement []: Eh?	诶？	l
 Announcement combat adventure-announcement []: Ha!	哈！	l
 Announcement combat adventure-announcement []: No!	不！	l
@@ -47966,8 +47966,8 @@ A small ape found in the trees eating fruit.	在树上吃水果的小猴子被�
 A small aquatic bird, prized for its beauty.	一种小型水禽，因其美丽而珍贵。	lP
 A small, green, intelligent mountain parrot.	一种小型,绿油油的,高智商山鹦。	lP
 A very large cephalopod with a coiled shell.	一种体型很大的头足类动物，背负螺旋形外壳。	lP
-Adventure action: Raise once-resting butcher	复生昔日安眠的屠夫	l
-Adventure action: Raise once-resting stalker	复生昔日安眠的潜行者	l
+Adventure action: Raise once-resting butcher	复生了曾经长眠的屠夫	l
+Adventure action: Raise once-resting stalker	复生了曾经长眠的潜行者	l
 Adventure item action: Dismount to {s} ({p})	下坐骑到{s}（{p}）	h
 Adventure item action: Where do you put {s}?	你想把{s}放在哪里？	h
 Adventure movement qualifier: releasing hold	，松开抓握	h
@@ -50410,10 +50410,10 @@ ABORT NOW and I'll look over my parameters.	立即中止，我要检查参数。
 ABORT NOW and I'll look over my parameters.	立即中止，我要检查参数。	l
 Accept that the listener will not trade {i}	接受对方不愿交换{i1}的决定	hPt
 Adventure action queue: Stop leading animal	停止牵引动物
-Adventure action: Raise once-resting corpse	复生昔日安眠的尸体	l
-Adventure action: Raise once-resting hunter	复生昔日安眠的猎手	l
-Adventure action: Raise once-resting slayer	复生昔日安眠的杀手	l
-Adventure action: Raise once-resting zombie	复生昔日安眠的僵尸	l
+Adventure action: Raise once-resting corpse	复生了曾经长眠的尸体	l
+Adventure action: Raise once-resting hunter	复生了曾经长眠的猎手	l
+Adventure action: Raise once-resting slayer	复生了曾经长眠的杀戮者	l
+Adventure action: Raise once-resting zombie	复生了曾经长眠的僵尸	l
 Adventure action: Tell a story about a site	讲述一个地点的故事	l
 Adventure item action: Quickly throw at {n}	快速投向{n}	h
 Adventure performance genre: Star catalogue	星表	l
@@ -53383,9 +53383,9 @@ A tiny brown bird found in open woodlands.	一种褐色的小鸟，常见于开�
 A tiny larva which is prized for its milk.	一种微小的幼虫，因其乳汁而备受珍视。	lP
 A tiny, giggling humanoid with lacy wings.	一个长着花边翅膀、咯咯笑的小人形生物。	lP
 Accuse the speaker of being a troublemaker	指责说话者是个惹事精	hP
-Adventure action: Raise once-resting ghoul	复生昔日安眠的食尸鬼	l
-Adventure action: Raise sanctified butcher	复生祝圣屠夫	l
-Adventure action: Raise sanctified stalker	复生祝圣潜行者	l
+Adventure action: Raise once-resting ghoul	复生了曾经长眠的食尸鬼	l
+Adventure action: Raise sanctified butcher	复生了受过祝圣的屠夫	l
+Adventure action: Raise sanctified stalker	复生了受过祝圣的潜行者	l
 Adventure item action: Bash down {s} ({p})	撞倒{s}（{p}）	h
 Adventure item action: Climb down from {s}	从{s}爬下	h
 Adventure item action: Hang from {s} ({p})	悬挂于{s}（{p}）	h
@@ -57148,16 +57148,16 @@ A tiny marine fish found in vast schools.	一种在大量鱼群中发现的微�
 Accuse listener of being a night creature	指控对方是夜行生物	hP
 Acknowledge lack of righteous indignation	表示没有义愤	hP
 Adventure action queue: Regaining balance	恢复平衡
-Adventure action: Raise corrupted butcher	复生腐化屠夫	l
-Adventure action: Raise corrupted stalker	复生腐化潜行者	l
-Adventure action: Raise mausoleum butcher	复生陵寝屠夫	l
-Adventure action: Raise mausoleum stalker	复生陵寝潜行者	l
-Adventure action: Raise sanctified corpse	复生祝圣尸体	l
-Adventure action: Raise sanctified hunter	复生祝圣猎手	l
-Adventure action: Raise sanctified slayer	复生祝圣杀手	l
-Adventure action: Raise sanctified zombie	复生祝圣僵尸	l
-Adventure action: Raise sepulcher butcher	复生墓室屠夫	l
-Adventure action: Raise sepulcher stalker	复生墓室潜行者	l
+Adventure action: Raise corrupted butcher	复生了被腐化的屠夫	l
+Adventure action: Raise corrupted stalker	复生了被腐化的潜行者	l
+Adventure action: Raise mausoleum butcher	复生了陵寝里的屠夫	l
+Adventure action: Raise mausoleum stalker	复生了陵寝里的潜行者	l
+Adventure action: Raise sanctified corpse	复生了受过祝圣的尸体	l
+Adventure action: Raise sanctified hunter	复生了受过祝圣的猎手	l
+Adventure action: Raise sanctified slayer	复生了受过祝圣的杀戮者	l
+Adventure action: Raise sanctified zombie	复生了受过祝圣的僵尸	l
+Adventure action: Raise sepulcher butcher	复生了墓穴里的屠夫	l
+Adventure action: Raise sepulcher stalker	复生了墓穴里的潜行者	l
 Adventure action: Retract into your shell	缩进自己的壳里	l
 Adventure item action: Assume an identity	假扮身份	h
 Adventure item action: Break in {s} ({p})	破开{s}（{p}）	h
@@ -61492,28 +61492,28 @@ A large person with the head of a hippo.	一种长着河马头的体型庞大的
 A large sloth person with a long tongue.	一种大型树懒类人形生物，长着长舌头。	lP
 A thousand or more people were expelled.	至少一千人遭到驱逐。	h
 Adventure action: Come out of your shell	从自己的壳里出来	l
-Adventure action: Raise corrupted corpse	复生腐化尸体	l
-Adventure action: Raise corrupted hunter	复生腐化猎手	l
-Adventure action: Raise corrupted slayer	复生腐化杀手	l
+Adventure action: Raise corrupted corpse	复生了被腐化的尸体	l
+Adventure action: Raise corrupted hunter	复生了被腐化的猎手	l
+Adventure action: Raise corrupted slayer	复生了被腐化的杀戮者	l
 Adventure action: Raise corrupted spirit	复生腐化灵体	l
 Adventure action: Raise corrupted wraith	复生腐化怨灵	l
-Adventure action: Raise corrupted zombie	复生腐化僵尸	l
-Adventure action: Raise entombed butcher	复生封陵屠夫	l
-Adventure action: Raise entombed stalker	复生封陵潜行者	l
-Adventure action: Raise interred butcher	复生安葬屠夫	l
-Adventure action: Raise interred stalker	复生安葬潜行者	l
-Adventure action: Raise mausoleum corpse	复生陵寝尸体	l
-Adventure action: Raise mausoleum hunter	复生陵寝猎手	l
-Adventure action: Raise mausoleum slayer	复生陵寝杀手	l
-Adventure action: Raise mausoleum zombie	复生陵寝僵尸	l
-Adventure action: Raise once-resting one	复生昔日安眠之人	l
-Adventure action: Raise returned butcher	复生归来屠夫	l
-Adventure action: Raise returned stalker	复生归来潜行者	l
-Adventure action: Raise sanctified ghoul	复生祝圣食尸鬼	l
-Adventure action: Raise sepulcher corpse	复生墓室尸体	l
-Adventure action: Raise sepulcher hunter	复生墓室猎手	l
-Adventure action: Raise sepulcher slayer	复生墓室杀手	l
-Adventure action: Raise sepulcher zombie	复生墓室僵尸	l
+Adventure action: Raise corrupted zombie	复生了被腐化的僵尸	l
+Adventure action: Raise entombed butcher	复生了封在墓中的屠夫	l
+Adventure action: Raise entombed stalker	复生了封在墓中的潜行者	l
+Adventure action: Raise interred butcher	复生了已下葬的屠夫	l
+Adventure action: Raise interred stalker	复生了已下葬的潜行者	l
+Adventure action: Raise mausoleum corpse	复生了陵寝里的尸体	l
+Adventure action: Raise mausoleum hunter	复生了陵寝里的猎手	l
+Adventure action: Raise mausoleum slayer	复生了陵寝里的杀戮者	l
+Adventure action: Raise mausoleum zombie	复生了陵寝里的僵尸	l
+Adventure action: Raise once-resting one	复生了曾经长眠的死者	l
+Adventure action: Raise returned butcher	复生了归来的屠夫	l
+Adventure action: Raise returned stalker	复生了归来的潜行者	l
+Adventure action: Raise sanctified ghoul	复生了受过祝圣的食尸鬼	l
+Adventure action: Raise sepulcher corpse	复生了墓穴里的尸体	l
+Adventure action: Raise sepulcher hunter	复生了墓穴里的猎手	l
+Adventure action: Raise sepulcher slayer	复生了墓穴里的杀戮者	l
+Adventure action: Raise sepulcher zombie	复生了墓穴里的僵尸	l
 Adventure environment modifier: stagnant	停滞的	h
 Adventure item action: Continue shouting	继续喊话	h
 Adventure item action: Fill {s} from {s}	用{s2}中的内容物装满{s1}	h
@@ -66382,33 +66382,33 @@ A small orange monkey with a long tail.	一只有长尾的橙色小猴子。	lP
 A small, slender gazelle-like creature.	一种像瞪羚一样的小而细长的生物。	lP
 A thousand or more people were expelled	至少一千人遭到驱逐	h
 A tiny land mollusk with a large shell.	一个有着大壳的小型陆地软体动物。	lP
-Adventure action: Raise corrupted ghoul	复生腐化食尸鬼	l
+Adventure action: Raise corrupted ghoul	复生了被腐化的食尸鬼	l
 Adventure action: Raise corrupted haunt	复生腐化游魂	l
 Adventure action: Raise corrupted shade	复生腐化幽影	l
-Adventure action: Raise entombed corpse	复生封陵尸体	l
-Adventure action: Raise entombed hunter	复生封陵猎手	l
-Adventure action: Raise entombed slayer	复生封陵杀手	l
-Adventure action: Raise entombed zombie	复生封陵僵尸	l
-Adventure action: Raise forlorn butcher	复生孤绝屠夫	l
-Adventure action: Raise forlorn stalker	复生孤绝潜行者	l
-Adventure action: Raise interred corpse	复生安葬尸体	l
-Adventure action: Raise interred hunter	复生安葬猎手	l
-Adventure action: Raise interred slayer	复生安葬杀手	l
-Adventure action: Raise interred zombie	复生安葬僵尸	l
-Adventure action: Raise mausoleum ghoul	复生陵寝食尸鬼	l
-Adventure action: Raise profane butcher	复生亵渎屠夫	l
-Adventure action: Raise profane stalker	复生亵渎潜行者	l
-Adventure action: Raise returned corpse	复生归来尸体	l
-Adventure action: Raise returned hunter	复生归来猎手	l
-Adventure action: Raise returned slayer	复生归来杀手	l
+Adventure action: Raise entombed corpse	复生了封在墓中的尸体	l
+Adventure action: Raise entombed hunter	复生了封在墓中的猎手	l
+Adventure action: Raise entombed slayer	复生了封在墓中的杀戮者	l
+Adventure action: Raise entombed zombie	复生了封在墓中的僵尸	l
+Adventure action: Raise forlorn butcher	复生了孤苦的屠夫	l
+Adventure action: Raise forlorn stalker	复生了孤苦的潜行者	l
+Adventure action: Raise interred corpse	复生了已下葬的尸体	l
+Adventure action: Raise interred hunter	复生了已下葬的猎手	l
+Adventure action: Raise interred slayer	复生了已下葬的杀戮者	l
+Adventure action: Raise interred zombie	复生了已下葬的僵尸	l
+Adventure action: Raise mausoleum ghoul	复生了陵寝里的食尸鬼	l
+Adventure action: Raise profane butcher	复生了亵渎神圣的屠夫	l
+Adventure action: Raise profane stalker	复生了亵渎神圣的潜行者	l
+Adventure action: Raise returned corpse	复生了归来的尸体	l
+Adventure action: Raise returned hunter	复生了归来的猎手	l
+Adventure action: Raise returned slayer	复生了归来的杀戮者	l
 Adventure action: Raise returned spirit	复生归来灵体	l
 Adventure action: Raise returned wraith	复生归来怨灵	l
-Adventure action: Raise returned zombie	复生归来僵尸	l
-Adventure action: Raise sepulcher ghoul	复生墓室食尸鬼	l
-Adventure action: Raise sunless butcher	复生无日屠夫	l
-Adventure action: Raise sunless stalker	复生无日潜行者	l
-Adventure action: Raise wasting butcher	复生衰朽屠夫	l
-Adventure action: Raise wasting stalker	复生衰朽潜行者	l
+Adventure action: Raise returned zombie	复生了归来的僵尸	l
+Adventure action: Raise sepulcher ghoul	复生了墓穴里的食尸鬼	l
+Adventure action: Raise sunless butcher	复生了不见天日的屠夫	l
+Adventure action: Raise sunless stalker	复生了不见天日的潜行者	l
+Adventure action: Raise wasting butcher	复生了日渐枯槁的屠夫	l
+Adventure action: Raise wasting stalker	复生了日渐枯槁的潜行者	l
 Adventure item action: Attack {n} ({p})	攻击{n}（{p}）	h
 Adventure item action: Charge {n} ({p})	冲向{n}（{p}）	h
 Adventure item action: Charge {s} ({p})	冲向{s}（{p}）	h
@@ -71550,64 +71550,64 @@ A small, grey, tree-dwelling creature.	一种居住在树上的灰色小生物�
 Acknowledge lack of existential crisis	表示没有存在危机	hP
 Add stockpile links for this workshop.	为此工坊添加储物堆连接。	hj
 Adventure action: Prepare choreography	编排舞蹈	l
-Adventure action: Raise bitter butcher	复生苦痛屠夫	l
-Adventure action: Raise bitter stalker	复生苦痛潜行者	l
-Adventure action: Raise buried butcher	复生埋葬屠夫	l
-Adventure action: Raise buried stalker	复生埋葬潜行者	l
-Adventure action: Raise coffin butcher	复生棺木屠夫	l
-Adventure action: Raise coffin stalker	复生棺木潜行者	l
-Adventure action: Raise cursed butcher	复生受诅咒的屠夫	l
-Adventure action: Raise cursed stalker	复生受诅咒的潜行者	l
-Adventure action: Raise damned butcher	复生被咒逐的屠夫	l
-Adventure action: Raise damned stalker	复生被咒逐的潜行者	l
-Adventure action: Raise dismal butcher	复生阴郁屠夫	l
-Adventure action: Raise dismal stalker	复生阴郁潜行者	l
-Adventure action: Raise doomed butcher	复生劫数已定的屠夫	l
-Adventure action: Raise doomed stalker	复生劫数已定的潜行者	l
-Adventure action: Raise entombed ghoul	复生封陵食尸鬼	l
-Adventure action: Raise fallen butcher	复生堕落屠夫	l
-Adventure action: Raise fallen stalker	复生堕落潜行者	l
-Adventure action: Raise forlorn corpse	复生孤绝尸体	l
-Adventure action: Raise forlorn hunter	复生孤绝猎手	l
-Adventure action: Raise forlorn slayer	复生孤绝杀手	l
+Adventure action: Raise bitter butcher	复生了满怀怨恨的屠夫	l
+Adventure action: Raise bitter stalker	复生了满怀怨恨的潜行者	l
+Adventure action: Raise buried butcher	复生了被掩埋的屠夫	l
+Adventure action: Raise buried stalker	复生了被掩埋的潜行者	l
+Adventure action: Raise coffin butcher	复生了棺材里的屠夫	l
+Adventure action: Raise coffin stalker	复生了棺材里的潜行者	l
+Adventure action: Raise cursed butcher	复生了被诅咒的屠夫	l
+Adventure action: Raise cursed stalker	复生了被诅咒的潜行者	l
+Adventure action: Raise damned butcher	复生了该死的屠夫	l
+Adventure action: Raise damned stalker	复生了该死的潜行者	l
+Adventure action: Raise dismal butcher	复生了阴郁的屠夫	l
+Adventure action: Raise dismal stalker	复生了阴郁的潜行者	l
+Adventure action: Raise doomed butcher	复生了在劫难逃的屠夫	l
+Adventure action: Raise doomed stalker	复生了在劫难逃的潜行者	l
+Adventure action: Raise entombed ghoul	复生了封在墓中的食尸鬼	l
+Adventure action: Raise fallen butcher	复生了陨落的屠夫	l
+Adventure action: Raise fallen stalker	复生了陨落的潜行者	l
+Adventure action: Raise forlorn corpse	复生了孤苦的尸体	l
+Adventure action: Raise forlorn hunter	复生了孤苦的猎手	l
+Adventure action: Raise forlorn slayer	复生了孤苦的杀戮者	l
 Adventure action: Raise forlorn spirit	复生孤绝灵体	l
 Adventure action: Raise forlorn wraith	复生孤绝怨灵	l
-Adventure action: Raise forlorn zombie	复生孤绝僵尸	l
-Adventure action: Raise frozen butcher	复生冰冻屠夫	l
-Adventure action: Raise frozen stalker	复生冰冻潜行者	l
-Adventure action: Raise hollow butcher	复生空虚屠夫	l
-Adventure action: Raise hollow stalker	复生空虚潜行者	l
-Adventure action: Raise interred ghoul	复生安葬食尸鬼	l
-Adventure action: Raise profane corpse	复生亵渎尸体	l
-Adventure action: Raise profane hunter	复生亵渎猎手	l
-Adventure action: Raise profane slayer	复生亵渎杀手	l
-Adventure action: Raise profane zombie	复生亵渎僵尸	l
-Adventure action: Raise putrid butcher	复生腐败屠夫	l
-Adventure action: Raise putrid stalker	复生腐败潜行者	l
-Adventure action: Raise returned ghoul	复生归来食尸鬼	l
+Adventure action: Raise forlorn zombie	复生了孤苦的僵尸	l
+Adventure action: Raise frozen butcher	复生了被冰封的屠夫	l
+Adventure action: Raise frozen stalker	复生了被冰封的潜行者	l
+Adventure action: Raise hollow butcher	复生了空心的屠夫	l
+Adventure action: Raise hollow stalker	复生了空心的潜行者	l
+Adventure action: Raise interred ghoul	复生了已下葬的食尸鬼	l
+Adventure action: Raise profane corpse	复生了亵渎神圣的尸体	l
+Adventure action: Raise profane hunter	复生了亵渎神圣的猎手	l
+Adventure action: Raise profane slayer	复生了亵渎神圣的杀戮者	l
+Adventure action: Raise profane zombie	复生了亵渎神圣的僵尸	l
+Adventure action: Raise putrid butcher	复生了腐臭的屠夫	l
+Adventure action: Raise putrid stalker	复生了腐臭的潜行者	l
+Adventure action: Raise returned ghoul	复生了归来的食尸鬼	l
 Adventure action: Raise returned haunt	复生归来游魂	l
 Adventure action: Raise returned shade	复生归来幽影	l
-Adventure action: Raise rotten butcher	复生腐烂屠夫	l
-Adventure action: Raise rotten stalker	复生腐烂潜行者	l
-Adventure action: Raise ruined butcher	复生破败屠夫	l
-Adventure action: Raise ruined stalker	复生破败潜行者	l
-Adventure action: Raise sacred butcher	复生神圣屠夫	l
-Adventure action: Raise sacred stalker	复生神圣潜行者	l
-Adventure action: Raise sallow butcher	复生蜡黄屠夫	l
-Adventure action: Raise sallow stalker	复生蜡黄潜行者	l
-Adventure action: Raise sanctified one	复生祝圣之人	l
-Adventure action: Raise sunless corpse	复生无日尸体	l
-Adventure action: Raise sunless hunter	复生无日猎手	l
-Adventure action: Raise sunless slayer	复生无日杀手	l
+Adventure action: Raise rotten butcher	复生了腐烂的屠夫	l
+Adventure action: Raise rotten stalker	复生了腐烂的潜行者	l
+Adventure action: Raise ruined butcher	复生了残破的屠夫	l
+Adventure action: Raise ruined stalker	复生了残破的潜行者	l
+Adventure action: Raise sacred butcher	复生了神圣的屠夫	l
+Adventure action: Raise sacred stalker	复生了神圣的潜行者	l
+Adventure action: Raise sallow butcher	复生了面色蜡黄的屠夫	l
+Adventure action: Raise sallow stalker	复生了面色蜡黄的潜行者	l
+Adventure action: Raise sanctified one	复生了受过祝圣的死者	l
+Adventure action: Raise sunless corpse	复生了不见天日的尸体	l
+Adventure action: Raise sunless hunter	复生了不见天日的猎手	l
+Adventure action: Raise sunless slayer	复生了不见天日的杀戮者	l
 Adventure action: Raise sunless spirit	复生无日灵体	l
 Adventure action: Raise sunless wraith	复生无日怨灵	l
-Adventure action: Raise sunless zombie	复生无日僵尸	l
-Adventure action: Raise wasting corpse	复生衰朽尸体	l
-Adventure action: Raise wasting hunter	复生衰朽猎手	l
-Adventure action: Raise wasting slayer	复生衰朽杀手	l
+Adventure action: Raise sunless zombie	复生了不见天日的僵尸	l
+Adventure action: Raise wasting corpse	复生了日渐枯槁的尸体	l
+Adventure action: Raise wasting hunter	复生了日渐枯槁的猎手	l
+Adventure action: Raise wasting slayer	复生了日渐枯槁的杀戮者	l
 Adventure action: Raise wasting spirit	复生衰朽灵体	l
 Adventure action: Raise wasting wraith	复生衰朽怨灵	l
-Adventure action: Raise wasting zombie	复生衰朽僵尸	l
+Adventure action: Raise wasting zombie	复生了日渐枯槁的僵尸	l
 Adventure action: Write something down	写下内容	l
 Adventure companion: Traveling through	途经：	wl
 Adventure item action: Climb {s} ({p})	攀爬{s}（{p}）	h
@@ -77222,123 +77222,123 @@ A huge monster in the shape of a fox.	一只巨大的狐狸怪。	lP
 A tiny, colorful, long-bodied insect.	一种小型、色彩斑斓的长体昆虫。	lP
 A vile force of darkness has arrived!	一支邪恶的黑暗势力已经到来！	hP
 Acknowledge lack of grim satisfaction	表示没有冷酷的满足	hP
-Adventure action: Raise bitter corpse	复生苦痛尸体	l
-Adventure action: Raise bitter hunter	复生苦痛猎手	l
-Adventure action: Raise bitter slayer	复生苦痛杀手	l
+Adventure action: Raise bitter corpse	复生了满怀怨恨的尸体	l
+Adventure action: Raise bitter hunter	复生了满怀怨恨的猎手	l
+Adventure action: Raise bitter slayer	复生了满怀怨恨的杀戮者	l
 Adventure action: Raise bitter spirit	复生苦痛灵体	l
 Adventure action: Raise bitter wraith	复生苦痛怨灵	l
-Adventure action: Raise bitter zombie	复生苦痛僵尸	l
-Adventure action: Raise bleak butcher	复生凄凉屠夫	l
-Adventure action: Raise bleak stalker	复生凄凉潜行者	l
-Adventure action: Raise buried corpse	复生埋葬尸体	l
-Adventure action: Raise buried hunter	复生埋葬猎手	l
-Adventure action: Raise buried slayer	复生埋葬杀手	l
-Adventure action: Raise buried zombie	复生埋葬僵尸	l
-Adventure action: Raise coffin corpse	复生棺木尸体	l
-Adventure action: Raise coffin hunter	复生棺木猎手	l
-Adventure action: Raise coffin slayer	复生棺木杀手	l
-Adventure action: Raise coffin zombie	复生棺木僵尸	l
-Adventure action: Raise corrupted one	复生腐化之人	l
-Adventure action: Raise crypt butcher	复生地穴屠夫	l
-Adventure action: Raise crypt stalker	复生地穴潜行者	l
-Adventure action: Raise cursed corpse	复生受诅咒的尸体	l
-Adventure action: Raise cursed hunter	复生受诅咒的猎手	l
-Adventure action: Raise cursed slayer	复生受诅咒的杀手	l
+Adventure action: Raise bitter zombie	复生了满怀怨恨的僵尸	l
+Adventure action: Raise bleak butcher	复生了凄凉的屠夫	l
+Adventure action: Raise bleak stalker	复生了凄凉的潜行者	l
+Adventure action: Raise buried corpse	复生了被掩埋的尸体	l
+Adventure action: Raise buried hunter	复生了被掩埋的猎手	l
+Adventure action: Raise buried slayer	复生了被掩埋的杀戮者	l
+Adventure action: Raise buried zombie	复生了被掩埋的僵尸	l
+Adventure action: Raise coffin corpse	复生了棺材里的尸体	l
+Adventure action: Raise coffin hunter	复生了棺材里的猎手	l
+Adventure action: Raise coffin slayer	复生了棺材里的杀戮者	l
+Adventure action: Raise coffin zombie	复生了棺材里的僵尸	l
+Adventure action: Raise corrupted one	复生了被腐化的死者	l
+Adventure action: Raise crypt butcher	复生了地下墓室里的屠夫	l
+Adventure action: Raise crypt stalker	复生了地下墓室里的潜行者	l
+Adventure action: Raise cursed corpse	复生了被诅咒的尸体	l
+Adventure action: Raise cursed hunter	复生了被诅咒的猎手	l
+Adventure action: Raise cursed slayer	复生了被诅咒的杀戮者	l
 Adventure action: Raise cursed spirit	复生受诅咒的灵体	l
 Adventure action: Raise cursed wraith	复生受诅咒的怨灵	l
-Adventure action: Raise cursed zombie	复生受诅咒的僵尸	l
-Adventure action: Raise damned corpse	复生被咒逐的尸体	l
-Adventure action: Raise damned hunter	复生被咒逐的猎手	l
-Adventure action: Raise damned slayer	复生被咒逐的杀手	l
+Adventure action: Raise cursed zombie	复生了被诅咒的僵尸	l
+Adventure action: Raise damned corpse	复生了该死的尸体	l
+Adventure action: Raise damned hunter	复生了该死的猎手	l
+Adventure action: Raise damned slayer	复生了该死的杀戮者	l
 Adventure action: Raise damned spirit	复生被咒逐的灵体	l
 Adventure action: Raise damned wraith	复生被咒逐的怨灵	l
-Adventure action: Raise damned zombie	复生被咒逐的僵尸	l
-Adventure action: Raise death butcher	复生死亡屠夫	l
-Adventure action: Raise death stalker	复生死亡潜行者	l
-Adventure action: Raise dismal corpse	复生阴郁尸体	l
-Adventure action: Raise dismal hunter	复生阴郁猎手	l
-Adventure action: Raise dismal slayer	复生阴郁杀手	l
+Adventure action: Raise damned zombie	复生了该死的僵尸	l
+Adventure action: Raise death butcher	复生了透着死气的屠夫	l
+Adventure action: Raise death stalker	复生了透着死气的潜行者	l
+Adventure action: Raise dismal corpse	复生了阴郁的尸体	l
+Adventure action: Raise dismal hunter	复生了阴郁的猎手	l
+Adventure action: Raise dismal slayer	复生了阴郁的杀戮者	l
 Adventure action: Raise dismal spirit	复生阴郁灵体	l
 Adventure action: Raise dismal wraith	复生阴郁怨灵	l
-Adventure action: Raise dismal zombie	复生阴郁僵尸	l
-Adventure action: Raise doomed corpse	复生劫数已定的尸体	l
-Adventure action: Raise doomed hunter	复生劫数已定的猎手	l
-Adventure action: Raise doomed slayer	复生劫数已定的杀手	l
+Adventure action: Raise dismal zombie	复生了阴郁的僵尸	l
+Adventure action: Raise doomed corpse	复生了在劫难逃的尸体	l
+Adventure action: Raise doomed hunter	复生了在劫难逃的猎手	l
+Adventure action: Raise doomed slayer	复生了在劫难逃的杀戮者	l
 Adventure action: Raise doomed spirit	复生劫数已定的灵体	l
 Adventure action: Raise doomed wraith	复生劫数已定的怨灵	l
-Adventure action: Raise doomed zombie	复生劫数已定的僵尸	l
-Adventure action: Raise empty butcher	复生空无屠夫	l
-Adventure action: Raise empty stalker	复生空无潜行者	l
-Adventure action: Raise faded butcher	复生褪色屠夫	l
-Adventure action: Raise faded stalker	复生褪色潜行者	l
-Adventure action: Raise faint butcher	复生虚弱屠夫	l
-Adventure action: Raise faint stalker	复生虚弱潜行者	l
-Adventure action: Raise fallen corpse	复生堕落尸体	l
-Adventure action: Raise fallen hunter	复生堕落猎手	l
-Adventure action: Raise fallen slayer	复生堕落杀手	l
+Adventure action: Raise doomed zombie	复生了在劫难逃的僵尸	l
+Adventure action: Raise empty butcher	复生了空壳般的屠夫	l
+Adventure action: Raise empty stalker	复生了空壳般的潜行者	l
+Adventure action: Raise faded butcher	复生了褪色的屠夫	l
+Adventure action: Raise faded stalker	复生了褪色的潜行者	l
+Adventure action: Raise faint butcher	复生了虚弱的屠夫	l
+Adventure action: Raise faint stalker	复生了虚弱的潜行者	l
+Adventure action: Raise fallen corpse	复生了陨落的尸体	l
+Adventure action: Raise fallen hunter	复生了陨落的猎手	l
+Adventure action: Raise fallen slayer	复生了陨落的杀戮者	l
 Adventure action: Raise fallen spirit	复生堕落灵体	l
 Adventure action: Raise fallen wraith	复生堕落怨灵	l
-Adventure action: Raise fallen zombie	复生堕落僵尸	l
-Adventure action: Raise fetid butcher	复生恶臭屠夫	l
-Adventure action: Raise fetid stalker	复生恶臭潜行者	l
-Adventure action: Raise forlorn ghoul	复生孤绝食尸鬼	l
+Adventure action: Raise fallen zombie	复生了陨落的僵尸	l
+Adventure action: Raise fetid butcher	复生了散发恶臭的屠夫	l
+Adventure action: Raise fetid stalker	复生了散发恶臭的潜行者	l
+Adventure action: Raise forlorn ghoul	复生了孤苦的食尸鬼	l
 Adventure action: Raise forlorn haunt	复生孤绝游魂	l
 Adventure action: Raise forlorn shade	复生孤绝幽影	l
-Adventure action: Raise frozen corpse	复生冰冻尸体	l
-Adventure action: Raise frozen hunter	复生冰冻猎手	l
-Adventure action: Raise frozen slayer	复生冰冻杀手	l
+Adventure action: Raise frozen corpse	复生了被冰封的尸体	l
+Adventure action: Raise frozen hunter	复生了被冰封的猎手	l
+Adventure action: Raise frozen slayer	复生了被冰封的杀戮者	l
 Adventure action: Raise frozen spirit	复生冰冻灵体	l
 Adventure action: Raise frozen wraith	复生冰冻怨灵	l
-Adventure action: Raise frozen zombie	复生冰冻僵尸	l
-Adventure action: Raise gaunt butcher	复生枯瘦屠夫	l
-Adventure action: Raise gaunt stalker	复生枯瘦潜行者	l
-Adventure action: Raise grave butcher	复生坟墓屠夫	l
-Adventure action: Raise grave stalker	复生坟墓潜行者	l
-Adventure action: Raise hollow corpse	复生空虚尸体	l
-Adventure action: Raise hollow hunter	复生空虚猎手	l
-Adventure action: Raise hollow slayer	复生空虚杀手	l
+Adventure action: Raise frozen zombie	复生了被冰封的僵尸	l
+Adventure action: Raise gaunt butcher	复生了枯瘦的屠夫	l
+Adventure action: Raise gaunt stalker	复生了枯瘦的潜行者	l
+Adventure action: Raise grave butcher	复生了坟墓里的屠夫	l
+Adventure action: Raise grave stalker	复生了坟墓里的潜行者	l
+Adventure action: Raise hollow corpse	复生了空心的尸体	l
+Adventure action: Raise hollow hunter	复生了空心的猎手	l
+Adventure action: Raise hollow slayer	复生了空心的杀戮者	l
 Adventure action: Raise hollow spirit	复生空虚灵体	l
 Adventure action: Raise hollow wraith	复生空虚怨灵	l
-Adventure action: Raise hollow zombie	复生空虚僵尸	l
-Adventure action: Raise mausoleum one	复生陵寝之人	l
-Adventure action: Raise night butcher	复生暗夜屠夫	l
-Adventure action: Raise night stalker	复生暗夜潜行者	l
-Adventure action: Raise profane ghoul	复生亵渎食尸鬼	l
-Adventure action: Raise putrid corpse	复生腐败尸体	l
-Adventure action: Raise putrid hunter	复生腐败猎手	l
-Adventure action: Raise putrid slayer	复生腐败杀手	l
+Adventure action: Raise hollow zombie	复生了空心的僵尸	l
+Adventure action: Raise mausoleum one	复生了陵寝里的死者	l
+Adventure action: Raise night butcher	复生了夜色般幽暗的屠夫	l
+Adventure action: Raise night stalker	复生了夜色般幽暗的潜行者	l
+Adventure action: Raise profane ghoul	复生了亵渎神圣的食尸鬼	l
+Adventure action: Raise putrid corpse	复生了腐臭的尸体	l
+Adventure action: Raise putrid hunter	复生了腐臭的猎手	l
+Adventure action: Raise putrid slayer	复生了腐臭的杀戮者	l
 Adventure action: Raise putrid spirit	复生腐败灵体	l
 Adventure action: Raise putrid wraith	复生腐败怨灵	l
-Adventure action: Raise putrid zombie	复生腐败僵尸	l
-Adventure action: Raise risen butcher	复生再起屠夫	l
-Adventure action: Raise risen stalker	复生再起潜行者	l
-Adventure action: Raise rotten corpse	复生腐烂尸体	l
-Adventure action: Raise rotten hunter	复生腐烂猎手	l
-Adventure action: Raise rotten slayer	复生腐烂杀手	l
+Adventure action: Raise putrid zombie	复生了腐臭的僵尸	l
+Adventure action: Raise risen butcher	复生了复生的屠夫	l
+Adventure action: Raise risen stalker	复生了复生的潜行者	l
+Adventure action: Raise rotten corpse	复生了腐烂的尸体	l
+Adventure action: Raise rotten hunter	复生了腐烂的猎手	l
+Adventure action: Raise rotten slayer	复生了腐烂的杀戮者	l
 Adventure action: Raise rotten spirit	复生腐烂灵体	l
 Adventure action: Raise rotten wraith	复生腐烂怨灵	l
-Adventure action: Raise rotten zombie	复生腐烂僵尸	l
-Adventure action: Raise ruined corpse	复生破败尸体	l
-Adventure action: Raise ruined hunter	复生破败猎手	l
-Adventure action: Raise ruined slayer	复生破败杀手	l
+Adventure action: Raise rotten zombie	复生了腐烂的僵尸	l
+Adventure action: Raise ruined corpse	复生了残破的尸体	l
+Adventure action: Raise ruined hunter	复生了残破的猎手	l
+Adventure action: Raise ruined slayer	复生了残破的杀戮者	l
 Adventure action: Raise ruined spirit	复生破败灵体	l
 Adventure action: Raise ruined wraith	复生破败怨灵	l
-Adventure action: Raise ruined zombie	复生破败僵尸	l
-Adventure action: Raise sacred corpse	复生神圣尸体	l
-Adventure action: Raise sacred hunter	复生神圣猎手	l
-Adventure action: Raise sacred slayer	复生神圣杀手	l
-Adventure action: Raise sacred zombie	复生神圣僵尸	l
-Adventure action: Raise sallow corpse	复生蜡黄尸体	l
-Adventure action: Raise sallow hunter	复生蜡黄猎手	l
-Adventure action: Raise sallow slayer	复生蜡黄杀手	l
+Adventure action: Raise ruined zombie	复生了残破的僵尸	l
+Adventure action: Raise sacred corpse	复生了神圣的尸体	l
+Adventure action: Raise sacred hunter	复生了神圣的猎手	l
+Adventure action: Raise sacred slayer	复生了神圣的杀戮者	l
+Adventure action: Raise sacred zombie	复生了神圣的僵尸	l
+Adventure action: Raise sallow corpse	复生了面色蜡黄的尸体	l
+Adventure action: Raise sallow hunter	复生了面色蜡黄的猎手	l
+Adventure action: Raise sallow slayer	复生了面色蜡黄的杀戮者	l
 Adventure action: Raise sallow spirit	复生蜡黄灵体	l
 Adventure action: Raise sallow wraith	复生蜡黄怨灵	l
-Adventure action: Raise sallow zombie	复生蜡黄僵尸	l
-Adventure action: Raise sepulcher one	复生墓室之人	l
-Adventure action: Raise sunless ghoul	复生无日食尸鬼	l
+Adventure action: Raise sallow zombie	复生了面色蜡黄的僵尸	l
+Adventure action: Raise sepulcher one	复生了墓穴里的死者	l
+Adventure action: Raise sunless ghoul	复生了不见天日的食尸鬼	l
 Adventure action: Raise sunless haunt	复生无日游魂	l
 Adventure action: Raise sunless shade	复生无日幽影	l
-Adventure action: Raise wasting ghoul	复生衰朽食尸鬼	l
+Adventure action: Raise wasting ghoul	复生了日渐枯槁的食尸鬼	l
 Adventure action: Raise wasting haunt	复生衰朽游魂	l
 Adventure action: Raise wasting shade	复生衰朽幽影	l
 Adventure action: Unknown interaction	未知能力	l
@@ -82893,126 +82893,126 @@ A huge woolly mammal with two horns.	一种巨大的长毛哺乳动物，长有�
 A person with the head of a warthog.	一种长着疣猪头的人形生物。	lP
 A {s} diplomat from {e} has arrived.	来自{e1}的{s1}外交官已抵达。	hPt
 Adventure action queue: Shoot weapon	射击
-Adventure action: Raise bitter ghoul	复生苦痛食尸鬼	l
+Adventure action: Raise bitter ghoul	复生了满怀怨恨的食尸鬼	l
 Adventure action: Raise bitter haunt	复生苦痛游魂	l
 Adventure action: Raise bitter shade	复生苦痛幽影	l
-Adventure action: Raise bleak corpse	复生凄凉尸体	l
-Adventure action: Raise bleak hunter	复生凄凉猎手	l
-Adventure action: Raise bleak slayer	复生凄凉杀手	l
+Adventure action: Raise bleak corpse	复生了凄凉的尸体	l
+Adventure action: Raise bleak hunter	复生了凄凉的猎手	l
+Adventure action: Raise bleak slayer	复生了凄凉的杀戮者	l
 Adventure action: Raise bleak spirit	复生凄凉灵体	l
 Adventure action: Raise bleak wraith	复生凄凉怨灵	l
-Adventure action: Raise bleak zombie	复生凄凉僵尸	l
-Adventure action: Raise buried ghoul	复生埋葬食尸鬼	l
-Adventure action: Raise coffin ghoul	复生棺木食尸鬼	l
-Adventure action: Raise cold butcher	复生冰冷屠夫	l
-Adventure action: Raise cold stalker	复生冰冷潜行者	l
-Adventure action: Raise crypt corpse	复生地穴尸体	l
-Adventure action: Raise crypt hunter	复生地穴猎手	l
-Adventure action: Raise crypt slayer	复生地穴杀手	l
-Adventure action: Raise crypt zombie	复生地穴僵尸	l
-Adventure action: Raise cursed ghoul	复生受诅咒的食尸鬼	l
+Adventure action: Raise bleak zombie	复生了凄凉的僵尸	l
+Adventure action: Raise buried ghoul	复生了被掩埋的食尸鬼	l
+Adventure action: Raise coffin ghoul	复生了棺材里的食尸鬼	l
+Adventure action: Raise cold butcher	复生了冰冷的屠夫	l
+Adventure action: Raise cold stalker	复生了冰冷的潜行者	l
+Adventure action: Raise crypt corpse	复生了地下墓室里的尸体	l
+Adventure action: Raise crypt hunter	复生了地下墓室里的猎手	l
+Adventure action: Raise crypt slayer	复生了地下墓室里的杀戮者	l
+Adventure action: Raise crypt zombie	复生了地下墓室里的僵尸	l
+Adventure action: Raise cursed ghoul	复生了被诅咒的食尸鬼	l
 Adventure action: Raise cursed haunt	复生受诅咒的游魂	l
 Adventure action: Raise cursed shade	复生受诅咒的幽影	l
-Adventure action: Raise damned ghoul	复生被咒逐的食尸鬼	l
+Adventure action: Raise damned ghoul	复生了该死的食尸鬼	l
 Adventure action: Raise damned haunt	复生被咒逐的游魂	l
 Adventure action: Raise damned shade	复生被咒逐的幽影	l
-Adventure action: Raise dark butcher	复生黑暗屠夫	l
-Adventure action: Raise dark stalker	复生黑暗潜行者	l
-Adventure action: Raise death corpse	复生死亡尸体	l
-Adventure action: Raise death hunter	复生死亡猎手	l
-Adventure action: Raise death slayer	复生死亡杀手	l
+Adventure action: Raise dark butcher	复生了阴森的屠夫	l
+Adventure action: Raise dark stalker	复生了阴森的潜行者	l
+Adventure action: Raise death corpse	复生了透着死气的尸体	l
+Adventure action: Raise death hunter	复生了透着死气的猎手	l
+Adventure action: Raise death slayer	复生了透着死气的杀戮者	l
 Adventure action: Raise death spirit	复生死亡灵体	l
 Adventure action: Raise death wraith	复生死亡怨灵	l
-Adventure action: Raise death zombie	复生死亡僵尸	l
-Adventure action: Raise dismal ghoul	复生阴郁食尸鬼	l
+Adventure action: Raise death zombie	复生了透着死气的僵尸	l
+Adventure action: Raise dismal ghoul	复生了阴郁的食尸鬼	l
 Adventure action: Raise dismal haunt	复生阴郁游魂	l
 Adventure action: Raise dismal shade	复生阴郁幽影	l
-Adventure action: Raise doomed ghoul	复生劫数已定的食尸鬼	l
+Adventure action: Raise doomed ghoul	复生了在劫难逃的食尸鬼	l
 Adventure action: Raise doomed haunt	复生劫数已定的游魂	l
 Adventure action: Raise doomed shade	复生劫数已定的幽影	l
-Adventure action: Raise empty corpse	复生空无尸体	l
-Adventure action: Raise empty hunter	复生空无猎手	l
-Adventure action: Raise empty slayer	复生空无杀手	l
+Adventure action: Raise empty corpse	复生了空壳般的尸体	l
+Adventure action: Raise empty hunter	复生了空壳般的猎手	l
+Adventure action: Raise empty slayer	复生了空壳般的杀戮者	l
 Adventure action: Raise empty spirit	复生空无灵体	l
 Adventure action: Raise empty wraith	复生空无怨灵	l
-Adventure action: Raise empty zombie	复生空无僵尸	l
-Adventure action: Raise entombed one	复生封陵之人	l
-Adventure action: Raise faded corpse	复生褪色尸体	l
-Adventure action: Raise faded hunter	复生褪色猎手	l
-Adventure action: Raise faded slayer	复生褪色杀手	l
+Adventure action: Raise empty zombie	复生了空壳般的僵尸	l
+Adventure action: Raise entombed one	复生了封在墓中的死者	l
+Adventure action: Raise faded corpse	复生了褪色的尸体	l
+Adventure action: Raise faded hunter	复生了褪色的猎手	l
+Adventure action: Raise faded slayer	复生了褪色的杀戮者	l
 Adventure action: Raise faded spirit	复生褪色灵体	l
 Adventure action: Raise faded wraith	复生褪色怨灵	l
-Adventure action: Raise faded zombie	复生褪色僵尸	l
-Adventure action: Raise faint corpse	复生虚弱尸体	l
-Adventure action: Raise faint hunter	复生虚弱猎手	l
-Adventure action: Raise faint slayer	复生虚弱杀手	l
+Adventure action: Raise faded zombie	复生了褪色的僵尸	l
+Adventure action: Raise faint corpse	复生了虚弱的尸体	l
+Adventure action: Raise faint hunter	复生了虚弱的猎手	l
+Adventure action: Raise faint slayer	复生了虚弱的杀戮者	l
 Adventure action: Raise faint spirit	复生虚弱灵体	l
 Adventure action: Raise faint wraith	复生虚弱怨灵	l
-Adventure action: Raise faint zombie	复生虚弱僵尸	l
-Adventure action: Raise fallen ghoul	复生堕落食尸鬼	l
+Adventure action: Raise faint zombie	复生了虚弱的僵尸	l
+Adventure action: Raise fallen ghoul	复生了陨落的食尸鬼	l
 Adventure action: Raise fallen haunt	复生堕落游魂	l
 Adventure action: Raise fallen shade	复生堕落幽影	l
-Adventure action: Raise fell butcher	复生凶恶屠夫	l
-Adventure action: Raise fell stalker	复生凶恶潜行者	l
-Adventure action: Raise fetid corpse	复生恶臭尸体	l
-Adventure action: Raise fetid hunter	复生恶臭猎手	l
-Adventure action: Raise fetid slayer	复生恶臭杀手	l
+Adventure action: Raise fell butcher	复生了凶恶的屠夫	l
+Adventure action: Raise fell stalker	复生了凶恶的潜行者	l
+Adventure action: Raise fetid corpse	复生了散发恶臭的尸体	l
+Adventure action: Raise fetid hunter	复生了散发恶臭的猎手	l
+Adventure action: Raise fetid slayer	复生了散发恶臭的杀戮者	l
 Adventure action: Raise fetid spirit	复生恶臭灵体	l
 Adventure action: Raise fetid wraith	复生恶臭怨灵	l
-Adventure action: Raise fetid zombie	复生恶臭僵尸	l
-Adventure action: Raise frozen ghoul	复生冰冻食尸鬼	l
+Adventure action: Raise fetid zombie	复生了散发恶臭的僵尸	l
+Adventure action: Raise frozen ghoul	复生了被冰封的食尸鬼	l
 Adventure action: Raise frozen haunt	复生冰冻游魂	l
 Adventure action: Raise frozen shade	复生冰冻幽影	l
-Adventure action: Raise gaunt corpse	复生枯瘦尸体	l
-Adventure action: Raise gaunt hunter	复生枯瘦猎手	l
-Adventure action: Raise gaunt slayer	复生枯瘦杀手	l
+Adventure action: Raise gaunt corpse	复生了枯瘦的尸体	l
+Adventure action: Raise gaunt hunter	复生了枯瘦的猎手	l
+Adventure action: Raise gaunt slayer	复生了枯瘦的杀戮者	l
 Adventure action: Raise gaunt spirit	复生枯瘦灵体	l
 Adventure action: Raise gaunt wraith	复生枯瘦怨灵	l
-Adventure action: Raise gaunt zombie	复生枯瘦僵尸	l
-Adventure action: Raise grave corpse	复生坟墓尸体	l
-Adventure action: Raise grave hunter	复生坟墓猎手	l
-Adventure action: Raise grave slayer	复生坟墓杀手	l
-Adventure action: Raise grave zombie	复生坟墓僵尸	l
-Adventure action: Raise grim butcher	复生阴森屠夫	l
-Adventure action: Raise grim stalker	复生阴森潜行者	l
-Adventure action: Raise hollow ghoul	复生空虚食尸鬼	l
+Adventure action: Raise gaunt zombie	复生了枯瘦的僵尸	l
+Adventure action: Raise grave corpse	复生了坟墓里的尸体	l
+Adventure action: Raise grave hunter	复生了坟墓里的猎手	l
+Adventure action: Raise grave slayer	复生了坟墓里的杀戮者	l
+Adventure action: Raise grave zombie	复生了坟墓里的僵尸	l
+Adventure action: Raise grim butcher	复生了冷酷的屠夫	l
+Adventure action: Raise grim stalker	复生了冷酷的潜行者	l
+Adventure action: Raise hollow ghoul	复生了空心的食尸鬼	l
 Adventure action: Raise hollow haunt	复生空虚游魂	l
 Adventure action: Raise hollow shade	复生空虚幽影	l
-Adventure action: Raise interred one	复生安葬之人	l
-Adventure action: Raise lost butcher	复生迷失屠夫	l
-Adventure action: Raise lost stalker	复生迷失潜行者	l
-Adventure action: Raise night corpse	复生暗夜尸体	l
-Adventure action: Raise night hunter	复生暗夜猎手	l
-Adventure action: Raise night slayer	复生暗夜杀手	l
+Adventure action: Raise interred one	复生了已下葬的死者	l
+Adventure action: Raise lost butcher	复生了迷失的屠夫	l
+Adventure action: Raise lost stalker	复生了迷失的潜行者	l
+Adventure action: Raise night corpse	复生了夜色般幽暗的尸体	l
+Adventure action: Raise night hunter	复生了夜色般幽暗的猎手	l
+Adventure action: Raise night slayer	复生了夜色般幽暗的杀戮者	l
 Adventure action: Raise night spirit	复生暗夜灵体	l
 Adventure action: Raise night wraith	复生暗夜怨灵	l
-Adventure action: Raise night zombie	复生暗夜僵尸	l
-Adventure action: Raise pale butcher	复生苍白屠夫	l
-Adventure action: Raise pale stalker	复生苍白潜行者	l
-Adventure action: Raise putrid ghoul	复生腐败食尸鬼	l
+Adventure action: Raise night zombie	复生了夜色般幽暗的僵尸	l
+Adventure action: Raise pale butcher	复生了苍白的屠夫	l
+Adventure action: Raise pale stalker	复生了苍白的潜行者	l
+Adventure action: Raise putrid ghoul	复生了腐臭的食尸鬼	l
 Adventure action: Raise putrid haunt	复生腐败游魂	l
 Adventure action: Raise putrid shade	复生腐败幽影	l
-Adventure action: Raise returned one	复生归来之人	l
-Adventure action: Raise risen corpse	复生再起尸体	l
-Adventure action: Raise risen hunter	复生再起猎手	l
-Adventure action: Raise risen slayer	复生再起杀手	l
+Adventure action: Raise returned one	复生了归来的死者	l
+Adventure action: Raise risen corpse	复生了复生的尸体	l
+Adventure action: Raise risen hunter	复生了复生的猎手	l
+Adventure action: Raise risen slayer	复生了复生的杀戮者	l
 Adventure action: Raise risen spirit	复生再起灵体	l
 Adventure action: Raise risen wraith	复生再起怨灵	l
-Adventure action: Raise risen zombie	复生再起僵尸	l
-Adventure action: Raise rotten ghoul	复生腐烂食尸鬼	l
+Adventure action: Raise risen zombie	复生了复生的僵尸	l
+Adventure action: Raise rotten ghoul	复生了腐烂的食尸鬼	l
 Adventure action: Raise rotten haunt	复生腐烂游魂	l
 Adventure action: Raise rotten shade	复生腐烂幽影	l
-Adventure action: Raise ruined ghoul	复生破败食尸鬼	l
+Adventure action: Raise ruined ghoul	复生了残破的食尸鬼	l
 Adventure action: Raise ruined haunt	复生破败游魂	l
 Adventure action: Raise ruined shade	复生破败幽影	l
-Adventure action: Raise sacred ghoul	复生神圣食尸鬼	l
-Adventure action: Raise sallow ghoul	复生蜡黄食尸鬼	l
+Adventure action: Raise sacred ghoul	复生了神圣的食尸鬼	l
+Adventure action: Raise sallow ghoul	复生了面色蜡黄的食尸鬼	l
 Adventure action: Raise sallow haunt	复生蜡黄游魂	l
 Adventure action: Raise sallow shade	复生蜡黄幽影	l
-Adventure action: Raise tomb butcher	复生陵墓屠夫	l
-Adventure action: Raise tomb stalker	复生陵墓潜行者	l
-Adventure action: Raise void butcher	复生虚空屠夫	l
-Adventure action: Raise void stalker	复生虚空潜行者	l
+Adventure action: Raise tomb butcher	复生了陵墓里的屠夫	l
+Adventure action: Raise tomb stalker	复生了陵墓里的潜行者	l
+Adventure action: Raise void butcher	复生了空洞的屠夫	l
+Adventure action: Raise void stalker	复生了空洞的潜行者	l
 Adventure companion: In party nearby	队伍中，位于附近	wl
 Adventure environment modifier: salt	含盐的	h
 Adventure item action: Bash down {s}	撞倒{s}	h
@@ -88427,85 +88427,85 @@ A small amphibian with a flat body.	一种身体扁平的小型两栖动物。	l
 Acknowledge lack of disillusionment	表示没有幻灭	hP
 Adventure action queue: Lead animal	牵引动物
 Adventure action queue: Push Object	推动物体
-Adventure action: Raise bleak ghoul	复生凄凉食尸鬼	l
+Adventure action: Raise bleak ghoul	复生了凄凉的食尸鬼	l
 Adventure action: Raise bleak haunt	复生凄凉游魂	l
 Adventure action: Raise bleak shade	复生凄凉幽影	l
-Adventure action: Raise cold corpse	复生冰冷尸体	l
-Adventure action: Raise cold hunter	复生冰冷猎手	l
-Adventure action: Raise cold slayer	复生冰冷杀手	l
+Adventure action: Raise cold corpse	复生了冰冷的尸体	l
+Adventure action: Raise cold hunter	复生了冰冷的猎手	l
+Adventure action: Raise cold slayer	复生了冰冷的杀戮者	l
 Adventure action: Raise cold spirit	复生冰冷灵体	l
 Adventure action: Raise cold wraith	复生冰冷怨灵	l
-Adventure action: Raise cold zombie	复生冰冷僵尸	l
-Adventure action: Raise crypt ghoul	复生地穴食尸鬼	l
-Adventure action: Raise dark corpse	复生黑暗尸体	l
-Adventure action: Raise dark hunter	复生黑暗猎手	l
-Adventure action: Raise dark slayer	复生黑暗杀手	l
+Adventure action: Raise cold zombie	复生了冰冷的僵尸	l
+Adventure action: Raise crypt ghoul	复生了地下墓室里的食尸鬼	l
+Adventure action: Raise dark corpse	复生了阴森的尸体	l
+Adventure action: Raise dark hunter	复生了阴森的猎手	l
+Adventure action: Raise dark slayer	复生了阴森的杀戮者	l
 Adventure action: Raise dark spirit	复生黑暗灵体	l
 Adventure action: Raise dark wraith	复生黑暗怨灵	l
-Adventure action: Raise dark zombie	复生黑暗僵尸	l
-Adventure action: Raise death ghoul	复生死亡食尸鬼	l
+Adventure action: Raise dark zombie	复生了阴森的僵尸	l
+Adventure action: Raise death ghoul	复生了透着死气的食尸鬼	l
 Adventure action: Raise death haunt	复生死亡游魂	l
 Adventure action: Raise death shade	复生死亡幽影	l
-Adventure action: Raise empty ghoul	复生空无食尸鬼	l
+Adventure action: Raise empty ghoul	复生了空壳般的食尸鬼	l
 Adventure action: Raise empty haunt	复生空无游魂	l
 Adventure action: Raise empty shade	复生空无幽影	l
-Adventure action: Raise faded ghoul	复生褪色食尸鬼	l
+Adventure action: Raise faded ghoul	复生了褪色的食尸鬼	l
 Adventure action: Raise faded haunt	复生褪色游魂	l
 Adventure action: Raise faded shade	复生褪色幽影	l
-Adventure action: Raise faint ghoul	复生虚弱食尸鬼	l
+Adventure action: Raise faint ghoul	复生了虚弱的食尸鬼	l
 Adventure action: Raise faint haunt	复生虚弱游魂	l
 Adventure action: Raise faint shade	复生虚弱幽影	l
-Adventure action: Raise fell corpse	复生凶恶尸体	l
-Adventure action: Raise fell hunter	复生凶恶猎手	l
-Adventure action: Raise fell slayer	复生凶恶杀手	l
+Adventure action: Raise fell corpse	复生了凶恶的尸体	l
+Adventure action: Raise fell hunter	复生了凶恶的猎手	l
+Adventure action: Raise fell slayer	复生了凶恶的杀戮者	l
 Adventure action: Raise fell spirit	复生凶恶灵体	l
 Adventure action: Raise fell wraith	复生凶恶怨灵	l
-Adventure action: Raise fell zombie	复生凶恶僵尸	l
-Adventure action: Raise fetid ghoul	复生恶臭食尸鬼	l
+Adventure action: Raise fell zombie	复生了凶恶的僵尸	l
+Adventure action: Raise fetid ghoul	复生了散发恶臭的食尸鬼	l
 Adventure action: Raise fetid haunt	复生恶臭游魂	l
 Adventure action: Raise fetid shade	复生恶臭幽影	l
-Adventure action: Raise forlorn one	复生孤绝之人	l
-Adventure action: Raise gaunt ghoul	复生枯瘦食尸鬼	l
+Adventure action: Raise forlorn one	复生了孤苦的死者	l
+Adventure action: Raise gaunt ghoul	复生了枯瘦的食尸鬼	l
 Adventure action: Raise gaunt haunt	复生枯瘦游魂	l
 Adventure action: Raise gaunt shade	复生枯瘦幽影	l
-Adventure action: Raise grave ghoul	复生坟墓食尸鬼	l
-Adventure action: Raise grim corpse	复生阴森尸体	l
-Adventure action: Raise grim hunter	复生阴森猎手	l
-Adventure action: Raise grim slayer	复生阴森杀手	l
+Adventure action: Raise grave ghoul	复生了坟墓里的食尸鬼	l
+Adventure action: Raise grim corpse	复生了冷酷的尸体	l
+Adventure action: Raise grim hunter	复生了冷酷的猎手	l
+Adventure action: Raise grim slayer	复生了冷酷的杀戮者	l
 Adventure action: Raise grim spirit	复生阴森灵体	l
 Adventure action: Raise grim wraith	复生阴森怨灵	l
-Adventure action: Raise grim zombie	复生阴森僵尸	l
-Adventure action: Raise lost corpse	复生迷失尸体	l
-Adventure action: Raise lost hunter	复生迷失猎手	l
-Adventure action: Raise lost slayer	复生迷失杀手	l
+Adventure action: Raise grim zombie	复生了冷酷的僵尸	l
+Adventure action: Raise lost corpse	复生了迷失的尸体	l
+Adventure action: Raise lost hunter	复生了迷失的猎手	l
+Adventure action: Raise lost slayer	复生了迷失的杀戮者	l
 Adventure action: Raise lost spirit	复生迷失灵体	l
 Adventure action: Raise lost wraith	复生迷失怨灵	l
-Adventure action: Raise lost zombie	复生迷失僵尸	l
-Adventure action: Raise night ghoul	复生暗夜食尸鬼	l
+Adventure action: Raise lost zombie	复生了迷失的僵尸	l
+Adventure action: Raise night ghoul	复生了夜色般幽暗的食尸鬼	l
 Adventure action: Raise night haunt	复生暗夜游魂	l
 Adventure action: Raise night shade	复生暗夜幽影	l
-Adventure action: Raise pale corpse	复生苍白尸体	l
-Adventure action: Raise pale hunter	复生苍白猎手	l
-Adventure action: Raise pale slayer	复生苍白杀手	l
+Adventure action: Raise pale corpse	复生了苍白的尸体	l
+Adventure action: Raise pale hunter	复生了苍白的猎手	l
+Adventure action: Raise pale slayer	复生了苍白的杀戮者	l
 Adventure action: Raise pale spirit	复生苍白灵体	l
 Adventure action: Raise pale wraith	复生苍白怨灵	l
-Adventure action: Raise pale zombie	复生苍白僵尸	l
-Adventure action: Raise profane one	复生亵渎之人	l
-Adventure action: Raise risen ghoul	复生再起食尸鬼	l
+Adventure action: Raise pale zombie	复生了苍白的僵尸	l
+Adventure action: Raise profane one	复生了亵渎神圣的死者	l
+Adventure action: Raise risen ghoul	复生了复生的食尸鬼	l
 Adventure action: Raise risen haunt	复生再起游魂	l
 Adventure action: Raise risen shade	复生再起幽影	l
-Adventure action: Raise sunless one	复生无日之人	l
-Adventure action: Raise tomb corpse	复生陵墓尸体	l
-Adventure action: Raise tomb hunter	复生陵墓猎手	l
-Adventure action: Raise tomb slayer	复生陵墓杀手	l
-Adventure action: Raise tomb zombie	复生陵墓僵尸	l
-Adventure action: Raise void corpse	复生虚空尸体	l
-Adventure action: Raise void hunter	复生虚空猎手	l
-Adventure action: Raise void slayer	复生虚空杀手	l
+Adventure action: Raise sunless one	复生了不见天日的死者	l
+Adventure action: Raise tomb corpse	复生了陵墓里的尸体	l
+Adventure action: Raise tomb hunter	复生了陵墓里的猎手	l
+Adventure action: Raise tomb slayer	复生了陵墓里的杀戮者	l
+Adventure action: Raise tomb zombie	复生了陵墓里的僵尸	l
+Adventure action: Raise void corpse	复生了空洞的尸体	l
+Adventure action: Raise void hunter	复生了空洞的猎手	l
+Adventure action: Raise void slayer	复生了空洞的杀戮者	l
 Adventure action: Raise void spirit	复生虚空灵体	l
 Adventure action: Raise void wraith	复生虚空怨灵	l
-Adventure action: Raise void zombie	复生虚空僵尸	l
-Adventure action: Raise wasting one	复生衰朽之人	l
+Adventure action: Raise void zombie	复生了空洞的僵尸	l
+Adventure action: Raise wasting one	复生了日渐枯槁的死者	l
 Adventure action: Spray jet of fire	喷射火柱	l
 Adventure item action: Attack error	攻击错误	h
 Adventure item action: Break in {s}	破开{s}	h
@@ -93749,41 +93749,41 @@ Acknowledge lack of disappointment	表示没有失望	hP
 Adventure action queue: Suck Blood	吸血
 Adventure action queue: Throw item	投掷物品
 Adventure action target: creatures	生物	h
-Adventure action: Raise bitter one	复生苦痛之人	l
-Adventure action: Raise buried one	复生埋葬之人	l
-Adventure action: Raise coffin one	复生棺木之人	l
-Adventure action: Raise cold ghoul	复生冰冷食尸鬼	l
+Adventure action: Raise bitter one	复生了满怀怨恨的死者	l
+Adventure action: Raise buried one	复生了被掩埋的死者	l
+Adventure action: Raise coffin one	复生了棺材里的死者	l
+Adventure action: Raise cold ghoul	复生了冰冷的食尸鬼	l
 Adventure action: Raise cold haunt	复生冰冷游魂	l
 Adventure action: Raise cold shade	复生冰冷幽影	l
-Adventure action: Raise cursed one	复生受诅咒之人	l
-Adventure action: Raise damned one	复生被咒逐之人	l
-Adventure action: Raise dark ghoul	复生黑暗食尸鬼	l
+Adventure action: Raise cursed one	复生了被诅咒的死者	l
+Adventure action: Raise damned one	复生了该死的死者	l
+Adventure action: Raise dark ghoul	复生了阴森的食尸鬼	l
 Adventure action: Raise dark haunt	复生黑暗游魂	l
 Adventure action: Raise dark shade	复生黑暗幽影	l
-Adventure action: Raise dismal one	复生阴郁之人	l
-Adventure action: Raise doomed one	复生劫数已定之人	l
-Adventure action: Raise fallen one	复生堕落之人	l
-Adventure action: Raise fell ghoul	复生凶恶食尸鬼	l
+Adventure action: Raise dismal one	复生了阴郁的死者	l
+Adventure action: Raise doomed one	复生了在劫难逃的死者	l
+Adventure action: Raise fallen one	复生了陨落的死者	l
+Adventure action: Raise fell ghoul	复生了凶恶的食尸鬼	l
 Adventure action: Raise fell haunt	复生凶恶游魂	l
 Adventure action: Raise fell shade	复生凶恶幽影	l
-Adventure action: Raise frozen one	复生冰冻之人	l
-Adventure action: Raise grim ghoul	复生阴森食尸鬼	l
+Adventure action: Raise frozen one	复生了被冰封的死者	l
+Adventure action: Raise grim ghoul	复生了冷酷的食尸鬼	l
 Adventure action: Raise grim haunt	复生阴森游魂	l
 Adventure action: Raise grim shade	复生阴森幽影	l
-Adventure action: Raise hollow one	复生空虚之人	l
-Adventure action: Raise lost ghoul	复生迷失食尸鬼	l
+Adventure action: Raise hollow one	复生了空心的死者	l
+Adventure action: Raise lost ghoul	复生了迷失的食尸鬼	l
 Adventure action: Raise lost haunt	复生迷失游魂	l
 Adventure action: Raise lost shade	复生迷失幽影	l
-Adventure action: Raise pale ghoul	复生苍白食尸鬼	l
+Adventure action: Raise pale ghoul	复生了苍白的食尸鬼	l
 Adventure action: Raise pale haunt	复生苍白游魂	l
 Adventure action: Raise pale shade	复生苍白幽影	l
-Adventure action: Raise putrid one	复生腐败之人	l
-Adventure action: Raise rotten one	复生腐烂之人	l
-Adventure action: Raise ruined one	复生破败之人	l
-Adventure action: Raise sacred one	复生神圣之人	l
-Adventure action: Raise sallow one	复生蜡黄之人	l
-Adventure action: Raise tomb ghoul	复生陵墓食尸鬼	l
-Adventure action: Raise void ghoul	复生虚空食尸鬼	l
+Adventure action: Raise putrid one	复生了腐臭的死者	l
+Adventure action: Raise rotten one	复生了腐烂的死者	l
+Adventure action: Raise ruined one	复生了残破的死者	l
+Adventure action: Raise sacred one	复生了神圣的死者	l
+Adventure action: Raise sallow one	复生了面色蜡黄的死者	l
+Adventure action: Raise tomb ghoul	复生了陵墓里的食尸鬼	l
+Adventure action: Raise void ghoul	复生了空洞的食尸鬼	l
 Adventure action: Raise void haunt	复生虚空游魂	l
 Adventure action: Raise void shade	复生虚空幽影	l
 Adventure action: Roll into a ball	蜷成一团	l
@@ -98842,17 +98842,17 @@ Adventure action target: creature	生物	h
 Adventure action target: the Void	虚空	h
 Adventure action: Cause dizziness	引发眩晕	l
 Adventure action: Launch ice bolt	发射冰箭	l
-Adventure action: Raise bleak one	复生凄凉之人	l
-Adventure action: Raise crypt one	复生地穴之人	l
-Adventure action: Raise death one	复生死亡之人	l
-Adventure action: Raise empty one	复生空无之人	l
-Adventure action: Raise faded one	复生褪色之人	l
-Adventure action: Raise faint one	复生虚弱之人	l
-Adventure action: Raise fetid one	复生恶臭之人	l
-Adventure action: Raise gaunt one	复生枯瘦之人	l
-Adventure action: Raise grave one	复生坟墓之人	l
-Adventure action: Raise night one	复生暗夜之人	l
-Adventure action: Raise risen one	复生再起之人	l
+Adventure action: Raise bleak one	复生了凄凉的死者	l
+Adventure action: Raise crypt one	复生了地下墓室里的死者	l
+Adventure action: Raise death one	复生了透着死气的死者	l
+Adventure action: Raise empty one	复生了空壳般的死者	l
+Adventure action: Raise faded one	复生了褪色的死者	l
+Adventure action: Raise faint one	复生了虚弱的死者	l
+Adventure action: Raise fetid one	复生了散发恶臭的死者	l
+Adventure action: Raise gaunt one	复生了枯瘦的死者	l
+Adventure action: Raise grave one	复生了坟墓里的死者	l
+Adventure action: Raise night one	复生了夜色般幽暗的死者	l
+Adventure action: Raise risen one	复生了复生的死者	l
 Adventure action: Summon bogeymen	召唤夜妖	l
 Adventure item action: Attack {n}	攻击{n}	h
 Adventure item action: Charge {n}	冲向{n}	h
@@ -103192,14 +103192,14 @@ Adventure action queue: and more	还有更多
 Adventure action: Animate corpse	活化尸体	l
 Adventure action: Cause bleeding	引发出血	l
 Adventure action: Compose a poem	创作诗歌	l
-Adventure action: Raise cold one	复生冰冷之人	l
-Adventure action: Raise dark one	复生黑暗之人	l
-Adventure action: Raise fell one	复生凶恶之人	l
-Adventure action: Raise grim one	复生阴森之人	l
-Adventure action: Raise lost one	复生迷失之人	l
-Adventure action: Raise pale one	复生苍白之人	l
-Adventure action: Raise tomb one	复生陵墓之人	l
-Adventure action: Raise void one	复生虚空之人	l
+Adventure action: Raise cold one	复生了冰冷的死者	l
+Adventure action: Raise dark one	复生了阴森的死者	l
+Adventure action: Raise fell one	复生了凶恶的死者	l
+Adventure action: Raise grim one	复生了冷酷的死者	l
+Adventure action: Raise lost one	复生了迷失的死者	l
+Adventure action: Raise pale one	复生了苍白的死者	l
+Adventure action: Raise tomb one	复生了陵墓里的死者	l
+Adventure action: Raise void one	复生了空洞的死者	l
 Adventure action: Root around in	翻找	l
 Adventure companion: Not visible	不可见	wl
 Adventure companion: Unconscious	失去意识	wl
@@ -126721,7 +126721,7 @@ Purge in {p} during {e}	在{e1}期间，{p1}清洗事件	htEi
 Purge in {p} within {p}	在{p2}，{p1}清洗事件	htEi
 Raid of {p} during {e}.	在{e1}期间，{p1}袭击事件。	htEi
 Raid of {p} within {p}.	在{p2}，{p1}袭击事件。	htEi
-Raised sepulcher zombie	复生墓穴僵尸	w
+Raised sepulcher zombie	复生为墓穴里的僵尸	w
 Region name: bluenesses	碧水	hi
 Release other prisoners	释放其他囚犯	wliP
 Remove this work order.	移除此工单。	hj
@@ -128836,7 +128836,7 @@ Quiet movement (heard)	轻微移动声（听到）	wl
 Raid of {p} during {e}	在{e1}期间，{p1}袭击事件	htEi
 Raid of {p} within {p}	在{p2}，{p1}袭击事件	htEi
 Raise {s} bucket ({s})	升起{s1}的水桶（{s2}）	hPt
-Raised interred slayer	复生埋葬杀手	w
+Raised interred slayer	复生为已下葬的杀戮者	w
 Rampage of {a} at {p}.	在{p1}，{a1}的肆虐事件。	htEi
 Rampage of {a} in {d}.	{d1}年的{a1}的肆虐事件。	htEi
 Rampage of {a} in {p}.	在{p1}，{a1}的肆虐事件。	htEi
@@ -133278,10 +133278,10 @@ Purge in {p} in {p}.	在{p2}，{p1}清洗事件。	htEi
 Put into a container	放入容器	w
 Quickly throw at {n}	快速向{n1}投掷	hPt
 Race of in the wilds	在荒野中，赛跑	hEi
-Raised coffin zombie	复生棺中僵尸	w
-Raised fetid stalker	复生腐臭潜行者	w
-Raised hollow zombie	复生空洞僵尸	w
-Raised rotten corpse	复生腐尸	w
+Raised coffin zombie	复生为棺材里的僵尸	w
+Raised fetid stalker	复生为散发恶臭的潜行者	w
+Raised hollow zombie	复生为空心的僵尸	w
+Raised rotten corpse	复生为腐烂的尸体	w
 Randomize appearance	随机生成外貌
 Randomize background	随机生成背景
 Recognize priesthood	认可祭司团	wi
@@ -136202,7 +136202,7 @@ Raid of {p} in {p}.	在{p2}，{p1}袭击事件。	htEi
 Rainfall X-Variance	降雨量 X 轴差异
 Rainfall Y-Variance	降雨量 Y 轴差异
 Rainfall and Rivers	降雨与河流	hi
-Raised ruined ghoul	复生破败食尸鬼	w
+Raised ruined ghoul	复生为残破的食尸鬼	w
 Ready for slaughter	等待屠宰	w
 Ready to adventure!	准备开始冒险！
 Recruit gains skill	新兵获得技能	w
@@ -139434,7 +139434,7 @@ Existential Crisis	陷入存在危机	w
 Feared as a killer	像杀手一样令人恐惧	w
 Fifth eldest child	第五个孩子	w
 Floor (remembered)	地板（印象中）	wl
-Follower of change	变革追随者	w
+Follower of change	变迁追随者	w
 Fortress mode item	要塞模式物品	w
 Foundations of {b}	{b}基础	hbti
 Full customization	完全自定义
@@ -139584,7 +139584,7 @@ Race of within {p}	在{p1}，赛跑	htEi
 Raid of {p} at {p}	在{p2}，{p1}袭击事件	htEi
 Raid of {p} in {d}	{d1}年的{p1}袭击事件	htEi
 Raid of {p} in {p}	在{p2}，{p1}袭击事件	htEi
-Raised pale slayer	复生苍白杀手	w
+Raised pale slayer	复生为苍白的杀戮者	w
 Rampage in in {p}.	{p1}的肆虐事件。	htEi
 Ramps and channels	坡道和沟渠	hq
 Ramps and channels	坡道和沟渠	w
@@ -143432,7 +143432,7 @@ Loading squads...	正在加载小队……	w
 Lose hold of item	物品脱手	w
 Low spatial sense	空间感知低	wil
 Lower front teeth	下门牙	w
-Maelstrom ancient	漩涡古老者	w
+Maelstrom ancient	漩涡上古之民	w
 Main Ceremony of.	主要仪式。	hEi
 Main: Hot Key {d}	主界面：热键 {d}	wt
 Main: Work orders	主界面：工单	w
@@ -143503,7 +143503,7 @@ Procession in {p}	在{p1}，游行	htEi
 Profession change	职业变更	w
 Quickly shoot {n}	快速射击{n1}	hPt
 Race in the wilds	在荒野中，赛跑	hEi
-Raised coffin one	复生棺中者	w
+Raised coffin one	复生为棺材里的死者	w
 Rampage in in {p}	{p1}的肆虐事件	htEi
 Range: {d} to {d}	范围：{d}～{d}	wt
 Ready to be split	准备好分蜂	wli
@@ -147623,7 +147623,7 @@ Air Race in {p}.	在{p1}，飞行竞赛。	htEi
 Allow Divination	允许占卜
 Already searched	已经搜索过	w
 An oceanic fish.	一种海洋鱼类。	lP
-Ancient of chaos	混沌古老者	w
+Ancient of chaos	混沌上古之民	w
 And what a wind!	而且好大的风！	hPD
 Animal Caretaker	动物护理员	wi
 Animal Dissector	动物解剖员	wi
@@ -152221,7 +152221,7 @@ A Record of {b}	{b}实录	hbti
 Abandoned house	废弃房屋
 Accept as a {s}	接纳为{s1}	hPt
 Accept into {e}	接纳加入{e1}	hPt
-Adept of change	变革行家	w
+Adept of change	变迁秘法师	w
 Affects breath.	影响憋气能力。	w
 Affects skills:	影响以下技能：	w
 Age of Two {s}.	双{s1}时代。	htEi
@@ -152482,8 +152482,8 @@ Race of at {p}.	在{p1}，赛跑。	htEi
 Race of in {d}.	{d1}年的赛跑。	htEi
 Race of in {p}.	在{p1}，赛跑。	htEi
 Race within {p}	在{p1}，赛跑	htEi
-Raised pale one	复生苍白者	w
-Raised tomb one	复生墓穴者	w
+Raised pale one	复生为苍白的死者	w
+Raised tomb one	复生为陵墓里的死者	w
 Rampage of {a}.	{a1}的肆虐事件。	htEi
 Really disband?	确定解散吗？	hP
 Recent thoughts	近期想法	w
@@ -157089,7 +157089,7 @@ Acquire object	获取物品	w
 Add ammunition	添加弹药	w
 Add new burrow	添加新活动区	w
 Adding uniform	添加制式服装	w
-Adept of chaos	混沌行家	w
+Adept of chaos	混沌秘法师	w
 Administrators	管理员	wi
 Adventure mode	冒险模式
 Adventure mode	冒险模式	hq
@@ -157229,7 +157229,7 @@ Imported Goods	进口商品	hH
 In site finder	在地点查找器中	w
 Infamous bully	臭名昭著的恶霸	w
 Infamous thief	名声显赫的盗贼	w
-Infected ghoul	感染食尸鬼	w
+Infected ghoul	受感染的食尸鬼	w
 Is it raining?	在下雨吗？	hPD
 It is burning.	这里灼热难耐。	hP
 It is burning.	这里灼热难耐。	hj
@@ -157257,7 +157257,7 @@ Let's move on.	我们换个话题吧。	hPD
 Load cage trap	装填笼陷阱	wi
 Longland flour	长岛草面粉	wi
 Longland grass	长岛草	wi
-Lord of change	变革领主	w
+Lord of change	变迁领主	w
 Low creativity	创造力低	wil
 Low musicality	乐感低	wil
 Main Ceremony.	主要仪式。	hEi
@@ -158305,12 +158305,12 @@ black bullhead	黑鲶鱼	wi
 black diamonds	黑钻石	wi
 black-cap logs	黑菇原木	wi
 bled to death.	失血而死。	h
-blighted gloom	枯萎的阴霾制	hMi
-blighted gloom	枯萎的阴霾	wim
-blighted smoke	枯萎的烟制	hMi
-blighted smoke	枯萎的烟雾	wim
-blighted vapor	枯萎的蒸气制	hMi
-blighted vapor	枯萎的蒸气	wim
+blighted gloom	染疫的阴霾制	hMi
+blighted gloom	染疫的阴霾	wim
+blighted smoke	染疫的烟制	hMi
+blighted smoke	染疫的烟雾	wim
+blighted vapor	染疫的蒸气制	hMi
+blighted vapor	染疫的蒸气	wim
 bloated tubers	膨地根	wi
 blood amaranth	血苋	wi
 blood-drinking	吸血	h
@@ -159135,12 +159135,12 @@ feeding habits	取食习性	wi
 felling a tree	砍倒一棵树	wi
 field marshals	陆军元帅	hi
 field marshals	陆军元帅	wi
-fiendish gloom	凶恶的阴霾制	hMi
-fiendish gloom	凶恶的阴霾	wim
-fiendish smoke	凶恶的烟制	hMi
-fiendish smoke	凶恶的烟雾	wim
-fiendish vapor	凶恶的蒸气制	hMi
-fiendish vapor	凶恶的蒸气	wim
+fiendish gloom	凶邪的阴霾制	hMi
+fiendish gloom	凶邪的阴霾	wim
+fiendish smoke	凶邪的烟制	hMi
+fiendish smoke	凶邪的烟雾	wim
+fiendish vapor	凶邪的蒸气制	hMi
+fiendish vapor	凶邪的蒸气	wim
 fifth left toe	左脚小趾	h
 fifty thousand	五万	wi
 finely colored	染色工艺精细	hIi
@@ -159569,12 +159569,12 @@ harp seal pups	竖琴海豹幼崽	wi
 harvest master	收获主管	hi
 harvest master	收获主管	wi
 haunting cries	萦绕不去的哭声	wi
-haunting gloom	萦绕的阴霾制	hMi
-haunting gloom	萦绕的阴霾	wim
-haunting smoke	萦绕的烟制	hMi
-haunting smoke	萦绕的烟雾	wim
-haunting vapor	萦绕的蒸气制	hMi
-haunting vapor	萦绕的蒸气	wim
+haunting gloom	萦绕不散的阴霾制	hMi
+haunting gloom	萦绕不散的阴霾	wim
+haunting smoke	萦绕不散的烟制	hMi
+haunting smoke	萦绕不散的烟雾	wim
+haunting vapor	萦绕不散的蒸气制	hMi
+haunting vapor	萦绕不散的蒸气	wim
 having a drink	饮酒	wi
 hazel wood log	榛树原木	wi
 head counselor	首席顾问	hi
@@ -162070,7 +162070,7 @@ Break of dawn	破晓	w
 Breath attack	吐息攻击	w
 Caught in web	被蛛网缠住	w
 Cause trouble	惹是生非	w
-Chaos ancient	混沌古老者	w
+Chaos ancient	混沌上古之民	w
 Check weather	查看天气	w
 Choose X: {s}	选择 X：{s}	wtlx
 Choose Y: {s}	选择 Y：{s}	wtlx
@@ -163018,14 +163018,14 @@ blazing cloth	炽燃的丝绸	wim
 blazing metal	燃烧金属	hMi
 blazing metal	燃烧金属	wim
 bled to death	失血而死	h
-blighted dust	枯萎的灰尘制	hMi
-blighted dust	枯萎的灰尘	wim
-blighted mist	枯萎的薄雾制	hMi
-blighted mist	枯萎的薄雾	wim
-blighted murk	枯萎的暗雾制	hMi
-blighted murk	枯萎的暗雾	wim
-blighted soot	枯萎的煤烟制	hMi
-blighted soot	枯萎的煤烟	wim
+blighted dust	染疫的灰尘制	hMi
+blighted dust	染疫的灰尘	wim
+blighted mist	染疫的薄雾制	hMi
+blighted mist	染疫的薄雾	wim
+blighted murk	染疫的暗雾制	hMi
+blighted murk	染疫的暗雾	wim
+blighted soot	染疫的煤烟制	hMi
+blighted soot	染疫的煤烟	wim
 bloated tuber	膨地根	wi
 blob blisters	洞穴滴团引起的水疱	wi
 blue diamonds	蓝钻石	wi
@@ -163958,14 +163958,14 @@ feather trees	羽毛树	wi
 feathered {s}	覆有羽毛的{s1}	htv
 field marshal	陆军元帅	hi
 field marshal	陆军元帅	wi
-fiendish dust	凶恶的灰尘制	hMi
-fiendish dust	凶恶的灰尘	wim
-fiendish mist	凶恶的薄雾制	hMi
-fiendish mist	凶恶的薄雾	wim
-fiendish murk	凶恶的暗雾制	hMi
-fiendish murk	凶恶的暗雾	wim
-fiendish soot	凶恶的煤烟制	hMi
-fiendish soot	凶恶的煤烟	wim
+fiendish dust	凶邪的灰尘制	hMi
+fiendish dust	凶邪的灰尘	wim
+fiendish mist	凶邪的薄雾制	hMi
+fiendish mist	凶邪的薄雾	wim
+fiendish murk	凶邪的暗雾制	hMi
+fiendish murk	凶邪的暗雾	wim
+fiendish soot	凶邪的煤烟制	hMi
+fiendish soot	凶邪的煤烟	wim
 fierce nature	凶猛的天性	wi
 filthy sludge	污秽的软泥制	hMi
 filthy sludge	污秽的软泥	wim
@@ -164470,7 +164470,7 @@ flowing cloth	飘流的丝绸	wim
 flowing metal	流动金属	hMi
 flowing metal	流动金属	wim
 forked tongue	分叉的舌头	h
-forlorn haunt	孤苦的幽魂	wi
+forlorn haunt	孤苦的游魂	wi
 formed at {p}	在{p1}成立了	ht
 formed in {p}	在{p1}成立了	ht
 former master	前师傅	h
@@ -164587,33 +164587,33 @@ harp seal men	竖琴海豹人	wi
 harp seal pup	竖琴海豹幼崽	wi
 hatred of {a}	憎恨{a1}	ht
 haunting call	瘆人的叫声	wi
-haunting dust	萦绕的灰尘制	hMi
-haunting dust	萦绕的灰尘	wim
-haunting mist	萦绕的薄雾制	hMi
-haunting mist	萦绕的薄雾	wim
+haunting dust	萦绕不散的灰尘制	hMi
+haunting dust	萦绕不散的灰尘	wim
+haunting mist	萦绕不散的薄雾制	hMi
+haunting mist	萦绕不散的薄雾	wim
 haunting moos	瘆人的哞哞叫	wi
-haunting murk	萦绕的暗雾制	hMi
-haunting murk	萦绕的暗雾	wim
-haunting soot	萦绕的煤烟制	hMi
-haunting soot	萦绕的煤烟	wim
+haunting murk	萦绕不散的暗雾制	hMi
+haunting murk	萦绕不散的暗雾	wim
+haunting soot	萦绕不散的煤烟制	hMi
+haunting soot	萦绕不散的煤烟	wim
 head advisors	首席顾问	hi
 head advisors	首席顾问	wi
 head and tail	头尾	wi
 head sclerite	头部硬片	wi
 heinous filth	邪恶的污垢制	hMi
 heinous filth	邪恶的污垢	wim
-heinous gloom	邪恶的阴霾制	hMi
-heinous gloom	邪恶的阴霾	wim
+heinous gloom	凶恶的阴霾制	hMi
+heinous gloom	凶恶的阴霾	wim
 heinous mucus	邪恶的黏液制	hMi
 heinous mucus	邪恶的黏液	wim
 heinous slime	邪恶的黏液制	hMi
 heinous slime	邪恶的黏液	wim
 heinous slush	邪恶的泥浆制	hMi
 heinous slush	邪恶的泥地	wim
-heinous smoke	邪恶的烟制	hMi
-heinous smoke	邪恶的烟雾	wim
-heinous vapor	邪恶的蒸气制	hMi
-heinous vapor	邪恶的蒸气	wim
+heinous smoke	凶恶的烟制	hMi
+heinous smoke	凶恶的烟雾	wim
+heinous vapor	凶恶的蒸气制	hMi
+heinous vapor	凶恶的蒸气	wim
 held a dance.	举行了舞会。	h
 helmet snakes	头盔蛇	wi
 high accident	高阶意外	hi
@@ -165725,12 +165725,12 @@ primeval salt	太古盐	hMi
 primeval salt	太古盐	wim
 primeval wood	太古木	hMi
 primeval wood	太古木材	wim
-profane gloom	亵渎的阴霾制	hMi
-profane gloom	亵渎的阴霾	wim
-profane smoke	亵渎的烟制	hMi
-profane smoke	亵渎的烟雾	wim
-profane vapor	亵渎的蒸气制	hMi
-profane vapor	亵渎的蒸气	wim
+profane gloom	亵渎神圣的阴霾制	hMi
+profane gloom	亵渎神圣的阴霾	wim
+profane smoke	亵渎神圣的烟制	hMi
+profane smoke	亵渎神圣的烟雾	wim
+profane vapor	亵渎神圣的蒸气制	hMi
+profane vapor	亵渎神圣的蒸气	wim
 profaned {p}.	亵渎了{p1}。	ht
 profaning {p}	亵渎{p1}	htEi
 proliferation	增殖	wi
@@ -166752,7 +166752,7 @@ Build temple	建造神殿	P
 Cannot climb	无法攀爬	w
 Cannot stand	无法站立	w
 Ceremony of.	仪式。	hEi
-Chaos cleric	混沌祭司	w
+Chaos cleric	混沌教士	w
 Check smells	检查气味	w
 Cheesemakers	制酪工	wi
 Cheesemaking	制酪	wi
@@ -167268,10 +167268,10 @@ black mambas	黑曼巴蛇	wi
 black pyrope	黑榴石	wi
 black zircon	黑锆石	wi
 blackberries	黑莓	wi
-blighted ash	枯萎的灰烬制	hMi
-blighted ash	枯萎的灰烬	wim
-blighted fog	枯萎的雾制	hMi
-blighted fog	枯萎的雾	wim
+blighted ash	染疫的灰烬制	hMi
+blighted ash	染疫的灰烬	wim
+blighted fog	染疫的雾制	hMi
+blighted fog	染疫的雾	wim
 blizzard man	暴雪魔人	wi
 blizzard men	暴雪魔人	wi
 bloodinesses	残忍	wi
@@ -167400,12 +167400,12 @@ crucifixions	钉刑	wi
 crystal opal	水晶欧泊	wi
 curious pulp	奇异果肉制	hMi
 curious pulp	奇异果肉	wim
-cursed gloom	受诅咒的阴霾制	hMi
-cursed gloom	受诅咒的阴霾	wim
-cursed smoke	受诅咒的烟制	hMi
-cursed smoke	受诅咒的烟雾	wim
-cursed vapor	受诅咒的蒸气制	hMi
-cursed vapor	受诅咒的蒸气	wim
+cursed gloom	被诅咒的阴霾制	hMi
+cursed gloom	被诅咒的阴霾	wim
+cursed smoke	被诅咒的烟制	hMi
+cursed smoke	被诅咒的烟雾	wim
+cursed vapor	被诅咒的蒸气制	hMi
+cursed vapor	被诅咒的蒸气	wim
 dark scarlet	深猩红	wi
 defeated {a}	击败了{a1}	ht
 deinotherium	恐象	wi
@@ -167942,10 +167942,10 @@ feather wood	羽毛树	wi
 fescue grass	细叶草	wi
 fetid sludge	恶臭的软泥制	hMi
 fetid sludge	恶臭的软泥	wim
-fiendish ash	凶恶的灰烬制	hMi
-fiendish ash	凶恶的灰烬	wim
-fiendish fog	凶恶的雾制	hMi
-fiendish fog	凶恶的雾	wim
+fiendish ash	凶邪的灰烬制	hMi
+fiendish ash	凶邪的灰烬	wim
+fiendish fog	凶邪的雾制	hMi
+fiendish fog	凶邪的雾	wim
 fiercenesses	凶猛	wi
 fifth eldest	第五大的	wi
 fifth finger	小指	h
@@ -168701,10 +168701,10 @@ gutter cruor	凝血酒	wi
 half-sibling	同父异母或同母异父的兄弟姐妹	wi
 hallucigenia	怪诞虫	wi
 hatch covers	活动盖板	wi
-haunting ash	萦绕的灰烬制	hMi
-haunting ash	萦绕的灰烬	wim
-haunting fog	萦绕的雾制	hMi
-haunting fog	萦绕的雾	wim
+haunting ash	萦绕不散的灰烬制	hMi
+haunting ash	萦绕不散的灰烬	wim
+haunting fog	萦绕不散的雾制	hMi
+haunting fog	萦绕不散的雾	wim
 hazel leaves	榛叶	wi
 head advisor	首席顾问	hi
 head advisor	首席顾问	wi
@@ -168720,18 +168720,18 @@ hearthperson	亲卫	wi
 hedge bamboo	篱笆竹	wi
 hedgehog man	刺猬人	wi
 hedgehog men	刺猬人	wi
-heinous dust	邪恶的灰尘制	hMi
-heinous dust	邪恶的灰尘	wim
-heinous mist	邪恶的薄雾制	hMi
-heinous mist	邪恶的薄雾	wim
+heinous dust	凶恶的灰尘制	hMi
+heinous dust	凶恶的灰尘	wim
+heinous mist	凶恶的薄雾制	hMi
+heinous mist	凶恶的薄雾	wim
 heinous muck	邪恶的污泥制	hMi
 heinous muck	邪恶的污泥	wim
-heinous murk	邪恶的暗雾制	hMi
-heinous murk	邪恶的暗雾	wim
+heinous murk	凶恶的暗雾制	hMi
+heinous murk	凶恶的暗雾	wim
 heinous ooze	邪恶的污泥制	hMi
 heinous ooze	邪恶的污泥	wim
-heinous soot	邪恶的煤烟制	hMi
-heinous soot	邪恶的煤烟	wim
+heinous soot	凶恶的煤烟制	hMi
+heinous soot	凶恶的煤烟	wim
 held a dance	举行了舞会	h
 helmet snake	头盔蛇	wi
 hempseed oil	大麻籽油	wi
@@ -170009,14 +170009,14 @@ primal stone	原始石	hMi
 primal stone	原始石材	wim
 primeval ice	太古冰	hMi
 primeval ice	太古冰	wim
-profane dust	亵渎的灰尘制	hMi
-profane dust	亵渎的灰尘	wim
-profane mist	亵渎的薄雾制	hMi
-profane mist	亵渎的薄雾	wim
-profane murk	亵渎的暗雾制	hMi
-profane murk	亵渎的暗雾	wim
-profane soot	亵渎的煤烟制	hMi
-profane soot	亵渎的煤烟	wim
+profane dust	亵渎神圣的灰尘制	hMi
+profane dust	亵渎神圣的灰尘	wim
+profane mist	亵渎神圣的薄雾制	hMi
+profane mist	亵渎神圣的薄雾	wim
+profane murk	亵渎神圣的暗雾制	hMi
+profane murk	亵渎神圣的暗雾	wim
+profane soot	亵渎神圣的煤烟制	hMi
+profane soot	亵渎神圣的煤烟	wim
 profaned {p}	亵渎了{p1}	ht
 puddingstone	布丁岩	wi
 puffin chick	海鹦幼崽	wi
@@ -171630,14 +171630,14 @@ curious jam	奇异果酱制	hMi
 curious jam	奇异果酱	wim
 curious wax	奇异蜡制	hMi
 curious wax	奇异蜡	wim
-cursed dust	受诅咒的灰尘制	hMi
-cursed dust	受诅咒的灰尘	wim
-cursed mist	受诅咒的薄雾制	hMi
-cursed mist	受诅咒的薄雾	wim
-cursed murk	受诅咒的暗雾制	hMi
-cursed murk	受诅咒的暗雾	wim
-cursed soot	受诅咒的煤烟制	hMi
-cursed soot	受诅咒的煤烟	wim
+cursed dust	被诅咒的灰尘制	hMi
+cursed dust	被诅咒的灰尘	wim
+cursed mist	被诅咒的薄雾制	hMi
+cursed mist	被诅咒的薄雾	wim
+cursed murk	被诅咒的暗雾制	hMi
+cursed murk	被诅咒的暗雾	wim
+cursed soot	被诅咒的煤烟制	hMi
+cursed soot	被诅咒的煤烟	wim
 cushion cut	枕形切工	wi
 dallisgrass	雀稗草	wi
 damselflies	蓝蜻蛉	wi
@@ -172665,10 +172665,10 @@ head doctor	首席医生	wi
 headscarves	丝巾	wi
 heavy cloth	厚重的丝	hMi
 heavy cloth	厚重的丝绸	wim
-heinous ash	邪恶的灰烬制	hMi
-heinous ash	邪恶的灰烬	wim
-heinous fog	邪恶的雾制	hMi
-heinous fog	邪恶的雾	wim
+heinous ash	凶恶的灰烬制	hMi
+heinous ash	凶恶的灰烬	wim
+heinous fog	凶恶的雾制	hMi
+heinous fog	凶恶的雾	wim
 heinous goo	邪恶的黏稠物制	hMi
 heinous goo	邪恶的稠血	wim
 held by {a}	由{a1}举办	ht
@@ -174189,10 +174189,10 @@ primal salt	原始盐	wim
 primal wood	原始木	hMi
 primal wood	原始木材	wim
 proboscises	长鼻	h
-profane ash	亵渎的灰烬制	hMi
-profane ash	亵渎的灰烬	wim
-profane fog	亵渎的雾制	hMi
-profane fog	亵渎的雾	wim
+profane ash	亵渎神圣的灰烬制	hMi
+profane ash	亵渎神圣的灰烬	wim
+profane fog	亵渎神圣的雾制	hMi
+profane fog	亵渎神圣的雾	wim
 profanities	亵渎	wi
 psephoderma	楯齿龙	wi
 pulled rank	摆出上级的架子施压	h
@@ -175551,10 +175551,10 @@ crow woman	乌鸦人	wi
 crow women	乌鸦人	wi
 cup-bearer	斟酒官	hi
 cup-bearer	斟酒官	wi
-cursed ash	受诅咒的灰烬制	hMi
-cursed ash	受诅咒的灰烬	wim
-cursed fog	受诅咒的雾制	hMi
-cursed fog	受诅咒的雾	wim
+cursed ash	被诅咒的灰烬制	hMi
+cursed ash	被诅咒的灰烬	wim
+cursed fog	被诅咒的雾制	hMi
+cursed fog	被诅咒的雾	wim
 cuttlefish	墨鱼	wi
 danknesses	阴湿	wi
 dark azure	深天青色	wi
@@ -175624,12 +175624,12 @@ entelodons	完齿兽	wi
 eryops man	引螈人	wi
 eryops men	引螈人	wi
 eucalyptus	桉树绿	wi
-evil gloom	邪恶的阴霾制	hMi
-evil gloom	邪恶的阴霾	wim
-evil smoke	邪恶的烟制	hMi
-evil smoke	邪恶的烟雾	wim
-evil vapor	邪恶的蒸气制	hMi
-evil vapor	邪恶的蒸气	wim
+evil gloom	邪异的阴霾制	hMi
+evil gloom	邪异的阴霾	wim
+evil smoke	邪异的烟制	hMi
+evil smoke	邪异的烟雾	wim
+evil vapor	邪异的蒸气制	hMi
+evil vapor	邪异的蒸气	wim
 exaltation	提升	wi
 exalted ox	高尚牛	hi
 excavation	挖掘	wi
@@ -178254,18 +178254,18 @@ vestibules	前庭	wi
 viewed {p}	观赏了{p1}	ht
 vile filth	卑劣的污垢制	hMi
 vile filth	卑劣的污垢	wim
-vile gloom	卑劣的阴霾制	hMi
-vile gloom	卑劣的阴霾	wim
+vile gloom	污浊的阴霾制	hMi
+vile gloom	污浊的阴霾	wim
 vile mucus	卑劣的黏液制	hMi
 vile mucus	卑劣的黏液	wim
 vile slime	卑劣的黏液制	hMi
 vile slime	卑劣的黏液	wim
 vile slush	卑劣的泥浆制	hMi
 vile slush	卑劣的泥地	wim
-vile smoke	卑劣的烟制	hMi
-vile smoke	卑劣的烟雾	wim
-vile vapor	卑劣的蒸气制	hMi
-vile vapor	卑劣的蒸气	wim
+vile smoke	污浊的烟制	hMi
+vile smoke	污浊的烟雾	wim
+vile vapor	污浊的蒸气制	hMi
+vile vapor	污浊的蒸气	wim
 vilenesses	卑劣	wi
 wagon wood	树木	wi
 wall grate	墙壁格栅	wi
@@ -178923,14 +178923,14 @@ entrances	入口	wi
 epidemics	传染病	wi
 espionage	间谍活动	h
 etymology	词源学	h
-evil dust	邪恶的灰尘制	hMi
-evil dust	邪恶的灰尘	wim
-evil mist	邪恶的薄雾制	hMi
-evil mist	邪恶的薄雾	wim
-evil murk	邪恶的暗雾制	hMi
-evil murk	邪恶的暗雾	wim
-evil soot	邪恶的煤烟制	hMi
-evil soot	邪恶的煤烟	wim
+evil dust	邪异的灰尘制	hMi
+evil dust	邪异的灰尘	wim
+evil mist	邪异的薄雾制	hMi
+evil mist	邪异的薄雾	wim
+evil murk	邪异的暗雾制	hMi
+evil murk	邪异的暗雾	wim
+evil soot	邪异的煤烟制	hMi
+evil soot	邪异的煤烟	wim
 execution	实行	wi
 expectant	期待	w
 extremely	极为	wi
@@ -180540,18 +180540,18 @@ very long	很长	wi
 very poor	非常差的	wi
 very tall	非常高挑	wi
 vestibule	前庭	wi
-vile dust	卑劣的灰尘制	hMi
-vile dust	卑劣的灰尘	wim
-vile mist	卑劣的薄雾制	hMi
-vile mist	卑劣的薄雾	wim
+vile dust	污浊的灰尘制	hMi
+vile dust	污浊的灰尘	wim
+vile mist	污浊的薄雾制	hMi
+vile mist	污浊的薄雾	wim
 vile muck	卑劣的污泥制	hMi
 vile muck	卑劣的污泥	wim
-vile murk	卑劣的暗雾制	hMi
-vile murk	卑劣的暗雾	wim
+vile murk	污浊的暗雾制	hMi
+vile murk	污浊的暗雾	wim
 vile ooze	卑劣的污泥制	hMi
 vile ooze	卑劣的污泥	wim
-vile soot	卑劣的煤烟制	hMi
-vile soot	卑劣的煤烟	wim
+vile soot	污浊的煤烟制	hMi
+vile soot	污浊的煤烟	wim
 violators	违反者	wi
 violences	暴力	wi
 virginity	贞洁	wi
@@ -181213,10 +181213,10 @@ equality	平等	wi
 etc. and	等，以及	hq
 euphoric	欣快	w
 evenness	平均	wi
-evil ash	邪恶的灰烬制	hMi
-evil ash	邪恶的灰烬	wim
-evil fog	邪恶的雾制	hMi
-evil fog	邪恶的雾	wim
+evil ash	邪异的灰烬制	hMi
+evil ash	邪异的灰烬	wim
+evil fog	邪异的雾制	hMi
+evil fog	邪异的雾	wim
 exterior	体表	wi
 eyebrows	眉毛	wi
 factions	小派系	wi
@@ -181896,10 +181896,10 @@ universe	宇宙	wi
 upturned	上翘	wi
 vanished	消失了	h
 vengeful	复仇心切	w
-vile ash	卑劣的灰烬制	hMi
-vile ash	卑劣的灰烬	wim
-vile fog	卑劣的雾制	hMi
-vile fog	卑劣的雾	wim
+vile ash	污浊的灰烬制	hMi
+vile ash	污浊的灰烬	wim
+vile fog	污浊的雾制	hMi
+vile fog	污浊的雾	wim
 vile goo	卑劣的黏稠物制	hMi
 vile goo	卑劣的稠血	wim
 vileness	卑劣	wi
