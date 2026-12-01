@@ -1,0 +1,16 @@
+branch	Steam 53.17 RVA	Classic 53.17 RVA	source or condition	rendered output
+panel position	0x3b464a	0x3b1fea	squad schedule editor open	shift panel left 20 tiles, same captions
+prompt	0x3b4767	0x3b2107	selector.context == GIVING_SQUAD_ORDER	Select which burrows to defend.
+no prompt	0x3b476b	0x3b210b	other context	skip prompt
+viewport	0x3b4850	0x3b21f0	first = clamp(scroll_position, 0, max(0, count - capacity))	one row per visible ID, three tiles apart
+empty list	0x3b48b1	0x3b2251	no ID at current index	no row and no empty-state message
+missing burrow	0x3b4985	0x3b2325	lookup of selector.burrow_id[index] returns null	no name or checkbox for this row
+symbol	0x3b498e	0x3b232e	texture available or resolvable from symbol index	draw the burrow symbol if present, no text
+saved name	0x3b4a2a	0x3b23ca	burrow.name at +8 is nonempty	entire stored string, inline or heap
+default name	0x3b4b29	0x3b24c9	burrow.name is empty	Burrow <decimal burrow.id + 1>
+width	0x3b482c	0x3b21cc	count exceeds ten visible rows	21 name cells with scrollbar, otherwise 23
+short name	0x3b4c9a	0x3b263a	length <= name cells	full string
+long name	0x3b4c9f	0x3b263f	length > name cells	keep name cells bytes and overwrite the last three with ...
+name submission	0x3b4d2b	0x3b26cb	both name sources, with or without truncation	one addst call
+selection	0x3b4d34	0x3b26d4	order context, selector.selected[index]	clear or checked artwork, no text
+scrollbar	0x3b4edd	0x3b287d	count exceeds capacity	scrollbar artwork, no text

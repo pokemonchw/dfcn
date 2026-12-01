@@ -97,6 +97,7 @@ static bool native_history_war_selection(uintptr_t collection, int32_t &category
 #include "native_trade_item_hooks.inc"
 #ifdef _WIN32
 #include "native_recenter_capture.inc"
+#include "fortress_burrow_selector.inc"
 #endif
 #include "native_workshop_recipe_hooks.inc"
 #include "native_rich_hooks.inc"

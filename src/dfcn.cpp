@@ -2643,6 +2643,8 @@ struct NativeDrawnTextRow {
 #ifdef _WIN32
     NativeMissionRosterOwner mission_roster_owner{};
     RecenterName recenter_name = RecenterName::Authored;
+    int burrow_name_columns = 0;
+    bool burrow_numbered = false;
     std::shared_ptr<const NativeTalkTargetCaption> talk_target{};
     std::shared_ptr<const NativeRangedTargetCaption> ranged_target{};
     std::shared_ptr<const NativeRecenterFollow> recenter_follow{};
@@ -2675,6 +2677,7 @@ struct NativeDrawnTextRow {
 };
 #ifdef _WIN32
 static void capture_recenter_draw(NativeDrawnTextRow &row);
+static void capture_burrow_selector_name(NativeDrawnTextRow &row);
 #endif
 static std::mutex g_native_drawn_text_mutex;
 static std::vector<NativeDrawnTextRow> g_native_drawn_text_rows;
@@ -3380,6 +3383,9 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
             complete_source.find('\0') == std::string_view::npos &&
             complete_source.find_first_of("\r\n") == std::string_view::npos)
             row.complete_source.assign(complete_source);
+#ifdef _WIN32
+        capture_burrow_selector_name(row);
+#endif
         if (row.caption_source && graphics && !top_layer && !character &&
 #ifdef _WIN32
                 !row.mission_roster_owner.screen &&
@@ -5676,6 +5682,8 @@ private:
     void layout_fortress_unit_chooser(SDL_Renderer *renderer);
 #ifdef _WIN32
     void append_recenter_rows(std::vector<std::string> &rows, std::vector<Match> &matches,
+        int only_y, const unsigned char *screen_override) const;
+    void append_burrow_selector_names(std::vector<std::string> &rows, std::vector<Match> &matches,
         int only_y, const unsigned char *screen_override) const;
 #endif
     void append_fortress_elevation_rows(std::vector<std::string> &rows,
@@ -19321,8 +19329,9 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
     }
     append_native_arena_tree_rows(screen_rows, result, only_y, screen_override);
 #ifdef _WIN32
-    std::vector<Match> recenter_fields;
-    append_recenter_rows(screen_rows, recenter_fields, only_y, screen_override);
+    std::vector<Match> owned_panel_fields;
+    append_recenter_rows(screen_rows, owned_panel_fields, only_y, screen_override);
+    append_burrow_selector_names(screen_rows, owned_panel_fields, only_y, screen_override);
 #endif
     // Windows sends the retained hover document directly to its private
     // tooltip layer. The parent page owns the list choices and biography;
@@ -20177,14 +20186,14 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
         result.insert(result.end(), std::make_move_iterator(text_input_utf8.begin()),
             std::make_move_iterator(text_input_utf8.end()));
 #ifdef _WIN32
-        if (!recenter_fields.empty()) {
+        if (!owned_panel_fields.empty()) {
             std::erase_if(result, [&](const Match &match) {
-                return std::any_of(recenter_fields.begin(), recenter_fields.end(), [&](const Match &field) {
+                return std::any_of(owned_panel_fields.begin(), owned_panel_fields.end(), [&](const Match &field) {
                     return field.y == match.y && match.x < field.x + field.length &&
                         field.x < match.x + match.length;
                 });
             });
-            for (auto &field : recenter_fields)
+            for (auto &field : owned_panel_fields)
                 if (!field.target.empty()) result.push_back(std::move(field));
         }
 #endif

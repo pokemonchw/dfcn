@@ -1915,6 +1915,12 @@ Fortress schedule editor: soldiers to follow	所需的最少	l
 Fortress schedule editor: new order	士兵人数	l
 # The squad sidebar draws this prefix and its live count separately.
 Squad sidebar: At least	至少	l
+# Complete stored burrow names used by the native defense selector.
+Burrow name: Inner Refuge	内部避难所	l
+Burrow name: Upper works	上层作业区	l
+Burrow name: Cavern gas refuge	洞穴毒气避难所	l
+Burrow name: North freight loading shift	北区货运装载班	l
+Burrow name: Sand Collecting Camp	集沙营地	l
 # Minimum participants for each scheduled order; retain the native count.
 At least {d}	至少 {d}	wtl
 # Squad status rows: match the complete phrases before generic No / Off.
