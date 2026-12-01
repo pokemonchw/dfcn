@@ -1,0 +1,202 @@
+--@ module = true
+-- Publish the source, origin and visible slices of actual widget draws.
+-- DFHack always paints the original English, including both tab halves.
+local popup = {intro=true, intro_bar=true, term_box=true}
+local pen = dfhack.pen.parse{fg=COLOR_WHITE}
+
+local function submit(display_list)
+    -- DFCN observes this empty DFHack paint and copies display_list for the
+    -- current frame. Without DFCN the operation paints zero characters.
+    dfhack.screen.paintString(pen, 0, 0, '', false)
+end
+
+local function color(p)
+    if type(p) == 'number' then return p end
+    return p and p.fg and ((p.bold and p.fg < 8) and p.fg+8 or p.fg) or 255
+end
+
+local function cover(fields, rect)
+    local left,right=math.max(rect.x1,rect.clip_x1),math.min(rect.x2,rect.clip_x2)
+    local top,bottom=math.max(rect.y1,rect.clip_y1),math.min(rect.y2,rect.clip_y2)
+    if left>right or top>bottom then return end
+    local count = #fields
+    for i=1,count do
+        local f = fields[i]
+        if f.y >= top and f.y <= bottom and f.left <= right and f.right > left then
+            if f.right > right+1 and f.left < left then
+                local tail = {}
+                for k,v in pairs(f) do tail[k]=v end
+                tail.left = right+1
+                fields[#fields+1] = tail
+            end
+            if f.left < left then f.right = left
+            else f.left = right+1 end
+        end
+    end
+end
+
+function recorder(projection)
+    local installed = setmetatable({}, {__mode='k'})
+    local active
+    local function body(view, dc, original)
+        if not active then return original(view,dc) end
+        if view.frame_background or popup[view.view_id] then cover(active, dc) end
+        local rows = {}
+        local base_string, base_char = dc.string, dc.char
+        local function remember(x,y,text,ink,tab)
+            if type(text)~='string' or #text==0 or #text>2000 or
+                y<dc.clip_y1 or y>dc.clip_y2 or x+#text<=dc.clip_x1 or x>dc.clip_x2 then return end
+            local row=rows[y]
+            if not row then row={highlights={}}; rows[y]=row end
+            -- light_terms repaints a word in a previously written run.
+            if ink==COLOR_LIGHTCYAN then
+                for _,run in ipairs(row) do
+                    if x>=run.x and x+#text<=run.stop then
+                        row.highlights[#row.highlights+1]={text=text,x=x}
+                        return
+                    end
+                end
+            end
+            local run=row[#row]
+            if not run or run.stop~=x or run.mode~=tab then
+                run={x=x,stop=x,mode=tab,ink=ink,words={},parts={}}
+                row[#row+1]=run
+            end
+            run.words[#run.words+1]=text
+            run.parts[#run.parts+1]={x=x,text=text,ink=ink}
+            run.stop=x+#text
+        end
+        dc.string = function(p,text,ink,...)
+            local tab=view.id and view.on_select and view.label==text
+            remember(p.x,p.y,text,color(ink or p.cur_pen),tab and 1 or nil)
+            return base_string(p,text,ink,...)
+        end
+        dc.char = function(p,ch,ink,...)
+            -- TabMask uses numeric character codes, TabBar uses strings.
+            if ink and type(ink) ~= 'number' and (ink.top_of_text or ink.bottom_of_text) then
+                local symbol=ch
+                if type(ch)=='number' and ch>0 and ch<128 then symbol=string.char(ch) end
+                if type(symbol)=='string' and #symbol==1 and symbol:byte()>=32 then
+                    remember(p.x,p.y,symbol,color(ink),view.label and 1 or 2)
+                end
+            end
+            return base_char(p,ch,ink,...)
+        end
+        local ok, err = pcall(original, view, dc)
+        dc.string, dc.char = base_string, base_char
+        if not ok then error(err,0) end
+
+        local function emit(x,y,source,target,mode,ink)
+            if not target and mode ~= 2 and mode ~= 3 then return false end
+            if source:match('^%s*$') then return false end
+            local left, right = math.max(x,dc.clip_x1), math.min(x+#source,dc.clip_x2+1)
+            if left >= right then return false end
+            local text, colors
+            if type(target)=='table' then
+                text,colors=target.text,target.colors
+                if target.prose then ink=COLOR_GREY end
+            elseif target then
+                local glyphs, pens = projection.glyphs(target)
+                text,colors=table.concat(glyphs),table.concat(pens)
+            end
+            if text then
+                for _,mark in ipairs(rows[y].highlights) do
+                    if mark.x>=x and mark.x+#mark.text<=x+#source then
+                        for _,word in ipairs(projection.terms[mark.text:lower()] or {}) do
+                            local a,b=text:find(word,1,true)
+                            if a then
+                                local offset=utf8.len(text:sub(1,a-1))
+                                local length=utf8.len(word)
+                                if offset and length then
+                                    colors=colors:sub(1,offset)..string.rep(string.char(COLOR_LIGHTCYAN),length)
+                                        ..colors:sub(offset+length+1)
+                                end
+                                break
+                            end
+                        end
+                    end
+                end
+            end
+            active[#active+1]={x=x,y=y,left=left,right=right,source=source,target=text or '',
+                colors=colors or '',mode=mode or 0,ink=ink}
+            return true
+        end
+        local function line_hint(y,source)
+            local line
+            if view.get_lines and view.get_scroll then
+                line=view.get_lines()[view.get_scroll()+y-dc.y1+1]
+            elseif view.lines then
+                -- TermBox has a one-row border; HelpBox stores its actual
+                -- English row strings alongside its original piece arrays.
+                if view.view_id=='term_box' then line=view.lines[y-dc.y1]
+                elseif view.letters then
+                    for i,letters in ipairs(view.letters) do
+                        if letters==source then line=view.lines[i]; break end
+                    end
+                end
+            end
+            if line and projection.line_text(line)==source then return projection.rows[line] end
+        end
+        local function emit_run(y,run)
+            local source=table.concat(run.words)
+            local lead,trimmed=source:match('^(%s*)(.-)%s*$')
+            if trimmed=='' then return end
+            local first=run.x+#lead
+            local target=line_hint(y,source) or projection.lookup(trimmed)
+            if not target and rawget(view,'get_note') then
+                local note=view.get_note()
+                if note and note:sub(1,#trimmed)==trimmed then target=projection.lookup(note) end
+            elseif not target and rawget(view,'get_text') then
+                local label=view.get_text()
+                if type(label)=='string' and label:sub(1,#trimmed)==trimmed then target=projection.lookup(label) end
+            end
+            if emit(first,y,trimmed,target,run.mode,run.ink) then return end
+            -- A table row can contain several independent labels and values.
+            -- Leave an unknown value (in particular a name) in the game's font.
+            local cursor=first
+            local function retain(stop)
+                if cursor<stop then
+                    emit(cursor,y,source:sub(cursor-run.x+1,stop-run.x),nil,3,run.ink)
+                end
+            end
+            for _,part in ipairs(run.parts) do
+                local pad,word=part.text:match('^(%s*)(.-)%s*$')
+                local x=part.x+#pad
+                local value=projection.lookup(word)
+                if x>=cursor and emit(x,y,word,value,nil,part.ink) then
+                    retain(x)
+                    cursor=x+#word
+                end
+            end
+            retain(first+#trimmed)
+        end
+        for y,row in pairs(rows) do
+            for _,run in ipairs(row) do emit_run(y,run) end
+        end
+    end
+    local function install(view)
+        if not installed[view] then
+            installed[view]=true
+            local original=view.onRenderBody
+            view.onRenderBody=function(self,dc) return body(self,dc,original) end
+        end
+        for _,child in ipairs(view.subviews or {}) do install(child) end
+    end
+    return function(original,view,dc)
+        install(view)
+        local outer=active
+        active={}
+        local ok,err=pcall(original,view,dc)
+        local fields=active
+        active=outer
+        if not ok then error(err,0) end
+        local packed={}
+        for _,f in ipairs(fields) do
+            if f.left<f.right then
+                packed[#packed+1]=string.pack('<i2i2I2I2BBs2s2s2',f.x,f.y,f.left,f.right,
+                    f.mode,f.ink,f.source,f.target,f.colors)
+            end
+        end
+        if #packed>0 then submit(table.concat(packed)) end
+    end
+end

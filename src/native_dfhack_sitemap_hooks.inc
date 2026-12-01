@@ -1561,6 +1561,38 @@ static bool native_dfhack_notification_list_owner(NativeDfhackLuaState *state,
 
 #include "native_dfhack_control_panel_capture.inc"
 
+// A v2 script can outlive the core that installed it. Let DFHack update
+// that script outside the painter call, so an already open page can shed
+// its cached translated widgets and resume drawing the English source.
+static void refresh_legacy_realms_script(NativeDfhackLuaState *state, std::string_view text) {
+    if (!contains_cjk_utf8(text)) return;
+    static thread_local auto next = std::chrono::steady_clock::time_point{};
+    auto now = std::chrono::steady_clock::now();
+    if (now < next) return;
+    const auto &api = g_native_dfhack_sitemap_lua_api;
+    NativeDfhackLuaDebug frame{};
+    for (int depth = 2; depth <= 8 && api.stack.getstack(state, depth, &frame); ++depth) {
+        if (!api.stack.getinfo(state, "S", &frame)) continue;
+        const auto source = native_dfhack_lua_text(frame.source, 32768);
+        if (!source || !native_dfhack_lua_source_key(*source).ends_with("/internal/living-realms/page_parts.lua"))
+            continue;
+        next = now + std::chrono::seconds(3);
+        NativeDfhackOverlayLuaStackRestore restore{state, api.stack.gettop(state)};
+        static constexpr char refresh[] = R"lua(
+            local name = 'dfcn-living-realms'
+            local path = dfhack.findScript(name)
+            local entry = path and dfhack.internal.scripts[path]
+            local old = entry and entry.env and entry.env.realm_compat
+            if old and old.wrapped and not old.display_only and entry:needs_update() then
+                dfhack.timeout(1, 'frames', function() dfhack.reqscript(name) end)
+            end
+        )lua";
+        if (api.loadbuffer(state, refresh, sizeof(refresh)-1, "=dfcn-realms-update", "t") == 0)
+            api.pcall(state, 0, 0, 0, 0, nullptr);
+        return;
+    }
+}
+
 static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noexcept {
     NativeInputCallbackScope callback;
     try {
@@ -1582,6 +1614,28 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
         if (!stack.getstack(state, 0, &current) || !stack.getinfo(state, "Sf", &current) ||
                 stack.tocfunction(state, -1) != api.paint_string) return;
         stack.settop(state, top);
+        // The extension submits after the actual widgets have drawn. The
+        // paint itself has zero glyphs, including on a game without DFCN.
+        // Copy the explicit display list into the same private frame as its
+        // English source. No callback or Lua object survives this call.
+        size_t paint_length = 0;
+        const char *paint_bytes = stack.tolstring(state, 4, &paint_length);
+        if (!paint_length) {
+            if (!extensions::enabled() || !stack.getstack(state, 1, &painter) ||
+                    !stack.getinfo(state, "S", &painter)) return;
+            const auto path = native_dfhack_lua_text(painter.source, 32768);
+            if (!path || !native_dfhack_lua_source_key(*path).ends_with(
+                    "/scripts_modinstalled/internal/dfcn-living-realms/painter.lua") ||
+                    !native_dfhack_overlay_local(state, painter, "display_list")) return;
+            auto data = native_dfhack_overlay_lua_string(state, -1, 1024 * 1024);
+            if (!data || data->empty()) return;
+            NativeDfhackLayerWriteScope layer;
+            if (layer.valid() && g_native_dfhack_layer_staging.realms_draws.size() < 32)
+                g_native_dfhack_layer_staging.realms_draws.push_back(std::move(*data));
+            return;
+        }
+        if (paint_bytes && static_cast<unsigned char>(*paint_bytes) >= 128)
+            refresh_legacy_realms_script(state, std::string_view(paint_bytes, paint_length));
         if (!stack.getstack(state, 1, &painter) || !stack.getinfo(state, "Slu", &painter) ||
                 painter.nparams != 3 || !painter.isvararg) return;
         const bool profiled_painter = painter.linedefined == 570 &&

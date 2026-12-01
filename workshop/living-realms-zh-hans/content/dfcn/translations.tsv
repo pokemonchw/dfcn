@@ -1,7 +1,5 @@
 # Living Realms 0.4.0 (3848401900). Gameplay text is scoped to the mod in the accompanying JSON catalogs.
 Living Realms	万邦生息	l
-DFHack Living Realms settings tab: Living Realms	万邦生息	l
-DFHack Living Realms settings tab: Realms	万邦	l
 Every site in the world works its own land, sets its own prices and trades what it makes along real roads. Requires DFHack.	世界各地的聚落耕作自己的土地，按供需定价，并沿实际商路交易本地产物。需要 DFHack。	lP
 Every town, fortress and hamlet in your world works its own land, makes real goods, pays its people and trades along real roads. Merchant houses send convoys with real cargo, prices follow supply and demand, every realm mints its own coin, and your fortress trades, borrows, takes orders and sends convoys of its own. Requires DFHack. Start a new world with Living Realms in its mod list. Before removing the mod from a world, switch the economy off on the Living Realms tab of the settings window and save.	城镇、要塞和村庄会耕种土地、生产货物、支付工钱，并沿实际商路贸易。商行派遣满载实货的运输队，物价随供需涨落，各邦自行铸币。要塞可以贸易、借贷、接单，也可以派出自己的运输队。需要 DFHack。请在创建世界时启用 Living Realms。从世界中移除原模组前，需在设置的「万邦生息」页关闭经济功能并保存。	lP
 First public release. The economy of the world and logistics, tested with Dwarf Fortress 53.17 and DFHack 53.17-r1.	首次公开发布，包含世界经济与物流系统。原作者使用 Dwarf Fortress 53.17 和 DFHack 53.17-r1 进行测试。	lP
@@ -45,3 +43,180 @@ DFHack output: Living Realms has no module {s}.	万邦生息没有名为 {s} 的
 DFHack output: Living Realms has no switch {s}.	万邦生息没有名为 {s} 的开关。	l
 DFHack output: Living Realms is not running in this world. {s}	万邦生息未在本世界运行。{s}	l
 DFHack output: Living Realms is not running. Its file {s}.lua is missing or damaged. Install the mod again.	万邦生息未运行，文件 {s}.lua 缺失或损坏。请重新安装原模组。	l
+DFHack output: Living Realms: {s}	万邦生息：{s1}	l
+DFHack output: this is game {s} with DFHack {s}. The mod was tested with game {s} and DFHack {s}.	当前游戏为 {s1}，DFHack 为 {s2}。原作者使用游戏 {s3} 和 DFHack {s4} 测试。	l
+DFHack output: {s} (the game lacks {s})	{s1}（游戏缺少{s2}）	l
+DFHack output: It starts when a fortress is loaded.	载入要塞后即会启动。	l
+DFHack output: It is switched off in this world. "enable living-realms" starts it.	本世界已关闭该模组。输入 enable living-realms 可开启。	l
+DFHack output: It hit an error.	运行时出错。	l
+DFHack output: It hit an error while starting. The DFHack console shows the details.	启动时出错，详见 DFHack 控制台。	l
+DFHack output: The world was last played with a newer version of the mod. Update Living Realms to go on with it.	这个世界上次使用了更新的模组版本。请更新 Living Realms 后继续。	l
+DFHack output: What the mod saved in this world cannot be read. To make the mod start over in this world, run "living-realms reset" in DFHack.	无法读取模组在此世界保存的数据。若要重新开始，可在 DFHack 输入 living-realms reset。	l
+DFHack output: Living Realms hit an error and has stopped until the fortress is loaded again. The DFHack console shows the details.	万邦生息遇到错误，已暂停至下次载入要塞。详见 DFHack 控制台。	l
+DFHack output: Living Realms is running without: {s}. Update Living Realms to get this back.	万邦生息已启动，以下功能暂不可用：{s1}。可更新原模组以恢复。	l
+DFHack output: Living Realms {s}	万邦生息 {s1}	l
+DFHack output: {s} needs the {s}. Switch the {s} on first.	{s1}需要{s2}。请先开启{s3}。	l
+DFHack output: Suggestions come with {s}. Switch {s} on first.	官员建议需要{s1}。请先开启{s2}。	l
+DFHack output: Needs {s}, which is switched off.	需先开启{s1}。	l
+DFHack output: It needs {s}, which is switched off in this world, and cannot run without it.	此功能依赖{s1}。请先在本世界开启该功能。	l
+DFHack output: It runs without {s}: this version of the game lacks what they read. Update Living Realms to get this back.	当前游戏版本缺少所需数据，以下功能暂不可用：{s1}。可更新原模组以恢复。	l
+DFHack output: Its file {s} is {s}. Install the mod again.	文件 {s1} {s2}。请重新安装原模组。	l
+DFHack output: Its file {s} cannot be used: {s}. Install the mod again.	无法使用文件 {s1}：{s2}。请重新安装原模组。	l
+DFHack output: This version of the game or of DFHack lacks something the mod reads ({s}). Update Living Realms, or play this world without it.	此版本游戏或 DFHack 缺少模组所需的数据（{s1}）。可更新模组，或关闭模组继续游戏。	l
+DFHack output: Living Realms could not put back all that {s} changed in the game; the world keeps it as it is now.	万邦生息未能完全恢复{s1}所作的改动，世界将保留现状。	l
+DFHack output: The world names version {s} of the mod. The files of version {s} run in it.	世界记录的模组版本为 {s1}，当前运行的文件版本为 {s2}。	l
+DFHack output: Living Realms: Not running. {s}	万邦生息：未运行。{s1}	l
+DFHack output: {s}: switched off in this world.	{s1}：已在本世界关闭。	l
+DFHack output: {s}: not running. It needs the {s}, which is switched off.	{s1}：未运行，所需的{s2}已关闭。	l
+DFHack output: Running without: {s}.	暂缺功能：{s1}。	l
+DFHack output: Cost: {s} microseconds per tick on average over {d} ticks, longest tick {d} ms, longest hand-over to the save {d} ms.	耗时：统计{d1}刻，平均每刻{s1}微秒，单刻最长{d2}毫秒，提交存档最长{d3}毫秒。	l
+DFHack output: {s} {d} runs, {s} microseconds each, longest {d} ms	{s1}：执行{d1}次，每次{s2}微秒，最长{d2}毫秒	l
+DFHack output: This makes Living Realms forget everything it saved in this world and read the world again. What it changed in the game is put back first, as far as its save still tells.	此操作会清除万邦生息在本世界保存的全部数据，再次读取世界。模组会先按现存记录尽可能撤销对游戏的改动。	l
+DFHack output: ; in winter none can be reached	，冬季无集市可达	l
+DFHack output: ; in winter site {d}, {s} days away	，冬季最近的是聚落{d1}，距此{s1}天	l
+DFHack output: , and {s} in winter	，冬季为{s1}天	l
+DFHack output: site {d} for civilization {d}	文明{d2}的聚落{d1}	l
+DFHack output: realm {d} by {d}	邦国{d1}的货币由{d2}家持有	l
+DFHack output value: missing	缺失	l
+DFHack output value: damaged	损坏	l
+DFHack output: has called for its merchants	已召集商人	l
+DFHack output: has its merchants at the fort	的商人已抵达要塞	l
+DFHack output: has its cargo laid out at the depot	已在贸易站卸下货物	l
+DFHack output: has its merchants leaving the fort	的商人正离开要塞	l
+DFHack output: Living Realms: not found: {s}	万邦生息：未找到：{s1}	l
+DFHack output: could not put back all that {s} changed in the game.	未能完全恢复{s1}对游戏所作的改动。	l
+DFHack output: Caravans: {d} at the fort carry the prices of their home; {d} were priced since the load.	商队：要塞有{d1}支商队沿用家乡物价，自载入以来已为{d2}支定价。	l
+DFHack output: Caravans: {d} at the fort are the merchants of convoys and carry the prices of the fort's own market.	商队：要塞有{d1}支运输商队，按要塞本地市价交易。	l
+DFHack output: Coin: {d} holders hold {d} coins of {d} realms; {d} pairs owe each other {d} in change; since the load {d} coins struck from {d} bars, {d} changed by the merchant houses and {d} melted; {d} times a site left a metal unstruck where its coins were worth less than the bar and its fuel, and {d} times one struck nothing while the coin of its realm fell fast.	货币：{d1}名持有人共有{d2}枚钱币，来自{d3}个邦国。{d4}对账户互欠找零{d5}。载入以来，用{d7}锭金属铸成{d6}枚钱币，商行兑换{d8}枚，熔回{d9}枚。因铸币所得不抵金属和燃料成本而放弃铸造某金属{d10}次，因本币急速贬值而完全停铸{d11}次。	l
+DFHack output: Comfort: {d} sites by the standard of living of their last round: {s}.	生活水平：上轮统计共{d1}处聚落，分布为{s1}。	l
+DFHack output: Orders: {d} standing orders between {d} merchant houses and {d} sites; since the load {d} made, {d} seasons delivered, {d} skipped and {d} orders fulfilled; {d} broken by the houses, which paid {d} in penalties, and {d} by the sites, which paid {d} and owe the houses {d} more.	订单：{d2}家商行与{d3}处聚落共有{d1}份长期订单。载入以来新签{d4}份，交付{d5}季，跳过{d6}季，完成{d7}份。商行违约{d8}份，赔付{d9}；聚落违约{d10}份，赔付{d11}，另欠商行{d12}。	l
+DFHack output: Convoys: {d} on the road with {d} animals, {d} wagons and {d} people, carrying goods worth {d} and {d} in coin; {d} left with {d} {s} and {d} came home since the load, and {d} of their people died of hunger.	运输队：在途{d1}支，有{d2}头牲畜、{d3}辆车和{d4}人，货值{d5}，携币{d6}。载入以来出发{d7}支、人员{d8}人，返乡{d9}支，途中饿死{d10}人。	l
+DFHack output: Convoys: made up without {s}: {s}.	运输队：组队时缺少{s1}：{s2}。	l
+DFHack output: Dangers: {s} and {s} with {s} threaten the roads; read in {d} ms over {d} frames, the longest piece of it {d} ms.	险情：{s1}与{s2}威胁商路，其中有{s3}。用{d2}帧、{d1}毫秒读完，最长一段{d3}毫秒。	l
+DFHack output: Dangers: the game has no dwarf to weigh a great beast against, so no lair counts.	险情：游戏中找不到可用于比较巨兽实力的矮人，故未统计巢穴。	l
+DFHack output: Dangers: mercenary companies live at {s}.	险情：有佣兵团驻扎的聚落为{s1}。	l
+DFHack output: Dangers: being read again; those before stay in use.	险情：正在重新读取，暂用上次资料。	l
+DFHack output: Dangers: still being read.	险情：仍在读取。	l
+DFHack output: Dangers: {s} since the load, in which {s} of the convoys fell and the camps lost {d}; the hoards of {s} hold goods worth {d}, {s} and {d} at face value in {s}.	险情：载入以来有{s1}，运输队损失{s2}，营地损失{d1}人。{s3}处的掠夺物中有价值{d2}的货物、{s4}，以及{s5}内面值{d3}的钱币。	l
+DFHack output: Dangers: since the load the camps spent {d} at face value of their hoards' coin at the markets nearest them.	险情：载入以来，各营地在最近的集市花掉面值{d1}的赃款。	l
+DFHack output: Fort convoy: {d} on the road; since the load {d} ordered, {d} called off, {d} turned away at the depot and {d} home.	要塞运输队：目前{d1}支在途。载入以来已委托{d2}支，取消{d3}支，在贸易站被拒{d4}支，返乡{d5}支。	l
+DFHack output: Fort convoy: since the load {d} {s} of the dangers on the road; {d} {s} ended for want of carriers and {d} with nobody left.	要塞运输队：载入以来遇袭{d1}次，{d2}次因运力不足而终止，{d3}次全军覆没。	l
+DFHack output: Deals: the dealings wait for the fort's first meeting with the liaison of its civilization.	往来账：要塞首次会见本文明联络员后才开放商行业务。	l
+DFHack output: Deals: {d} {s} with the houses; the fort owes {s} on loans and for deliveries and carriers and is owed {s}; {d} {s} of goods on the road; its record is {s}.	往来账：现有{d1}份商行订单。贷款、货款和运费共欠{s2}，应收{s3}。在途货物{d2}批。信用倍数{s5}。	l
+DFHack output: Deals: the {s} with {d} {s} {s}, as {s} not serve the fort now.	往来账：因商行目前停止服务，已有{d1}家商行的账户暂停结算。	l
+DFHack output: Fort: {d} kinds of goods in the stores, {d} units, {d} of them set aside, counted {d} days ago; {d} coins; other things worth {d}.	要塞：{d4}天前盘点，共{d1}种货物、{d2}份，其中{d3}份已搁置。有{d5}枚钱币，其他物品价值{d6}。	l
+DFHack output: Fort: the goods in the stores are being counted.	要塞：正在盘点库存。	l
+DFHack output: Fort: the books hold {d} {s} over {d} days, and {d} closed {s}.	要塞：账上有{d1}笔记录，涵盖{d2}天，另有{d3}季已结账。	l
+DFHack output: Fort: the goods of {d} earlier {s} wait until people hold {s}.	要塞：{d1}座旧要塞的货物须等聚落重新有人定居后再处理。	l
+DFHack output: Fort: this version of the game has no items of the kinds {s}, so the count leaves them out.	要塞：本版本没有下列物品类别，盘点时已略过：{s1}。	l
+DFHack output: Fort: this version of the game does not tell who holds an office, so the count passes for kept by a bookkeeper.	要塞：本版本无法读取任职者，视为已有簿记员。	l
+DFHack output: Fort: this version of the game does not tell the skill of an office's holder, so a bookkeeper passes for skilled enough to reckon ahead.	要塞：本版本无法读取官员技能，视为簿记员已能推算余量。	l
+DFHack output: Fort: this version of the game does not tell the ages and births of the fort's people, so the reckoning counts no child or birth to come.	要塞：本版本无法读取居民年龄和出生情况，推算时未计入成长和新生人口。	l
+DFHack output: Fort: this version of the game does not tell where food spoils, so nothing is told to lie where it spoils.	要塞：本版本无法读取食物在哪些地方腐坏，暂不报告腐坏风险。	l
+DFHack output: Fort: this version of the game does not tell the cap on the fort's people, so the reckoning holds newcomers to no cap.	要塞：本版本无法读取人口上限，推算新来者时不设上限。	l
+DFHack output: Fort: this version of the game does not tell what can be eaten as it lies, so all food passes for ready to eat.	要塞：本版本无法判断哪些食物可直接食用，暂将所有食物视为即食。	l
+DFHack output: Depot: {d} merchant {s} the fort ({s}); the convoys of {d} of them come in place of the game's caravans.	贸易站：{d1}家商行为要塞服务（{s2}），其中{d2}家的运输队代替原版商队到访。	l
+DFHack output: Depot: no merchant house serves the fort.	贸易站：暂无商行为要塞服务。	l
+DFHack output: Depot: a convoy of site {d} {s}.	贸易站：聚落{d1}的运输队{s1}。	l
+DFHack output: Depot: the merchants of convoys bring the game's own goods: the game or DFHack lacks what laying out a cargo takes.	贸易站：游戏或 DFHack 缺少卸货所需功能，运输队商人改带原版货物。	l
+DFHack output: Depot: {d} {s} laid out at the depot since the load: {d} units of the game's goods kept, {d} made, {d} items taken away, {d} coins laid out; the last took {s} ms on {d} {s}.	贸易站：载入以来已卸{d1}批货。保留原版货物{d2}份，新建{d3}件，移走{d4}件，摆出{d5}枚钱币。最近一次用{d6}帧、{s2}毫秒。	l
+DFHack output: Depot: since the load {d} stock {s} looked at ahead for whether merchants can lay {s} out at the depot, in {d} ms over {d} {s}, the longest piece {d} ms; {d} more as {s} asked for.	贸易站：载入以来已预查{d1}条库存能否卸货，用{d2}毫秒、{d3}帧，最长一段{d4}毫秒；另有{d5}条按需查询。	l
+DFHack output: Depot: the merchants of convoys deal in goods alone: coin does not run, or the game or DFHack lacks what dealing in it takes.	贸易站：未启用货币或游戏、DFHack 缺少相关功能，运输队商人仅以物易物。	l
+DFHack output: Depot: since the load the merchants of convoys changed {d} coins of the fort's for {d} of theirs, and put {d} they could not change down beside the depot.	贸易站：载入以来商人收下要塞的{d1}枚钱币，交付本币{d2}枚，并将无法兑换的{d3}枚放在站旁。	l
+DFHack output: Depot: the fort hands no goods to the merchants of convoys outside the trade: the game or DFHack lacks what that takes.	贸易站：游戏或 DFHack 缺少所需功能，要塞无法在交易以外向运输队交货。	l
+DFHack output: Depot: since the load the fort handed {d} {s} of goods and {d} {s} to the merchants of convoys outside the trade, and they handed it {d} {s}.	贸易站：载入以来要塞在常规交易外向运输队交付货物{d1}份、钱币{d2}枚，收到钱币{d3}枚。	l
+DFHack output: Depot: since the load the fort sent {d} {s} of goods along with convoys.	贸易站：载入以来要塞已委托运输队代售{d1}份货物。	l
+DFHack output: Depot: since the load the merchants of convoys paid the fort {s} in their coin of what their houses owed it.	贸易站：载入以来运输队商人已用本币向要塞偿还欠款{s1}。	l
+DFHack output: Depot: since the load the fort borrowed {s} of the merchant houses and was promised {s} more, left {s} with them and was paid back {s}, in their coin.	贸易站：载入以来要塞向商行借入{s1}，另获承诺{s2}，存入{s3}，收回{s4}，均以商行本币计。	l
+DFHack output: Depot: since the load the fort gave the merchants of convoys more than it took in {d} {s} at the trade window: it paid {s} of what it owed their houses, in their coin, and they gained {s} beyond it, in the game's unit.	贸易站：载入以来，要塞在{d1}笔交易中多付，折抵商行本币欠款{s2}。其余部分按游戏单位计，让商人额外获利{s3}。	l
+DFHack output: Depot: a trade that gives more than it takes pays nothing of what the fort owes: the game lacks what reading the trade window takes.	贸易站：游戏缺少读取交易窗口的功能，多付的货款无法折抵欠款。	l
+DFHack output: Depot: since the load {d} {s} of the page of the dealings {s} done once the trade window closed, in full or in part, and nothing of {d}.	贸易站：载入以来，关闭交易窗口后已全部或部分办理{d1}项委托，另有{d2}项未能办理。	l
+DFHack output: Depot: the fort places no orders with the merchant houses: the game lacks what laying out their deliveries takes.	贸易站：游戏缺少卸下订货所需功能，要塞无法向商行订货。	l
+DFHack output: Depot: since the load the fort placed {d} {s} with the merchant houses, and their convoys brought it {d} {s} of goods on its orders.	贸易站：载入以来要塞向商行下单{d1}份，其运输队已依约送达{d2}份货物。	l
+DFHack output: Depot: since the load the fort accepted {d} {s} of the merchant houses and handed their convoys {d} {s} of goods on them.	贸易站：载入以来要塞承接商行订单{d1}份，已向运输队交付{d2}份货物。	l
+DFHack output: Depot: no work order is placed for the deliveries the fort owes: the game lacks what reading its work orders takes, or DFHack its tool for them.	贸易站：游戏或 DFHack 缺少处理工单的功能，无法为待交货物自动下单。	l
+DFHack output: Depot: since the load {d} {s} placed for the deliveries the fort owes, for {d} {s}.	贸易站：载入以来为交货开出{d1}份工单，共{d2}项任务。	l
+DFHack output: Depot: since the load {d} {s} between the fort and the merchant houses {s} broken and {d} {s} skipped.	贸易站：载入以来要塞与商行之间有{d1}份订单违约，跳过{d2}次交货。	l
+DFHack output: Depot: convoys go home with the cargo of their record: the game lacks what seeing what leaves with their merchants takes.	贸易站：游戏缺少读取离站货物所需功能，返程货物取自运输队账目。	l
+DFHack output: Depot: since the load {d} {s} home with what left with {s} merchants: {d} units of goods, {d} coins and other things worth {d}; {d} {s} of theirs stayed behind.	贸易站：载入以来有{d1}支队伍带着实际离站货物返乡，含{d2}份货物、{d3}枚钱币及价值{d4}的其他物品。另有{d5}件物品留在要塞。	l
+DFHack output: Depot: {d} coins of realms were lost at the fort, other than to merchants.	贸易站：各邦钱币在要塞损失{d1}枚，商人带走的除外。	l
+DFHack output: Depot: {d} {s} the fort since the load; {d} of them could not reach the depot and went home.	贸易站：载入以来有{d1}支队伍到访，其中{d2}支无法抵达贸易站，已返乡。	l
+DFHack output: Depot: since the load the fort's own convoy ended {d} {s} at the depot and was turned away {d} {s}; it laid out {d} {s} of goods and {d} {s} there as the fort's.	贸易站：载入以来要塞运输队在站内完成{d1}次任务，被拒{d2}次，交回{d3}份货物和{d4}枚钱币。	l
+DFHack output: Depot: since the load {d} {s} of the fort's own civilization went whatever {s} gained, and {s} bore {s} of what {s} to lose.	贸易站：载入以来本文明商队有{d1}次不计收益也出行，并承担了预计损失中的{s4}。	l
+DFHack output: Depot: since the load the caravan of the fort's own civilization was planned again {d} {s} where no convoy had come by the middle of its season.	贸易站：本文明运输队到季中仍未到访，已重新安排商队{d1}次。	l
+DFHack output: Growth: since the load {d} people died of hunger and {d} moved to a better site.	人口变动：载入以来有{d1}人饿死，{d2}人迁往条件更好的聚落。	l
+DFHack output: Loans: {d} accounts owe {d} and {d} in arrears; {d} merchant houses hold {d} of the {d} they opened with; {d} loans written off since the load.	贷款：{d1}个账户共欠{d2}，逾期{d3}。{d4}家商行现持{d5}，期初为{d6}。载入以来核销贷款{d7}笔。	l
+DFHack output: Savings: the households of {d} sites keep {d} with the merchant houses, and {d} of interest is due to them.	储蓄：{d1}处聚落的家庭在商行存有{d2}，商行应付利息{d3}。	l
+DFHack output: Map marks: not drawn, as the game names none of their art.	地图标记：游戏缺少所需图像，未绘制标记。	l
+DFHack output: Map marks: dangers not marked, as the game names no art of their box.	地图标记：游戏缺少险情框图像，未标记危险。	l
+DFHack output: Metals: the lists of {d} civilizations follow what their sites hold; written {d} times since the load.	金属：{d1}个文明的金属清单按当地库存更新，载入以来写入{d2}次。	l
+DFHack output: Money: {d} sites keep accounts, with {d} in their treasuries and {d} in the purses of their households; {d} treasuries and {d} purses owe.	货币：{d1}处聚落设有账目，库藏{d2}，家庭钱袋共有{d3}。负债的有{d4}个金库和{d5}个钱袋。	l
+DFHack output: Wages: a worker earned {s} a day at the middle site in its last round.	工资：上轮统计中，处于中位数的聚落每名工人日薪{s1}。	l
+DFHack output: News: no traveller has brought news yet.	消息：尚无旅人带来消息。	l
+DFHack output: News: the fort has news of {d} sites, the newest of day {d} of year {d}; the last report named {d} changes.	消息：要塞掌握{d1}处聚落的见闻，最新为{d3}年第{d2}天。上次简报列出{d4}项变化。	l
+DFHack output: News: {d} convoys on the way carry news; since the load {d} convoys brought the news they carried and {d} waves of migrants came, {d} of them from a site of the mod's count.	消息：在途有{d1}支运输队带有消息。载入以来{d2}支运输队捎来见闻，另有{d3}批移民，其中{d4}批来自已计入统计的聚落。	l
+DFHack output: News: without {s}, migrants bring no news.	消息：缺少{s1}，移民无法带来消息。	l
+DFHack output: News: the fort has news of {d} dangers of the road; {d} convoys on the way carry news of dangers, and since the load {d} told of them.	消息：要塞已知{d1}处商路危险，在途有{d2}支运输队掌握险情，载入以来有{d3}支带来报告。	l
+DFHack output: News: without {s}, nobody tells of the dangers of the road.	消息：缺少{s1}，无法获知商路险情。	l
+DFHack output: People: the mod's own rules added {d} people and took away {d} at {d} sites.	人口：模组在{d3}处聚落合计增加{d1}人、减少{d2}人。	l
+DFHack output: People: this version of the game does not tell the ages of the fort's people, so its babies count among those who eat and drink.	人口：本版本无法读取要塞居民年龄，婴儿也计入粮食和酒水需求。	l
+DFHack output: People: takes that asked for more people than lived at the site: {d}, for {d} more in all; each was cut to those who lived there (counted since the load, not saved).	人口：有{d1}次请求调出的人口超出当地实际人数，共超出{d2}人，均已按实际人数调整。此数自载入起统计，不写入存档。	l
+DFHack output: Reserves: {d} merchant houses judged the coin they keep, {d} chose the coin of another realm{s}; their reserves keep {d} in the coin of other realms, of which they hold {d}; the houses hold {d} of other realms' coin beyond what their sites need.	准备金：{d1}家商行重估储备币，其中{d2}家选择外币{s1}。准备金中以外币计{d3}，持有这些外币共{d4}；超出本地需求的外币为{d5}。	l
+DFHack output: Roads: {s} with a road, {d} of them built by the markets: {d} whole, {d} behind and {d} broken.	道路：{s1}已有道路，其中{d1}格由集镇修建。完好{d2}格，失养{d3}格，损坏{d4}格。	l
+DFHack output: Roads: in year {d} the markets paid {d} in coin for {s} of labour and used {s}, {d} stone and {d} wood. Tiles kept: {d}, fallen behind: {d}, broken: {d}, built: {d}, mended: {d}.	道路：{d1}年，各集镇为{s1}的劳务支付{d2}钱币，耗用{s2}、石料{d3}、木材{d4}。养护{d5}格、失养{d6}格、损坏{d7}格、新修{d8}格、修复{d9}格。	l
+DFHack output: Roads: the fort has paid for {s} of its ways not built yet, to {s}.	道路：要塞已向{s2}预付{s1}的修路费用，现尚未建成。	l
+DFHack output: Routes: {d} markets with {d} routes of {s} days or less between them; {d} of the {d} sites with a stock reach no market.	路线：{d1}个集镇间共有{d2}条不超过{s1}天的路线。在有库存的{d4}处聚落中，{d3}处无法抵达集市。	l
+DFHack output: In winter: {d} routes, and {d} sites reach no market.	冬季有{d1}条路线，另有{d2}处聚落无法抵达集市。	l
+DFHack output: Routes: the market nearest to the fort is site {d}, {s} days away{s}.	路线：距要塞最近的集市为聚落{d1}，路程{s1}天{s2}。	l
+DFHack output: Routes: no market can be reached from the fort.	路线：要塞无法抵达任何集市。	l
+DFHack output: Routes: worked out in {d} ms over {d} frames, the longest piece of it {d} ms.	路线：计算共用{d1}毫秒、{d2}帧，最长一段{d3}毫秒。	l
+DFHack output: Routes: being worked out again; those before stay in use.	路线：正在重新计算，暂用上次路线。	l
+DFHack output: Routes: still being worked out.	路线：仍在计算。	l
+DFHack output: Routes: worked out without {s}: {s}.	路线：未纳入{s1}进行计算：{s2}。	l
+DFHack output: Trade: since the load the merchant houses looked at {d} places, and their convoys delivered goods worth {d}.	贸易：载入以来各商行考察了{d1}个地方，运输队已交付价值{d2}的货物。	l
+DFHack output: Trade: since the load {s} reached the fort, bringing goods worth {d}.	贸易：载入以来抵达要塞的有{s1}，运来货物价值{d1}。	l
+DFHack output: Trade: {s} went on ways with dangers; {s} of them took {s} and {s} more than their animals and carriers need, which lowered what the dangers were expected to take of them from {d} to {d}.	贸易：{s1}经过有危险的商路，其中{s2}额外带上{s3}和{s4}担任护卫，使预计损失从{d1}降至{d2}。	l
+DFHack output: Trade: of {s} that had to gain enough, {s} not made for the dangers of the way alone; {s} lacked the room to feed the guards worth adding, {d} of them giving up goods for it, and {s} the coin to pay them.	贸易：在须保证盈利的{s1}中，单因商路风险放弃的有{s2}。{s3}没有余力运送护卫口粮（其中{d1}为此让出货位），{s4}无钱支付报酬。	l
+DFHack output: Trends: {d} series kept for the charts, one value a season.	趋势：图表已记录{d1}组数据，每季各记一笔。	l
+DFHack output: Ways: the fort has {d} ways; {d} convoys heard since the load.	商路：要塞有{d1}条商路，载入以来收到过{d2}支运输队的消息。	l
+DFHack output: Work: {d} sites at work, {d} of them short of something their people need.	生产：{d1}处聚落正在生产，其中{d2}处有居民必需品短缺。	l
+DFHack output: realm {d}: its coin buys {s} of its face; its people hold {d} against a need of {d}.	邦国{d1}：钱币购买力为面额的{s1}倍，居民持币{d2}，需求为{d3}。	l
+DFHack output: Worth of coin: {d} realms reckoned, whose people hold {d} in coin against a need of {d}; the coin of {d} of them buys less than its face.	币值：已估算{d1}个邦国，居民持币{d2}，需求为{d3}。共有{d4}邦的货币购买力已低于面额。	l
+DFHack output value: the dangers of the road	商路险情	l
+DFHack output value: the order of the fort's own convoy	要塞运输委托	l
+DFHack output value: the convoys of the merchant houses	商行运输队	l
+DFHack output value: the standing orders of the sites	聚落长期订单	l
+DFHack output value: comfort	生活水平	l
+DFHack output value: coin	铸币	l
+DFHack output value: the marks of your fort, its convoys and the dangers on the world map	世界地图上的要塞、运输队及险情标记	l
+DFHack output value: the prices of caravans	商队物价	l
+DFHack output value: the news at the meeting with the liaison	联络员会谈消息	l
+DFHack output value: mineral deposits	矿藏	l
+DFHack output value: the suggestions	官员建议	l
+DFHack output value: loans	贷款	l
+DFHack output value: the dealings of the fort	要塞商行业务	l
+DFHack output value: the news of the world	世界见闻	l
+DFHack output value: prices	物价	l
+DFHack output value: the works of each culture	各文明生产活动	l
+DFHack output value: the deliveries in the work orders	工单中的交货	l
+DFHack output value: the fort's ledger in the stocks	库存中的要塞账本	l
+DFHack output value: the stock of the fort	要塞库存	l
+DFHack output value: the fort's own convoy	要塞运输队	l
+DFHack output value: the metals of each civilization	各文明的金属	l
+DFHack output value: money	钱款	l
+DFHack output value: herds	畜群	l
+DFHack output value: the convoys at the fort's depot	贸易站的运输队	l
+DFHack output value: the yields of the land	土地产出	l
+DFHack output value: growth and decline	人口增减	l
+DFHack output value: populations	人口	l
+DFHack output value: the roads	道路	l
+DFHack output value: the routes between the sites	聚落间的路线	l
+DFHack output value: the reserves of the merchant houses	商行准备金	l
+DFHack output value: stocks of goods	货物库存	l
+DFHack output value: the trade of the merchant houses	商行贸易	l
+DFHack output value: the broker's notes in the trade window	交易窗口的交易员手记	l
+DFHack output value: the worth of coin	币值	l
+DFHack output value: the news on the world map	世界地图上的消息	l
+DFHack output value: the work of the sites	聚落生产	l
+DFHack output value: the ways of the fort	要塞商路	l
+DFHack output value: the charts over the seasons	季度图表	l

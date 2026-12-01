@@ -18785,16 +18785,22 @@ std::vector<Match> Overlay::find_dfhack_matches(int only_y) const {
     std::vector<std::string> screen_rows;
     screen_rows.reserve(static_cast<size_t>(gps_->dimy));
     for (int y = 0; y < gps_->dimy; ++y) screen_rows.push_back(read_row(y));
+#include "dfhack_living_realms_fields.inc"
     const auto unicode_rows = screen_rows;
 #include "dfhack_stocks_hint.inc"
 #include "dfhack_hotkeys_menu.inc"
 #include "dfhack_launcher_help.inc"
 #include "dfhack_auxiliary_help.inc"
     for (auto *matches : {&dfhack_stocks_hint_matches, &dfhack_hotkeys_matches,
-            &dfhack_launcher_matches, &dfhack_auxiliary_matches})
+            &dfhack_launcher_matches, &dfhack_auxiliary_matches}) {
+        if (!realms_fields.empty()) std::erase_if(*matches, [&](const Match &other) {
+            return std::any_of(realms_fields.begin(), realms_fields.end(), [&](const SDL_Rect &field) {
+                return field.y == other.y && field.x < other.x + other.length && other.x < field.x + field.w;
+            });
+        });
         result.insert(result.end(), std::make_move_iterator(matches->begin()),
             std::make_move_iterator(matches->end()));
-#include "dfhack_living_realms_settings.inc"
+    }
     // Lua/console translations can already be UTF-8 at the paint boundary.
     // Render those bytes in this source layer without generic game grammar.
     for (int y = 0; y < gps_->dimy; ++y) {
@@ -18876,6 +18882,10 @@ uint64_t Overlay::dfhack_layer_translation_key() const {
             }
         }
         value(native_dfhack_text_capture_key(gps_));
+        for (const auto &draw : storage.realms_draws) {
+            value(draw.size());
+            bytes(draw.data(), draw.size());
+        }
     }
     return key ? key : 1;
 }

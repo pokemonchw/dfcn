@@ -138,6 +138,8 @@ struct NativeDfhackLayerStorage {
     bool translation_has_content = false;
     bool translation_content_ready = false;
     std::shared_ptr<const NativeDfhackTextFrame> text_frame;
+    // Bilingual fields submitted by the mod's widgets in this draw only.
+    std::vector<std::string> realms_draws;
     std::vector<unsigned char> command_bytes;
 
     std::shared_ptr<NativeDfhackLayerStorage> snapshot() const {
@@ -152,6 +154,7 @@ struct NativeDfhackLayerStorage {
         copy->translation_fingerprint = translation_fingerprint;
         copy->translation_has_content = translation_has_content;
         copy->translation_content_ready = translation_content_ready;
+        copy->realms_draws = realms_draws;
 #ifdef _WIN32
         copy->graphics = decltype(graphics)(new graphicst{}, NativeDfhackLayerGraphicsDeleter{true});
 #else
@@ -257,6 +260,10 @@ struct NativeDfhackLayerStorage {
         const bool text_content = native_dfhack_text_capture_has_content(graphics.get());
         const auto text_key = native_dfhack_text_capture_key(graphics.get());
         value(text_key);
+        for (const auto &draw : realms_draws) {
+            value(draw.size());
+            bytes(draw.data(), draw.size());
+        }
         bool content = grid_content || text_content;
         content = content || std::any_of(written.begin(), written.end(),
             [](auto byte) { return byte != 0; });
@@ -272,6 +279,7 @@ struct NativeDfhackLayerStorage {
 
     void prepare(const graphicst &gps, const NativeDfhackOutputBinding &native, bool begin) {
         const bool resized = !ready || dimx != gps.dimx || dimy != gps.dimy;
+        if (begin || resized) realms_draws.clear();
         if (resized) {
             if (gps.dimx <= 0 || gps.dimy <= 0 || gps.dimx > 1000 || gps.dimy > 1000)
                 throw std::bad_alloc();
