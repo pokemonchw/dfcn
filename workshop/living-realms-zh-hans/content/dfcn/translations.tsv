@@ -79,6 +79,10 @@ DFHack output: site {d} for civilization {d}	文明{d2}的聚落{d1}	l
 DFHack output: realm {d} by {d}	邦国{d1}的货币由{d2}家持有	l
 DFHack output value: missing	缺失	l
 DFHack output value: damaged	损坏	l
+DFHack output value: Economy	经济	l
+DFHack output value: economy	经济	l
+DFHack output value: Logistics	物流	l
+DFHack output value: logistics	物流	l
 DFHack output: has called for its merchants	已召集商人	l
 DFHack output: has its merchants at the fort	的商人已抵达要塞	l
 DFHack output: has its cargo laid out at the depot	已在贸易站卸下货物	l

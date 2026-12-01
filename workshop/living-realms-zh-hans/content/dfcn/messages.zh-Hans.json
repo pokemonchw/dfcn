@@ -54,6 +54,10 @@
     "could not put back all that %s changed in the game.": "未能完全恢复$1对游戏所作的改动。"
   },
   "systems": {
+    "Economy": "经济",
+    "economy": "经济",
+    "Logistics": "物流",
+    "logistics": "物流",
     "the dangers of the road": "商路险情",
     "the order of the fort's own convoy": "要塞运输委托",
     "the convoys of the merchant houses": "商行运输队",
