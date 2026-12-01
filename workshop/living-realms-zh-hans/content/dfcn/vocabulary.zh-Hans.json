@@ -1,0 +1,304 @@
+{
+  "term_aliases": {
+    "Dear": [
+      "偏贵",
+      "高价"
+    ],
+    "Cheap": [
+      "低价"
+    ],
+    "Stores": [
+      "储备"
+    ],
+    "What your people want": [
+      "居民需求"
+    ],
+    "How long it lasts": [
+      "可维持",
+      "仅够"
+    ],
+    "Your pace": [
+      "当前速度"
+    ],
+    "To be prepared": [
+      "可直接食用",
+      "即食"
+    ],
+    "Reckoning ahead": [
+      "推算"
+    ],
+    "Going short": [
+      "紧缺"
+    ],
+    "Season": [
+      "每季",
+      "一季",
+      "上季",
+      "本季"
+    ],
+    "Delivery": [
+      "交付"
+    ],
+    "What the stores lack": [
+      "缺额"
+    ],
+    "Merchant house": [
+      "该行"
+    ],
+    "Standing order": [
+      "长期供货"
+    ],
+    "Coin": [
+      "本币",
+      "外币"
+    ],
+    "Worth of a coin": [
+      "币值稳定",
+      "贬值",
+      "保值",
+      "购买力"
+    ],
+    "Face of a coin": [
+      "面额"
+    ],
+    "Loan": [
+      "借款",
+      "放贷"
+    ],
+    "Interest": [
+      "年息",
+      "付息"
+    ],
+    "Overdue": [
+      "欠息",
+      "逾期"
+    ],
+    "Your fort's record": [
+      "信用"
+    ],
+    "Falls due": [
+      "到期款"
+    ],
+    "Sent along": [
+      "代售"
+    ],
+    "Coin left with a house": [
+      "存款",
+      "取款"
+    ],
+    "Struck": [
+      "袭击"
+    ],
+    "The season's report": [
+      "季度简报",
+      "当季简报"
+    ],
+    "How people live": [
+      "困乏",
+      "温饱",
+      "朴素",
+      "舒适",
+      "富裕"
+    ],
+    "The house that serves your fort": [
+      "往来商行"
+    ],
+    "Highest price": [
+      "最高单价"
+    ],
+    "How old the news is": [
+      "消息来自"
+    ]
+  },
+  "goods": {
+    "stone": "石料",
+    "flux stone": "助熔石",
+    "ore": "矿石",
+    "coal": "原煤",
+    "rough gems": "宝石原石",
+    "clay": "黏土",
+    "sand": "沙",
+    "metal bars": "金属锭",
+    "fuel": "燃料",
+    "anvils": "铁砧",
+    "picks": "矿镐",
+    "weapons": "武器",
+    "armour": "护甲",
+    "ammunition": "弹药",
+    "wood": "木材",
+    "blocks": "砌块",
+    "furniture": "家具",
+    "barrels": "桶箱",
+    "crops": "作物",
+    "fruit": "果蔬",
+    "fibre plants": "纤维作物",
+    "grain": "可磨作物",
+    "flour": "面粉",
+    "dye": "染料",
+    "drink": "酒水",
+    "prepared meals": "熟食",
+    "meat": "肉",
+    "fish": "鱼",
+    "eggs": "蛋",
+    "cheese": "奶酪",
+    "hides": "生皮",
+    "leather": "皮革",
+    "bone, horn and shell": "骨、角与壳",
+    "tallow": "动物油脂",
+    "thread": "线",
+    "cloth": "布匹",
+    "clothing": "衣物",
+    "packs and flasks": "背包与水囊",
+    "crafts": "工艺品",
+    "cut gems": "切割宝石",
+    "glass": "玻璃",
+    "pottery": "陶器",
+    "soap": "肥皂"
+  },
+  "needs": {
+    "food": "粮食",
+    "drink": "酒水",
+    "clothing": "衣物"
+  },
+  "activities": {
+    "farming": "种田",
+    "farming underground": "地下耕作",
+    "tending orchards": "照料果园",
+    "gathering wild plants": "采集野菜",
+    "hunting": "狩猎",
+    "fishing": "捕鱼",
+    "butchering": "屠宰",
+    "milking and cheese making": "挤奶制酪",
+    "collecting eggs": "收蛋",
+    "brewing": "酿酒",
+    "brewing from fruit": "水果酿酒",
+    "growing fibre plants": "种植纤维作物",
+    "growing fibre plants underground": "地下种植纤维作物",
+    "threshing": "脱粒",
+    "gathering plant fibre": "采集植物纤维",
+    "shearing and spinning": "剪毛纺线",
+    "weaving": "织布",
+    "sewing": "制衣",
+    "tanning": "鞣皮",
+    "sewing leather": "缝制皮衣",
+    "growing grain": "种植谷物",
+    "growing grain underground": "地下种植谷物",
+    "milling": "研磨",
+    "brewing from grain": "谷物酿酒",
+    "leatherworking": "皮革加工",
+    "felling trees": "伐木",
+    "felling trees underground": "地下伐木",
+    "quarrying": "采石",
+    "quarrying flux stone": "开采助熔石",
+    "mining coal": "采煤",
+    "mining ore": "采矿",
+    "mining gems": "开采宝石",
+    "digging clay": "挖黏土",
+    "digging sand": "挖沙",
+    "burning charcoal": "烧木炭",
+    "making coke": "炼焦",
+    "making coke from lignite": "褐煤炼焦",
+    "smelting": "冶炼",
+    "making pig iron": "炼生铁",
+    "making steel": "炼钢",
+    "making bronze": "炼青铜",
+    "making bismuth bronze": "炼铋青铜",
+    "making brass": "炼黄铜",
+    "making electrum": "炼琥珀金",
+    "making billon": "炼低银合金",
+    "forging picks": "锻造矿镐",
+    "forging weapons": "锻造武器",
+    "forging armour": "锻造护甲",
+    "forging ammunition": "锻造弹药",
+    "forging anvils": "锻造铁砧",
+    "cutting blocks": "切制砌块",
+    "carpentry": "木工",
+    "masonry": "石作",
+    "making barrels": "制桶",
+    "making soap": "制皂",
+    "pottery": "制陶",
+    "glassmaking": "制玻璃",
+    "cutting gems": "切割宝石",
+    "stone crafting": "制作石器",
+    "wood crafting": "制作木器",
+    "bone carving": "骨雕"
+  },
+  "materials": {
+    "iron": "铁",
+    "pig iron": "生铁",
+    "steel": "钢",
+    "gold": "金",
+    "silver": "银",
+    "copper": "铜",
+    "tin": "锡",
+    "zinc": "锌",
+    "nickel": "镍",
+    "lead": "铅",
+    "platinum": "铂",
+    "aluminum": "铝",
+    "bismuth": "铋",
+    "bronze": "青铜",
+    "bismuth bronze": "铋青铜",
+    "brass": "黄铜",
+    "electrum": "琥珀金",
+    "billon": "低银合金",
+    "sterling silver": "标准银",
+    "pewter": "白镴",
+    "fine pewter": "优质白镴",
+    "trifle pewter": "普通白镴",
+    "lay pewter": "含铅白镴",
+    "nickel silver": "镍银",
+    "black bronze": "黑青铜",
+    "rose gold": "玫瑰金",
+    "black brass": "黑黄铜",
+    "adamantine": "精金",
+    "raw adamantine": "原生精金",
+    "divine metal": "神圣金属",
+    "slade": "冥石",
+    "hematite": "赤铁矿",
+    "magnetite": "磁铁矿",
+    "limonite": "褐铁矿",
+    "tetrahedrite": "黝铜矿",
+    "malachite": "孔雀石",
+    "galena": "方铅矿",
+    "garnierite": "硅镁镍矿",
+    "sphalerite": "闪锌矿",
+    "bismuthinite": "辉铋矿",
+    "cassiterite": "锡石",
+    "horn silver": "角银矿",
+    "native gold": "自然金",
+    "native platinum": "自然铂",
+    "native silver": "自然银",
+    "native aluminum": "自然铝",
+    "native copper": "自然铜",
+    "bituminous coal": "烟煤",
+    "lignite": "褐煤",
+    "ornamental": "装饰级",
+    "semi-precious": "半宝石级",
+    "precious": "珍贵级",
+    "rare": "稀有级",
+    "dragon": "龙",
+    "giant": "巨人",
+    "titan": "泰坦",
+    "bronze colossus": "青铜巨像",
+    "hydra": "多头蛇",
+    "roc": "巨鹏",
+    "cyclops": "独眼巨人",
+    "minotaur": "米诺陶",
+    "ettin": "双头巨人",
+    "blind cave ogre": "盲眼洞穴食人魔"
+  },
+  "controls": {
+    "Help": "帮助",
+    "Back": "返回",
+    "Okay": "确定",
+    "Don't show again": "不再显示",
+    "Yes": "是",
+    "No": "否",
+    "Living Realms": "万邦生息",
+    "Realms": "万邦",
+    "Runs without some of its parts: the game lacks them.": "当前版本仅能运行部分功能。",
+    "Load a fortress first.": "请先载入一座要塞。",
+    "The fortress has not begun yet.": "要塞尚未建立。"
+  }
+}
