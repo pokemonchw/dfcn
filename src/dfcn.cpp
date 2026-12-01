@@ -775,6 +775,7 @@ struct Match {
     // the game's original glyphs. Its first row carries the whole source for
     // review, independent of the current wrapping width.
     bool native_help_source_only = false;
+    uint16_t realms_popup_id = 0;
     std::string native_help_review_source{};
     // Set when a page pass has already assigned a stable text box.
     bool layout_prepared = false;
@@ -4095,7 +4096,8 @@ public:
         if (main_menu_frame_ && dest)
             note_main_menu_developer_copy(renderer, texture, *dest);
     }
-    void render_dfhack_layer(SDL_Renderer *renderer, const NativeDfhackTranslatedFrame &frame);
+    void render_dfhack_layer(SDL_Renderer *renderer, const NativeDfhackTranslatedFrame &frame,
+        uint16_t popup_id);
     std::shared_ptr<const NativeDfhackTranslatedFrame> completed_dfhack_layer_frame(
         std::shared_ptr<const NativeDfhackLayerStorage> latest) noexcept;
     void render_native_help_layer(SDL_Renderer *renderer);
@@ -18773,9 +18775,11 @@ std::vector<Match> Overlay::find_dfhack_matches(int only_y) const {
             gps_->dimx <= 0 || gps_->dimx > 1000 ||
             gps_->dimy <= 0 || gps_->dimy > 1000) return result;
     const unsigned char *screen_override = nullptr;
+#include "dfhack_living_realms_fields.inc"
     const auto read_row = [&](int y) {
         std::string row(static_cast<size_t>(gps_->dimx), ' ');
         for (int x = 0; x < gps_->dimx; ++x) {
+            if (!realms_owned.empty() && realms_owned[size_t(y)*gps_->dimx+x]) continue;
             bool top = false;
             const auto *cell = cell_at(x, y, &top);
             if (cell && cell[0]) row[static_cast<size_t>(x)] = cell[0];
@@ -18785,7 +18789,6 @@ std::vector<Match> Overlay::find_dfhack_matches(int only_y) const {
     std::vector<std::string> screen_rows;
     screen_rows.reserve(static_cast<size_t>(gps_->dimy));
     for (int y = 0; y < gps_->dimy; ++y) screen_rows.push_back(read_row(y));
-#include "dfhack_living_realms_fields.inc"
     const auto unicode_rows = screen_rows;
 #include "dfhack_stocks_hint.inc"
 #include "dfhack_hotkeys_menu.inc"
@@ -18809,7 +18812,7 @@ std::vector<Match> Overlay::find_dfhack_matches(int only_y) const {
         append_direct_utf8_matches(unicode_rows[static_cast<size_t>(y)], y, unicode);
         for (auto &match : unicode) {
             if (std::any_of(result.begin(), result.end(), [&](const Match &field) {
-                    return !field.target.empty() && field.y == match.y &&
+                    return !field.realms_popup_id && !field.target.empty() && field.y == match.y &&
                         field.x < match.x + match.length && match.x < field.x + field.length;
                 })) continue;
             result.push_back(std::move(match));
@@ -18926,7 +18929,7 @@ static void native_ui_paint_grid(NativeUiLayerStorage &layer, SDL_Renderer *rend
 #include "worldgen_layer_matching.inc"
 
 void Overlay::render_dfhack_layer(SDL_Renderer *renderer,
-        const NativeDfhackTranslatedFrame &frame) {
+        const NativeDfhackTranslatedFrame &frame, uint16_t popup_id) {
     TranslationStateScope translation_scope;
     if (!renderer || !NativeDfhackForegroundScope::active || !config_.enabled ||
             !face_ || rules_.empty() || !frame.source || !frame.matches ||
@@ -18937,7 +18940,7 @@ void Overlay::render_dfhack_layer(SDL_Renderer *renderer,
         LayerGraphicsScope(graphicst *&value, graphicst *layer)
             : graphics(value), previous(value) { graphics = layer; }
         ~LayerGraphicsScope() { graphics = previous; }
-    } layer_graphics(gps_, frame.source->graphics.get());
+    } layer_graphics(gps_, popup_id ? g_native_graphics_read_view : frame.source->graphics.get());
     if (!gps_ || !gps_->screen ||
             gps_->dimx <= 0 || gps_->dimx > 1000 ||
             gps_->dimy <= 0 || gps_->dimy > 1000) return;
@@ -18958,7 +18961,7 @@ void Overlay::render_dfhack_layer(SDL_Renderer *renderer,
     // The paint copy suppresses these source glyphs before its first native
     // draw. This pass adds only this complete bundle's translated ink.
     for (const auto &match : *frame.matches) {
-        if (match.target.empty()) continue;
+        if (match.target.empty() || match.realms_popup_id != popup_id) continue;
         Match text = match;
         text.graphical_clear_width = text.graphical_clear_height = 0;
         text.graphical_auto_foreground = false;
@@ -45132,7 +45135,7 @@ static void apply_pending_arena_translated_search();
 static void apply_pending_name_editor_search();
 static void prepare_native_work_order_search_catalog();
 static void native_dfhack_present_layer(SDL_Renderer *renderer,
-    void (*draw_translation)(SDL_Renderer *, const NativeDfhackTranslatedFrame &));
+    void (*draw_translation)(SDL_Renderer *, const NativeDfhackTranslatedFrame &, uint16_t));
 static void native_help_present_layers(SDL_Renderer *renderer,
     void (*draw_help)(SDL_Renderer *));
 static void native_info_present_layer(SDL_Renderer *renderer,
@@ -45283,8 +45286,8 @@ extern "C" void dfcn_render_present(SDL_Renderer *renderer) {
         }
         boundary.checkpoint("overlay_render");
         native_dfhack_present_layer(renderer, [](SDL_Renderer *layer_renderer,
-                const NativeDfhackTranslatedFrame &frame) {
-            g_overlay.render_dfhack_layer(layer_renderer, frame);
+                const NativeDfhackTranslatedFrame &frame, uint16_t popup_id) {
+            g_overlay.render_dfhack_layer(layer_renderer, frame, popup_id);
         });
         boundary.checkpoint("dfhack_layer");
         apply_pending_name_editor_search();

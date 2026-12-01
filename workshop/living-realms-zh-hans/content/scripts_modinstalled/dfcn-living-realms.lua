@@ -1,7 +1,7 @@
 --@ module = true
 local folder = debug.getinfo(1,'S').source:gsub('^@',''):gsub('\\','/'):match('^(.*)/scripts_modinstalled/')
 if not folder then return end
-if realm_compat and realm_compat.display_only==3 then return end
+if realm_compat and realm_compat.display_only==4 then return end
 local json = require('json')
 local function read(name) return json.decode_file(folder..'/dfcn/'..name..'.zh-Hans.json') end
 local vocabulary = read('vocabulary')
@@ -15,6 +15,7 @@ local pages = {settings_page=true, ledger_page=true, world_page=true, trade_page
 -- Retire the previous package's accessor wrappers, including those already
 -- installed in the save's selected script namespace.
 local legacy = realm_compat and realm_compat.wrapped and not realm_compat.display_only
+local previous_display=realm_compat and realm_compat.display_only==3
 local function upvalue(fn,key)
     for i=1,64 do
         local name,value=debug.getupvalue(fn,i)
@@ -24,21 +25,26 @@ local function upvalue(fn,key)
 end
 local function originals(env)
     for key,fn in pairs(env) do
-        if realm_compat.wrapped[fn] then
-            local original=upvalue(fn,'original')
-            if original then env[key]=original end
+        local wrapped=legacy and realm_compat.wrapped or realm_compat.installed
+        if wrapped and wrapped[fn] then
+            for _,name in ipairs({'original','fill','wrap_text','clip','description','init','draw','listed'}) do
+                local original=upvalue(fn,name)
+                if type(original)=='function' then env[key]=original; break end
+            end
         end
     end
 end
 local function migrate(name,env)
     originals(env)
     if env.Page then originals(env.Page) end
+    if env.RoadPage then originals(env.RoadPage) end
+    if not legacy then return end
     if name=='goods' or name=='recipes' then env.load() end
     if name=='page_parts' then
         env.HELP,env.BACK,env.OKAY,env.DONT_SHOW_AGAIN='Help','Back','Okay',"Don't show again"
     end
 end
-if legacy then
+if legacy or previous_display then
     for path,entry in pairs(dfhack.internal.scripts) do
         local name=path:gsub('\\','/'):match('/internal/living%-realms/([^/]+)%.lua$')
         if entry.env and (name or path:gsub('\\','/'):match('/living%-realms%.lua$')) then
@@ -48,7 +54,7 @@ if legacy then
 end
 realm_compat=realm_compat or {}
 local state=realm_compat
-state.display_only=3
+state.display_only=4
 state.installed=state.installed or setmetatable({}, {__mode='k'})
 local function wrap(env,key,decorate)
     local old=env[key]
@@ -145,7 +151,7 @@ local function register_page(class)
     end)
     wrap(class,'render',function(draw)
         return function(view,dc)
-            if legacy and not fresh[view] then
+            if (legacy or previous_display) and not fresh[view] then
                 -- An already open v2 page can still hold Chinese in its
                 -- TabBar, HelpBox and cached rows. Recreate its view only.
                 local opened, open, intro=view.page_open, view.open, view.intro

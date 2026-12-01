@@ -9,6 +9,16 @@ local function submit(display_list)
     -- current frame. Without DFCN the operation paints zero characters.
     dfhack.screen.paintString(pen, 0, 0, '', false)
 end
+local function publish_fields(fields,id)
+    local packed={'D4',string.pack('<I2',id)}
+    for _,f in ipairs(fields) do
+        if f.left<f.right then
+            packed[#packed+1]=string.pack('<i2i2I2I2BBs2s2s2',f.x,f.y,f.left,f.right,
+                f.mode,f.ink,f.source,f.target,f.colors)
+        end
+    end
+    if #packed>2 then submit(table.concat(packed)) end
+end
 
 local function color(p)
     if type(p) == 'number' then return p end
@@ -38,9 +48,16 @@ end
 function recorder(projection)
     local installed = setmetatable({}, {__mode='k'})
     local active
+    local next_popup=0
     local function body(view, dc, original)
         if not active then return original(view,dc) end
-        if view.frame_background or popup[view.view_id] then cover(active, dc) end
+        if view.frame_background then
+            cover(active,dc)
+            local left,right=math.max(dc.x1,dc.clip_x1),math.min(dc.x2,dc.clip_x2)+1
+            for y=math.max(dc.y1,dc.clip_y1),math.min(dc.y2,dc.clip_y2) do
+                active[#active+1]={x=left,y=y,left=left,right=right,mode=4,ink=0,source='',target='',colors=''}
+            end
+        end
         local rows = {}
         local base_string, base_char = dc.string, dc.char
         local function remember(x,y,text,ink,tab)
@@ -178,7 +195,37 @@ function recorder(projection)
         if not installed[view] then
             installed[view]=true
             local original=view.onRenderBody
+            -- v3 installed its observer on individual widgets. Keep exactly
+            -- one painter on an already open page when DFHack updates us.
+            local source=debug.getinfo(original,'S').source:gsub('\\','/')
+            if source:match('/dfcn%-living%-realms/painter%.lua$') then
+                for i=1,32 do
+                    local key,fn=debug.getupvalue(original,i)
+                    if not key then break end
+                    if key=='original' then original=fn; break end
+                end
+            end
             view.onRenderBody=function(self,dc) return body(self,dc,original) end
+            if popup[view.view_id] then
+                next_popup=next_popup%65535+1
+                local id,draw=next_popup,view.render
+                view.render=function(self,dc)
+                    if not active then return draw(self,dc) end
+                    local r=self.frame_body
+                    local x,y=math.max(0,r.x1,dc.clip_x1),math.max(0,r.y1,dc.clip_y1)
+                    local w,h=math.min(r.x2,dc.clip_x2)-x+1,math.min(r.y2,dc.clip_y2)-y+1
+                    if w<=0 or h<=0 then return draw(self,dc) end
+                    local outer=active
+                    active={}
+                    submit('B4'..string.pack('<I2I2I2I2I2',id,x,y,w,h))
+                    local ok,err=pcall(draw,self,dc)
+                    local fields=active
+                    active=outer
+                    submit('E4'..string.pack('<I2',id))
+                    if not ok then error(err,0) end
+                    publish_fields(fields,id)
+                end
+            end
         end
         for _,child in ipairs(view.subviews or {}) do install(child) end
     end
@@ -190,13 +237,6 @@ function recorder(projection)
         local fields=active
         active=outer
         if not ok then error(err,0) end
-        local packed={}
-        for _,f in ipairs(fields) do
-            if f.left<f.right then
-                packed[#packed+1]=string.pack('<i2i2I2I2BBs2s2s2',f.x,f.y,f.left,f.right,
-                    f.mode,f.ink,f.source,f.target,f.colors)
-            end
-        end
-        if #packed>0 then submit(table.concat(packed)) end
+        publish_fields(fields,0)
     end
 end

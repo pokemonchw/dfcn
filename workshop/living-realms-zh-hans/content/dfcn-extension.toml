@@ -1,6 +1,6 @@
 schema = 1
 id = "living-realms-zh-hans"
-version = 3
+version = 4
 language = "zh-Hans"
 name = "万邦生息（Living Realms）简体中文扩展包"
 translations = "dfcn/translations.tsv"

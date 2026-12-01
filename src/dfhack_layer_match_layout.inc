@@ -24,7 +24,7 @@ void Overlay::normalize_dfhack_layer_matches(std::vector<Match> &matches) const 
         for (size_t previous = 0; previous < index; ++previous) {
             Match &owner = matches[previous];
             if (owner.target.empty() || owner.native_help_source_only ||
-                    owner.native_split_duplicate || owner.x != match.x ||
+                    owner.native_split_duplicate || owner.realms_popup_id != match.realms_popup_id || owner.x != match.x ||
                     owner.y != match.y || owner.length != match.length ||
                     owner.source != match.source || owner.target != match.target) continue;
             if (!has_clear(owner) && has_clear(match)) {
@@ -56,7 +56,7 @@ void Overlay::normalize_dfhack_layer_matches(std::vector<Match> &matches) const 
         Match &match = matches[index];
         // Reflowed prose already owns measured baselines. Source flags left
         // under those rows cannot turn its output into a native caption.
-        if (match.layout_reflowed_paragraph || match.target.empty() ||
+        if (match.realms_popup_id || match.layout_reflowed_paragraph || match.target.empty() ||
                 match.native_help_source_only || match.native_split_duplicate ||
                 match.x < 0 || match.x >= gps_->dimx || match.y < 0 ||
                 match.y >= gps_->dimy || match.length <= 0 ||

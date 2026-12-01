@@ -140,6 +140,61 @@ struct NativeDfhackLayerStorage {
     std::shared_ptr<const NativeDfhackTextFrame> text_frame;
     // Bilingual fields submitted by the mod's widgets in this draw only.
     std::vector<std::string> realms_draws;
+    struct Popup {
+        uint16_t id = 0;
+        SDL_Rect bounds{};
+        std::array<Plane, 2> planes;
+        std::vector<uint8_t> written;
+
+        // Exchange with a blank window at widget entry, then exchange back
+        // at exit. Only the mod's real draws are left in this window.
+        void transfer(NativeDfhackLayerStorage &grid, bool copy_to_grid = false) {
+            const auto move = [&](auto &window, auto &page, size_t at, size_t dest, size_t n) {
+                if (copy_to_grid) std::copy_n(window.begin() + at, n, page.begin() + dest);
+                else std::swap_ranges(window.begin() + at, window.begin() + at + n, page.begin() + dest);
+            };
+            for (int x = 0; x < bounds.w; ++x) {
+                const size_t at = size_t(x) * bounds.h;
+                const size_t dest = size_t(bounds.x + x) * grid.dimy + bounds.y;
+                const size_t n = bounds.h;
+                move(written, grid.written, at, dest, n);
+                for (size_t i = 0; i < planes.size(); ++i) {
+                    auto &a = planes[i], &b = grid.planes[i];
+                    move(a.screen, b.screen, at*8, dest*8, n*8);
+                    move(a.flags, b.flags, at, dest, n);
+                    move(a.artwork_pens, b.artwork_pens, at, dest, n);
+                    for (size_t t = 0; t < a.textures.size(); ++t)
+                        move(a.textures[t], b.textures[t], at, dest, n);
+                }
+            }
+        }
+    };
+    std::shared_ptr<Popup> realms_drawing_popup;
+    std::vector<std::shared_ptr<Popup>> realms_popups;
+    void begin_realms_popup(uint16_t id, SDL_Rect bounds) {
+        if (!id || realms_drawing_popup || realms_popups.size() >= 32 ||
+            bounds.x < 0 || bounds.y < 0 || bounds.w < 1 || bounds.h < 1 ||
+            bounds.x + bounds.w > dimx || bounds.y + bounds.h > dimy) return;
+        auto popup = std::make_shared<Popup>();
+        popup->id = id;
+        popup->bounds = bounds;
+        const size_t count = size_t(bounds.w) * bounds.h;
+        popup->written.resize(count);
+        for (auto &plane : popup->planes) {
+            plane.screen.resize(count*8);
+            plane.flags.resize(count);
+            plane.artwork_pens.resize(count);
+            for (auto &texture : plane.textures) texture.resize(count);
+        }
+        realms_popups.reserve(realms_popups.size()+1);
+        popup->transfer(*this);
+        realms_drawing_popup = std::move(popup);
+    }
+    void end_realms_popup(uint16_t id) {
+        if (!realms_drawing_popup || realms_drawing_popup->id != id) return;
+        realms_drawing_popup->transfer(*this);
+        realms_popups.push_back(std::move(realms_drawing_popup));
+    }
     std::vector<unsigned char> command_bytes;
 
     std::shared_ptr<NativeDfhackLayerStorage> snapshot() const {
@@ -155,6 +210,7 @@ struct NativeDfhackLayerStorage {
         copy->translation_has_content = translation_has_content;
         copy->translation_content_ready = translation_content_ready;
         copy->realms_draws = realms_draws;
+        copy->realms_popups = realms_popups;
 #ifdef _WIN32
         copy->graphics = decltype(graphics)(new graphicst{}, NativeDfhackLayerGraphicsDeleter{true});
 #else
@@ -264,7 +320,16 @@ struct NativeDfhackLayerStorage {
             value(draw.size());
             bytes(draw.data(), draw.size());
         }
-        bool content = grid_content || text_content;
+        for (const auto &popup : realms_popups) {
+            value(popup->id);
+            value(popup->bounds);
+            for (const auto &plane : popup->planes) {
+                bytes(plane.screen.data(), plane.screen.size());
+                bytes(plane.flags.data(), plane.flags.size()*sizeof(plane.flags[0]));
+                for (const auto &t : plane.textures) bytes(t.data(), t.size()*sizeof(t[0]));
+            }
+        }
+        bool content = grid_content || text_content || !realms_popups.empty();
         content = content || std::any_of(written.begin(), written.end(),
             [](auto byte) { return byte != 0; });
         // Commands are content evidence outside the logical-grid key.
@@ -279,7 +344,11 @@ struct NativeDfhackLayerStorage {
 
     void prepare(const graphicst &gps, const NativeDfhackOutputBinding &native, bool begin) {
         const bool resized = !ready || dimx != gps.dimx || dimy != gps.dimy;
-        if (begin || resized) realms_draws.clear();
+        if (begin || resized) {
+            realms_draws.clear();
+            realms_popups.clear();
+            realms_drawing_popup.reset();
+        }
         if (resized) {
             if (gps.dimx <= 0 || gps.dimy <= 0 || gps.dimx > 1000 || gps.dimy > 1000)
                 throw std::bad_alloc();
@@ -568,6 +637,7 @@ static bool native_dfhack_prepare_staging(bool begin = false) {
 static void native_dfhack_publish_staging() noexcept {
     if (!g_native_dfhack_layer_staging_pending || !g_native_dfhack_layer_staging.ready) return;
     auto &s = g_native_dfhack_layer_staging;
+    if (s.realms_drawing_popup) return;
     if (s.page_revision != native_dfhack_layer_page_revision() ||
             g_native_dfhack_layer_retired !=
                 g_native_dfhack_layer_retirement.load(std::memory_order_acquire)) return;

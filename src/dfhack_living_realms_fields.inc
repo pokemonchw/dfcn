@@ -1,7 +1,7 @@
-// Each record is an English widget draw and its translated ink, with the
-// horizontal slice still exposed after the mod painted its other widgets.
-// Both sides of a popup keep the same complete text and the same origin.
+// Coordinates and text come from each widget's painter. Popup fields belong
+// exclusively to its own surface; page fields retain the complete line underneath.
 std::vector<SDL_Rect> realms_fields;
+std::vector<uint8_t> realms_owned;
 if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions::enabled()) {
     for (const auto &batch : frame->realms_draws) {
         std::string_view bytes(batch);
@@ -19,6 +19,11 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
             bytes.remove_prefix(n);
             return true;
         };
+        uint16_t popup_id = 0;
+        if (bytes.starts_with("D4") && bytes.size() >= 4) {
+            bytes.remove_prefix(2);
+            popup_id = static_cast<uint16_t>(u16());
+        }
         while (bytes.size() >= 10) {
             const int x = static_cast<int16_t>(u16()), y = static_cast<int16_t>(u16());
             const int left = u16(), right = u16();
@@ -27,21 +32,21 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
             bytes.remove_prefix(2);
             std::string_view source, target, colors;
             if (!string_field(source) || !string_field(target) || !string_field(colors)) break;
-            if (y < 0 || y >= gps_->dimy || (only_y >= 0 && only_y != y) ||
-                    source.empty() || source.size() > 2000 || left < x || right <= left ||
-                    right > gps_->dimx || right - x > static_cast<int>(source.size())) continue;
-            // Read only this submitted interval. Discard a stale draw if
-            // another overlay has since replaced its English source.
-            auto slice = source.substr(left - x, right - left);
-            if (screen_rows[y].compare(left, slice.size(), slice) != 0) continue;
-            realms_fields.push_back({left, y, right - left, 1});
-            screen_rows[y].replace(left, right - left, right - left, ' ');
-            if (mode == 3) continue; // The widget owns this untranslated English field.
+            if (y < 0 || y >= gps_->dimy || right <= left || right > gps_->dimx) continue;
+            if (!popup_id) {
+                if (realms_owned.empty()) realms_owned.resize(size_t(gps_->dimx)*gps_->dimy);
+                std::fill_n(realms_owned.begin() + size_t(y)*gps_->dimx + left, right-left, 1);
+                realms_fields.push_back({left,y,right-left,1});
+            }
+            if (mode >= 3 || (only_y >= 0 && only_y != y) || source.empty() || source.size() > 2000 ||
+                left < x || right-x > static_cast<int>(source.size())) continue;
+            auto slice = source.substr(left-x, right-left);
             auto translation = mode == 2 ? exact_literal_translation(source)
                 : std::optional<std::string>(target);
             if (!translation) continue;
             Match field{left, y, right - left, kDfhackHotkeysHintRule,
                 std::move(*translation), std::string(slice)};
+            field.realms_popup_id = popup_id;
             field.layout_x = std::max(0, x);
             field.layout_length = static_cast<int>(source.size());
             field.layout_left = mode == 0;
@@ -54,10 +59,11 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
                 const auto *c = gps_->uccolor[index];
                 return (c[0] << 16) | (c[1] << 8) | c[2];
             };
-            if (pen < 16) field.layout_foreground_rgb = rgb(pen);
-            if (!colors.empty() && pen < 16) {
+            const auto base_pen = pen < 16 ? pen : 7u;
+            field.layout_foreground_rgb = rgb(base_pen);
+            if (!colors.empty()) {
                 for (unsigned char color : colors)
-                    field.layout_glyph_foreground_rgb.push_back(rgb(color < 16 ? color : pen));
+                    field.layout_glyph_foreground_rgb.push_back(rgb(color < 16 ? color : base_pen));
             }
             result.push_back(std::move(field));
         }

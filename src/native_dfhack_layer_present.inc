@@ -63,6 +63,7 @@ struct NativeDfhackLayerTarget {
     }
 };
 static NativeDfhackLayerTarget g_native_dfhack_layer_target;
+static NativeDfhackLayerTarget g_native_realms_popup_target;
 static NativeDfhackLayerTarget g_native_dfhack_gpu_target;
 // Only the SDL consumer mutates the paint copy. The published frame remains
 // immutable for the producer handoff and the translation worker.
@@ -786,7 +787,7 @@ static bool native_dfhack_layer_cell_visible(const graphicst &gps, size_t at,
 }
 
 static std::vector<SDL_Rect> native_dfhack_translation_source_cells(
-        const graphicst &gps, const std::vector<Match> &matches) {
+        const graphicst &gps, const std::vector<Match> &matches, uint16_t popup_id) {
     std::vector<SDL_Rect> fields;
     const auto append = [&](int x, int y, int width, int height) {
         const int left = std::clamp(x, 0, gps.dimx);
@@ -803,7 +804,7 @@ static std::vector<SDL_Rect> native_dfhack_translation_source_cells(
             })) fields.push_back(field);
     };
     for (const auto &match : matches) {
-        if (match.native_help_source_only || match.native_split_duplicate) continue;
+        if (match.realms_popup_id != popup_id || match.native_help_source_only || match.native_split_duplicate) continue;
         const bool clear = match.graphical_clear_width > 0 && match.graphical_clear_height > 0;
         if (match.target.empty() && !clear) continue;
         if (clear) append(match.graphical_clear_x, match.graphical_clear_y,
@@ -866,7 +867,7 @@ static bool native_dfhack_layer_has_content(SDL_Renderer *renderer,
 }
 
 static void native_dfhack_present_layer(SDL_Renderer *renderer,
-        void (*translate)(SDL_Renderer *, const NativeDfhackTranslatedFrame &)) {
+        void (*translate)(SDL_Renderer *, const NativeDfhackTranslatedFrame &, uint16_t)) {
     if (!renderer) return;
 #ifdef _WIN32
     if (!native_pe_supported()) return;
@@ -951,7 +952,7 @@ static void native_dfhack_present_layer(SDL_Renderer *renderer,
         return;
     }
 
-    if (!same_completed || g_native_dfhack_paint_source != completed->source ||
+    if (!same_completed || !completed->source->realms_popups.empty() || g_native_dfhack_paint_source != completed->source ||
             !g_native_dfhack_paint_storage) {
         try {
             auto paint = completed->source->snapshot();
@@ -973,11 +974,11 @@ static void native_dfhack_present_layer(SDL_Renderer *renderer,
     SDL_SetRenderDrawColor(renderer, 0, 0, 0, 0);
     if (SDL_RenderClear(renderer) != 0) return;
 
-    {
+    const auto draw_layer = [&](SDL_Rect bounds, uint16_t popup_id) {
         NativeDfhackLayerRendererGrid grid(native_renderer, *paint_graphics);
         NativeDfhackLayerPaintContext paint(renderer, native_renderer, paint_graphics, methods);
-        const auto fields = native_dfhack_translation_source_cells(*gps, *completed->matches);
-        if (!fields.empty() && (paint.tile_width <= 0 || paint.tile_height <= 0)) return;
+        const auto fields = native_dfhack_translation_source_cells(*gps, *completed->matches, popup_id);
+        if (!fields.empty() && (paint.tile_width <= 0 || paint.tile_height <= 0)) return false;
         // Every source glyph is removed before the first native UI tile
         // call. Matching and authored fields still use the immutable source.
         native_dfhack_suppress_source_glyphs(paint, fields);
@@ -988,14 +989,29 @@ static void native_dfhack_present_layer(SDL_Renderer *renderer,
             const auto draw = reinterpret_cast<NativeDfhackLayerTileMethod>(methods[pass]);
             const auto *anchors = top ? paint_graphics->screentexpos_top_anchored : paint_graphics->screentexpos_anchored;
             if (!draw || (anchor && !anchors)) continue;
-            for (int x = 0; x < paint_graphics->dimx; ++x)
-                for (int y = 0; y < paint_graphics->dimy; ++y) {
+            for (int x = bounds.x; x < bounds.x + bounds.w; ++x)
+                for (int y = bounds.y; y < bounds.y + bounds.h; ++y) {
                     const size_t at = static_cast<size_t>(x) * paint_graphics->dimy + y;
                     if (anchor ? anchors[at] != 0 : native_dfhack_layer_cell_visible(*paint_graphics, at, top))
                         draw(native_renderer, x, y);
                 }
         }
-        if (translate) translate(renderer, *completed);
+        if (translate) translate(renderer, *completed, popup_id);
+        return true;
+    };
+    if (!draw_layer({0, 0, gps->dimx, gps->dimy}, 0)) return;
+    for (const auto &popup : completed->source->realms_popups) {
+        auto &front = g_native_realms_popup_target;
+        if (!front.prepare(renderer, width, height) || !state.bind(front.texture, width, height)) return;
+        SDL_SetRenderDrawColor(renderer, 0, 0, 0, 0);
+        if (SDL_RenderClear(renderer) != 0) return;
+        popup->transfer(paint_storage, true);
+        if (!draw_layer(popup->bounds, popup->id) || !state.bind(target.texture, width, height)) return;
+        const auto &b = popup->bounds;
+        const int tw = gps->tile_pixel_x, th = gps->tile_pixel_y;
+        const SDL_Rect pixels{(gps->screen_pixel_x-gps->dimx*tw)/2+b.x*tw,
+            (gps->screen_pixel_y-gps->dimy*th)/2+b.y*th, b.w*tw, b.h*th};
+        if (SDL_RenderCopy(renderer, front.texture, &pixels, &pixels) != 0) return;
     }
     g_native_dfhack_painted_frame = completed;
     if (!state.bind_composite(width, height)) return;
@@ -1012,6 +1028,7 @@ static void release_native_dfhack_layer_target() noexcept {
     g_native_dfhack_paint_storage.reset();
     g_native_dfhack_paint_source.reset();
     g_native_dfhack_layer_target.release();
+    g_native_realms_popup_target.release();
     g_native_dfhack_gpu_target.release();
     g_native_dfhack_gpu_target_initialized = false;
     g_native_dfhack_gpu_frame_ready = false;

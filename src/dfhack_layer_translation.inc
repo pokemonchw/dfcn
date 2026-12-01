@@ -22,6 +22,11 @@ static bool native_dfhack_translation_layout_compatible(
             source.page_revision != latest.page_revision) return false;
     const auto &a = *source.graphics;
     const auto &b = *latest.graphics;
+    if (source.realms_popups.size() != latest.realms_popups.size()) return false;
+    for (size_t i = 0; i < source.realms_popups.size(); ++i) {
+        const auto &old = *source.realms_popups[i], &now = *latest.realms_popups[i];
+        if (old.id != now.id || !SDL_RectEquals(&old.bounds, &now.bounds)) return false;
+    }
     if (a.dimx != b.dimx || a.dimy != b.dimy ||
             a.screen_pixel_x != b.screen_pixel_x || a.screen_pixel_y != b.screen_pixel_y ||
             a.tile_pixel_x != b.tile_pixel_x || a.tile_pixel_y != b.tile_pixel_y ||
