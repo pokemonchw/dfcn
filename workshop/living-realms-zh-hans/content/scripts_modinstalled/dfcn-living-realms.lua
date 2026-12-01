@@ -165,9 +165,17 @@ local function decorate_settings(env)
         end
     end)
     wrap(page, 'note_of', function(original)
-        return function(...)
-            local text, warns = original(...)
-            return warns and report(text) or text, warns
+        return function(self, id)
+            local text, warns = original(self, id)
+            if warns then text = report(text) end
+            -- Setting:shown_note also uses these bytes for its glossary.
+            -- Clip before it takes a substring that could end inside a glyph.
+            local row = self.settings[1]
+            if row and row.frame_body then
+                local button_x = row:value_span()
+                text = layout.clipped(text, button_x - 4 - 2)
+            end
+            return text, warns
         end
     end)
     wrap(page, 'description_of', function(original)

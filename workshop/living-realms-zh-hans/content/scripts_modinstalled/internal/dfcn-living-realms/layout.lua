@@ -25,6 +25,8 @@ end
 -- Preserve glossary hotspots across line breaks. The upstream term finder
 -- rejoins English lines with a space, which would split Chinese phrases.
 local glossary = {}
+local closing = {}
+for mark in ('， 。 ； ： ！ ？ 、 ） 》 】 」 』 ” ’'):gmatch('%S+') do closing[mark] = true end
 function set_terms(terms)
     glossary = {}
     for _, term in pairs(terms) do
@@ -94,14 +96,18 @@ function wrap(paragraphs, width, markup)
                         end
                     end
                 end
-                if word and #word <= width then
-                    put(word, kind)
-                    pos = pos + #word
-                else
-                    local after = pos + char_size(text, pos)
-                    put(text:sub(pos, after-1), kind)
-                    pos = after
+                if not word or #word > width then
+                    word = text:sub(pos, pos + char_size(text, pos) - 1)
                 end
+                pos = pos + #word
+                -- Move the preceding word with its punctuation when a line
+                -- ends here. Keep the glossary's unbroken word and pen.
+                while pos <= #text do
+                    local mark = text:sub(pos, pos + char_size(text, pos) - 1)
+                    if not closing[mark] or #word + #mark > width then break end
+                    word, pos = word .. mark, pos + #mark
+                end
+                put(word, kind)
             end
         end
         local pos = 1

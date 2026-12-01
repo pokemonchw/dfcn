@@ -1,5 +1,7 @@
 # Living Realms 0.4.0 (3848401900). Gameplay text is scoped to the mod in the accompanying JSON catalogs.
 Living Realms	万邦生息	l
+DFHack Living Realms settings tab: Living Realms	万邦生息	l
+DFHack Living Realms settings tab: Realms	万邦	l
 Every site in the world works its own land, sets its own prices and trades what it makes along real roads. Requires DFHack.	世界各地的聚落耕作自己的土地，按供需定价，并沿实际商路交易本地产物。需要 DFHack。	lP
 Every town, fortress and hamlet in your world works its own land, makes real goods, pays its people and trades along real roads. Merchant houses send convoys with real cargo, prices follow supply and demand, every realm mints its own coin, and your fortress trades, borrows, takes orders and sends convoys of its own. Requires DFHack. Start a new world with Living Realms in its mod list. Before removing the mod from a world, switch the economy off on the Living Realms tab of the settings window and save.	城镇、要塞和村庄会耕种土地、生产货物、支付工钱，并沿实际商路贸易。商行派遣满载实货的运输队，物价随供需涨落，各邦自行铸币。要塞可以贸易、借贷、接单，也可以派出自己的运输队。需要 DFHack。请在创建世界时启用 Living Realms。从世界中移除原模组前，需在设置的「万邦生息」页关闭经济功能并保存。	lP
 First public release. The economy of the world and logistics, tested with Dwarf Fortress 53.17 and DFHack 53.17-r1.	首次公开发布，包含世界经济与物流系统。原作者使用 Dwarf Fortress 53.17 和 DFHack 53.17-r1 进行测试。	lP

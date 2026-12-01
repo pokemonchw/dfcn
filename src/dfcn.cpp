@@ -18786,6 +18786,7 @@ std::vector<Match> Overlay::find_dfhack_matches(int only_y) const {
             &dfhack_launcher_matches, &dfhack_auxiliary_matches})
         result.insert(result.end(), std::make_move_iterator(matches->begin()),
             std::make_move_iterator(matches->end()));
+#include "dfhack_living_realms_settings.inc"
     // Lua/console translations can already be UTF-8 at the paint boundary.
     // Render those bytes in this source layer without generic game grammar.
     for (int y = 0; y < gps_->dimy; ++y) {
