@@ -89,22 +89,13 @@
     // heat filter, get_desc(), two fixed special flags and material names.
     // Resolve those proved roles together so generic matches cannot leave
     // an English prefix beside individually translated words.
-    const auto buildingplan_summary = [&](std::string_view source)
+    const auto buildingplan_summary_heading = [&](std::string_view description)
             -> std::optional<std::string> {
-        source = trim_view(source);
         std::string heat;
-        if (source.starts_with("Any ")) { heat = "任意"; source.remove_prefix(4); }
-        else if (source.starts_with("Fire safe ")) { heat = "防火"; source.remove_prefix(10); }
-        else if (source.starts_with("Magma safe ")) { heat = "岩浆安全"; source.remove_prefix(11); }
+        if (description.starts_with("Any ")) { heat = "任意"; description.remove_prefix(4); }
+        else if (description.starts_with("Fire safe ")) { heat = "防火"; description.remove_prefix(10); }
+        else if (description.starts_with("Magma safe ")) { heat = "岩浆安全"; description.remove_prefix(11); }
         else return std::nullopt;
-
-        // GAMES_OF_CHANCE includes the delimiter in the enum noun itself.
-        size_t material_at = source.find(" of ");
-        if (source.starts_with("Games of chance"))
-            material_at = source.find(" of ", std::string_view("Games of chance").size());
-        const auto material_list = material_at == std::string_view::npos
-            ? std::string_view{} : source.substr(material_at + 4);
-        auto description = trim_view(source.substr(0, material_at));
         std::string specials;
         if (const size_t special_at = description.find(" [");
                 special_at != std::string_view::npos) {
@@ -132,29 +123,61 @@
             return std::nullopt;
         const auto item = buildingplan_item(description);
         if (!item) return std::nullopt;
-
-        std::string materials;
-        if (material_at != std::string_view::npos) {
-            if (material_list.empty()) return std::nullopt;
-            for (size_t at = 0; at < material_list.size();) {
-                const size_t end = material_list.find(", ", at);
-                const auto name = trim_view(material_list.substr(at,
-                    (end == std::string_view::npos ? material_list.size() : end) - at));
-                const auto target = translate_material_name(name);
-                if (!translation_complete_with_native_nicknames(target, name) ||
-                        !contains_cjk_utf8(*target) || target->find("[C:") != std::string::npos ||
-                        target->find_first_of("\r\n") != std::string::npos) return std::nullopt;
-                if (!materials.empty()) materials += "、";
-                materials += *target;
-                if (end == std::string_view::npos) break;
-                at = end + 2;
-                if (at == material_list.size()) return std::nullopt;
-            }
-        }
         std::string target = heat + *item;
         if (!specials.empty()) target += " [" + specials + ']';
-        if (!materials.empty()) target += "（材料：" + materials + "）";
         return target;
+    };
+    // A scroll position can start or end inside a multiword material. Use
+    // the complete source to recover that name, but display only this slice.
+    const auto buildingplan_summary = [&](std::string_view source, size_t first, size_t last)
+            -> std::optional<std::string> {
+        size_t materials_at = 0;
+        std::string heading;
+        if (source.starts_with("Any ") || source.starts_with("Fire safe ") ||
+                source.starts_with("Magma safe ")) {
+            size_t of = source.find(" of ");
+            // "Games of chance" is itself an item name.
+            if (of != std::string_view::npos && source.substr(of).starts_with(" of chance") &&
+                    source.substr(0, of).ends_with(" Games"))
+                of = source.find(" of ", of + 1);
+            if (of == std::string_view::npos && source.ends_with(" of")) of = source.size() - 3;
+            if (first < of) {
+                const auto translated = buildingplan_summary_heading(source.substr(0, of));
+                if (!translated) return std::nullopt;
+                heading = *translated;
+            }
+            if (of == std::string_view::npos || last <= of) return heading;
+            materials_at = of + 4;
+        } else if (source.starts_with("of ")) {
+            materials_at = 3;
+        }
+
+        size_t at = materials_at;
+        if (first > materials_at) {
+            const size_t previous = source.rfind(',', first - 1);
+            if (previous != std::string_view::npos && previous >= materials_at) at = previous + 1;
+        }
+        std::string materials;
+        while (at < last) {
+            const size_t comma = source.find(',', at);
+            const auto name = trim_view(source.substr(at, comma - at));
+            if (!name.empty()) {
+                const auto translated = translate_material_name(name);
+                if (!materials.empty()) materials += "、";
+                if (translation_complete_with_native_nicknames(translated, name) &&
+                        contains_cjk_utf8(*translated) && translated->find("[C:") == std::string::npos &&
+                        translated->find_first_of("\r\n") == std::string::npos)
+                    materials += *translated;
+                else
+                    materials += native_text_to_utf8(name);
+            }
+            if (comma == std::string_view::npos) break;
+            at = comma + 1;
+            while (at < source.size() && source[at] == ' ') ++at;
+            if (at >= last) materials += "…";
+        }
+        if (!heading.empty() && !materials.empty()) return heading + "（材料：" + materials + "）";
+        return heading.empty() ? materials : heading;
     };
     constexpr std::string_view filter_title = "Choose filters";
     constexpr std::array<std::string_view, 2> filter_tabs{
@@ -282,11 +305,14 @@
         const int left = frame.x + 2, right = frame.x + frame.w - 2;
         const int bottom = frame.y + frame.h - 1;
         std::array<bool, filter_tabs.size()> tabs_seen{};
+        int tabs_bottom = frame.y;
         for (int y = frame.y + 1; y < std::min(bottom, frame.y + 6); ++y)
             for (size_t tab = 0; tab < filter_tabs.size(); ++tab) {
                 const size_t x = dfhack_context_rows[y].find(filter_tabs[tab], left);
-                if (x != std::string::npos && x + filter_tabs[tab].size() <= static_cast<size_t>(right))
+                if (x != std::string::npos && x + filter_tabs[tab].size() <= static_cast<size_t>(right)) {
                     tabs_seen[tab] = true;
+                    tabs_bottom = y;
+                }
             }
         if (!std::all_of(tabs_seen.begin(), tabs_seen.end(), [](bool value) { return value; }))
             continue;
@@ -299,7 +325,7 @@
                     gui_literal(static_cast<int>(x), y, tab,
                         static_cast<int>(x + tab.size()), "Buildingplan label", true);
             }
-        for (int y = frame.y + 6; y < bottom; ++y) {
+        for (int y = tabs_bottom + 1; y < bottom; ++y) {
             const auto &row = dfhack_context_rows[y];
             for (const auto label : {std::string_view("Current filter:"), std::string_view("Item quality")}) {
                 const size_t x = row.find(label, left);
@@ -307,10 +333,10 @@
                 gui_literal(static_cast<int>(x), y, label, static_cast<int>(x + label.size()),
                     "Buildingplan label", label == "Item quality");
                 if (label == "Current filter:") {
-                    // WrappedLabel starts sixteen cells after the label and
-                    // owns exactly two rows, including an untranslated tail.
+                    // WrappedLabel wraps at frame_body.width - 3, leaving
+                    // one padding cell and two cells for the scrollbar.
                     const int summary_left = static_cast<int>(x) + 16;
-                    const int summary_right = frame.x + frame.w - 1;
+                    const int summary_right = frame.x + frame.w - 1 - 3;
                     const int summary_last = std::min(y + 1, bottom - 1);
                     if (summary_left >= summary_right) continue;
                     dfhack_auxiliary_regions.push_back({summary_left, y,
@@ -329,16 +355,28 @@
                         summary_source += text;
                     }
                     if (!summary.rows.empty()) {
+                        std::string_view source = summary_source;
+                        size_t first = 0;
+                        size_t length = source.size();
                         for (const auto &text : source_texts) {
-                            if (text.overlay_name == "buildingplan.filterselection" &&
-                                    text.x == summary.rows.front().x && text.y == y &&
-                                    !text.planner_summary.empty() &&
-                                    std::string_view(text.planner_summary).starts_with(summary_source)) {
-                                summary_source = text.planner_summary;
-                                break;
+                            if (text.overlay_name != "buildingplan.filterselection" ||
+                                    text.x != summary.rows.front().x || text.y != y ||
+                                    text.planner_summary.empty()) continue;
+                            const std::string_view complete = text.planner_summary;
+                            size_t offset = complete.find(summary_source);
+                            if (offset == std::string_view::npos && summary.rows.size() == 2) {
+                                // WrappedLabel splits a word wider than its box without a space.
+                                const auto joined = summary.rows[0].source + summary.rows[1].source;
+                                offset = complete.find(joined);
+                                if (offset != std::string_view::npos) length = joined.size();
                             }
+                            if (offset == std::string_view::npos) continue;
+                            source = complete;
+                            first = offset;
+                            break;
                         }
-                        if (const auto target = buildingplan_summary(summary_source)) {
+                        if (const auto target = buildingplan_summary(source, first, first + length);
+                                target && contains_cjk_utf8(*target)) {
                             summary.target = *target;
                             append_gui_prompt(summary, summary_left, summary_right);
                         }
