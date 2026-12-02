@@ -78,17 +78,23 @@ function new(catalog, vocabulary, report)
         if target then return target end
         target=sentence(source)
         if target then return target end
-        -- Overview and road headlines append one or more complete notices
-        -- after interpolation. Decimal points are never followed by a space.
-        if source:find('. ',1,true) then
+        -- The overview appends full sentences. ways_view.road_text joins its
+        -- already formatted counts with "; " before layout wraps the value.
+        if source:find('[.;] ') then
             local start,parts=1,{}
             while true do
-                local stop=source:find('. ',start,true)
-                local part=sentence(source:sub(start,stop or #source))
+                local stop,after,separator=source:find('([.;]) ',start)
+                local last=separator==';' and stop-1 or stop or #source
+                local part=sentence(source:sub(start,last))
                 if not part then break end
                 parts[#parts+1]=part
-                if not stop then return table.concat(parts) end
-                start=stop+2
+                if not stop then
+                    target=table.concat(parts)
+                    api.remember(source,target)
+                    return target
+                end
+                if separator==';' then parts[#parts+1]='，' end
+                start=after+1
             end
         end
         if misses[source] then return end

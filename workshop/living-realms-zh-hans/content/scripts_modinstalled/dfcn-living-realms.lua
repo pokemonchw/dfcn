@@ -1,7 +1,8 @@
 --@ module = true
 local folder = debug.getinfo(1,'S').source:gsub('^@',''):gsub('\\','/'):match('^(.*)/scripts_modinstalled/')
 if not folder then return end
-if realm_compat and realm_compat.display_only==5 then return end
+local display_revision=6
+if realm_compat and realm_compat.display_only==display_revision then return end
 local json = require('json')
 local function read(name) return json.decode_file(folder..'/dfcn/'..name..'.zh-Hans.json') end
 local vocabulary = read('vocabulary')
@@ -60,7 +61,7 @@ if legacy or previous_display then
 end
 realm_compat=realm_compat or {}
 local state=realm_compat
-state.display_only=5
+state.display_only=display_revision
 state.installed=state.installed or setmetatable({}, {__mode='k'})
 local function wrap(env,key,decorate)
     local old=env[key]
