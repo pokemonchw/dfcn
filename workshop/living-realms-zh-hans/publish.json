@@ -1,0 +1,19 @@
+{
+  "appid": 975370,
+  "title": "万邦生息（Living Realms）简体中文扩展包",
+  "description_file": "workshop/living-realms-zh-hans/description.bbcode.txt",
+  "content_folder": "workshop/living-realms-zh-hans/content",
+  "preview_file": "workshop/living-realms-zh-hans/preview.png",
+  "tags": [
+    "mod",
+    "translation",
+    "Chinese"
+  ],
+  "visibility": 0,
+  "release_tag": "0.4.0-zh-Hans.6",
+  "changelog": "补译币值状态、图表季节、聚落民生和商路险情简报、运输队操作，以及按宝石品级和金属材质生成的货名。地名和邦国名按存档里的构词显示中文。",
+  "required_items": [
+    3848401900,
+    3811193379
+  ]
+}

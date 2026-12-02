@@ -159,7 +159,7 @@ function recorder(projection)
             local lead,trimmed=source:match('^(%s*)(.-)%s*$')
             if trimmed=='' then return end
             local first=run.x+#lead
-            local target=line_hint(y,source) or projection.lookup(trimmed)
+            local target=line_hint(y,source) or projection.row_lookup(trimmed)
             if not target and rawget(view,'get_note') then
                 local note=view.get_note()
                 if note and note:sub(1,#trimmed)==trimmed then target=projection.lookup(note) end
@@ -179,10 +179,28 @@ function recorder(projection)
             for _,part in ipairs(run.parts) do
                 local pad,word=part.text:match('^(%s*)(.-)%s*$')
                 local x=part.x+#pad
-                local value=projection.lookup(word)
-                if x>=cursor and emit(x,y,word,value,nil,part.ink) then
-                    retain(x)
-                    cursor=x+#word
+                -- action_lines and action_line put CP437's triangle and its
+                -- following space in the same span as the clickable label.
+                if word:sub(1,2)==string.char(16)..' ' then
+                    x,word=x+2,word:sub(3)
+                end
+                local function field(at,english,value)
+                    if value and at>=cursor and emit(at,y,english,value,nil,part.ink) then
+                        retain(at)
+                        cursor=at+#english
+                    end
+                end
+                local value=projection.row_lookup(word)
+                if value then
+                    field(x,word,value)
+                elseif word:match('^[%a%d ]+$') then
+                    -- The chart builds one padded string for all columns.
+                    -- Paint each dated tick at its own original x coordinate.
+                    for offset,season,year in word:gmatch('()(%u%l%l) (%d+)') do
+                        if season=='Spr' or season=='Sum' or season=='Aut' or season=='Win' then
+                            field(x+offset-1,season..' '..year,year..'年'..projection.lookup(season))
+                        end
+                    end
                 end
             end
             retain(first+#trimmed)

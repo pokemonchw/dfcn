@@ -223,6 +223,17 @@
     "wood crafting": "制作木器",
     "bone carving": "骨雕"
   },
+  "material_tags": {
+    "msafe": "耐岩浆",
+    "flux": "助熔剂",
+    "fuel": "燃料",
+    "eco": "经济",
+    "brew": "可酿酒",
+    "cook": "可烹饪",
+    "edi": "可生食",
+    "mill": "可研磨",
+    "color": "染料"
+  },
   "materials": {
     "iron": "铁",
     "pig iron": "生铁",

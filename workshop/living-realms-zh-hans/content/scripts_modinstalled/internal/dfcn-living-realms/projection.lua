@@ -7,7 +7,9 @@ end
 
 function new(catalog, vocabulary, report)
     local fixed, current, previous, count = {}, {}, {}, 0
+    local slices, old_slices, slice_count = {}, {}, 0
     local misses, nmisses = {}, 0
+    local named = {}
     for _, section in pairs(catalog) do
         for source, target in pairs(section) do
             fixed[source], fixed[plain(source)] = target, target
@@ -15,21 +17,88 @@ function new(catalog, vocabulary, report)
     end
     for source, target in pairs(vocabulary.controls) do fixed[source] = target end
     local api = {rows=setmetatable({}, {__mode='k'}), terms={}}
+    function api.clear_world()
+        named, current, previous, misses = {}, {}, {}, {}
+        count, nmisses = 0, 0
+        slices,old_slices,slice_count={},{},0
+        api.rows=setmetatable({}, {__mode='k'})
+    end
+    function api.remember_name(source,target)
+        if source and target then named[source]=target end
+    end
     function api.remember(source, target)
         if not target or source == target or source == '' then return end
         if not current[source] then count = count + 1 end
         if count > 4096 then previous, current, count = current, {}, 1 end
         current[source] = target
     end
+    local function value_of(target)
+        return type(target)=='table' and target.text or target
+    end
+    local function material(key)
+        if vocabulary.materials[key] then return vocabulary.materials[key] end
+        local base,tags=key:match('^(.-)( %[%a+%].*)$')
+        if base and vocabulary.materials[base] and tags:gsub(' %[%a+%]','')=='' then
+            return vocabulary.materials[base]..tags:gsub('%[(%a+)%]',function(tag)
+                return '['..(vocabulary.material_tags[tag] or tag)..']'
+            end)
+        end
+    end
+    function api.type_name(source)
+        if #source>100 then return end
+        local key=source:lower()
+        local target=vocabulary.goods[key] or vocabulary.activities[key] or vocabulary.needs[key] or material(key)
+        if target then return target end
+        -- Cached stock rows can predate the observer of phrases.good_name.
+        -- Require both a known material/grade and a goods-list noun.
+        for split in key:gmatch('() ') do
+            local noun=key:sub(split+1)
+            local kind=noun=='bars' and '锭' or vocabulary.goods[noun]
+            if kind then
+                local made_of=material(key:sub(1,split-1))
+                if made_of then return made_of..kind end
+            end
+        end
+    end
+    local function exact(source)
+        return fixed[source] or named[source] or current[source] or previous[source] or api.type_name(source)
+    end
+    local function sentence(source)
+        local target=exact(source) or exact((source:gsub('^%u',string.lower)))
+        if target then return value_of(target) end
+        local body=source:match('^(.-)%.$')
+        if body then
+            target=exact(body) or exact((body:gsub('^%u',string.lower)))
+            if target then return value_of(target)..'。' end
+        end
+    end
     function api.lookup(source)
         if not source or source == '' then return end
-        local target = fixed[source] or current[source] or previous[source]
+        local target = exact(source)
         if target then return target end
+        target=sentence(source)
+        if target then return target end
+        -- Overview and road headlines append one or more complete notices
+        -- after interpolation. Decimal points are never followed by a space.
+        if source:find('. ',1,true) then
+            local start,parts=1,{}
+            while true do
+                local stop=source:find('. ',start,true)
+                local part=sentence(source:sub(start,stop or #source))
+                if not part then break end
+                parts[#parts+1]=part
+                if not stop then return table.concat(parts) end
+                start=stop+2
+            end
+        end
         if misses[source] then return end
         local message = report(source)
         if message ~= source then api.remember(source,message); return message end
         if nmisses >= 2048 then misses,nmisses={},0 end
         misses[source],nmisses=true,nmisses+1
+    end
+    function api.row_lookup(source)
+        return exact(source) or slices[source] or old_slices[source] or api.lookup(source)
     end
     -- Typed interpolation preserves names and IDs from the save, even if
     -- their English spelling is also an authored label.
@@ -43,9 +112,11 @@ function new(catalog, vocabulary, report)
         for key, value in pairs(values) do
             if type(value) == 'string' then
                 local target_value
-                if not names[key] then
-                    target_value = api.lookup(value) or api.type_name(value)
-                    if type(target_value)=='table' then target_value=target_value.text end
+                if names[key] and not (key=='name' and (template=='{material} {name}'
+                    or template=='its people live by the standard {name}')) then
+                    target_value=named[value]
+                else
+                    target_value=value_of(api.lookup(value))
                 end
                 translated[key] = target_value or (utf8.len(value) and value or dfhack.df2utf(value))
                 if key == 'day' then translated[key] = value:match('^(%d+)[a-z]+$') or value end
@@ -81,7 +152,7 @@ function new(catalog, vocabulary, report)
         end
         return table.concat(parts)
     end
-    function api.distribute(lines, first, last, target)
+    function api.distribute(lines, first, last, target, prose)
         if not target or last < first then return end
         local glyphs, pens = api.glyphs(target)
         local total, used, next_glyph = 0, 0, 1
@@ -90,17 +161,20 @@ function new(catalog, vocabulary, report)
         for i=first,last do
             local source = api.line_text(lines[i])
             used = used + #source
-            local stop = math.floor(#glyphs * used / total + 0.5)
+            local stop = math.max(next_glyph-1,math.floor(#glyphs * used / total + 0.5))
+            -- Keep decimal prices, percentages and years readable across rows.
+            while stop>0 and stop<#glyphs and glyphs[stop]:match('^[%d.,]$')
+                    and glyphs[stop+1]:match('^[%d.,%%]$') do stop=stop+1 end
             local projected = {text=table.concat(glyphs,'',next_glyph,stop),
-                colors=table.concat(pens,'',next_glyph,stop), prose=true}
+                colors=table.concat(pens,'',next_glyph,stop), prose=prose}
             if type(lines[i]) == 'table' then api.rows[lines[i]] = projected end
-            api.remember(source, projected)
+            -- A wrapped fragment can itself spell a complete field. It is
+            -- only a draw hint and must never enter another sentence's fill.
+            if not slices[source] then slice_count=slice_count+1 end
+            if slice_count>4096 then old_slices,slices,slice_count=slices,{},1 end
+            slices[source]=projected
             next_glyph = stop + 1
         end
-    end
-    function api.type_name(source)
-        return vocabulary.goods[source] or vocabulary.activities[source] or
-            vocabulary.needs[source] or vocabulary.materials[source]
     end
     function api.register_terms(terms)
         for _, term in pairs(terms or {}) do

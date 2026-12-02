@@ -1,12 +1,13 @@
 --@ module = true
 local folder = debug.getinfo(1,'S').source:gsub('^@',''):gsub('\\','/'):match('^(.*)/scripts_modinstalled/')
 if not folder then return end
-if realm_compat and realm_compat.display_only==4 then return end
+if realm_compat and realm_compat.display_only==5 then return end
 local json = require('json')
 local function read(name) return json.decode_file(folder..'/dfcn/'..name..'.zh-Hans.json') end
 local vocabulary = read('vocabulary')
 local report = reqscript('internal/dfcn-living-realms/messages').translator(read('messages'), read('status'), vocabulary)
 local project = reqscript('internal/dfcn-living-realms/projection').new(read('living-realms'), vocabulary, report)
+local name_translation = reqscript('internal/dfcn-living-realms/names').translated
 local render = reqscript('internal/dfcn-living-realms/painter').recorder(project)
 local prefix = 'internal/living-realms/'
 local pages = {settings_page=true, ledger_page=true, world_page=true, trade_page=true,
@@ -15,7 +16,8 @@ local pages = {settings_page=true, ledger_page=true, world_page=true, trade_page
 -- Retire the previous package's accessor wrappers, including those already
 -- installed in the save's selected script namespace.
 local legacy = realm_compat and realm_compat.wrapped and not realm_compat.display_only
-local previous_display=realm_compat and realm_compat.display_only==3
+local previous_display=realm_compat and realm_compat.display_only
+local replacements={}
 local function upvalue(fn,key)
     for i=1,64 do
         local name,value=debug.getupvalue(fn,i)
@@ -29,7 +31,11 @@ local function originals(env)
         if wrapped and wrapped[fn] then
             for _,name in ipairs({'original','fill','wrap_text','clip','description','init','draw','listed'}) do
                 local original=upvalue(fn,name)
-                if type(original)=='function' then env[key]=original; break end
+                if type(original)=='function' then
+                    if key~='init' and key~='render' then replacements[fn]=original end
+                    env[key]=original
+                    break
+                end
             end
         end
     end
@@ -54,13 +60,14 @@ if legacy or previous_display then
 end
 realm_compat=realm_compat or {}
 local state=realm_compat
-state.display_only=4
+state.display_only=5
 state.installed=state.installed or setmetatable({}, {__mode='k'})
 local function wrap(env,key,decorate)
     local old=env[key]
     if type(old)~='function' or state.installed[old] then return end
     local new=decorate(old)
     state.installed[new]=true
+    if key~='init' and key~='render' then replacements[old]=new end
     env[key]=new
 end
 local function translated(source)
@@ -91,13 +98,37 @@ local function register_texts(env)
             for _,paragraph in ipairs(paragraphs) do
                 local last=first
                 while lines[last] and #lines[last]>0 do last=last+1 end
-                project.distribute(lines,first,last-1,translated(paragraph))
+                project.distribute(lines,first,last-1,translated(paragraph),true)
                 first=last+1
             end
             if description_rows then
                 for i,row in ipairs(lines) do description_rows[i]=project.rows[row] end
             end
             return lines
+        end
+    end)
+end
+local seen_names={site_name={},group_name={}}
+dfhack.onStateChange['dfcn-living-realms/names']=function(code)
+    if code==SC_WORLD_UNLOADED then
+        seen_names={site_name={},group_name={}}
+        project.clear_world()
+    end
+end
+local function register_world_names(env,method,is_site)
+    wrap(env,method,function(original)
+        return function(id)
+            local english=original(id)
+            if english and seen_names[method][id]~=english then
+                local owner
+                if is_site then owner=df.world_site.find(id) else owner=df.historical_entity.find(id) end
+                if owner then
+                    local target=name_translation(owner.name,is_site,owner.type)
+                    project.remember_name(english,target)
+                    seen_names[method][id]=english
+                end
+            end
+            return english
         end
     end)
 end
@@ -183,6 +214,9 @@ function attach_realms(name,env)
     local key=name:sub(#prefix+1)
     if key=='texts' then register_texts(env)
     elseif key=='layout' then register_layout(env)
+    elseif key=='news' then
+        register_world_names(env,'site_name',true)
+        register_world_names(env,'group_name',false)
     elseif key=='goods' then register_names(env,'all',vocabulary.goods)
     elseif key=='recipes' then
         register_names(env,'all',vocabulary.activities)
@@ -227,3 +261,33 @@ for path,entry in pairs(dfhack.internal.scripts) do
     local name=path:gsub('\\','/'):match('/(internal/living%-realms/[^/]+)%.lua$')
     if name and entry.env then attach_realms(name,entry.env) end
 end
+
+-- Some modules take local copies of fill, wrapped and listed as they load.
+-- When installing after them, their private helpers must see the same
+-- observers as calls through the module table. Only visit mod-owned Lua.
+local visited={}
+local function reconnect(fn)
+    if type(fn)~='function' or visited[fn] then return end
+    visited[fn]=true
+    if not debug.getinfo(fn,'S').source:gsub('\\','/'):find('/internal/living-realms/',1,true) then return end
+    for index=1,math.huge do
+        local key,value=debug.getupvalue(fn,index)
+        if not key then break end
+        if type(value)=='function' then
+            local replacement=replacements[value]
+            if replacement then
+                debug.setupvalue(fn,index,replacements[replacement] or replacement)
+            end
+            reconnect(value)
+        end
+    end
+end
+for path,entry in pairs(dfhack.internal.scripts) do
+    if entry.env and path:gsub('\\','/'):find('/internal/living-realms/',1,true) then
+        for _,fn in pairs(entry.env) do reconnect(fn) end
+        for _,class in ipairs({entry.env.Page,entry.env.RoadPage}) do
+            for _,fn in pairs(class) do reconnect(fn) end
+        end
+    end
+end
+for original in pairs(replacements) do reconnect(original) end
