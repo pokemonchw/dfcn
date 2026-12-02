@@ -188132,3 +188132,9 @@ of	所属	h
 .	。	hq
 :	：	h
 ;	；	h
+Announcement combat adventure-announcement [$unit,$announcement-item]: {s} has stolen {s}!	{s1}偷走了{s2}！	l
+Announcement combat adventure-announcement [$announcement-item]: A thief has stolen {s}!	小偷偷走了{s1}！	l
+Announcement combat adventure-announcement [$announcement-item]: Has stolen {s}!	偷走了{s1}！	l
+Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around!	发现{s1}在附近鬼鬼祟祟地活动！	l
+Announcement combat adventure-announcement [unit,$book]: {s} was spotted sneaking around! "You will not stand between me and {s}!"	发现{s1}在附近鬼鬼祟祟地活动！“你休想阻止我夺取{s2}！”	l
+Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around! "I'll live to fight another day!"	发现{s1}在附近鬼鬼祟祟地活动！“我会活下来，改日再战！”	l

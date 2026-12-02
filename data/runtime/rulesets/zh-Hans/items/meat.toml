@@ -37,7 +37,7 @@ name = "plural"
 name = "^prefix"
 optional = true
 [rulesets.rules]
-"prepared " = "预备的"
+"prepared " = "处理过的"
 "chopped " = "切碎的"
 
 [[rulesets]]

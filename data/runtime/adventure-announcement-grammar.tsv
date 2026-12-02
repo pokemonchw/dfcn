@@ -1688,3 +1688,9 @@ spoken-sentence	I've been {s}.	我最近过得{s1}。	greeting-state	PE referenc
 spoken-sentence	I'm {s}.	我{s1}。	greeting-state	PE reference 0x140666470 / classic 0x140663e90; topic-reaction randomized prefix and finite state suffix; announcement-conversation/
 spoken-sentence	I feel {s}.	我感觉{s1}。	greeting-state	PE reference 0x140666470 / classic 0x140663e90; topic-reaction randomized prefix and finite state suffix; announcement-conversation/
 spoken-sentence	Everything's {s}.	一切都{s1}。	greeting-state	PE reference 0x140666470 / classic 0x140663e90; topic-reaction randomized prefix and finite state suffix; announcement-conversation/
+adventure-announcement	{s} has stolen {s}!	{s1}偷走了{s2}！	$unit,$announcement-item	Steam PE:6aea05a1:02734000 0xaa3f2c..0xaa3fa2; CREATURE_STEALS_OBJECT actor formatter 0x1346d40, item formatter 0xc7d140
+adventure-announcement	A thief has stolen {s}!	小偷偷走了{s1}！	$announcement-item	Steam PE:6aea05a1:02734000 0xaa4919..0xaa4985; CREATURE_STEALS_OBJECT unknown thief, item formatter 0xc7d140
+adventure-announcement	Has stolen {s}!	偷走了{s1}！	$announcement-item	Steam PE:6aea05a1:02734000 0xaa3f2c..0xaa3fa2; empty actor leaves an initial space; display normalization retains the predicate
+adventure-announcement	{s} was spotted sneaking around!	发现{s1}在附近鬼鬼祟祟地活动！	unit	Steam PE:6aea05a1:02734000 0x137aec0..0x137c9c1; unit 0x1349e10, capitalization 0x546b30, report type 55
+adventure-announcement	{s} was spotted sneaking around! "You will not stand between me and {s}!"	发现{s1}在附近鬼鬼祟祟地活动！“你休想阻止我夺取{s2}！”	unit,$book	Steam PE:6aea05a1:02734000 0x137aec0..0x137c9c1; unit 0x1349e10 and artifact reference 0xbac0c0; report type 322
+adventure-announcement	{s} was spotted sneaking around! "I'll live to fight another day!"	发现{s1}在附近鬼鬼祟祟地活动！“我会活下来，改日再战！”	unit	Steam PE:6aea05a1:02734000 0x137aec0..0x137c9c1; unit 0x1349e10; report type 322

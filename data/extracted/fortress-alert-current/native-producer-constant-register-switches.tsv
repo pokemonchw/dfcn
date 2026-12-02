@@ -1,0 +1,7 @@
+image	owner_rva	dispatch_rva	table_rva	selector	target_rva	bound_provenance
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	0	0xa16036	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	1	0xa160a6	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	2	0xa16117	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	3	0xa16188	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	4	0xa161f4	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default
+PE:6aea05a1:02734000	0xa05350	0xa16034	0xa18894	5	0xa16252	0xa15fa0: mov esi,5; 0xa1601a: cmp eax,esi; unsigned ja default

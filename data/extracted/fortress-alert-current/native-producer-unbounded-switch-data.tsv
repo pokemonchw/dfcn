@@ -1,0 +1,9 @@
+image	owner_rva	dispatch_rva	table_rva	candidate_index	stored_target_rva	evidence
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	0	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	1	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	2	0xa9b37	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	3	0xa9f0f	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	4	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	5	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	6	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven
+PE:6aea05a1:02734000	0xa80a0	0xa995b	0xad8cc	7	0xa995d	table data before separately referenced table 0xad8ec; caller-supplied index bound remains unproven

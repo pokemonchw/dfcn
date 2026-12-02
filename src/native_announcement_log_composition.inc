@@ -417,6 +417,19 @@ std::optional<std::string> Overlay::compose_native_announcement_log_record(
                         : "native-announcement-unit") : std::string_view(scopes[field]);
                 auto target = scopes[field] == "head" ? direct_head(fields[field])
                     : translate_announcement_combat(fields[field], field_scope);
+                if (!target && document.report.type == 145 && field == 0 &&
+                        signature == "$unit,$announcement-item" &&
+                        rule.source == "{s} has stolen {s}!") {
+                    // CREATURE_STEALS_OBJECT's native constructor supplies
+                    // this entire field from the unit formatter. Old reports
+                    // need not retain its live identity witness, and an
+                    // authored or modded name need not be in the name lexicon.
+                    // The report type and unique fixed separator above prove
+                    // this boundary, so preserve an otherwise unknown unit
+                    // caption rather than rejecting the complete report.
+                    target = translate_unit_identity(fields[field], true);
+                    if (!target) target = native_text_to_utf8(fields[field]);
+                }
                 if (!target || target->empty()) break;
                 targets.push_back(std::move(*target));
             }
@@ -432,6 +445,16 @@ std::optional<std::string> Overlay::compose_native_announcement_log_record(
                 // the complete combat-sentence catalogue.
                 return signature != "$message" && signature != "head" && !signature.starts_with("head,");
             })) return target;
+    } else if (document.report.type == 145) {
+        // The thief and item both come from complete native formatters in
+        // aa20b0. Bind their exact separator before the generic adventure
+        // grammar can interpret an authored unit name as another sentence.
+        if (auto target = direct_constructor("adventure-announcement",
+                [](std::string_view, const Rule &rule) {
+                    return rule.source == "{s} has stolen {s}!" ||
+                        rule.source == "A thief has stolen {s}!" ||
+                        rule.source == "Has stolen {s}!";
+                })) return target;
     } else if (document.report.type == 135 || document.report.type == 232 ||
             (document.report.type >= 105 && document.report.type <= 107)) {
         if (auto target = direct_constructor("adventure-announcement", [&](std::string_view, const Rule &rule) {

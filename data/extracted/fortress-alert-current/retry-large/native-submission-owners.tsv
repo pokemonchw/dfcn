@@ -1,0 +1,5 @@
+image	start_rva	end_rva	submission_sites
+PE:6aea05a1:02734000	0xdc3f80	0xdcede8	6
+PE:6aea05a1:02734000	0xe4e4a0	0xe517e6	10
+PE:6aea05a1:02734000	0x136d0f0	0x1376f88	24
+PE:6aea05a1:02734000	0x14815e0	0x14913e8	5
