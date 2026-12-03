@@ -531,7 +531,9 @@ static bool save_reload_captures(DfcnStateSink sink, void *context) {
     try {
         std::scoped_lock lock(g_native_paragraph_mutex, g_native_knowledge_mutex, g_native_history_mutex);
         CaptureWriter out;
-        out.number(DFCN_CORE_ABI);
+        // Preserve the existing reader's header slot on handoff. Its value is
+        // not a condition for restoring the captured text in this core.
+        out.number(DFCN_RESIDENT_COMPATIBILITY_WORD);
         out.number(g_native_paragraph_sequence);
         out.number(g_native_paragraph_captures.size());
         for (const auto &capture : g_native_paragraph_captures) {
@@ -612,7 +614,9 @@ static bool restore_reload_captures(const void *data, size_t size) {
     try {
         if (!data || !size) return false;
         CaptureReader in(data, size);
-        if (in.number() != DFCN_CORE_ABI) return false;
+        // Older captures contain a value in this slot. Validate the actual
+        // records below instead of rejecting them based on that value.
+        (void)in.number();
         const uint64_t sequence = in.number();
         decltype(g_native_paragraph_captures) paragraphs;
         stage = "paragraph captures";
@@ -822,12 +826,12 @@ static bool shutdown_reloadable_core() {
 } // namespace dfcn
 
 DFCN_EXPORT const DfcnCoreDescriptor dfcn_core_descriptor{
-    DFCN_CORE_ABI, sizeof(DfcnCoreApi),
+    DFCN_RESIDENT_COMPATIBILITY_WORD, sizeof(DfcnCoreApi),
 };
 
-DFCN_EXPORT const DfcnCoreApi *dfcn_get_core_api(uint32_t abi) {
+DFCN_EXPORT const DfcnCoreApi *dfcn_get_core_api(uint32_t) {
     static const DfcnCoreApi api{
-        DFCN_CORE_ABI, sizeof(DfcnCoreApi), __DATE__ " " __TIME__,
+        DFCN_RESIDENT_COMPATIBILITY_WORD, sizeof(DfcnCoreApi), __DATE__ " " __TIME__,
         dfcn::initialize_reloadable_core,
         dfcn::shutdown_reloadable_core,
         [] { return dfcn::g_overlay.translation_enabled(); },
@@ -837,5 +841,5 @@ DFCN_EXPORT const DfcnCoreApi *dfcn_get_core_api(uint32_t abi) {
         dfcn::save_reload_captures,
         dfcn::restore_reload_captures,
     };
-    return abi == DFCN_CORE_ABI ? &api : nullptr;
+    return &api;
 }

@@ -77,13 +77,15 @@ static void loader_anchor() {}
 static bool bind_api(CoreImage &image) {
     if (!image.module) return false;
     const auto get_api = reinterpret_cast<DfcnGetCoreApi>(image.module->symbol("dfcn_get_core_api"));
-    image.api = get_api ? get_api(DFCN_CORE_ABI) : nullptr;
+    image.api = get_api ? get_api(0) : nullptr;
+    if (!image.api && get_api)
+        image.api = get_api(DFCN_RESIDENT_COMPATIBILITY_WORD);
     const auto *api = image.api;
-    if (!api || api->abi != DFCN_CORE_ABI || api->size != sizeof(DfcnCoreApi) ||
+    if (!api || api->size != sizeof(DfcnCoreApi) ||
         !api->build || !api->initialize || !api->shutdown || !api->enabled ||
         !api->set_enabled || !api->reload_dictionary || !api->event ||
         !api->save_state || !api->restore_state) {
-        log("ERROR", "Core ABI is incompatible with the resident loader");
+        log("ERROR", "Core interface is incomplete or has an incompatible layout");
         return false;
     }
     return true;

@@ -159,6 +159,24 @@
                             name_target = exact_literal_translation(name_source);
                         if (!name_target && role == HeaderField::Pet)
                             name_target = translate_unit_identity(name_source, true);
+                        if (role == HeaderField::Creator && !pending &&
+                                (!name_target || *name_target == native_text_to_utf8(name_source))) {
+                            // Some creations store an entire written-work title
+                            // as the name's first_name, without generated WORDs.
+                            // The name publisher preserves that authored field;
+                            // only a complete native book production establishes
+                            // a semantic title here. Keep other artifact names and
+                            // nicknames under the original identity policy.
+                            auto title = legends_translation_work([&]() -> std::optional<std::string> {
+                                for (int index : legends_book_rules_)
+                                    if (auto candidate = translate_legends_nested(
+                                            rules_[static_cast<size_t>(index)], name_source, 0))
+                                        return candidate;
+                                return std::nullopt;
+                            });
+                            if (title && translation_complete_with_native_nicknames(title, name_source))
+                                name_target = std::move(title);
+                        }
                         if (name_target && !pending) {
                             relation_name = *name_target;
                             target = *name_target + (role == HeaderField::Pet ? "的宠物" : "的创造者");

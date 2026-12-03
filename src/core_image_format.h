@@ -96,7 +96,7 @@ struct CorePeView {
             } else if (descriptor_text &&
                        std::memcmp(descriptor_text, descriptor_name, sizeof(descriptor_name)) == 0) {
                 DfcnCoreDescriptor descriptor{};
-                if (!read_rva(address, descriptor) || descriptor.abi != DFCN_CORE_ABI ||
+                if (!read_rva(address, descriptor) ||
                     descriptor.api_size != sizeof(DfcnCoreApi)) return false;
                 found_descriptor = true;
             }
