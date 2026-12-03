@@ -125,6 +125,7 @@ struct NativeDfhackLayerStorage {
         std::array<std::vector<NativeDfhackLayerTexture>, 5> textures;
         std::vector<uint32_t> flags;
         std::vector<NativeDfhackArtworkPen> artwork_pens;
+        std::map<size_t, uint32_t> unicode;
     };
     std::array<Plane, 2> planes;
     std::vector<int32_t> refresh;
@@ -140,6 +141,7 @@ struct NativeDfhackLayerStorage {
     std::shared_ptr<const NativeDfhackTextFrame> text_frame;
     // Bilingual fields submitted by the mod's widgets in this draw only.
     std::vector<std::string> realms_draws;
+    std::optional<SDL_Point> text_cursor;
     struct Popup {
         uint16_t id = 0;
         SDL_Rect bounds{};
@@ -165,6 +167,20 @@ struct NativeDfhackLayerStorage {
                     move(a.artwork_pens, b.artwork_pens, at, dest, n);
                     for (size_t t = 0; t < a.textures.size(); ++t)
                         move(a.textures[t], b.textures[t], at, dest, n);
+                    if (!a.unicode.empty() || !b.unicode.empty()) {
+                        for (size_t j = 0; j < n; ++j) {
+                            auto window = a.unicode.find(at + j);
+                            auto page = b.unicode.extract(dest + j);
+                            if (window != a.unicode.end()) {
+                                b.unicode.emplace(dest + j, window->second);
+                                if (!copy_to_grid) a.unicode.erase(window);
+                            }
+                            if (!copy_to_grid && page) {
+                                page.key() = at + j;
+                                a.unicode.insert(std::move(page));
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -210,6 +226,7 @@ struct NativeDfhackLayerStorage {
         copy->translation_has_content = translation_has_content;
         copy->translation_content_ready = translation_content_ready;
         copy->realms_draws = realms_draws;
+        copy->text_cursor = text_cursor;
         copy->realms_popups = realms_popups;
 #ifdef _WIN32
         copy->graphics = decltype(graphics)(new graphicst{}, NativeDfhackLayerGraphicsDeleter{true});
@@ -316,6 +333,14 @@ struct NativeDfhackLayerStorage {
         const bool text_content = native_dfhack_text_capture_has_content(graphics.get());
         const auto text_key = native_dfhack_text_capture_key(graphics.get());
         value(text_key);
+        const auto unicode = [&](const Plane &plane) {
+            value(plane.unicode.size());
+            for (const auto &[cell, codepoint] : plane.unicode) {
+                value(cell);
+                value(codepoint);
+            }
+        };
+        for (const auto &plane : planes) unicode(plane);
         for (const auto &draw : realms_draws) {
             value(draw.size());
             bytes(draw.data(), draw.size());
@@ -327,6 +352,7 @@ struct NativeDfhackLayerStorage {
                 bytes(plane.screen.data(), plane.screen.size());
                 bytes(plane.flags.data(), plane.flags.size()*sizeof(plane.flags[0]));
                 for (const auto &t : plane.textures) bytes(t.data(), t.size()*sizeof(t[0]));
+                unicode(plane);
             }
         }
         bool content = grid_content || text_content || !realms_popups.empty();
@@ -364,11 +390,13 @@ struct NativeDfhackLayerStorage {
         }
         if (resized || begin) {
             translation_content_ready = false;
+            text_cursor.reset();
             for (auto &plane : planes) {
                 std::fill(plane.screen.begin(), plane.screen.end(), 0);
                 for (auto &texture : plane.textures) std::fill(texture.begin(), texture.end(), 0);
                 std::fill(plane.flags.begin(), plane.flags.end(), 0);
                 std::fill(plane.artwork_pens.begin(), plane.artwork_pens.end(), NativeDfhackArtworkPen{});
+                plane.unicode.clear();
             }
             std::fill(refresh.begin(), refresh.end(), 0);
             std::fill(written.begin(), written.end(), 0);
@@ -964,8 +992,11 @@ static bool native_dfhack_layer_ui_written(const graphicst *gps, int x, int y) n
 }
 static void native_dfhack_layer_note_ui_write(const graphicst *gps, int x, int y) noexcept {
     auto &s = g_native_dfhack_layer_staging;
-    if (native_dfhack_layer_write_active(gps) && x >= 0 && y >= 0 && x < s.dimx && y < s.dimy)
-        s.written[static_cast<size_t>(x) * s.dimy + y] |= uint8_t{1} << static_cast<size_t>(gps->top_in_use);
+    if (!native_dfhack_layer_write_active(gps) || x < 0 || y < 0 || x >= s.dimx || y >= s.dimy) return;
+    const size_t cell = static_cast<size_t>(x) * s.dimy + y;
+    const size_t plane = gps->top_in_use ? 1 : 0;
+    s.written[cell] |= uint8_t{1} << plane;
+    if (!s.planes[plane].unicode.empty()) s.planes[plane].unicode.erase(cell);
 }
 
 class NativeDfhackLayerPresentScope {

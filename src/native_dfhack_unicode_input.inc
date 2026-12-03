@@ -1,0 +1,132 @@
+static constexpr char native_dfhack_unicode_widgets[] =
+#include "dfhack_text_commit.inc"
+#include "dfhack_dwarftalk_input.inc"
+#include "dfhack_unicode_widgets.inc"
+;
+static std::atomic<NativeDfhackLuaState *> g_native_dfhack_unicode_lua{nullptr};
+
+static void install_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
+    if (g_native_dfhack_unicode_lua.exchange(state, std::memory_order_acq_rel) == state) return;
+    const auto &api = g_native_dfhack_sitemap_lua_api;
+    if (!api.loadbuffer || !api.pcall) return;
+    if (api.loadbuffer(state, native_dfhack_unicode_widgets,
+            sizeof(native_dfhack_unicode_widgets) - 1, "=dfcn-dfhack-unicode", "t") == 0 &&
+            api.pcall(state, 0, 0, 0, 0, nullptr) == 0) return;
+    size_t length = 0;
+    if (const char *error = api.stack.tolstring(state, -1, &length))
+        log_line("WARN", "DFHack Unicode widgets: " + std::string(error, length));
+}
+
+// Extra Lua paint arguments are ignored by DFHack. Its normal paint calls
+// still write the pens and backgrounds into the same private UI frame.
+static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
+    const auto &api = g_native_dfhack_sitemap_lua_api;
+    const auto &stack = api.stack;
+    const int kind = stack.type(state, 6);
+    if (kind == 5) {
+        if (!api.rawset) return;
+        api.rawgeti(state, 6, 1);
+        const auto op = native_dfhack_overlay_lua_string(state, -1, 8);
+        stack.settop(state, 6);
+        if (op == "copy") {
+            api.rawgeti(state, 6, 2);
+            const auto text = native_dfhack_overlay_lua_string(state, -1, 1u << 20);
+            if (!text || text->find('\0') != std::string::npos) return;
+            std::string unicode;
+            for (size_t at = 0; at < text->size();) {
+                if (const auto decoded = decode_utf8_at(*text, at)) {
+                    unicode.append(*text, at, decoded->second);
+                    at += decoded->second;
+                } else {
+                    unicode += cp437_to_utf8(std::string_view(*text).substr(at, 1));
+                    ++at;
+                }
+            }
+            SDL_SetClipboardText(unicode.c_str());
+        } else if (op == "paste") {
+            std::unique_ptr<char, decltype(&SDL_free)> text(SDL_GetClipboardText(), SDL_free);
+            if (!text || !contains_non_ascii_codepoint(text.get())) return;
+            api.pushstring(state, "result");
+            api.pushstring(state, text.get());
+            api.rawset(state, 6);
+        } else if (op == "match" && g_overlay.translation_enabled()) {
+            api.rawgeti(state, 6, 2);
+            api.rawgeti(state, 6, 3);
+            const auto source = native_dfhack_overlay_lua_string(state, -2, 4096);
+            const auto query = native_dfhack_overlay_lua_string(state, -1, 1024);
+            if (source && query &&
+                    (g_overlay.translated_search_matches("DFHack output: " + *source, *query) ||
+                     g_overlay.translated_search_matches(*source, *query))) {
+                api.pushstring(state, "result");
+                api.pushstring(state, "1");
+                api.rawset(state, 6);
+            }
+        }
+        return;
+    }
+    if (kind != 1 && kind != 4) return;
+    const auto x = stack.tointegerx(state, 2, nullptr);
+    const auto y = stack.tointegerx(state, 3, nullptr);
+    if (x < 0 || y < 0 || x >= 1000 || y >= 1000) return;
+    NativeDfhackLayerWriteScope layer;
+    if (!layer.valid()) return;
+    auto &storage = g_native_dfhack_layer_staging;
+    if (x >= storage.dimx || y >= storage.dimy) return;
+    if (kind == 1) {
+        storage.text_cursor = SDL_Point{static_cast<int>(x), static_cast<int>(y)};
+        return;
+    }
+    const auto glyph = native_dfhack_overlay_lua_string(state, 6, 4);
+    const auto decoded = glyph ? decode_utf8_at(*glyph, 0) : std::nullopt;
+    if (!decoded || decoded->first < 128 || decoded->second != glyph->size()) return;
+    const auto *gps = native_dfhack_graphics();
+    if (!gps) return;
+    const size_t plane = gps->top_in_use ? 1 : 0;
+    storage.planes[plane].unicode[static_cast<size_t>(x) * storage.dimy + y] = decoded->first;
+}
+
+static bool g_native_dfhack_ime_started = false;
+static bool g_native_dfhack_ime_positioned = false;
+static uint64_t g_native_dfhack_ime_start_request = 0;
+
+static void release_native_dfhack_ime() {
+    if (g_native_dfhack_ime_started &&
+            g_native_dfhack_ime_start_request == g_native_ime_start_requests.load(std::memory_order_relaxed))
+        SDL_StopTextInput();
+    if (g_native_dfhack_ime_positioned) update_ime_composition({});
+    g_native_dfhack_ime_started = false;
+    g_native_dfhack_ime_positioned = false;
+}
+
+static void update_native_dfhack_ime(SDL_Renderer *renderer) {
+    const auto frame = native_dfhack_published_frame();
+    if (!frame || frame->page_revision != native_dfhack_layer_page_revision() ||
+            !frame->text_cursor || !frame->graphics || !SDL_GetKeyboardFocus() ||
+            native_dfhack_switch_disabled()) {
+        release_native_dfhack_ime();
+        return;
+    }
+    const auto &gps = *frame->graphics;
+    if (gps.tile_pixel_x <= 0 || gps.tile_pixel_y <= 0) return;
+    if (!SDL_IsTextInputActive()) {
+        SDL_StartTextInput();
+        g_native_dfhack_ime_started = true;
+        g_native_dfhack_ime_start_request = g_native_ime_start_requests.load(std::memory_order_relaxed);
+    }
+    const auto cursor = *frame->text_cursor;
+    const int logical_x = (gps.screen_pixel_x - gps.dimx * gps.tile_pixel_x) / 2 +
+        cursor.x * gps.tile_pixel_x;
+    const int logical_y = (gps.screen_pixel_y - gps.dimy * gps.tile_pixel_y) / 2 +
+        cursor.y * gps.tile_pixel_y;
+    int x = 0, y = 0, right = 0, bottom = 0;
+    SDL_RenderLogicalToWindow(renderer, logical_x, logical_y, &x, &y);
+    SDL_RenderLogicalToWindow(renderer, logical_x + gps.tile_pixel_x,
+        logical_y + gps.tile_pixel_y, &right, &bottom);
+    const SDL_Rect rect{x, y, std::max(1, right - x), std::max(1, bottom - y)};
+    update_ime_popup_anchor(rect);
+    SDL_SetTextInputRect(&rect);
+#ifdef _WIN32
+    position_native_ime(focused_sdl_window_handle(), rect);
+#endif
+    g_native_dfhack_ime_positioned = true;
+}

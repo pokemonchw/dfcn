@@ -1597,17 +1597,19 @@ static void refresh_legacy_realms_script(NativeDfhackLuaState *state, std::strin
     }
 }
 
+#include "native_dfhack_unicode_input.inc"
+
 static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noexcept {
     NativeInputCallbackScope callback;
     try {
         const bool inside_popup = NativeDfhackLayerWriteScope::in_progress() &&
             g_native_dfhack_layer_staging.realms_drawing_popup;
-        if (!state || (!g_overlay.translation_enabled() && !inside_popup) ||
+        if (!state ||
                 !g_native_dfhack_sitemap_lua_bound.load(std::memory_order_acquire)) return;
         const auto &api = g_native_dfhack_sitemap_lua_api;
         const auto &stack = api.stack;
         const int top = stack.gettop(state);
-        if (top != 5 || stack.type(state, 4) != 4 || api.toboolean(state, 5) ||
+        if ((top != 5 && top != 6) || stack.type(state, 4) != 4 || api.toboolean(state, 5) ||
                 !stack.isinteger(state, 2) || !stack.isinteger(state, 3) ||
                 !stack.checkstack(state, 96)) return;
         struct RestoreStack {
@@ -1620,12 +1622,21 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
         if (!stack.getstack(state, 0, &current) || !stack.getinfo(state, "Sf", &current) ||
                 stack.tocfunction(state, -1) != api.paint_string) return;
         stack.settop(state, top);
+        size_t paint_length = 0;
+        const char *paint_bytes = stack.tolstring(state, 4, &paint_length);
+        if (top == 6) {
+            if (!paint_length) capture_native_dfhack_unicode_widgets(state);
+            return;
+        }
+        if (g_native_dfhack_unicode_lua.load(std::memory_order_acquire) != state) {
+            install_native_dfhack_unicode_widgets(state);
+            stack.settop(state, top);
+        }
+        if (!g_overlay.translation_enabled() && !inside_popup) return;
         // The extension submits after the actual widgets have drawn. The
         // paint itself has zero glyphs, including on a game without DFCN.
         // Copy the explicit display list into the same private frame as its
         // English source. No callback or Lua object survives this call.
-        size_t paint_length = 0;
-        const char *paint_bytes = stack.tolstring(state, 4, &paint_length);
         if (!paint_length) {
             if ((!extensions::enabled() && !inside_popup) || !stack.getstack(state, 1, &painter) ||
                     !stack.getinfo(state, "S", &painter)) return;

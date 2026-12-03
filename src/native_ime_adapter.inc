@@ -2,6 +2,7 @@
 // code only discovers the native IME interface and invokes OS-specific APIs.
 using StartTextInputFn = void (*)();
 static StartTextInputFn g_real_start_text_input = nullptr;
+static std::atomic_uint64_t g_native_ime_start_requests{0};
 static NativeString *g_ime_text_target = nullptr;
 static SDL_Rect g_ime_text_rect{};
 #ifdef _WIN32
@@ -215,6 +216,7 @@ static void position_native_ime(NativeString *target) {
 static void dfcn_start_text_input() {
     NativeInputCallbackScope callback;
     if (!g_real_start_text_input) return;
+    g_native_ime_start_requests.fetch_add(1, std::memory_order_relaxed);
     callback.call_native([&] { g_real_start_text_input(); });
     try {
         if (g_ime_text_target) position_native_ime(g_ime_text_target);

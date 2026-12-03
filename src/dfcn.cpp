@@ -18957,8 +18957,8 @@ static void native_ui_paint_grid(NativeUiLayerStorage &layer, SDL_Renderer *rend
 void Overlay::render_dfhack_layer(SDL_Renderer *renderer,
         const NativeDfhackTranslatedFrame &frame, uint16_t popup_id) {
     TranslationStateScope translation_scope;
-    if (!renderer || !NativeDfhackForegroundScope::active || !config_.enabled ||
-            !face_ || rules_.empty() || !frame.source || !frame.matches ||
+    if (!renderer || !NativeDfhackForegroundScope::active || !face_ ||
+            !frame.source || !frame.matches ||
             frame.source->page_revision != native_dfhack_layer_page_revision()) return;
     struct LayerGraphicsScope {
         graphicst *&graphics;
@@ -18986,13 +18986,39 @@ void Overlay::render_dfhack_layer(SDL_Renderer *renderer,
     } layer_drawing(graphical_clear_readback_);
     // The paint copy suppresses these source glyphs before its first native
     // draw. This pass adds only this complete bundle's translated ink.
-    for (const auto &match : *frame.matches) {
+    if (config_.enabled) for (const auto &match : *frame.matches) {
         if (match.target.empty() || match.realms_popup_id != popup_id) continue;
         Match text = match;
         text.graphical_clear_width = text.graphical_clear_height = 0;
         text.graphical_auto_foreground = false;
         if (text.rule == -8) text.rule = -13;
         draw_match(renderer, text);
+    }
+
+    const auto draw_unicode = [&](const auto &planes, const SDL_Rect &bounds,
+                                  const auto &written) {
+        for (size_t plane = 0; plane < planes.size(); ++plane) {
+            for (const auto &[cell, codepoint] : planes[plane].unicode) {
+                if (!plane && (written[cell] & 2)) continue;
+                const auto *pixels = planes[plane].screen.data() + cell * 8;
+                Match text;
+                text.x = text.layout_x = bounds.x + static_cast<int>(cell / bounds.h);
+                text.y = bounds.y + static_cast<int>(cell % bounds.h);
+                text.layout_left = true;
+                text.layout_foreground_rgb = (pixels[1] << 16) | (pixels[2] << 8) | pixels[3];
+                text.length = 1;
+                text.native_dfhack_foreground = true;
+                text.language_converted = true;
+                append_utf8_codepoint(text.target, codepoint);
+                draw_match(renderer, text);
+            }
+        }
+    };
+    if (!popup_id) {
+        draw_unicode(frame.source->planes, {0, 0, gps_->dimx, gps_->dimy}, frame.source->written);
+    } else {
+        for (const auto &popup : frame.source->realms_popups)
+            if (popup->id == popup_id) draw_unicode(popup->planes, popup->bounds, popup->written);
     }
 }
 
@@ -45150,6 +45176,7 @@ static void apply_pending_name_editor_search();
 static void prepare_native_work_order_search_catalog();
 static void native_dfhack_present_layer(SDL_Renderer *renderer,
     void (*draw_translation)(SDL_Renderer *, const NativeDfhackTranslatedFrame &, uint16_t));
+static void update_native_dfhack_ime(SDL_Renderer *renderer);
 static void native_help_present_layers(SDL_Renderer *renderer,
     void (*draw_help)(SDL_Renderer *));
 static void native_info_present_layer(SDL_Renderer *renderer,
@@ -45303,6 +45330,7 @@ extern "C" void dfcn_render_present(SDL_Renderer *renderer) {
                 const NativeDfhackTranslatedFrame &frame, uint16_t popup_id) {
             g_overlay.render_dfhack_layer(layer_renderer, frame, popup_id);
         });
+        update_native_dfhack_ime(renderer);
         boundary.checkpoint("dfhack_layer");
         apply_pending_name_editor_search();
         boundary.checkpoint("name_search");

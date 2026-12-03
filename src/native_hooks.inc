@@ -261,6 +261,7 @@ static void uninstall_sdl_hooks() {
     uninstall_native_resolution_layer_hook();
     uninstall_native_help_layer_hook();
     uninstall_native_dfhack_sitemap_hook();
+    release_native_dfhack_ime();
     uninstall_native_dfhack_lua_output_hook();
     uninstall_native_dfhack_stonesense_hook();
     uninstall_native_dfhack_prompt_hook();
