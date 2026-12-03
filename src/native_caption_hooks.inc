@@ -2387,7 +2387,7 @@ static void capture_native_clipped_resize(NativeString *source, size_t width, ch
             (caller == native_reference_address(base, 0x39c8e9) ||
              caller == native_reference_address(base, 0x39d28e) ||
              caller == native_reference_address(base, 0x39d489) ||
-             caller == native_reference_address(base, 0x1853c2)));
+             caller == native_workshop_choice_sites(base).title_resize));
     }
 #endif
     remember_native_clipped_resize(source, width, fill, false, zone_plain_prefix);
@@ -2523,10 +2523,14 @@ static PendingNativeField remember_native_clipped_draw(graphicst *graphics, cons
                 graphics->screenx >= 0 && graphics->screenx < graphics->dimx &&
                 graphics->screeny >= 0 && graphics->screeny < graphics->dimy &&
                 native_string_view(source, &visible, 4096)) {
+                const auto workshop_choice = native_workshop_choice_field(native_caller);
                 std::string complete;
-                if (const auto map_caption = native_complete_map_track_caption(source, visible))
-                    complete = *map_caption;
-                if (pending.owner == source && pending.epoch == epoch &&
+                if (workshop_choice == NativeWorkshopChoiceField::None)
+                    if (const auto map_caption = native_complete_map_track_caption(source, visible))
+                        complete = *map_caption;
+                if ((workshop_choice == NativeWorkshopChoiceField::None ||
+                        workshop_choice == NativeWorkshopChoiceField::Title) &&
+                        pending.owner == source && pending.epoch == epoch &&
                     visible == pending.visible)
                     complete = std::move(pending.complete);
                 if (!complete.empty()) {
@@ -2538,9 +2542,9 @@ static PendingNativeField remember_native_clipped_draw(graphicst *graphics, cons
                 // Publish the visible draw and its proven source together:
                 // cached frames retain both until another native draw replaces
                 // this position, even after the per-frame epoch advances.
-                // Positive-width draws publish their actual glyphs after
-                // the native routine returns, carrying this complete source.
-                if (width == 0) {
+                // Positive-width draws and workshop choices publish their
+                // actual glyphs after the native routine returns.
+                if (width == 0 && workshop_choice == NativeWorkshopChoiceField::None) {
                     remember_native_drawn_text_row(graphics->screenx, graphics->screeny, visible,
                         reinterpret_cast<uintptr_t>(source), graphics,
                         top_layer, complete, info_title_kind, info_title_authored_bytes, info_title_right,
@@ -3223,6 +3227,27 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
         native_caller, reinterpret_cast<uintptr_t>(source));
     const auto barter_field = native_adventure_barter_field(native_caller);
     const auto workshop_choice_field = native_workshop_choice_field(native_caller);
+    int workshop_choice_right = -1;
+#ifdef _WIN32
+    struct WorkshopChoiceClip {
+        graphicst *graphics = nullptr;
+        long right = 0;
+        ~WorkshopChoiceClip() { if (graphics) graphics->clipx[1] = right; }
+    } choice_clip;
+    if (graphics && source && width == 0 && g_overlay.translation_enabled() &&
+            workshop_choice_field != NativeWorkshopChoiceField::None) {
+        try {
+            workshop_choice_right = capture_native_workshop_choice_right(
+                *graphics, source, workshop_choice_field, top_layer);
+            if (workshop_choice_right > graphics->screenx) {
+                choice_clip.graphics = graphics;
+                choice_clip.right = graphics->clipx[1];
+                graphics->clipx[1] = std::min(choice_clip.right, long(workshop_choice_right - 1));
+                if (capture_clip) (*capture_clip)[1] = std::min((*capture_clip)[1], graphics->clipx[1]);
+            }
+        } catch (...) {}
+    }
+#endif
     const std::array<long, 4> draw_clip = capture_clip.value_or(graphics
         ? std::array<long, 4>{graphics->clipx[0], graphics->clipx[1],
                               graphics->clipy[0], graphics->clipy[1]}
@@ -3333,7 +3358,7 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
             if (captured_source.owner == source && captured_source.epoch == epoch &&
                     captured_source.visible == text && !captured_source.complete.empty()) {
                 complete = captured_source.complete;
-            } else if (width == 0) {
+            } else if (width == 0 && workshop_choice_field == NativeWorkshopChoiceField::None) {
                 // A resize capture may already know the original text before
                 // this second, widget-level clip. Preserve that identity.
                 for (const auto &caption : captured_clipped_captions()) {
@@ -3408,14 +3433,16 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
                 barter_field != NativeAdventureBarterField::None)
             remember_native_drawn_text_row(first, y, visible,
                 reinterpret_cast<uintptr_t>(source), graphics, top_layer,
-                first == x ? std::string_view(complete) : std::string_view{},
+                first == x || workshop_choice_field != NativeWorkshopChoiceField::None
+                    ? std::string_view(complete) : std::string_view{},
                 first == x ? info_title_kind : NativeInfoTitleKind::None,
                 info_title_authored_bytes, info_title_right, civilization_field,
                 first == x && mission_title, mission_title_right, draw_clip, epoch,
                 map_hover, location_picker_field, location_picker_box, fortress_labor_caption,
                 travel_building_field, native_caller,
                 first == x ? squad_alias_target : squad_alias_target
-                    ? std::optional<std::string>(native_text_to_utf8(visible)) : std::nullopt);
+                    ? std::optional<std::string>(native_text_to_utf8(visible)) : std::nullopt,
+                std::nullopt, std::nullopt, {}, workshop_choice_right);
         if (first == x && visible != complete)
             remember_clipped_caption(x, y, visible, complete);
     } catch (...) {}

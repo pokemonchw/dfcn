@@ -1039,6 +1039,24 @@ std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
         return card;
     };
 
+    // The building chooser's native frame supplies its list bounds even
+    // when a dye swatch, the scrollbar or the map interrupts the panel skin.
+    bool native_choices = false;
+    for (const auto &draw : drawn) {
+        if (draw.workshop_choice_right <= draw.x || !task_choice_draw(draw) ||
+                draw.complete_source.empty()) continue;
+        native_choices = true;
+        auto card = capture_choice_draw(draw, draw.workshop_choice_right, draw.y + 2);
+        if (!card) continue;
+        card->ellipsize = true;
+        WorkshopTaskCard choice(std::move(*card));
+        choice.native_choice_title = native_workshop_choice_field(draw.native_caller) ==
+            NativeWorkshopChoiceField::Title;
+        choice.condition_choice = !choice.native_choice_title;
+        choices.push_back(std::move(choice));
+    }
+    if (native_choices) return choices;
+
     // The trait renderer submits the record's display_string directly. Use
     // the addst call sequence already identified by the material-search
     // profile; the surrounding tabs, condition header and search skin can
@@ -1095,7 +1113,8 @@ std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
                 });
                 if (owned) continue;
                 for (const auto &draw : drawn) {
-                    if (draw.y != y || !task_choice_draw(draw) || draw.x < search.x) continue;
+                    if (draw.y != y || !task_choice_draw(draw) || draw.x < search.x ||
+                            draw.complete_source.empty()) continue;
                     auto card = capture_choice_draw(draw, right - 1, bottom);
                     if (!card) continue;
                     WorkshopTaskCard choice(std::move(*card));
@@ -1458,8 +1477,8 @@ std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
 void Overlay::append_workshop_task_translations(const WorkshopTaskCard &card,
         std::vector<std::string> &rows, std::vector<Match> &matches, int only_y) const {
     for (const auto &row : card.rows) {
-        const std::string source = normalize_utterance(
-            row.complete_source.empty() ? row.source : row.complete_source);
+        const std::string source = row.complete_source.empty() ? normalize_utterance(row.source)
+                                                               : row.complete_source;
         const bool requirement = source.starts_with("[Requires ") && source.ends_with(']');
         // A category is a building label, never a generated personal name.
         // Keep unknown labels whole rather than inventing phonetic names.

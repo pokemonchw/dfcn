@@ -130,6 +130,34 @@ std::optional<std::string> Overlay::translate_workshop_recipe_source(
                     value.size() - requirement_prefix.size() - 1), depth + 1);
                 return item ? format("requirement", {{"{s}", *item}}) : std::nullopt;
             }
+            // Item Tagger annotates the live RAW noun. The game can append a
+            // type such as "log" after that annotation. Resolve the complete
+            // untagged requirement first, then put its labels after the noun.
+            if (const size_t first_tag = value.find(" ["); first_tag != std::string_view::npos) {
+                size_t end = first_tag;
+                std::string tags;
+                for (auto tail = trim_view(value.substr(end)); tail.starts_with('[');
+                        tail = trim_view(value.substr(end))) {
+                    const size_t close = tail.find(']');
+                    if (close == std::string_view::npos) break;
+                    const auto tag = tail.substr(0, close + 1);
+                    std::vector<size_t> origins;
+                    const auto target = RULESETS.translate_with_origins(
+                        native_text_to_utf8(tag), "::item_tagger::tags::tag", origins);
+                    if (!complete(target)) break;
+                    tags += *target;
+                    end = static_cast<size_t>(tag.data() - value.data()) + tag.size();
+                }
+                if (!tags.empty()) {
+                    std::string untagged(value.substr(0, first_tag));
+                    if (const auto suffix = trim_view(value.substr(end)); !suffix.empty()) {
+                        untagged += ' ';
+                        untagged += suffix;
+                    }
+                    const auto item = self(self, untagged, depth + 1);
+                    return item ? std::optional(*item + tags) : std::nullopt;
+                }
+            }
             // A real material such as bone opal is one established noun,
             // even when its first word also names a native job-item flag.
             if (auto target = translate_material_name(value); complete(target)) return target;

@@ -1179,6 +1179,7 @@ struct NativeTextCard {
     bool workshop_decoration_type = false;
     bool workshop_task_queue = false;
     bool trade_request_commodity = false;
+    bool ellipsize = false;
 };
 struct WorkshopTaskCard : NativeTextCard {
     bool category = false;
@@ -2575,6 +2576,7 @@ struct NativeDrawnTextRow {
     // Keep a proven pre-shortening source with its actual draw. Retained
     // logical frames can outlive the clipping registry's capture epoch.
     std::string complete_source{};
+    int workshop_choice_right = -1; // exclusive native list boundary
     // The trade formatter supplies the actual item, before name clipping.
     std::optional<NativeTradeItemCaption> trade_item_caption{};
     std::optional<NativeEmbarkListItem> embark_list_item{};
@@ -3115,7 +3117,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         std::optional<std::string> squad_alias_target = std::nullopt,
         std::optional<NativeTradeItemCaption> trade_item_caption = std::nullopt,
         std::optional<NativeEmbarkListItem> embark_list_item = std::nullopt,
-        std::shared_ptr<const NativeRangedTargetCaption> ranged_target = {}) {
+        std::shared_ptr<const NativeRangedTargetCaption> ranged_target = {},
+        int workshop_choice_right = -1) {
     if (native_private_ui_write_active(graphics)) return;
     const bool character = graphics && graphics == g_native_character_write_graphics;
     const bool display = graphics && graphics == g_native_display_write_graphics;
@@ -3227,6 +3230,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         row.work_order_condition_caption = std::move(work_order_condition_caption);
         row.fortress_zone_caption = std::move(fortress_zone_caption);
         row.workshop_task_caption = std::move(workshop_task_caption);
+        row.workshop_choice_right = workshop_choice_right;
         row.arena_tree_caption = std::move(arena_tree_caption);
         row.embark_list_item = std::move(embark_list_item);
         row.uniform_member_right = capture_native_uniform_member_right(native_caller, address, x);

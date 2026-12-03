@@ -293,6 +293,7 @@ void Overlay::compose_native_text_rows(const NativeTextCard &card,
         line.layout_fixed_baseline = workshop_button && center_block;
         line.layout_reflowed_control = line.layout_fixed_baseline;
         line.layout_left = !row.centered;
+        line.layout_ellipsize = card.ellipsize;
         line.layout_clip_right = card.interior.x + card.interior.w;
         line.native_picture_caption_box = card.button_box;
         line.native_workshop_task_row = card.workshop_task_queue;
