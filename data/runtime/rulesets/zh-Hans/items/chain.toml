@@ -2,6 +2,8 @@ base = "items::chain"
 
 [[rulesets]]
 [rulesets.rules]
+# Resolve known chain materials within the item grammar before the generic qualifier.
+"{::materials::job::finished_adjective} {chain_noun}" = "{::materials::job::finished_adjective}{chain_noun}"
 "{^0}{main}" = "{^0}{main}"
 
 [[rulesets]]
@@ -13,7 +15,12 @@ optional = true
 [[rulesets]]
 name = "main"
 [rulesets.rules]
-"chain" = "链条"
-"chains" = "链条"
+"{chain_noun}" = "{chain_noun}"
 "rope" = "绳索"
 "ropes" = "绳索"
+
+[[rulesets]]
+name = "chain_noun"
+[rulesets.rules]
+"chain" = "链条"
+"chains" = "链条"
