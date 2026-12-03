@@ -34,6 +34,18 @@ static std::optional<std::string> translate_native_trade_item_adjective(
     return RULESETS.translate_equipment_modifier(adjective);
 }
 
+static std::optional<std::string> translate_native_trade_item_material_qualifier(
+        const NativeTradeItemCaption &caption) {
+    if (caption.type != 10)
+        return translate_typed_item_material_qualifier(caption.material_prefix, caption.material_state);
+    // A captured metal chain owns a material field. The item glossary can
+    // also contain Iron and Zinc as names of separate Dwarvemon items.
+    const std::string material = trim(caption.material_prefix + " " + caption.material_state);
+    std::vector<size_t> origins;
+    return RULESETS.translate_with_origins(native_text_to_utf8(material),
+        "::materials::adjective", origins);
+}
+
 std::optional<std::string> Overlay::translate_native_trade_item_caption(
         const NativeTradeItemCaption &caption) const {
     TranslationStateScope state;
@@ -90,6 +102,7 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
         case 6: family = "door"; break;
         case 7: family = "floodgate"; break;
         case 8: family = "bed"; break;
+        case 10: family = "chain"; break;
         case 12: family = "goblet"; break;
         case 13: family = "instrument"; break;
         case 14: family = "toy"; break;
@@ -161,8 +174,7 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
         const auto material = grown
             ? field(lower(trim(caption.material_prefix + " " + caption.material_state)),
                 "::items::grown::material")
-            : translate_typed_item_material_qualifier(
-                caption.material_prefix, caption.material_state);
+            : translate_native_trade_item_material_qualifier(caption);
         if (!material) return fallback();
         std::optional<std::string> adjective = std::string{};
         if (!caption.raw_adjective.empty()) {
@@ -260,7 +272,7 @@ TranslationResult Overlay::translate_native_trade_item_caption_display(
             return translate_fortress_item_caption_display(caption.source);
         const char *family = nullptr;
         static constexpr std::pair<int, const char *> families[] = {
-            {6,"door"},{7,"floodgate"},{8,"bed"},{12,"goblet"},{13,"instrument"},
+            {6,"door"},{7,"floodgate"},{8,"bed"},{10,"chain"},{12,"goblet"},{13,"instrument"},
             {14,"toy"},{15,"window"},{17,"barrel"},{18,"bucket"},{20,"table"},
             {21,"coffin"},{24,"weapon"},{25,"armor"},{26,"shoes"},{27,"shield"},
             {28,"helm"},{29,"gloves"},{31,"bag"},{32,"bin"},{33,"armorstand"},
@@ -300,7 +312,7 @@ TranslationResult Overlay::translate_native_trade_item_caption_display(
         const std::string material_source = trim(caption.material_prefix + " " + caption.material_state);
         const auto material = field(material_source, grown
             ? scoped(lower(material_source), "::items::grown::material")
-            : translate_typed_item_material_qualifier(caption.material_prefix, caption.material_state),
+            : translate_native_trade_item_material_qualifier(caption),
             "native-trade-material");
         TranslationResult label;
         const auto append_field = [&](TranslationResult value) {

@@ -190,6 +190,18 @@ static bool populate_native_trade_item_fields(uintptr_t object,
         case 6: noun = "door"; break;
         case 7: noun = "floodgate"; break;
         case 8: noun = "bed"; break;
+        case 10: {
+            // CHAIN also represents ropes. An inorganic metal selects the
+            // chain noun in the native type/material formatter.
+            uintptr_t material = 0;
+            bool metal = false;
+            if (caption.material != 0 || caption.material_index < 0 ||
+                    !native_history_material_object(native_history_profile_base(),
+                        0, caption.material_index, material) || !material ||
+                    !material_flag(material, metal) || !metal) return true;
+            noun = "chain";
+            break;
+        }
         case 12: {
             bool metal = false;
             uintptr_t material = 0;
