@@ -34,6 +34,9 @@ name = "shared"
 [[rulesets]]
 name = "finished_adjective"
 [rulesets.rules]
+# Metal qualifiers take precedence over homonymous Dwarvemon item names.
+"iron" = "铁"
+"zinc" = "锌"
 "plant" = "植物"
 "cloth" = "布"
 "silk" = "丝"
