@@ -3938,6 +3938,53 @@ static void capture_native_world_site_entity_fact(graphicst *graphics,
 #include "native_geography_names_elf.inc"
 
 #ifdef _WIN32
+static size_t native_mission_assignment_checkbox_offset(uintptr_t caller) {
+    // The four reviewed world renderers keep these addst returns and stack
+    // locals at the same offsets from the first roster count draw. Each
+    // status is built in a different NativeString before the shared resize
+    // capture sees it; the checkbox starts at the int32_t in rbp-0x60.
+    static const uintptr_t first = native_pe_edition() <= 2 || native_pe_5317()
+        ? native_pe_address(native_history_profile_base(), 0x1c6d00) : 0;
+    if (!first || caller < first || caller - first > 0x1cdbf3 - 0x1c6d00) return 0;
+    switch (caller - first + 0x1c6d00) {
+    case 0x1ccb7c: return 0x2cf0 + 0x60; // Messenger: on this mission.
+    case 0x1cccc1: return 0xf70 + 0x60;  // Messenger: diplomacy.
+    case 0x1ccd77: return 0x1110 + 0x60; // Request workers.
+    case 0x1cce52: return 0x1130 + 0x60; // Rescue.
+    case 0x1ccf17: return 0x1150 + 0x60; // Recover.
+    case 0x1cd031: return 0xe30 + 0x60;  // Military action.
+    case 0x1cd082: return 0x2d10 + 0x60; // Missing mission record.
+    case 0x1cd0d0: return 0x2d30 + 0x60; // No assigned mission.
+    case 0x1cd883: return 0xf90 + 0x60;  // Squad: diplomacy.
+    case 0x1cd939: return 0x1170 + 0x60; // Request workers.
+    case 0x1cda14: return 0x1190 + 0x60; // Rescue.
+    case 0x1cdad9: return 0x11b0 + 0x60; // Recover.
+    case 0x1cdbf3: return 0xe50 + 0x60;  // Military action.
+    default: return 0;
+    }
+}
+
+struct NativeMissionAssignmentClip {
+    graphicst *graphics = nullptr;
+    long right = 0;
+
+    NativeMissionAssignmentClip(graphicst *value, const NativeString *source, uintptr_t caller) {
+        const size_t offset = native_mission_assignment_checkbox_offset(caller);
+        const auto address = reinterpret_cast<uintptr_t>(source);
+        if (!offset || !value || address <= offset || !g_overlay.translation_enabled()) return;
+        int32_t checkbox = 0;
+        if (!native_history_copy(address - offset, checkbox) ||
+                checkbox <= value->screenx || checkbox >= value->dimx) return;
+        graphics = value;
+        right = value->clipx[1];
+        // Keep the complete string available to the caption capture. The
+        // native glyph writer must stop before the checkbox and frame too.
+        value->clipx[1] = std::min(right, static_cast<long>(checkbox) - 1);
+    }
+
+    ~NativeMissionAssignmentClip() { if (graphics) graphics->clipx[1] = right; }
+};
+
 static void capture_native_mission_roster(graphicst *graphics, const NativeString *source,
         int width, uintptr_t caller) {
     std::string_view full;
@@ -4042,7 +4089,10 @@ static void capture_native_clipped_draw(graphicst *graphics, const NativeString 
     }
     const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
 #ifdef _WIN32
-    if (native_mission_roster_field(caller) != NativeMissionRosterField::None) {
+    // The assignment messenger's name is shortened in the caller before
+    // addst. Let the shared draw consume its pending pre-resize string.
+    if (const auto field = native_mission_roster_field(caller);
+            field != NativeMissionRosterField::None && field != NativeMissionRosterField::AssignmentMessenger) {
         discard_native_clipped_draw_source(source);
         try { capture_native_mission_roster(graphics, source, width, caller); } catch (...) {}
         if (const auto original = g_native_clipped_caption_hooks.draw)
@@ -4076,7 +4126,11 @@ static void capture_native_clipped_draw(graphicst *graphics, const NativeString 
     const auto civilization_field = native_civilization_caption_field(caller);
     const auto location_picker_field = native_location_picker_field(caller);
     const auto travel_building_field = native_travel_building_field(caller);
-    const bool mission_title = native_mission_title_caller(caller);
+    bool mission_title = native_mission_title_caller(caller);
+#ifdef _WIN32
+    const NativeMissionAssignmentClip assignment_clip(graphics, source, caller);
+    mission_title = mission_title || assignment_clip.graphics;
+#endif
     const auto map_hover = native_map_hover_context_for_draw(graphics, source, caller);
     std::shared_ptr<const NativeEmbarkReclaimHistoryParagraph> reclaim_history;
     std::unique_lock<std::mutex> history_lock(g_native_embark_reclaim_history_mutex,

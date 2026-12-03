@@ -2277,7 +2277,10 @@ struct NativeMissionAssignmentName {
 };
 static NativeMissionAssignmentName capture_native_mission_assignment_name(
     uintptr_t screen, int y, std::string_view ink);
-enum class NativeMissionRosterField { None, Empty, Count, DetailEmpty, DetailCount, Squad, AssignmentSquad, Messenger, Hint };
+enum class NativeMissionRosterField {
+    None, Empty, Count, DetailEmpty, DetailCount, Squad, AssignmentSquad,
+    Messenger, AssignmentMessenger, Hint,
+};
 
 static NativeMissionRosterField native_mission_roster_field(uintptr_t caller) {
     // The four reviewed PE renderers have the same instruction offsets from
@@ -2294,6 +2297,7 @@ static NativeMissionRosterField native_mission_roster_field(uintptr_t caller) {
     case 0x1c6f56: return Field::Squad;
     case 0x1cd6d7: return Field::AssignmentSquad;
     case 0x1c73fb: return Field::Messenger;
+    case 0x1ccaf3: return Field::AssignmentMessenger;
     case 0x1c6fcc: case 0x1c746d: // overflow in either list
     case 0x1c7507: case 0x1c756c: // locked / editable footer
         return Field::Hint;
@@ -3142,12 +3146,15 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         roster_owner = native_world_mission_roster_owner();
         const bool detail = roster_field == NativeMissionRosterField::DetailCount ||
             roster_field == NativeMissionRosterField::DetailEmpty ||
-            roster_field == NativeMissionRosterField::AssignmentSquad;
+            roster_field == NativeMissionRosterField::AssignmentSquad ||
+            roster_field == NativeMissionRosterField::AssignmentMessenger;
         if (!roster_owner.mission || roster_owner.mode != (detail ? 3 : 2)) return;
         if (roster_field == NativeMissionRosterField::AssignmentSquad) {
             assignment_name = capture_native_mission_assignment_name(roster_owner.screen, y, complete_source);
             if (!assignment_name.source.empty()) complete_source = assignment_name.source;
         }
+        if (roster_field == NativeMissionRosterField::AssignmentMessenger && complete_source.empty())
+            complete_source = source;
     }
 #endif
     const auto civilization_owner = civilization_field != NativeCivilizationField::None &&

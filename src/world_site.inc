@@ -1222,7 +1222,8 @@ void Overlay::append_world_mission_roster(std::vector<std::string> &rows,
             if (draw.squad_generated_name) return translate_generated_squad_name(draw.squad_generated_name.get());
             return std::nullopt;
         }
-        if (field == Field::Messenger && source != "Messenger (unfilled)")
+        if ((field == Field::Messenger || field == Field::AssignmentMessenger) &&
+                source != "Messenger (unfilled)")
             return translate_legends_name(source, true);
         if (field == Field::Count || field == Field::DetailCount) {
             // The game capitalizes the assembled line after choosing each
@@ -1254,9 +1255,11 @@ void Overlay::append_world_mission_roster(std::vector<std::string> &rows,
             const auto field = native_mission_roster_field(draw.native_caller);
             int right = gps_->dimx;
             if (draw.draw_clip) right = std::min(right, draw.draw_clip->x + draw.draw_clip->w);
-            const bool overview_name = field == Field::Squad || field == Field::Messenger;
-            if (overview_name) right = std::min(right, draw.x + 24);
-            const bool name = overview_name || field == Field::AssignmentSquad;
+            const bool name_column = field == Field::Squad || field == Field::Messenger ||
+                field == Field::AssignmentMessenger;
+            if (name_column) right = std::min(right, draw.x + 24);
+            const bool assignment_name = field == Field::AssignmentSquad || field == Field::AssignmentMessenger;
+            const bool name = name_column || assignment_name;
             const int length = std::min(right - draw.x, static_cast<int>(draw.source.size()));
             if (length <= 0) continue;
             const auto visible = std::string_view(draw.source).substr(0, length);
@@ -1281,7 +1284,7 @@ void Overlay::append_world_mission_roster(std::vector<std::string> &rows,
                         : native_ui_top_layer_at(*gps_, at);
                     const auto origin = native_text_grid_origin(*gps_, at, layer);
                     current = origin.grid == draw.draw_grid && origin.top_layer == top;
-                    if (current && field == Field::AssignmentSquad)
+                    if (current && assignment_name)
                         current = origin.grid[at * 8] == static_cast<unsigned char>(visible[i]);
                 }
                 if (!current) continue;
@@ -1536,8 +1539,8 @@ std::optional<std::string> Overlay::translate_world_mission_title(
     return std::nullopt;
 }
 
-// Native list/header addst sites own all mission goals before generic name
-// matching. The list uses an icon-only red X; the detail header uses Remove.
+// Native addst sites own mission titles and assignment status before generic
+// name matching. The list uses an icon-only red X; the detail header uses Remove.
 // The closed-frame fallback supports profiles without these source bindings.
 void Overlay::append_world_mission_titles(std::vector<std::string> &rows,
         std::vector<Match> &matches, int only_y) const {
@@ -1558,7 +1561,8 @@ void Overlay::append_world_mission_titles(std::vector<std::string> &rows,
                     complete = capture.complete;
                     break;
                 }
-        const auto target = translate_world_mission_title(complete);
+        const auto target = complete == "On this mission" || complete == "No specific orders"
+            ? exact_literal_translation(complete) : translate_world_mission_title(complete);
         // Half-font text writes the same bytes to its two physical rows.
         // Require the current paired flags and source for either row, so
         // raw-layer suppression and the composite own the same full field.
