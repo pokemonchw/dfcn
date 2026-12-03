@@ -2,14 +2,8 @@
   "publishedfileid": "3815789487",
   "appid": 975370,
   "title": "Item Tagger 简体中文汉化",
-  "release_tag": "",
+  "release_tag": "2.1.0-zh-Hans.3",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487",
-  "phase": "private",
-  "needs_workshop_legal_agreement": false,
-  "required_items": [
-    "3811193379",
-    "3745671482"
-  ],
-  "visibility": 2,
-  "withdrawn_at": "2026-10-08T21:47:59+08:00"
+  "phase": "published",
+  "needs_workshop_legal_agreement": false
 }

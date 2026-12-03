@@ -1,6 +1,6 @@
 # Mod 简体中文汉化扩展
 
-目前公开提供 7 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
+目前公开提供 8 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
 
 | 原模组 | 汉化数据 |
 | --- | --- |
@@ -10,6 +10,7 @@
 | [Dwarvemon Entity Type](https://steamcommunity.com/sharedfiles/filedetails/?id=2898648197) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815791235) |
 | [Real Book/Scroll Content!](https://steamcommunity.com/sharedfiles/filedetails/?id=3752219300) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789657) |
 | [Mcnuggy's Mythical Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3010868752) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3828679581) |
+| [Item Tagger](https://steamcommunity.com/sharedfiles/filedetails/?id=3745671482) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487) |
 | [万邦生息（Living Realms）](https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491) |
 
 Dwarvemon 与 Dwarvemon Beta 各有完整的汉化数据。Entity Type、Entity All 提供各自模组名称与文明配置简介的翻译，生物和物品译文由 Dwarvemon 汉化数据提供。
@@ -18,7 +19,7 @@ Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文�
 
 万邦生息汉化包适配 Living Realms 0.4.0，涵盖世界新闻、商路、账本、订单与运输委托。运行需要 DFHack 和支持独立提示框图层的 DFCN 汉化核心，创建世界时需启用 Living Realms。[包内说明](living-realms-zh-hans/content/README.zh-CN.md)
 
-其余 17 个汉化数据包已下架（设为私密），本地资源与源码目录保留。[mod汉化扩展数据合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3815793930)也已设为私密。以下链接仅保留发布记录。
+其余 16 个汉化数据包已下架（设为私密），本地资源与源码目录保留。[mod汉化扩展数据合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3815793930)也已设为私密。以下链接仅保留发布记录。
 
 | 原模组 | 汉化数据状态 |
 | --- | --- |
@@ -31,7 +32,6 @@ Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文�
 | [Dwarven Core Harvesting](https://steamcommunity.com/sharedfiles/filedetails/?id=3459143313) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789261) |
 | [Dwarven Tea Party](https://steamcommunity.com/sharedfiles/filedetails/?id=2919329511) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789318) |
 | [Fumo item](https://steamcommunity.com/sharedfiles/filedetails/?id=3033128365) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789405) |
-| [Item Tagger](https://steamcommunity.com/sharedfiles/filedetails/?id=3745671482) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487) |
 | [SoundSense Originals](https://steamcommunity.com/sharedfiles/filedetails/?id=2997006603) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789747) |
 | [Squad & Burrow Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2898973979) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789827) |
 | [Stone Tint](https://steamcommunity.com/sharedfiles/filedetails/?id=3782099990) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902) |

@@ -5329,6 +5329,7 @@ Announcement combat adventure-announcement []: Migrants were too nervous to make
 Announcement combat adventure-announcement []: No one else even considered making the journey to this cursed miserable death-trap.	其他人连前往这个受诅咒、悲惨的死亡陷阱的念头都没有。	l
 Announcement combat adventure-announcement []: No one even considered making the journey to such a miserable hellhole this season.	本季无人有意前往这样一个悲惨的鬼地方。	l
 Announcement combat adventure-announcement []: Only a fool would travel alone at night! Take shelter or the bogeyman will get you.	只有傻瓜才会在夜间独自旅行！找个地方躲起来，否则夜魔会抓走你。	l
+Announcement combat adventure-announcement [unit,$book]: {s} was spotted sneaking around! "You will not stand between me and {s}!"	发现{s1}在附近鬼鬼祟祟地活动！“你休想阻止我夺取{s2}！”	l
 Announcement combat agreement-core [agreement-party-list,agreement-item,$name,$name]: asked that {s} retrieve {s} from {s} for {s}	请{s1}为{s4}从{s3}处取回{s2}	l
 Announcement combat agreement-core [agreement-party-list,agreement-item,$name,$name]: {s} asked that retrieve {s} from {s} for {s}	{s1}请为{s4}从{s3}处取回{s2}	l
 Announcement combat agreement-core [agreement-party-list,agreement-party-list]: {s} joined with {s} after being compelled to serve	{s1}与{s2}同行，被迫为其效力	l
@@ -7117,6 +7118,7 @@ A tiny amphibian with a long prehensile tail. It lives in underground swamps and
 Administrators handle various aspects of your fortress and can be reassigned. Many administrators also require rooms.	管理员负责要塞的各项事务，可以重新指派。许多管理员也需要配备房间。	hP
 Announcement combat adventure-announcement [$native-site-name]: {s} and the surrounding lands have been made a duchy.	{s1}及其周边地区已晋升为公爵领。	l
 Announcement combat adventure-announcement []: Your status as a minor land has attracted a bit more trade than usual.	作为小型领地，你们吸引了比平时略多的贸易。	l
+Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around! "I'll live to fight another day!"	发现{s1}在附近鬼鬼祟祟地活动！“我会活下来，改日再战！”	l
 Announcement combat agreement-core [$name]: made an agreement with , becoming a resident of {s} to eradicate monsters	与达成协议，成为{s1}的居民，以便消灭怪物	l
 Announcement combat agreement-core [$office,$name]: began accepting bribes in exchange for leniency as the {s} of {s}	以{s2}的{s1}身份开始收受贿赂、徇私宽纵	l
 Announcement combat agreement-core [agreement-core,$name,agreement-item]: {s}. The ritual took place in {s} using {s}	{s1}。仪式在{s2}举行，使用了{s3}	l
@@ -12891,6 +12893,7 @@ Announcement combat adventure-announcement [$announcement-item]: You lose hold o
 Announcement combat adventure-announcement [$announcement-item]: Your {s} is already full.	你的{s1}已经装满了。	l
 Announcement combat adventure-announcement [$person,$growth-result]: {s} has become a {s}.	{s1}成为了{s2}。	l
 Announcement combat adventure-announcement [$unit,$announcement-item]: {s} drinks the {s}.	{s1}喝下了{s2}。	l
+Announcement combat adventure-announcement [$unit,$announcement-item]: {s} has stolen {s}!	{s1}偷走了{s2}！	l
 Announcement combat adventure-announcement [$unit]: {s} has been blessed with holylegwear!	{s1}受到祝福，获赐了神圣腿部装备！	l
 Announcement combat adventure-announcement [$unit]: {s} has been encased in cooling magma.	{s1}被封在了冷却的岩浆中。	l
 Announcement combat adventure-announcement [$unit]: {s} has been found dead, badly burned.	{s1}的尸体被发现了，上面有严重的烧伤。	l
@@ -13507,6 +13510,7 @@ A small striped mammal predator that hunts a night. It can open its jaws unusual
 A tiny black and white bird. It is one of the most intelligent of the natural creatures.	一种黑白相间的小型鸟类。它是自然生物中最聪明的生物之一。	lP
 After a polite discussion with local rivals, {n} has claimed the position of {s} of {e}.	与当地的几位竞争者客气地商谈后，{n1}取得了{e1}的{s1}之位。	hPt
 Although my own insignificant beliefs lie elsewhere, I am overmastered by your presence!	虽说我有点不值一提的不同看法，但你的气势真让我服气！	hPD
+Announcement combat adventure-announcement [$announcement-item]: A thief has stolen {s}!	小偷偷走了{s1}！	l
 Announcement combat adventure-announcement [$announcement-item]: You begin to throw {s}.	你开始投掷{s1}。	l
 Announcement combat adventure-announcement [$growth-result]: An animal has become a {s}.	一只动物成为了{s1}。	l
 Announcement combat adventure-announcement [$unit,$announcement-item]: {s} eats the {s}.	{s1}吃下了{s2}。	l
@@ -15275,6 +15279,7 @@ Announcement combat adventure-announcement []: Were you trying to make an argume
 Announcement combat adventure-announcement []: What can you tell me about yourself?	能说说你自己吗？	l
 Announcement combat adventure-announcement []: You aren't wielding a ranged weapon.	你没有持用远程武器。	l
 Announcement combat adventure-announcement []: You will travel far from this place.	你将远行，离开此地。	l
+Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around!	发现{s1}在附近鬼鬼祟祟地活动！	l
 Announcement combat agreement-conclusion-core [agreement-conclusion-core]: {s} with	{s1}，协议另一方为	l
 Announcement combat agreement-conclusion-title []: a foiled embezzlement conspiracy	一场遭挫败的挪用资金阴谋	l
 Announcement combat agreement-core []: joined with in order to be brought to safety	与同行，以便被带到安全的地方	l
@@ -16455,6 +16460,7 @@ A very large hairless mammal person with a trunk and two backward-curving tusks.
 A very small bipedal dinosaur with a long tail and short arms. It is omnivorous.	一种很小的双足恐龙，尾巴修长，前肢短小，以动植物为食。	lP
 Alternatively, you can reduce the number of volcanos required by the parameters.	也可以减少参数要求的火山数量。	l
 Announcement combat activity-detail-sentence []: The topic being considered is .	正在思考的主题未注明。	l
+Announcement combat adventure-announcement [$announcement-item]: Has stolen {s}!	偷走了{s1}！	l
 Announcement combat adventure-announcement [$announcement-item]: You put on {s}.	你穿上了{s1}。	l
 Announcement combat adventure-announcement [$conflict-caste]: A {s} cannot jump.	{s1}无法跳跃。	l
 Announcement combat adventure-announcement [$name]: You have been cursed by {s}!	你受到了{s1}的诅咒！	l
@@ -180342,7 +180348,7 @@ porcupine	豪猪	wi
 possessed	附身	wi
 pregnancy	怀孕	r
 pregnancy	怀孕	wi
-prepared 	预备的	wi
+prepared 	处理过的	wi
 principle	原则	wi
 proboscis	长鼻	h
 profanity	亵渎	wi
@@ -188132,9 +188138,3 @@ of	所属	h
 .	。	hq
 :	：	h
 ;	；	h
-Announcement combat adventure-announcement [$unit,$announcement-item]: {s} has stolen {s}!	{s1}偷走了{s2}！	l
-Announcement combat adventure-announcement [$announcement-item]: A thief has stolen {s}!	小偷偷走了{s1}！	l
-Announcement combat adventure-announcement [$announcement-item]: Has stolen {s}!	偷走了{s1}！	l
-Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around!	发现{s1}在附近鬼鬼祟祟地活动！	l
-Announcement combat adventure-announcement [unit,$book]: {s} was spotted sneaking around! "You will not stand between me and {s}!"	发现{s1}在附近鬼鬼祟祟地活动！“你休想阻止我夺取{s2}！”	l
-Announcement combat adventure-announcement [unit]: {s} was spotted sneaking around! "I'll live to fight another day!"	发现{s1}在附近鬼鬼祟祟地活动！“我会活下来，改日再战！”	l

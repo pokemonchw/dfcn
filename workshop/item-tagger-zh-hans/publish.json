@@ -9,8 +9,9 @@
     "translation",
     "Chinese"
   ],
-  "visibility": 2,
-  "changelog": "发布 Item Tagger 简体中文汉化数据。",
+  "visibility": 0,
+  "release_tag": "2.1.0-zh-Hans.3",
+  "changelog": "2.1.0-zh-Hans.3 重新公开。修正带用途标签的猪尾草种子名称，补全带标签的“提取精金缕”任务译文。",
   "required_items": [
     3811193379,
     3745671482
