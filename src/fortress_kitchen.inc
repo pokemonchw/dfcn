@@ -10,10 +10,11 @@ std::optional<std::string> Overlay::translate_kitchen_food_name(
     source = trim_view(source);
     if (auto exact = exact_literal_translation(source)) return exact;
 
-    // Item Tagger appends RAW-use tags to the food name. Resolve the complete
-    // food noun first so a tag cannot become part of its creature descriptor.
-    // Earlier script runs can leave multiple spaces between the same fields.
+    // Item Tagger appends RAW-use tags before the game's fish sex field.
+    // Remove that field before parsing the tags and put it back after them.
     const size_t suffix = source.find(" [");
+    const auto sex = suffix == std::string_view::npos
+        ? std::string_view{} : take_fish_sex_suffix(source);
     const auto food = trim_view(source.substr(0, suffix));
     if (food.empty()) return std::nullopt;
     auto target = exact_literal_translation(food);
@@ -45,6 +46,7 @@ std::optional<std::string> Overlay::translate_kitchen_food_name(
         *target += " " + (translated ? *translated : native_text_to_utf8(tag));
         tail.remove_prefix(end + 1);
     }
+    if (!sex.empty()) target->append("，").append(sex);
     return target;
 }
 

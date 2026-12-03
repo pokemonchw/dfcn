@@ -10119,6 +10119,21 @@ std::optional<std::string> Overlay::translate_world_site_type(
                        : std::nullopt;
 }
 
+static std::string_view take_fish_sex_suffix(std::string_view &source) {
+    const size_t comma = source.rfind(',');
+    if (comma == std::string_view::npos) return {};
+    const auto marker = trim_view(source.substr(comma + 1));
+    std::string_view sex;
+    if (marker == "\x0b" || marker == "♂" || marker == "M" || marker == "m")
+        sex = "♂";
+    else if (marker == "\x0c" || marker == "♀" || marker == "F" || marker == "f")
+        sex = "♀";
+    else
+        return {};
+    source = trim_view(source.substr(0, comma));
+    return sex;
+}
+
 static std::string take_unit_sex_suffix(std::string_view &source) {
     // The native sex field can be plain or gelded (x<sex>x). It is its own
     // comma-delimited field, in either the grid's CP437 or captured UTF-8.
@@ -34131,37 +34146,25 @@ std::optional<std::string> Overlay::translate_embark_food_item(
     // item so the quantity, creature and CP437 marker cannot be translated as
     // unrelated fragments (`15洞穴龙虾, ♀`).  The Fish item family supplies the
     // classifier; no species-specific sample rule is involved.
-    std::string sex;
-    const size_t sex_comma = source.rfind(',');
-    if (sex_comma != std::string::npos) {
-        const std::string marker = trim_grid_spaces(source.substr(sex_comma + 1));
-        if (marker == "♂" || marker == "♀") {
-            sex = marker;
-        } else if (marker.size() == 1) {
-            const unsigned char value =
-                static_cast<unsigned char>(marker.front());
-            if (value == 0x0b || value == 'm') sex = "♂";
-            else if (value == 0x0c || value == 'f') sex = "♀";
+    std::string_view fish_name = source;
+    if (const auto sex = take_fish_sex_suffix(fish_name); !sex.empty()) {
+        // Stockpiles prepend `unprepared ` to an already `raw ` name.
+        // Resolve the whole noun with the existing fish grammars, rather
+        // than maintaining another prefix parser or Chinese vocabulary.
+        // Their caste resolver is the shared RAW-backed species parser;
+        // display and search keep the same quantities and sex markers.
+        std::optional<std::string> fish;
+        std::vector<size_t> origins;
+        const std::string fish_source = native_text_to_utf8(trim(std::string(fish_name)));
+        for (const auto *context : {"::items::fish_raw", "::items::fish"}) {
+            fish = RULESETS.translate_with_origins(fish_source, context, origins);
+            if (item_description_translation_complete(fish)) break;
         }
-        if (!sex.empty()) {
-            source = trim(source.substr(0, sex_comma));
-            // Stockpiles prepend `unprepared ` to an already `raw ` name.
-            // Resolve the whole noun with the existing fish grammars, rather
-            // than maintaining another prefix parser or Chinese vocabulary.
-            // Their caste resolver is the shared RAW-backed species parser;
-            // display and search keep the same quantities and sex markers.
-            std::optional<std::string> fish;
-            std::vector<size_t> origins;
-            const std::string fish_source = native_text_to_utf8(source);
-            for (const auto *context : {"::items::fish_raw", "::items::fish"}) {
-                fish = RULESETS.translate_with_origins(fish_source, context, origins);
-                if (item_description_translation_complete(fish)) break;
-            }
-            if (!item_description_translation_complete(fish)) return std::nullopt;
-            std::string translated = *fish + "，" + sex;
-            if (!quantity.empty()) translated = quantity + " 条" + translated;
-            return translated + number_suffix;
-        }
+        if (!item_description_translation_complete(fish)) return std::nullopt;
+        std::string translated = *fish + "，";
+        translated += sex;
+        if (!quantity.empty()) translated = quantity + " 条" + translated;
+        return translated + number_suffix;
     }
 
     static constexpr auto organs = std::to_array<std::string_view>({
