@@ -1,0 +1,169 @@
+《矮人要塞》猫与酒精传闻：出处、Wiki 与本机程序证据
+
+结论
+
+“猫因酒精中毒而死亡”有明确的历史事实基础。经典事件的原因是猫清洁身上
+沾到的酒液时摄入酒精，而当时程序把这次摄入按整杯酒的效果处理。不能把
+这个事件改写成猫主动找酒喝，也不能把当年的致死剂量错误直接套到今天。
+开发者在 2015 年 12 月已公布修复。本次对本机 Windows 可执行文件的静态
+反编译确认，清洁、摄入型综合征和普通摄入仍通过通用机制相连，但清洁与
+正常摄入采用不同的剂量参数。
+
+一、能够追溯的原始出处
+
+1. 原始缺陷单 0009195
+   https://dwarffortressbugtracker.com/view.php?id=9195
+
+   2015-12-03，FortunaDraken 报告两只猫无明显原因死亡，身上有呕吐物，
+   没有相应战斗记录。该单记录的游戏为 0.42.01。
+
+   2015-12-05，Tzalizkan 提出可能是酒液沾身后被猫舔食。
+   2015-12-07，DeKaFu 指出自我清洁交互含 IE_SYNDROME_TAG:SYN_INGESTED，
+   并联系体型与酒精效果。
+   2015-12-08，Toady One 亲自确认，原先的效果相当于猫摄入整杯啤酒，
+   已降低清洁身体覆盖物时引发综合征的效果。
+
+   这是开发者的直接确认，证据强度高于后来媒体对故事的转述。
+
+2. 官方开发日志和修复公告
+   https://www.bay12games.com/dwarves/dev_2015.html
+
+   2015-12-08：说明削弱了摄入飞溅物产生的综合征严重程度。
+   2015-12-12：0.42.03 发布说明明确列出解决猫走过潮湿酒馆地板、
+   清洁自己后因酒精中毒死亡的问题，处理方式是降低效果。
+
+3. 一条有日期和上游链接的中文传播记录
+   触乐，sigil，2017-04-14 16:19：
+   《游戏中的猫为何离奇死亡？是开发者人性的扭曲，还是玩家道德的沦丧？》
+   https://www.chuapp.com/?a=index&c=Article&id=282806
+
+   该文直接链接原始缺陷单和 Eurogamer 的开发者访谈视频：
+   https://www.youtube.com/watch?v=6yWf6BHqiWM
+   视频题名：Why Dwarf Fortress started killing cats - Here's A Thing。
+   本次未直接读取到视频正文，因此不把视频内容冒充为已观看的一手证据。
+   触乐这篇可作为明确的中文传播节点，不宣称它是全网最早的中文提及。
+   它带有文学化叙述，原始事实应回到缺陷单和官方日志核对。
+
+4. “酒保给猫灌酒”不是同等成立的解释
+   https://dwarffortressbugtracker.com/view.php?id=9270
+
+   该单标题最初怀疑酒保向动物供酒，但报告者随后指出也可能是舔食地面
+   酒液造成。该单被并入 9195，没有独立证实酒保喂猫这一因果关系。
+
+二、Wiki 的交叉资料
+
+Interaction token，IE_SYNDROME_TAG：
+https://catsplode.com/index.php/Interaction_token#IE_SYNDROME_TAG
+
+Wiki 明确说明 CLEAN 会清除污染物，IE_SYNDROME_TAG 可让清洁者受到污染物
+上匹配触发方式的综合征；以猫舔掉酒液后稍微醉酒为例。
+该页面在 dwarffortresswiki.org 的别名站点 catsplode.com 上可读取。
+
+Alcohol，Alcohol poisoning：
+https://dwarffortresswiki.org/index.php?title=Alcohol#Alcohol_poisoning
+
+Wiki 说明过量摄入可导致醉酒、昏迷和死亡，耐受程度与体型相关；矮人对
+相同体型有额外的 1.5 倍耐受。致死效果来自呼吸器官功能受损、最终窒息。
+本机原始数据中的 SIZE_DILUTES、矮人 INEBRIATION:150 和
+CE_IMPAIR_FUNCTION:...:BREATHE 与此对应。
+
+Wiki 的“稍微醉酒”是该条目的表述。本次没有运行游戏观察微量摄入后的
+实际状态，不能将其作为本机当前必然出现的症状。
+
+三、本机原始数据
+
+完整路径和原始行号见同目录 raw-data-excerpts.txt。
+
+creature_domestic.txt：
+  猫具有 GENERAL_POISON 类；成年基础 BODY_SIZE 为 5000。
+  猫具有 CAN_DO_INTERACTION:CLEANING。
+  使用提示包括 CLEAN_SELF 和 CLEAN_FRIEND。
+  要求身体部位 TONGUE，动作动词为 lick / licks。
+
+interaction_standard.txt：
+  CLEANING 的效果为 CLEAN。
+  IE_SYNDROME_TAG:SYN_INGESTED 将清洁与摄入型综合征连接。
+
+material_template_default.txt：
+  植物酒模板具有 INEBRIATION 综合征、GENERAL_POISON 作用类和 SYN_INGESTED。
+  SYN_CONCENTRATION_ADDED:100:1000 定义浓度增加量和上限。
+  恶心、眩晕、昏迷及呼吸功能受损等效果使用 SIZE_DILUTES。
+
+这里是通用污染物、交互、综合征和体型参数的组合，不需要为猫单独编写
+“喝酒就死亡”的特例。数据也没有提供足以支持“精确模拟猫肝脏代谢”的证据。
+
+四、实际静态反编译
+
+对象是当前安装目录里的 Dwarf Fortress.exe，而非汉化 DLL。
+文件 SHA256、映像基址、反编译工具见 binary-source.txt。
+每个 .c 是 Ghidra 实际反编译输出；.asm 保留原指令和虚拟地址。
+语义函数名由本次分析赋予，不是从官方源码或调试符号恢复的名称。
+
+定位链：
+  MSVC RTTI 类型名 .?AVinteraction_effect_cleanst@@ 位于 0x1418f0238。
+  对应 TypeDescriptor 为 0x1418f0228，CompleteObjectLocator 为 0x1417cb148。
+  虚表为 0x14170e360。
+  虚表 +0x20 的 apply_to_unit 为 0x140c6a000。
+  虚表 +0x30 的 RAW 解析函数为 0x140c68660。
+  与仓库 df-structures 的虚方法顺序及字段声明交叉对应。
+
+RAW 解析函数：clean_parse_raws.c / .asm
+  在 0x140c68906 引用字符串 IE_SYNDROME_TAG，地址 0x14170da98。
+  在 0x140c68b78 引用 SYN_INGESTED，地址 0x14170d258。
+  在 0x140c68b88 对清洁效果对象 +0x90 处写入位 0x10。
+
+生物交互执行：creature_interaction_execute.c / .asm
+  函数入口 0x1413f9d80。
+  CLEAN 类型分支在 0x1413faca5 之后处理 getType() == 3。
+  0x1413faf91 检查清洁效果 +0x90 的 0x10 位，即 SYN_INGESTED。
+  随后遍历目标单位 +0x6d0..+0x6d8 的身体污染物向量。
+  污染物 +0x1a 的位 1 为 external，材料类型位于 +0，材料索引位于 +4。
+  0x1413fafd9 将 r9d 清零，0x1413fafe6 调用 0x1413f7030。
+  前三项实参为清洁者、污染物材料类型和材料索引，第四项为剂量百分比 0。
+  0x1413fb04b 再经虚表 +0x20 调用清洁效果，清除相应污染物。
+
+冒险模式交互：adventure_interaction_execute.c / .asm
+  函数入口 0x140862960。
+  0x140863ee0 检查相同摄入标志，0x140863f40 调用相同摄入函数，剂量也为 0。
+
+摄入处理：ingest_material_syndromes.c / .asm
+  函数入口 0x1413f7030。
+  按材料及目标生物适用性处理材料综合征。
+  0x1413f717b 将摄入触发位 0x10 传给通用综合征函数。
+  0x1413f71a6 将本函数第四参数转交为通用函数的第六参数。
+  0x1413f71b1 调用 0x1413deed0。
+
+浓度处理：apply_syndrome.c / .asm
+  函数入口 0x1413deed0。
+  开头计算：浓度增加量 = syndrome.concentration_added * dose_percent / 100。
+  只有原始增加量和 dose_percent 都大于 0 时，才会将舍入后的 0 提升到 1。
+  对本机植物酒的 100:1000，清洁传入 0 得到的本步骤浓度增量为 0。
+  这与“每舔一次按整杯酒的剂量增加酒精浓度”有实质区别。
+  本次未完整重建后续所有症状推进，不能从该数值推出所有条件下完全免疫。
+
+其他正常摄入路径的比较指令：
+  0x140a25788: mov r9d,0x64；0x140a25796: call 0x1413f7030。
+  0x140a4795a: mov r9d,0x64；0x140a47966: call 0x1413f7030。
+  0x140a4bdf4: mov r9d,0x64；0x140a4bdfd: call 0x1413f7030。
+  0x64 即十进制 100。
+  ingest_item_and_coatings.c 另显示：物品主体沿用传入剂量，附着物传入 0。
+
+按已确认分支整理的简化伪代码，以下不是额外反编译输出：
+
+  if (effect.type == CLEAN && effect.syndrome_tag includes SYN_INGESTED) {
+      for (contaminant : target.body.spatters) {
+          if (contaminant.external)
+              ingest_material_syndromes(cleaner, contaminant.material,
+                                       contaminant.material_index, 0);
+      }
+  }
+  effect.apply_to_unit(target);
+
+五、证据边界
+
+历史致死缺陷由当年的原始报告、开发者确认及官方修复说明成立。
+本机反编译确认的是今天仍存在的清洁摄入路径及其剂量处理，不能倒推出
+2015 年每条原始机器指令。本次没有取得并反编译当年的 0.42.01 二进制。
+酒液从地板转移到身体这一段由开发者当年说明支持，本次没有逐段反编译
+地面污染传播算法。没有运行游戏、操作窗口或观察游戏内最终效果。
+本次只新增研究材料，没有改动游戏逻辑、汉化代码或运行数据，没有构建部署。

@@ -1,0 +1,9 @@
+Source: /home/lulika/.local/share/Steam/steamapps/common/Dwarf Fortress/Dwarf Fortress.exe
+SHA256: 3436f0553d6fa17b25716f8b1f034b52e3d9dc30be7f3ddac67cd0ff731d7b16
+Format: PE32+, x86-64 Windows
+Image base: 0x140000000
+Disassembler: /usr/bin/objdump
+Decompiler: Ghidra 12.1.2, x86:LE:64:default:windows
+Function extents: PE exception directory, following chained unwind records.
+Function names in emitted C are analyst-assigned semantic labels, not original debug symbols.
+No game process was started, attached to, or modified.
