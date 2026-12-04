@@ -13052,6 +13052,9 @@ Building link prompt: {s}	点击一个建筑，将其连接到{s}。	l
 Building link candidate: {s}	连接到{s}	l
 Building link rejected: {s}	无法连接到{s}	l
 Building link installation: {s}	将安装在{s}处	l
+Slab memorial: {s}	这是一座纪念{s}的石碑。	l
+Slab memorial: a {s}	这是一座纪念一位{s}的石碑。	l
+Slab memorial	这是一座纪念碑。	l
 
 # plugins/spectate.lua: shortened job and activity_entry_type tooltip fields.
 # The installed activity supplier can emit enum identifiers or spaced captions.

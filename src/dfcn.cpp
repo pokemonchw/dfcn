@@ -2507,6 +2507,22 @@ struct NativeWorkshopTaskCaption {
 };
 static std::optional<NativeWorkshopTaskCaption> capture_native_workshop_task_caption(
     uintptr_t caller, uintptr_t source);
+struct NativeSlabMemorialSites {
+    std::array<uintptr_t, 3> callers;
+    std::array<ptrdiff_t, 3> strings;
+    uintptr_t frame(uintptr_t caller, uintptr_t source, size_t part) const;
+};
+static const NativeSlabMemorialSites &native_slab_memorial_sites();
+struct NativeSlabMemorial {
+    uintptr_t slab = 0;
+    int32_t figure_id = -1;
+    int right = 0;
+    NativeHistoryName name;
+    std::string creature;
+    bool caste = false;
+};
+static std::shared_ptr<const NativeSlabMemorial> capture_native_slab_memorial(
+    uintptr_t caller, uintptr_t source, int x, int y);
 enum class NativeWorkshopChoiceField : uint8_t {
     None, Title, Requirement, Additional,
 };
@@ -2668,6 +2684,7 @@ struct NativeDrawnTextRow {
     std::optional<NativeJobItemCaption> work_order_condition_caption{};
     std::optional<NativeFortressZoneCaption> fortress_zone_caption{};
     std::optional<NativeWorkshopTaskCaption> workshop_task_caption{};
+    std::shared_ptr<const NativeSlabMemorial> slab_memorial{};
     std::optional<NativeArenaTreeCaption> arena_tree_caption{};
     // The equipment roster reserves the columns after this edge for icons.
     // Capture it while the name writer's native frame is still alive.
@@ -3137,6 +3154,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         ? capture_native_location_detail_name(complete_source.empty() ? source : complete_source) : nullptr;
     auto workshop_task_caption = character ? std::nullopt :
         capture_native_workshop_task_caption(native_caller, address);
+    auto slab_memorial = !character && !top_layer ?
+        capture_native_slab_memorial(native_caller, address, x, y) : nullptr;
     auto arena_tree_caption = character ? std::nullopt :
         capture_native_arena_tree_caption(native_caller, address);
     auto caravan_entity_name = character ? std::shared_ptr<const NativeHistoryName>{} :
@@ -3230,6 +3249,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         row.work_order_condition_caption = std::move(work_order_condition_caption);
         row.fortress_zone_caption = std::move(fortress_zone_caption);
         row.workshop_task_caption = std::move(workshop_task_caption);
+        row.slab_memorial = std::move(slab_memorial);
         row.workshop_choice_right = workshop_choice_right;
         row.arena_tree_caption = std::move(arena_tree_caption);
         row.embark_list_item = std::move(embark_list_item);
@@ -3402,7 +3422,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
 #ifdef _WIN32
                 !row.mission_roster_owner.screen &&
 #endif
-                !row.workshop_task_caption && !row.arena_tree_caption)
+                !row.workshop_task_caption && !row.slab_memorial && !row.arena_tree_caption)
             row.picture_frame = capture_native_picture_caption_frame(*graphics, x, y);
         positions.insert(position);
         try {

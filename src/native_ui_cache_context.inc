@@ -372,6 +372,10 @@ public:
             address(caption.building); address(caption.job);
             rect(caption.box); text(caption.complete_source);
         });
+        optional(input.slab_memorial, [&](const auto &memorial) {
+            address(memorial.slab); value(memorial.figure_id); value(memorial.right);
+            name(memorial.name); text(memorial.creature); value(memorial.caste);
+        });
         optional(input.arena_tree_caption, [&](const auto &caption) {
             address(caption.picker); address(caption.plant);
             text(caption.name); value(caption.right);

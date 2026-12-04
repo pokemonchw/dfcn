@@ -80,6 +80,10 @@ inline constexpr Range kSteam5317Ranges[] = {
     {0x16f3ac, 0x16f3ad, 0x170a4c},
     // Military sheet drops the article from the generated name at rsp+3980.
     {0x17b905, 0x17b90a, 0x17cfa5},
+    // The slab sheet separately draws the memorial lead, subject and period.
+    {0x18aa4f, 0x18aa50, 0x18c0ef},
+    {0x18ab5c, 0x18ab5d, 0x18c1fc},
+    {0x18ab8c, 0x18ab8d, 0x18c22c},
     // Cage and chain addst returns for the three-line notice and stored room name.
     {0x18ef1f, 0x18ef20, 0x1905bf},
     {0x18ef9e, 0x18ef9f, 0x19063e},

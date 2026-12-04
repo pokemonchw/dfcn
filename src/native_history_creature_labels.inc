@@ -1,9 +1,10 @@
 // Standalone RAW creature/caste labels used by native history event fields.
 static bool capture_native_history_creature_label(uintptr_t base, int32_t race,
         int16_t caste_id, bool plural, std::string &out, bool unknown_fallback = true,
-        int8_t *sex = nullptr) {
+        int8_t *sex = nullptr, bool *caste_label = nullptr) {
     if (!base) return false;
     if (sex) *sex = -1;
+    if (caste_label) *caste_label = false;
     NativeBorrowedVector<uintptr_t> creatures;
     const uintptr_t address = native_history_page_address(NativeHistoryPageSymbol::Creatures);
     if (!native_history_read_vector(address, creatures)) return false;
@@ -29,6 +30,7 @@ static bool capture_native_history_creature_label(uintptr_t base, int32_t race,
                     caste, "caste_raw", offset, sizeof(NativeString)), label)) return false;
             if (sex && !native_history_copy(native_history_object_field(
                     caste, "caste_raw", 0x15b8), *sex)) return false;
+            if (caste_label) *caste_label = !label.empty();
         }
     }
     if (label.empty() && !native_history_copy_string(native_history_object_field(

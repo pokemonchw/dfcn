@@ -44,6 +44,7 @@ static bool native_history_war_selection(uintptr_t collection, int32_t &category
 #include "native_work_order_shops.inc"
 #include "native_work_order_conditions.inc"
 #include "native_workshop_task_capture.inc"
+#include "native_slab_memorial.inc"
 #include "native_arena_tree_capture.inc"
 #include "native_workshop_choice_capture.inc"
 #include "native_caravan_picker.inc"

@@ -38,16 +38,21 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
         const auto &draws = *draws_snapshot;
         std::map<std::pair<int, int>, const NativeDrawnTextRow *> positions;
         for (const auto &draw : draws) positions[{draw.x, draw.y}] = &draw;
-        const auto current_draw = [&](const NativeDrawnTextRow &draw)
+        const auto current_draw = [&](const NativeDrawnTextRow &draw, int clipped_right = -1)
                 -> std::optional<Match> {
+            auto source = std::string_view(draw.source);
+            if (clipped_right >= 0) {
+                if (draw.x < 0 || draw.x >= clipped_right) return std::nullopt;
+                source = source.substr(0, clipped_right - draw.x);
+            }
             if (!draw.address || draw.x < 0 || draw.x >= gps_->dimx ||
-                draw.y < 0 || draw.y >= gps_->dimy || draw.source.empty() ||
-                draw.source.size() > static_cast<size_t>(gps_->dimx - draw.x) ||
-                screen_rows[draw.y].compare(draw.x, draw.source.size(), draw.source) != 0)
+                draw.y < 0 || draw.y >= gps_->dimy || source.empty() ||
+                source.size() > static_cast<size_t>(gps_->dimx - draw.x) ||
+                screen_rows[draw.y].compare(draw.x, source.size(), source) != 0)
                 return std::nullopt;
-            for (size_t offset = 0; offset < draw.source.size(); ++offset) {
+            for (size_t offset = 0; offset < source.size(); ++offset) {
                 const int x = draw.x + static_cast<int>(offset);
-                const unsigned char expected = static_cast<unsigned char>(draw.source[offset]);
+                const unsigned char expected = static_cast<unsigned char>(source[offset]);
                 const size_t at = static_cast<size_t>(x) * gps_->dimy + draw.y;
                 bool top = false;
                 const auto *cell = cell_at(x, draw.y, &top);
@@ -61,9 +66,9 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
                 if (!same_layer || drawn != expected || visible != expected ||
                     is_cp437_box_separator(screen_rows[draw.y], x)) return std::nullopt;
             }
-            const auto text = trim_view(draw.source);
+            const auto text = trim_view(source);
             if (text.empty()) return std::nullopt;
-            return Match{draw.x + static_cast<int>(text.data() - draw.source.data()),
+            return Match{draw.x + static_cast<int>(text.data() - source.data()),
                 draw.y, static_cast<int>(text.size()), kUiMessageRule, {}, std::string(text)};
         };
         const auto foregrounds = [&](const Match &row) {
@@ -173,7 +178,7 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
         const uintptr_t link_target_item = native_reference_address(link_base, 0x13c92ea);
         const uintptr_t link_target_install = native_reference_address(link_base, 0x13c937a);
 #endif
-        const auto link_template = [&](std::string_view key, std::string_view caption)
+        const auto record_template = [&](std::string_view key, std::string_view caption)
                 -> std::optional<std::string> {
             auto target = exact_literal_translation(key);
             if (!target) return std::nullopt;
@@ -183,6 +188,76 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
             target->replace(slot, 3, caption);
             return target;
         };
+        const auto &memorial_sites = native_slab_memorial_sites();
+        for (const auto &lead : draws) {
+            if (!lead.slab_memorial || !lead.draw_clip || lead.editable_text ||
+                    lead.draw_dimx != gps_->dimx || lead.draw_dimy != gps_->dimy) continue;
+            const auto &memorial = *lead.slab_memorial;
+            const auto &clip = *lead.draw_clip;
+            const auto frame = memorial_sites.frame(lead.native_caller, lead.address, 0);
+            if (!frame || lead.x < clip.x || lead.y < clip.y || lead.y >= clip.y + clip.h) continue;
+            const int visible_right = std::min(gps_->dimx, clip.x + clip.w);
+            const auto first = current_draw(lead, visible_right);
+            if (!first) continue;
+            std::vector<Match> rows{*first};
+            const int below = lead.y + 1;
+            if (below < std::min(gps_->dimy, clip.y + clip.h)) {
+                // The native writer moves down one row for the subject, then
+                // leaves the cursor at its end for the period. Match the live
+                // frame and call order before claiming any of their glyphs.
+                const auto part_at = [&](int x, size_t part, uint64_t after) -> const NativeDrawnTextRow * {
+                    const auto found = positions.find({x, below});
+                    if (found == positions.end()) return nullptr;
+                    const auto *draw = found->second;
+                    return draw->sequence > after && draw->draw_grid == lead.draw_grid &&
+                        draw->draw_epoch == lead.draw_epoch &&
+                        memorial_sites.frame(draw->native_caller, draw->address, part) == frame ? draw : nullptr;
+                };
+                const auto *name = part_at(lead.x, 1, lead.sequence);
+                const int dot_x = lead.x + (name ? static_cast<int>(name->source.size()) : 0);
+                if (name) {
+                    const auto row = current_draw(*name, visible_right);
+                    if (!row) continue;
+                    rows.push_back(*row);
+                }
+                if (dot_x < visible_right) {
+                    const auto *dot = part_at(dot_x, 2, name ? name->sequence : lead.sequence);
+                    if (!dot) continue;
+                    const auto row = current_draw(*dot, visible_right);
+                    if (!row) continue;
+                    if (rows.size() == 1) rows.push_back(*row);
+                    else {
+                        auto &subject = rows.back();
+                        subject.length = row->x + row->length - subject.x;
+                        subject.source = screen_rows[below].substr(subject.x, subject.length);
+                    }
+                }
+            }
+
+            std::optional<std::string> target;
+            if (memorial.name.has_name && !memorial.name.native_name.empty()) {
+                auto name = translate_history_name(memorial.name, true);
+                target = record_template("Slab memorial: {s}", name && !name->empty()
+                    ? *name : native_text_to_utf8(memorial.name.native_name));
+            } else if (!memorial.creature.empty()) {
+                auto creature = native_text_to_utf8(memorial.creature);
+                if (config_.compositional_rules) {
+                    std::vector<size_t> origins;
+                    auto translated = memorial.caste ? RULESETS.translate_with_origins(
+                        creature, "::creatures::caste::singular", origins) : std::nullopt;
+                    if (!translated) translated = RULESETS.translate_with_origins(
+                        creature, "::creatures::name::singular", origins);
+                    if (translated) creature = std::move(*translated);
+                }
+                target = record_template("Slab memorial: a {s}", creature);
+            } else {
+                target = exact_literal_translation("Slab memorial");
+            }
+            const int right = std::min(memorial.right, visible_right);
+            if (target && !target->empty() && right > lead.x)
+                append_bounded_paragraph(std::move(rows), *target, screen_rows, result,
+                    only_y, right, right, {}, false, lead.x);
+        }
         const auto link_building = [&](std::string_view source) {
             // An unknown name remains this producer's complete building
             // caption. It must never become a generated personal name.
@@ -215,7 +290,7 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
                 const auto caption = current_draw(*name->second);
                 if (!caption) continue;
                 const auto &complete = name->second->complete_source;
-                target = link_template("Building link installation: {s}", link_building(
+                target = record_template("Building link installation: {s}", link_building(
                     complete.empty() ? std::string_view(name->second->source) : std::string_view(complete)));
                 row->length = caption->x + caption->length - row->x;
                 row->source = screen_rows[row->y].substr(row->x, row->length);
@@ -237,7 +312,7 @@ void Overlay::append_native_split_ui_messages(std::vector<std::string> &screen_r
                 }
                 if (!source.starts_with(prefix) || !source.ends_with(suffix) ||
                         source.size() <= prefix.size() + suffix.size()) continue;
-                target = link_template(key, link_building(source.substr(prefix.size(),
+                target = record_template(key, link_building(source.substr(prefix.size(),
                     source.size() - prefix.size() - suffix.size())));
             }
             if (!target || target->empty()) continue;

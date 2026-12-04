@@ -133342,6 +133342,7 @@ Skill rating: Expert	专家	li
 Skill rating: Master	大师	li
 Skill rating: Novice	初学	li
 Skill remaining: {d}	剩余技能点数：{d}	wtl
+Slab memorial: a {s}	这是一座纪念一位{s}的石碑。	l
 Slaughter livestock 	在此屠宰牲畜以获取肉类、毛皮、	w
 Sorting buildings...	正在整理建筑……	w
 Sorting creatures...	正在整理生物……	w
@@ -139647,6 +139648,7 @@ Skill name: Nature	自然	li
 Skill name: Reader	阅读	li
 Skill name: Shield	盾牌使用	li
 Skill name: Writer	写作	li
+Slab memorial: {s}	这是一座纪念{s}的石碑。	l
 Slated for removal	已指定拆除	wli
 Sleep/room at will	随意回卧室睡觉	wP
 Sort units by job.	按工作对单位排序。	hj
@@ -162341,6 +162343,7 @@ Singular Noun	单数名词	w
 Skeweredglens	穿刺幽谷
 Skip tutorial	跳过教程	hq
 Skip tutorial	跳过教程	w
+Slab memorial	这是一座纪念碑。	l
 Slightly numb	轻微麻木
 Slow to anger	不易发怒	w
 Small Profile	身形较小	hP
