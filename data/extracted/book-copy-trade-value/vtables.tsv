@@ -1,0 +1,13 @@
+class	vtable_va	slot_offset	analyst_method	function_va
+item_toolst	0x1416419f0	0x0	getType	0x14028df20
+item_toolst	0x1416419f0	0x508	getQuality	0x1400fe2c0
+item_toolst	0x1416419f0	0x600	getImprovementsValue	0x1400fe470
+item_toolst	0x1416419f0	0x6a8	getThreadDyeValue	0x1400684c0
+item_bookst	0x14171dda8	0x0	getType	0x14090ea60
+item_bookst	0x14171dda8	0x508	getQuality	0x1400fe2c0
+item_bookst	0x14171dda8	0x600	getImprovementsValue	0x1400fe470
+item_bookst	0x14171dda8	0x6a8	getThreadDyeValue	0x1400684c0
+itemimprovement_pagesst	0x141721a58	0x28	getType	0x140068d00
+itemimprovement_pagesst	0x141721a58	0x40	getDyeValue	0x1400684c0
+itemimprovement_writingst	0x14171a0a0	0x28	getType	0x140068ac0
+itemimprovement_writingst	0x14171a0a0	0x40	getDyeValue	0x1400684c0

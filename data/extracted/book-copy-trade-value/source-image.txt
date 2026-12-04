@@ -1,0 +1,9 @@
+Source: /home/lulika/.local/share/Steam/steamapps/common/Dwarf Fortress/Dwarf Fortress.exe
+Format: Windows x64 PE32+
+Image identity: PE:6aea05a1:02734000
+SHA-256: 3436f0553d6fa17b25716f8b1f034b52e3d9dc30be7f3ddac67cd0ff731d7b16
+Default image base: 0x140000000
+Decompiler: Ghidra 12.1.2, imported image, no automatic analysis
+Disassembler: /usr/bin/objdump -d -M intel
+Function boundaries: PE .pdata and original CHAININFO ownership
+Method names: data/upstream/df-structures/df.item.xml, matched to PE RTTI
