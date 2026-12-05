@@ -99,6 +99,7 @@ struct NativeInfoTitleBinding {
     uintptr_t farm_name_return_address = 0;
     uintptr_t farm_crop_return_address = 0;
     ptrdiff_t farm_building_slot = 0;
+    ptrdiff_t item_stockpile_slot = 0;
 };
 using NativeAnnouncementRowsFn = size_t (*)(const void *);
 using NativeAnnouncementPopupDrawFn = void (*)(uint64_t, uint64_t, uint64_t, uint64_t);
@@ -1072,10 +1073,13 @@ static size_t native_info_title_authored_bytes(NativeInfoTitleKind kind,
             if (site.return_address == caller && site.stored_name) return std::string_view::npos;
     const bool farm_name = binding.farm_name_return_address &&
         caller == binding.farm_name_return_address;
-    if (!farm_name && kind != NativeInfoTitleKind::Building) return 0;
-    const ptrdiff_t building_slot = farm_name ? binding.farm_building_slot : binding.building_slot;
+    const bool item_stockpile = kind == NativeInfoTitleKind::ItemStockpile;
+    if (!farm_name && !item_stockpile && kind != NativeInfoTitleKind::Building) return 0;
+    const bool building_sheet = !farm_name && !item_stockpile;
+    const ptrdiff_t building_slot = item_stockpile ? binding.item_stockpile_slot :
+        farm_name ? binding.farm_building_slot : binding.building_slot;
     if (!source || !building_slot || !binding.building_name ||
-        (!farm_name && (!binding.sheet_slot || !binding.editing_name))) return std::string_view::npos;
+        (building_sheet && (!binding.sheet_slot || !binding.editing_name))) return std::string_view::npos;
     // Each profiled draw passes its stack-owned string directly. Its frame
     // holds the live building and, for information titles, the sheet; no
     // string comparison can confuse an authored name with a default label.
@@ -1085,7 +1089,7 @@ static size_t native_info_title_authored_bytes(NativeInfoTitleKind kind,
     std::memcpy(&building, bytes + building_slot, sizeof(building));
     if (!native_info_title_memory_readable(building,
             binding.building_name + sizeof(NativeString))) return std::string_view::npos;
-    if (!farm_name) {
+    if (building_sheet) {
         const unsigned char *sheet = nullptr;
         if (!native_info_title_memory_readable(bytes + binding.sheet_slot, sizeof(sheet))) return std::string_view::npos;
         std::memcpy(&sheet, bytes + binding.sheet_slot, sizeof(sheet));
@@ -1098,6 +1102,7 @@ static size_t native_info_title_authored_bytes(NativeInfoTitleKind kind,
     if (!native_string_view(reinterpret_cast<const NativeString *>(
             building + binding.building_name), &name, 4096)) return std::string_view::npos;
     if (name.empty()) return 0;
+    if (item_stockpile) return std::string_view::npos;
     uintptr_t vtable = 0;
     std::memcpy(&vtable, building, sizeof(vtable));
     std::string_view title;

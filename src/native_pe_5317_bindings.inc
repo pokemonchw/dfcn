@@ -72,6 +72,8 @@ inline constexpr Range kSteam5317Ranges[] = {
     {0xc8787, 0xc8788, 0xc9db7},
     {0x10dfb9, 0x10dfbf, 0x10f659},
     {0x10dff0, 0x10dff5, 0x10f690},
+    // Item details' stockpile name uses the same caller-frame slots.
+    {0x15728e, 0x15728f, 0x15892e},
     // Character overview formats squad.name into rsp+41e0 when the alias is empty.
     {0x16710a, 0x16710f, 0x1687aa},
     {0x16712b, 0x167130, 0x1687cb},

@@ -438,10 +438,12 @@ std::optional<std::string> Overlay::translate_info_panel_title(
             if (!target && config_.compositional_rules)
                 target = translate_procedural_fragment(std::string(source), false, false,
                     {}, ProceduralFragmentContext::generated_name);
-        } else if (config_.compositional_rules) {
-            if (kind == NativeInfoTitleKind::Building) {
-                std::vector<size_t> origins;
-                target = RULESETS.translate_with_origins(utf8, "::map_hover::building", origins);
+        } else if (kind == NativeInfoTitleKind::ItemStockpile || config_.compositional_rules) {
+            if (kind == NativeInfoTitleKind::Building || kind == NativeInfoTitleKind::ItemStockpile) {
+                if (kind == NativeInfoTitleKind::Building) {
+                    std::vector<size_t> origins;
+                    target = RULESETS.translate_with_origins(utf8, "::map_hover::building", origins);
+                }
                 if (!target && source.find("Stockpile #") != std::string_view::npos) {
                     for (int index : candidate_template_rules(source)) {
                         const Rule &rule = rules_[static_cast<size_t>(index)];
@@ -459,7 +461,7 @@ std::optional<std::string> Overlay::translate_info_panel_title(
                         }
                     }
                 }
-                if (!target) {
+                if (!target && kind == NativeInfoTitleKind::Building) {
                     // Weapon furniture describes its single installed item
                     // after the native state. The item may own a complete
                     // art subject or artifact name outside ::items' grammar.
@@ -474,12 +476,10 @@ std::optional<std::string> Overlay::translate_info_panel_title(
                                 {{"weapon_state", *status}, {"weapon_contents", *item}});
                         break;
                     }
+                    // Offering places, displays, instruments and tool workshops
+                    // delegate their native heading to getDescription.
+                    if (!target) target = translate_fortress_item_caption(source);
                 }
-                // Offering places, displays, instruments and tool workshops
-                // delegate their native heading to getDescription. Keep the
-                // ordinary building grammar first so material + building
-                // labels cannot become generated names again.
-                if (!target) target = translate_fortress_item_caption(source);
             } else if (kind == NativeInfoTitleKind::Terrain) {
                 target = RULESETS.translate_tile_description(utf8);
             } else if (kind == NativeInfoTitleKind::PlannedEngraving &&

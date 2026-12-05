@@ -2248,7 +2248,7 @@ static std::optional<NativePictureCaptionFrame> capture_native_picture_caption_f
 
 enum class NativeInfoTitleKind {
     None, Item, Building, Engraving, Terrain, PlannedEngraving, DisplayStatus, ItemList,
-    NobleSymbolItem, NobleSymbolPosition, NobleSymbolValue, NobleSymbolAmount
+    NobleSymbolItem, NobleSymbolPosition, NobleSymbolValue, NobleSymbolAmount, ItemStockpile
 };
 
 static bool is_native_noble_symbol_field(NativeInfoTitleKind kind) {

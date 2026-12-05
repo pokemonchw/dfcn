@@ -77,6 +77,8 @@ static bool resolve_native_caption_profile(NativeCaptionProfile &profile) {
     // text/coordinate guess. Other executable profiles leave this empty.
     profile.info_titles.sites = {
         {native_pe_address(profile.base, 0x154a28), NativeInfoTitleKind::Item},
+        // Item details draw the owning stockpile's getName result beside View stockpile.
+        {native_pe_address(profile.base, 0x15728e), NativeInfoTitleKind::ItemStockpile},
         // ViewSheets/ITEM_LIST formats each complete item before shortening
         // its caption. Books can supply just their work title, with no item
         // actions, count or quality marks to identify the row by its skin.
@@ -215,6 +217,8 @@ static bool resolve_native_caption_profile(NativeCaptionProfile &profile) {
     profile.info_titles.building_name = 0xd0;
     profile.info_titles.cage_vtable = native_pe_address(profile.base, 0x16531e0);
     profile.info_titles.editing_name = 0x1d59;
+    // The stockpile is at rsp+0xf38 and its drawn string at rsp+0x3ba0.
+    profile.info_titles.item_stockpile_slot = -0x2c68;
     // ITEM_LIST's title is at rsp+0x3d60; rsp+0x788 holds the inclusive
     // button right. Its text starts at L+7 and resizes to R-L-15 bytes,
     // giving the exclusive title boundary R-8, before the scrollbar.
