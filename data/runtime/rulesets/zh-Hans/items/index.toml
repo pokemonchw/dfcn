@@ -2,8 +2,7 @@ base = "items"
 
 [[rulesets]]
 [rulesets.rules]
-# Fertility follows the complete egg caption, including quantity and marks.
-"{%item_designation:egg::with_number} (Fertile)" = "{%item_designation:egg::with_number}（已受精）"
+"{egg::fertile}" = "{egg::fertile}"
 "{%item_designation:with_number}" = "{%item_designation:with_number}"
 # A knapped rock can start with quality glyphs belonging only to sharp.
 # Let that typed production consume its own glyphs before the whole-item
@@ -58,6 +57,9 @@ name = "storage_contents"
 "leather" = "皮革"
 "gem" = "宝石"
 "{::items::bin::contents}" = "{::items::bin::contents}"
+# Filled vessels can use an egg's complete description as their contents.
+"{::items::egg::fertile}" = "{::items::egg::fertile}"
+"{::items::egg::with_number}" = "{::items::egg::with_number}"
 # Native liquid/material contents retain phase names, personal owners and
 # generated substances through the complete material resolver.
 "{::text::material}" = "{::text::material}"
@@ -71,6 +73,12 @@ name = "storage_contents"
 "{::items::powder_misc}" = "{::items::powder_misc}"
 "{::items::seeds}" = "{::items::seeds}"
 "{::items::spice}" = "{::items::spice}"
+
+# Fertility follows the egg's designation and any quantity it owns.
+[[rulesets]]
+name = "egg::fertile"
+[rulesets.rules]
+"{%item_designation:egg::with_number} (Fertile)" = "{%item_designation:egg::with_number}（已受精）"
 
 # The typed corpse/body-component/remains entry uses the same designation
 # replacer as all items. Keep the stable entry name used by captions, item
