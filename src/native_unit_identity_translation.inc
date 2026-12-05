@@ -594,6 +594,9 @@ std::optional<std::string> Overlay::translate_native_unit_identity(
                 }
             } else if (unit.name.uses_native_pronunciation()) {
                 value = phonetic_name();
+                if (!value)
+                    value = translate_procedural_fragment(unit.native_name, true, false, {},
+                        ProceduralFragmentContext::native_person_name);
             }
             // A numbered creature label can also lack both a language and WORDs.
             else if (unit.name.nickname.empty() &&

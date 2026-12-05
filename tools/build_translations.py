@@ -1275,7 +1275,7 @@ def parse_literal_rulesets(root: Path) -> list[Entry]:
     """
     targets: dict[str, set[str]] = collections.defaultdict(set)
     sources: dict[str, set[str]] = collections.defaultdict(set)
-    short_native_targets: dict[str, set[str]] = collections.defaultdict(set)
+    native_pronunciations: dict[str, set[str]] = collections.defaultdict(set)
     for path in sorted(root.rglob("*.toml")):
         # Anatomy, appearance, contaminant labels and woven-material qualifiers
         # are scoped consumers, not global word rules. Raw fibers keep their
@@ -1332,12 +1332,10 @@ def parse_literal_rulesets(root: Path) -> list[Entry]:
                     continue
                 if any(mark in source + target for mark in ("{", "}", "\n", "[C:")):
                     continue
-                # Short native roots (Id, Ad, ...) have reviewed pronunciations
-                # too. Export them only to the name vocabulary, never as global
-                # word rules that could consume English particles or UI labels.
-                if (document.get("base", "").startswith("dwarf_language::")
-                        and len(source.strip()) < 3):
-                    short_native_targets[ascii_fold(source)].add(target)
+                # Keep pronunciation provenance even when the same spelling
+                # is also exported as a generic literal or overridden there.
+                if document.get("base", "").startswith("dwarf_language::"):
+                    native_pronunciations[ascii_fold(source)].add(target)
                 # Tiny grammar particles only make sense inside their namespace;
                 # flattening them would turn every English article/suffix into an
                 # isolated overlay and reduce readability.
@@ -1360,7 +1358,7 @@ def parse_literal_rulesets(root: Path) -> list[Entry]:
     ] + [
         Entry("Native name pronunciation: " + folded, next(iter(translations)),
               "h", "dfzh literal ruleset", 200)
-        for folded, translations in short_native_targets.items()
+        for folded, translations in native_pronunciations.items()
         if len(translations) == 1
     ]
 

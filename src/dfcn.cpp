@@ -4631,7 +4631,7 @@ private:
     std::optional<std::string> translate_unit_profession(std::string_view source,
         bool typed = false) const;
     std::optional<std::string> translate_unit_identity(std::string_view source,
-        bool typed = false) const;
+        bool typed = false, bool original_name = false) const;
     std::optional<std::string> translate_dfhack_readable_unit_name(
         std::string_view source) const;
     std::optional<std::string> translate_racial_hill_type(std::string_view source) const;
@@ -7571,16 +7571,9 @@ bool Overlay::load_generated_instrument_names() {
     size_t reviewed = 0;
     constexpr std::string_view pronunciation_scope = "Native name pronunciation: ";
     for (const Rule &rule : rules_) {
-        if (rule.numeric_template || rule.string_template ||
-            rule.source.empty() || rule.target.empty()) continue;
-        std::string folded;
-        if (rule.legends_prose && rule.source.starts_with(pronunciation_scope)) {
-            folded = lower_native_name(trim(rule.source.substr(pronunciation_scope.size())));
-        } else {
-            if (!rule.word_boundary || !rule.case_insensitive) continue;
-            folded = lower_native_name(trim(rule.source));
-            if (folded.empty() || folded.front() == rule.source.front()) continue;
-        }
+        if (rule.numeric_template || rule.string_template || rule.target.empty() ||
+                !rule.legends_prose || !rule.source.starts_with(pronunciation_scope)) continue;
+        const std::string folded = lower_native_name(trim(rule.source.substr(pronunciation_scope.size())));
         if (native_name_language_masks_.contains(folded))
             native_name_reviewed_transliterations_[folded] = rule.target;
         const auto native = generated_instrument_name_transliterations_.find(folded);
@@ -11845,6 +11838,8 @@ std::optional<std::string> Overlay::translate_procedural_fragment(
             const auto given = resolve_native_given_word(given_source);
             if (!given) return std::nullopt;
             auto surname = resolve_native_compound_word(surname_source, given->language_mask);
+            if (!surname && native_person)
+                surname = resolve_native_compound_word(surname_source, given->language_mask, false);
             bool title_without_surname = false;
             if (!surname) {
                 // Deities and other figures can have a single-root surname. Both

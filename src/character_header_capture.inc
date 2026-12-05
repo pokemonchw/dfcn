@@ -437,9 +437,7 @@ void Overlay::append_character_header(
                     if (!eligible(field, above) || is_activity(field, above) ||
                         !field.text.starts_with(*prefix)) continue;
                     const auto source = complete_source(field, above);
-                    auto target = translate_unit_identity(source, true);
-                    if (!target) target = translate_procedural_fragment(source);
-                    if (!target) target = translate_legends_name(source, true);
+                    auto target = translate_unit_identity(source, true, true);
                     native_identity = field;
                     native_target = std::move(target);
                     native_y = above;

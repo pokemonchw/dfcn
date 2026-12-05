@@ -4,8 +4,19 @@
 // does not depend on a quoted name, a closed frame, or the spelling of a name.
     const uintptr_t header_base = native_history_profile_base();
     if (header_base) {
-        enum class HeaderField { None, Status, Pet, Creator, Office, Job, Arena };
+        enum class HeaderField { None, Identity, Status, Pet, Creator, Office, Job, Arena };
 #ifdef _WIN32
+        // These draw return addresses only classify retained caption rows.
+        // They are not required by the PE resolver at startup. The narrow
+        // branch draws the profession separately from the native name.
+        const auto edition = native_pe_edition();
+        const uintptr_t classic_shift = native_pe_classic() ? 0x70 : 0;
+        const uintptr_t full_identity = native_pe_5317()
+            ? header_base + 0x15d28f - classic_shift
+            : edition == 1 || edition == 2 ? header_base + 0x15bbef - classic_shift : 0;
+        const uintptr_t name_only = native_pe_5317()
+            ? header_base + 0x15d150 - classic_shift
+            : edition == 1 || edition == 2 ? header_base + 0x15bab0 - classic_shift : 0;
         const uintptr_t status_first = native_reference_address(header_base, 0x15c2f2);
         const uintptr_t status_last = native_reference_address(header_base, 0x15d246);
         const uintptr_t pet_prefix = native_reference_address(header_base, 0x15d2db);
@@ -52,6 +63,7 @@
             // corrupt-enum fallbacks already submit a complete signed number;
             // grief instead submits three adjacent strings on this same row.
 #ifdef _WIN32
+            if (caller == full_identity || caller == name_only) return HeaderField::Identity;
             if (status_first && status_last && caller >= status_first && caller <= status_last)
                 return HeaderField::Status;
 #else
@@ -121,7 +133,15 @@
                 std::optional<std::string> target;
                 std::optional<std::string> relation_name;
                 std::shared_ptr<const TranslationResult> metadata;
-                if (role == HeaderField::Status) {
+                if (role == HeaderField::Identity) {
+                    if (draw->unit_identity_target && !draw->unit_identity_english) {
+                        pending = !draw->unit_identity_ready;
+                        if (draw->unit_identity_ready) target = draw->unit_identity_target;
+                    }
+                    if (!pending && (!target || (draw->unit_identity_semantic_key.empty() &&
+                            *target == native_text_to_utf8(source))))
+                        target = translate_unit_identity(source, true, true);
+                } else if (role == HeaderField::Status) {
                     std::vector<int> colors;
                     auto translated = translate_help_paragraph_result(source,
                         std::vector<int>(source.size(), draw->foreground_rgb), colors, true);

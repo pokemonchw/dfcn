@@ -143,6 +143,7 @@ for (bool top_layer : {false, true}) {
             if (match.rule == kFortressLaborWorkerRule ||
                 match.rule == kFortressLaborCaptionRule ||
                 match.rule == kFortressUnitChooserRule || match.rule == kUiMessageRule ||
+                match.rule == kCharacterHeaderRule ||
                 match.rule == kAdventureCombatFieldRule || match.rule == kFortressJusticeActorRule) {
                 claimed = true;
                 break;

@@ -233,14 +233,15 @@ std::optional<std::string> Overlay::translate_unit_profession(
 }
 
 std::optional<std::string> Overlay::translate_unit_identity(
-        std::string_view raw, bool typed) const {
+        std::string_view raw, bool typed, bool original_name) const {
     if (is_bare_pike(trim_view(raw)))
         return typed ? std::optional<std::string>(native_text_to_utf8(raw)) : std::nullopt;
-    if (const auto identity = native_unit_identity_source_target(raw)) return identity;
+    if (!original_name)
+        if (const auto identity = native_unit_identity_source_target(raw)) return identity;
     // Sex markers are printable CP437 bytes, not whitespace to normalize.
     const std::string source(trim_view(raw));
     if (source.empty() || source.ends_with("...")) return std::nullopt;
-    return memoize_identity_translation(typed ? 'I' : 'i', source,
+    return memoize_identity_translation(original_name ? 'H' : typed ? 'I' : 'i', source,
             [&]() -> std::optional<std::string> {
     // Animal captions own their comma-delimited sex glyph and state. Resolve
     // that complete label before treating a comma as a profession separator.
@@ -258,6 +259,11 @@ std::optional<std::string> Overlay::translate_unit_identity(
         if (auto numbered = translate_numbered_creature_name(value)) return numbered;
         if (typed && contains_cjk_utf8(value) && value.find('`') == std::string_view::npos)
             return native_text_to_utf8(value);
+        if (original_name) {
+            const auto phonetic = translate_procedural_fragment(std::string(value), true, false, {},
+                ProceduralFragmentContext::native_person_name);
+            return phonetic ? *phonetic : native_text_to_utf8(value);
+        }
         if (value.find('`') != std::string_view::npos)
             return translate_legends_name(value, true);
         const std::string person(value);
