@@ -95,7 +95,7 @@ void Overlay::render_native_editor(SDL_Renderer *renderer) {
                 if (j != start) positions[j].x = std::clamp(pen, positions[j - 1].x, right);
                 pen += bitmap->advance;
                 advances.try_emplace(decoded->first, std::max(1,
-                    std::max(bitmap->advance, bitmap->left + static_cast<int>(bitmap->width)) + 2));
+                    std::max(bitmap->advance, bitmap->left + static_cast<int>(bitmap->width))));
                 previous = glyph;
             }
             positions[i].x = std::clamp(pen, positions[i - 1].x, right);

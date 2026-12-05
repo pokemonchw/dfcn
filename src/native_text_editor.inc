@@ -86,14 +86,25 @@ static size_t native_editor_previous(std::string_view text, size_t at) {
     return native_editor_next(text, first) == at ? first : at - 1;
 }
 
-static int native_editor_columns(const NativeTextEditor &editor, size_t at, size_t next,
-        int tile_width, int tile_height) {
-    if (next == at + 1) return 1;
-    const auto glyph = decode_utf8_at(editor.text, at);
-    const auto advance = glyph ? editor.unicode_advances.find(glyph->first) : editor.unicode_advances.end();
-    const int pixels = advance != editor.unicode_advances.end() ? advance->second : tile_height;
-    return std::max(1, (pixels + tile_width - 1) / tile_width);
-}
+struct NativeEditorPen {
+    int tile_width, tile_height;
+    int native_columns = 0, unicode_pixels = 0;
+    int columns() const {
+        // Round at the end of the run, where the next native glyph needs
+        // a grid column. Rounding each Han glyph wastes the field width.
+        return native_columns + (unicode_pixels ? (unicode_pixels + 1 + tile_width) / tile_width : 0);
+    }
+    void advance(const NativeTextEditor &editor, size_t at, size_t next) {
+        if (next == at + 1) {
+            native_columns = columns() + 1;
+            unicode_pixels = 0;
+            return;
+        }
+        const auto glyph = decode_utf8_at(editor.text, at);
+        const auto width = glyph ? editor.unicode_advances.find(glyph->first) : editor.unicode_advances.end();
+        unicode_pixels += width != editor.unicode_advances.end() ? width->second : tile_height;
+    }
+};
 
 static bool native_editor_word(std::string_view text, size_t at) {
     if (at >= text.size()) return false;
@@ -512,9 +523,6 @@ static bool prepare_native_editor_draw(NativeEditorDraw &draw, const graphicst *
     if (owner) sync_native_editor(editor, owner, screen, text);
     const int x = static_cast<int>(graphics->screenx), y = static_cast<int>(graphics->screeny);
     const int tile_width = graphics->tile_pixel_x, tile_height = graphics->tile_pixel_y;
-    const auto glyph_columns = [&](size_t at, size_t next) {
-        return native_editor_columns(editor, at, next, tile_width, tile_height);
-    };
     int right = std::min(static_cast<int>(graphics->dimx), static_cast<int>(graphics->clipx[1]) + 1);
     if (width > 0) right = std::min(right, x + width);
     if (owner && owner == g_native_editor_widget) {
@@ -526,13 +534,13 @@ static bool prepare_native_editor_draw(NativeEditorDraw &draw, const graphicst *
                 native_history_copy(widget + native_history_layout::textbox_type_offset, type))
             right = std::min(right, rect[2] + (type == 1 ? -4 : 0));
     } else if (!width) {
-        int end = x + 1;
-        for (size_t at = 0; at < editor.text.size() && end < right;) {
+        NativeEditorPen pen{tile_width, tile_height};
+        for (size_t at = 0; at < editor.text.size() && x + pen.columns() < right;) {
             const size_t next = native_editor_next(editor.text, at);
-            end += glyph_columns(at, next);
+            pen.advance(editor, at, next);
             at = next;
         }
-        right = std::min(right, end);
+        right = std::min(right, x + pen.columns() + 1);
     }
     const int columns = right - x;
     if (columns <= 0) return false;
@@ -549,26 +557,27 @@ static bool prepare_native_editor_draw(NativeEditorDraw &draw, const graphicst *
             (graphics->screen_color_g << 8) | graphics->screen_color_b;
     }
     editor.first = std::min(editor.first, editor.caret);
-    size_t offset = editor.first;
-    int cursor_column = 0;
-    while (offset < editor.caret) {
-        const size_t next = native_editor_next(editor.text, offset);
-        cursor_column += glyph_columns(offset, next);
-        offset = next;
-    }
-    while (cursor_column >= columns) {
-        const size_t next = native_editor_next(editor.text, editor.first);
-        cursor_column -= glyph_columns(editor.first, next);
-        editor.first = next;
+    NativeEditorPen cursor{tile_width, tile_height};
+    for (size_t at = editor.caret; at > editor.first;) {
+        const size_t previous = native_editor_previous(editor.text, at);
+        cursor.advance(editor, previous, at);
+        if (cursor.columns() >= columns) {
+            editor.first = at;
+            break;
+        }
+        at = previous;
     }
     if (editor.drawn_positions.empty() || editor.first != editor.drawn_positions.front().offset)
         editor.mouse_positions.clear();
     editor.drawn_positions.clear();
     editor.drawn_positions.push_back({editor.first, 0});
+    NativeEditorPen pen{tile_width, tile_height};
     for (size_t at = editor.first; at < editor.text.size();) {
         const size_t next = native_editor_next(editor.text, at);
-        const auto count = static_cast<size_t>(glyph_columns(at, next));
-        if (count > static_cast<size_t>(columns) - draw.cells.size()) break;
+        const int former_columns = pen.columns();
+        pen.advance(editor, at, next);
+        if (pen.columns() > columns) break;
+        const auto count = static_cast<size_t>(pen.columns() - former_columns);
         draw.cells.append(count, next == at + 1 ? editor.text[at] : ' ');
         editor.drawn_positions.push_back({next, static_cast<int>(draw.cells.size()) * tile_width});
         at = next;
