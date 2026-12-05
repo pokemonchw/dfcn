@@ -334,7 +334,7 @@ std::vector<Match> Overlay::find_native_info_background_matches(int only_y,
     // The map remains behind management components. A real terrain draw
     // keeps its own field grammar in this reduced background reader too.
 #ifdef _WIN32
-    append_burrow_selector_names(rows, result, only_y, screen_override);
+    append_burrow_names(rows, result, only_y, screen_override);
     std::erase_if(result, [](const Match &field) { return field.target.empty(); });
 #endif
     append_fortress_location_card_names(rows, result, only_y);

@@ -1,6 +1,7 @@
 // Native locators supply entry/import metadata. UTF-8 editing, translated
 // search, IME positioning and teardown use the same callbacks and state.
 using NativeTextInputFn = char (*)(NativeString *, int, unsigned int, void *, const char *);
+using NativeEditorAssignFn = NativeString *(*)(NativeString *, const char *, size_t);
 static NativeTextInputFn g_real_native_text_input = nullptr;
 static NativeEntryHook g_native_text_input_entry;
 static std::vector<NativeImportHook> g_native_text_input_imports;
@@ -66,9 +67,12 @@ struct NativeInputProfile {
     NativeArenaContext arena;
 #ifdef _WIN32
     const void *ui_text_input_return = nullptr;
+    NativeEditorAssignFn assign = nullptr;
+    char *text_buffer = nullptr;
 #endif
 };
 #include "native_input_profile.inc"
+#include "native_text_editor.inc"
 
 static char dfcn_native_text_input(NativeString *target, int maximum,
         unsigned int flags, void *keys, const char *input) {
@@ -80,13 +84,17 @@ static char dfcn_native_text_input(NativeString *target, int maximum,
     // Scope this to the tick's pre-feed call: explicit parent editing and
     // defocused DFHack screens retain their original input path.
     if (__builtin_return_address(0) == g_native_ui_text_input_return) {
-        try { if (native_dfhack_has_input_focus(callback)) return 0; } catch (...) {}
+        try {
+            if (native_dfhack_has_input_focus(callback)) {
+                clear_native_editor_focus();
+                return 0;
+            }
+        } catch (...) {}
     }
 #endif
     try { position_native_ime(target); } catch (...) {}
     try { capture_name_editor_search_input(target, maximum, flags); } catch (...) {}
-    return capture_native_text_input(target, maximum, flags, keys, input,
-        g_real_native_text_input, callback);
+    return edit_native_text(target, maximum, flags, keys, input, callback);
 }
 
 static bool native_input_hooks_active() {
@@ -135,6 +143,8 @@ static bool install_native_input_hooks() {
     g_real_native_text_input = profile.original;
 #ifdef _WIN32
     g_native_ui_text_input_return = profile.ui_text_input_return;
+    g_native_editor_assign = profile.assign;
+    g_native_editor_text_buffer = profile.text_buffer;
 #endif
     g_real_start_text_input = &SDL_StartTextInput;
     bind_native_arena_context(profile.arena.picker, profile.arena.raws, profile.arena.filter);
@@ -156,8 +166,11 @@ static bool install_native_input_hooks() {
 static void native_cleanup() {
     // Called only after every feature detached and callbacks reached zero.
     g_real_native_text_input = nullptr;
+    clear_native_editor_focus();
 #ifdef _WIN32
     g_native_ui_text_input_return = nullptr;
+    g_native_editor_assign = nullptr;
+    g_native_editor_text_buffer = nullptr;
     g_native_dfhack_input_module = nullptr;
     g_native_dfhack_input_screen = nullptr;
     g_native_dfhack_is_input_screen = nullptr;

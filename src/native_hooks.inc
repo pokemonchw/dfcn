@@ -11,7 +11,6 @@
 #endif
 #include "native_image_adapter.inc"
 #include "native_stone_use_guard.inc"
-#include "native_mouse_click.inc"
 static bool capture_native_history_page_event(int32_t id, NativeHistoryEventData &parent);
 static bool capture_native_history_page_program(uintptr_t program, NativeHistoryEventData &data, int32_t mode = 2);
 static bool capture_native_history_page_item(const std::vector<int32_t> &tuple,
@@ -55,7 +54,13 @@ static bool native_history_war_selection(uintptr_t collection, int32_t &category
 #include "native_mod_details.inc"
 #include "native_embark_reclaim_history.inc"
 #include "native_ime_adapter.inc"
+#ifdef _WIN32
+static NativeString *native_burrow_edit_target();
+static NativeString *native_burrow_edit_draw(uintptr_t caller, const graphicst *graphics,
+    const NativeString *source, int &width);
+#endif
 #include "native_input_hooks.inc"
+#include "native_mouse_click.inc"
 #include "native_search_binding.inc"
 #include "native_search_descriptors.inc"
 #include "native_arena_tree_search_hooks.inc"

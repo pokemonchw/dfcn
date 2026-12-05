@@ -15,6 +15,8 @@ static bool prepare_native_input_profile(NativeInputProfile &profile) {
     if (!native_pe_match(base, 0x00c38aa0, ui_text_call, sizeof(ui_text_call))) return false;
     profile.ui_text_input_return = reinterpret_cast<const void *>(native_pe_address(base, 0x00c38aa5));
     if (!profile.ui_text_input_return) return false;
+    profile.assign = reinterpret_cast<NativeEditorAssignFn>(native_pe_address(base, 0x6f8d0));
+    profile.text_buffer = reinterpret_cast<char *>(native_pe_address(base, 0x239061d));
     profile.arena = {
         reinterpret_cast<unsigned char *>(native_pe_address(base, 0x018a8110)),
         reinterpret_cast<unsigned char *>(native_pe_address(base, 0x024eca68)),

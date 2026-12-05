@@ -61713,7 +61713,6 @@ Book title subject: the Verge Escapement	冠轮擒纵机构	hi
 Bring up the overthrow {e} of {e} in {e}	谈起{e1}在{e3}推翻{e2}这件事	hPt
 Bring up {p}'s crime of attempted murder	谈起{p1}犯下谋杀未遂罪这件事	hPt
 Bring up {p}'s lack of possession of {i}	谈起{p1}未持有{i1}这件事	hPt
-Burrow name: North freight loading shift	北区货运装载班	l
 Can you tell me where I can find myself?	能告诉我到哪里能找到我自己吗？	hPD
 Cancel this position's scheduled orders.	取消此职位的日程命令。	hj
 Character group role: Considered a bully	被视为恶霸	h
@@ -99010,7 +99009,6 @@ Build placement: Track/Ramp (NEW)	坡道轨道（北东西）	wi
 Build placement: Track/Ramp (NSE)	坡道轨道（北南东）	wi
 Build placement: Track/Ramp (NSW)	坡道轨道（北南西）	wi
 Build placement: Track/Ramp (SEW)	坡道轨道（南东西）	wi
-Burrow name: Sand Collecting Camp	集沙营地	l
 Change tab or highlight selection	更改选项卡或高亮选择	w
 Character group role: Famous hero	名声显赫的英雄	h
 Character group role: Noted bully	著名的恶霸	h
@@ -109661,7 +109659,6 @@ Build placement: Magma Smelter	岩浆熔炉	wi
 Build placement: Up/Down Stair	上下行楼梯	wi
 Build placement: Vertical Axle	传动竖轴	wi
 Build placement: Vertical Bars	墙壁栅条	wi
-Burrow name: Cavern gas refuge	洞穴毒气避难所	l
 Can I help you with something?	有什么可以帮你的吗？	hPD
 Cannot embark on another site.	不能在已有地点上启程。	l
 Carve wooden helve from branch	用树枝雕刻树木斧柄	hP
@@ -122034,7 +122031,6 @@ Build placement: Windmill	风车	wi
 Build placement: Workshop	工坊	wi
 Building link prompt: {s}	点击一个建筑，将其连接到{s}。	l
 Building toppled by ghost	建筑被幽灵推倒	w
-Burrow name: Inner Refuge	内部避难所	l
 Cavern Layer Openness Max	洞穴层开阔度上限
 Cavern Layer Openness Min	洞穴层开阔度下限
 Ceremony of in the wilds.	在荒野中，仪式。	hEi
@@ -124074,7 +124070,6 @@ Build placement: Kitchen	厨房	wi
 Build placement: Rollers	滚动辊	wi
 Build placement: Smelter	熔炉	wi
 Build placement: Support	支柱	wi
-Burrow name: Upper works	上层作业区	l
 Capture and train small 	在此捕获和训练小动物。需要动	w
 Carve a gap in a smooth 	在光滑的墙面上凿一个缺口，让	w
 Carve downward staircase	挖掘下行楼梯	wi

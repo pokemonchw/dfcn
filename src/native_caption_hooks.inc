@@ -1018,7 +1018,11 @@ static void capture_native_textbox_widget_render(void *widget, uint32_t tick) {
     // callbacks and separately drawn labels retain ordinary translation.
     NativeEditableTextScope scope(editable,
         g_native_textbox_widget_binding.text_return_address);
+    auto *previous_editor = g_native_editor_widget;
+    g_native_editor_widget = editable ? reinterpret_cast<NativeString *>(
+        reinterpret_cast<uintptr_t>(widget) + native_history_layout::textbox_string_offset) : nullptr;
     callback.call_native([&] { original(widget, tick); });
+    g_native_editor_widget = previous_editor;
 }
 
 #include "native_fortress_labor_capture.inc"
@@ -4054,8 +4058,72 @@ static void capture_native_mission_roster(graphicst *graphics, const NativeStrin
 }
 #endif
 
+static NativeString *native_legacy_editor_owner(uintptr_t caller, const graphicst *graphics,
+        int &width) {
+#ifdef _WIN32
+    const uintptr_t base = native_history_profile_base();
+    if (!base || !graphics) return nullptr;
+    if (graphics == g_native_character_write_graphics && g_native_character_owner) {
+        // Both PE character headers draw temporary unit strings at these
+        // two returns. Feed edits the sheet's shared draft and then copies
+        // it to the unit, gated by the corresponding nickname focus bit.
+        const auto entry = native_pe_address(base, 0x14ef90);
+        const bool nickname = entry && caller == entry + 0xc0c9;
+        const bool profession = entry && caller == entry + 0xc1d3;
+        if (nickname || profession) {
+            uint8_t focused = 0;
+            if (!native_history_copy(g_native_character_owner +
+                    (nickname ? 0x1901 : 0x1902), focused) || !focused) return nullptr;
+            width = std::max(1, g_native_character_panel.x + g_native_character_panel.w -
+                static_cast<int>(graphics->screenx) - 6);
+            return reinterpret_cast<NativeString *>(g_native_character_owner + 0x1908);
+        }
+    }
+    struct Field { uintptr_t call, owner; size_t text, focus; };
+    const Field fields[]{
+        {0x3a20c7, 0x18a2710, native_history_layout::stocks_filter_offset,
+            native_history_layout::stocks_entering_filter_offset},
+        {0x382106, 0x18a1788, 0x68, 0x88},
+        {0x380e14, 0x18a4238, 0x18, 0x38},
+        {0x38d4af, 0x18a7200, 0x50, 0x70},
+    };
+    for (const auto &field : fields) {
+        if (caller != native_pe_address(base, field.call)) continue;
+        const auto owner = native_reference_address(base, field.owner);
+        uint8_t focused = 0;
+        if (owner && native_history_copy(owner + field.focus, focused) && focused == 1)
+            return reinterpret_cast<NativeString *>(owner + field.text);
+        return nullptr;
+    }
+    if (caller == native_pe_address(base, 0xca2f6)) {
+        const auto screen = native_current_viewscreen();
+        uint8_t focused = 0;
+        if (screen && native_history_object_is(screen, "viewscreen_adventure_logst") &&
+                native_history_copy(screen + 0x2a8, focused) && focused == 1)
+            return reinterpret_cast<NativeString *>(screen + 0x288);
+    }
+#endif
+    return nullptr;
+}
+
 static void capture_native_clipped_draw(graphicst *graphics, const NativeString *source,
         NativeJustification just, int width) {
+    const auto input_caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
+    NativeEditorDraw editor_draw;
+    int input_width = width;
+    bool editing = false;
+    try {
+        NativeString *owner = nullptr;
+#ifdef _WIN32
+        if (graphics && source)
+            owner = native_burrow_edit_draw(input_caller, graphics, source, input_width);
+#endif
+        if (!owner) owner = native_legacy_editor_owner(input_caller, graphics, input_width);
+        editing = prepare_native_editor_draw(editor_draw, graphics, source, just,
+            input_width, input_caller, owner);
+        if (editing) source = editor_draw.borrow();
+    } catch (...) {}
+    NativeEditableTextScope input_draw(editing || NativeEditableTextScope::owns(input_caller));
     if (graphics && graphics == g_native_notification_write_graphics) {
         const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
         capture_native_notification_caption(graphics, source, width, false, caller, [&] {
@@ -4139,7 +4207,7 @@ static void capture_native_clipped_draw(graphicst *graphics, const NativeString 
     const bool textbox_text = g_native_textbox_widget_binding.text_return_address &&
         caller == g_native_textbox_widget_binding.text_return_address;
     NativeEditableTextScope input_scope(
-        textbox_text || NativeEditableTextScope::owns(caller) || native_legacy_editable_draw(caller,source) ||
+        editing || textbox_text || NativeEditableTextScope::owns(caller) || native_legacy_editable_draw(caller,source) ||
         native_adventure_barter_field(caller) == NativeAdventureBarterField::Editable);
 #ifdef _WIN32
     // The stored condition item is submitted at row_left + 10 with a
@@ -4203,6 +4271,14 @@ static void capture_native_clipped_draw(graphicst *graphics, const NativeString 
 
 static void capture_native_clipped_flag_draw(graphicst *graphics, const NativeString *source,
         NativeJustification just, int width, uint32_t flags) {
+    const auto input_caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
+    NativeEditorDraw editor_draw;
+    bool editing = false;
+    try {
+        editing = prepare_native_editor_draw(editor_draw, graphics, source, just, width, input_caller);
+        if (editing) source = editor_draw.borrow();
+    } catch (...) {}
+    NativeEditableTextScope input_draw(editing || NativeEditableTextScope::owns(input_caller));
     if (graphics && graphics == g_native_notification_write_graphics) {
         const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
         capture_native_notification_caption(graphics, source, width, false, caller, [&] {
@@ -4285,6 +4361,14 @@ static void capture_native_clipped_flag_draw(graphicst *graphics, const NativeSt
 
 static void capture_native_top_caption_draw(graphicst *graphics, const NativeString *source,
         NativeJustification just, int width) {
+    const auto input_caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
+    NativeEditorDraw editor_draw;
+    bool editing = false;
+    try {
+        editing = prepare_native_editor_draw(editor_draw, graphics, source, just, width, input_caller);
+        if (editing) source = editor_draw.borrow();
+    } catch (...) {}
+    NativeEditableTextScope input_draw(editing || NativeEditableTextScope::owns(input_caller));
     if (graphics && graphics == g_native_notification_write_graphics) {
         const auto caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
         capture_native_notification_caption(graphics, source, width, true, caller, [&] {

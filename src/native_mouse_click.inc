@@ -33,6 +33,7 @@ static unsigned char *g_native_left_held = nullptr;
 
 static bool dfcn_native_ui_tick() {
     NativeInputCallbackScope callback;
+    NativeEditorFeedScope editor_feed;
     const bool result = callback.call_native([] { return g_native_ui_tick(); });
     // QUIT returns true before enabler sends its simulation-stop message.
     // Signal only: this simulation boundary must not join workers or retire

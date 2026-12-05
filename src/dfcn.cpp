@@ -2701,7 +2701,7 @@ struct NativeDrawnTextRow {
 };
 #ifdef _WIN32
 static void capture_recenter_draw(NativeDrawnTextRow &row);
-static void capture_burrow_selector_name(NativeDrawnTextRow &row);
+static void capture_native_burrow_name(NativeDrawnTextRow &row);
 #endif
 static std::mutex g_native_drawn_text_mutex;
 static std::vector<NativeDrawnTextRow> g_native_drawn_text_rows;
@@ -3416,7 +3416,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
             complete_source.find_first_of("\r\n") == std::string_view::npos)
             row.complete_source.assign(complete_source);
 #ifdef _WIN32
-        capture_burrow_selector_name(row);
+        capture_native_burrow_name(row);
 #endif
         if (row.caption_source && graphics && !top_layer && !character &&
 #ifdef _WIN32
@@ -4163,6 +4163,7 @@ public:
     void release_native_map_hover_resources();
     void render_native_fortress_layer(SDL_Renderer *renderer, NativeFortressLayerKind kind);
     void queue_dfhack_layer_translation();
+    void render_native_editor(SDL_Renderer *renderer);
     void render_ime_popup(SDL_Renderer *renderer);
     int intercept_glyph_copy(SDL_Renderer *renderer, SDL_Texture *texture,
                              const SDL_Rect *source, const SDL_Rect *dest,
@@ -5716,7 +5717,7 @@ private:
 #ifdef _WIN32
     void append_recenter_rows(std::vector<std::string> &rows, std::vector<Match> &matches,
         int only_y, const unsigned char *screen_override) const;
-    void append_burrow_selector_names(std::vector<std::string> &rows, std::vector<Match> &matches,
+    void append_burrow_names(std::vector<std::string> &rows, std::vector<Match> &matches,
         int only_y, const unsigned char *screen_override) const;
 #endif
     void append_fortress_elevation_rows(std::vector<std::string> &rows,
@@ -19416,7 +19417,7 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
 #ifdef _WIN32
     std::vector<Match> owned_panel_fields;
     append_recenter_rows(screen_rows, owned_panel_fields, only_y, screen_override);
-    append_burrow_selector_names(screen_rows, owned_panel_fields, only_y, screen_override);
+    append_burrow_names(screen_rows, owned_panel_fields, only_y, screen_override);
 #endif
     // Windows sends the retained hover document directly to its private
     // tooltip layer. The parent page owns the list choices and biography;
@@ -45346,6 +45347,7 @@ extern "C" void dfcn_render_present(SDL_Renderer *renderer) {
             });
         }
         boundary.checkpoint("overlay_render");
+        g_overlay.render_native_editor(renderer);
         native_dfhack_present_layer(renderer, [](SDL_Renderer *layer_renderer,
                 const NativeDfhackTranslatedFrame &frame, uint16_t popup_id) {
             g_overlay.render_dfhack_layer(layer_renderer, frame, popup_id);
@@ -45400,6 +45402,7 @@ extern "C" int dfcn_render_copy(SDL_Renderer *renderer, SDL_Texture *texture,
 static void native_settings_menu_prepare();
 static void native_settings_menu_release();
 #include "native_hooks.inc"
+#include "native_text_editor_render.inc"
 #include "native_blueprint_export.inc"
 #include "native_settings_menu.inc"
 #include "native_journal_action.inc"
@@ -45487,6 +45490,9 @@ DFCN_EXPORT bool dfhooks_sdl_event(void *raw_event) {
     }
     if (dfcn::g_overlay.settings_menu_event(*event)) return true;
     if (dfcn::native_map_preview_event(*event)) return true;
+    try {
+        if (!dfcn::g_native_dfhack_ime_positioned && dfcn::native_editor_event(*event)) return true;
+    } catch (...) {}
     static bool f6_consumed = false;
     if (event->type == SDL_WINDOWEVENT &&
         event->window.event == SDL_WINDOWEVENT_FOCUS_LOST) f6_consumed = false;
@@ -45575,8 +45581,14 @@ DFCN_EXPORT bool dfhooks_sdl_event(void *raw_event) {
                event->text.text[length]) {
             ++length;
         }
-        dfcn::capture_arena_translated_sdl_text(
-            std::string_view(event->text.text, length));
+        const std::string_view committed(event->text.text, length);
+#ifdef _WIN32
+        try {
+            if (!dfcn::g_native_dfhack_ime_positioned && dfcn::queue_native_burrow_text(committed))
+                return true;
+        } catch (...) {}
+#endif
+        dfcn::capture_arena_translated_sdl_text(committed);
     }
     if (event->type != SDL_KEYDOWN || event->key.repeat) return false;
     const SDL_Keymod mods = static_cast<SDL_Keymod>(event->key.keysym.mod);
