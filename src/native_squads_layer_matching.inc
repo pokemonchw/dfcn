@@ -59,8 +59,11 @@ std::vector<Match> Overlay::find_native_squads_matches() const {
     auto captured_rows = g_native_squads_text.rows;
 #ifdef _WIN32
     static const auto list_name_caller = native_reference_address(native_history_profile_base(), 0x4456b9) + 5;
+    const auto month_writer = native_reference_address(native_history_profile_base(), 0x4425a2);
+    const auto schedule_month_caller = month_writer ? month_writer + 5 : 0;
 #else
     static const auto list_name_caller = native_elf_5317_address(0x16e7703);
+    constexpr uintptr_t schedule_month_caller = 0;
 #endif
     for (auto &plane : captured_rows)
         for (auto &draw : plane) refresh_native_unit_identity_draw(draw);
@@ -300,7 +303,8 @@ std::vector<Match> Overlay::find_native_squads_matches() const {
         } else if (draw.unit_identity_target && !draw.squad_generated_name) {
             target = *draw.unit_identity_target;
         } else {
-            std::string key = (draw.squad_generated_name ? "n" : "t") + field.complete;
+            const bool schedule_month = schedule_month_caller && draw.native_caller == schedule_month_caller;
+            std::string key = (draw.squad_generated_name ? "n" : schedule_month ? "m" : "t") + field.complete;
             key += static_cast<char>(field.equipment);
             key += std::to_string(RULESETS.resource_revision());
             if (draw.squad_generated_name) {
@@ -335,6 +339,10 @@ std::vector<Match> Overlay::find_native_squads_matches() const {
                 // skill, creature or material meanings from UI literals.
                 if (draw.squad_generated_name) {
                     target = translate_generated_squad_name(draw.squad_generated_name.get());
+                } else if (schedule_month) {
+                    // The routine editor's calendar supplier emits material homonyms.
+                    std::vector<size_t> origins;
+                    target = RULESETS.translate_with_origins(field.complete, "::day::month", origins);
                 } else if (field.equipment == NativeSquadsEquipmentField::Type ||
                          field.equipment == NativeSquadsEquipmentField::Item) {
                     const std::string_view source = field.complete;
@@ -374,7 +382,7 @@ std::vector<Match> Overlay::find_native_squads_matches() const {
                 } else if (field.equipment == NativeSquadsEquipmentField::Color) {
                     target = translate_color_picker_caption(field.complete);
                 }
-                if (!draw.squad_generated_name) {
+                if (!draw.squad_generated_name && !schedule_month) {
                     if (!target) target = exact_literal_translation(field.complete);
                     // UI prose literals (hP) live outside the ordinary exact
                     // dictionary. Probe only this complete submitted field;

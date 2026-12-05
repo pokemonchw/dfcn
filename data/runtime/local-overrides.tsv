@@ -1926,6 +1926,7 @@ At least {d}	至少 {d}	wtl
 # Squad status rows: match the complete phrases before generic No / Off.
 # Routine: is immediately followed by the schedule name in the native row.
 No special orders	无特殊命令	wl
+Multiple orders	多条命令	wl
 No target	无目标	wl
 Train	训练	wl
 Routine:Off duty	日程：休息	wl
@@ -7341,6 +7342,7 @@ Fortress activity: Preach on	就{s}布道	li
 Fortress activity: Kill	杀死目标	li
 Fortress activity: Kill various	杀死多个目标	li
 Fortress activity: Defend	保卫活动区	li
+Fortress activity: Defend  etc.	保卫活动区	li
 Fortress activity: Patrol	巡逻	li
 Fortress activity: Retrieve	取回造物	li
 Fortress activity: Rescue	营救	li

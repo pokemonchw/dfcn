@@ -1,0 +1,102 @@
+Steam RVA	官网版 RVA	分支	原生文本	汉化路径
+0x44a790	0x448130	小队侧栏绘制入口		下列卡片、名单、确认框与日程编辑分支共用该入口
+0x44eb7b	0x44c51b	小队别名非空	{squad.alias}	原样显示，同样适用于成员页标题、日程页标题与确认框
+0x44eb93	0x44c533	小队别名为空	{squad.name}	从结构化 language_name 翻译自动生成名称，保留已有缩略显示逻辑
+0x44ed50	0x44c6f0	未取得特殊命令	No special orders	无特殊命令
+0x44ed3b	0x44c6db	恰好一个有效来源	{order description}	调用命令对象的 vtable+0x68，使用下方命令文本分支
+0x44ed47	0x44c6e7	取得命令且有多个有效来源	Multiple orders	多条命令
+0x44ed71	0x44c711	单条命令的格式化结果为空		不绘制此行
+0x44eea6	0x44c846	有效日程有名称	Routine:{routine name}	日程：{日程名}，内置名称使用现有译文
+0x44eece	0x44c86e	有效日程未命名	Routine:#{d}	日程：#{d}，数字为日程编号加一
+0x44ef39	0x44c8d9	日程索引无效或记录为空		不绘制日程行
+0x7d812b	0x7d578b	内置日程和旧存档缺省日程	Off duty | Ready | Constant training | Staggered training	休息 | 待命 | 持续训练 | 轮换训练
+0x44e486	0x44be26	可创建小队	Create new squad	创建新小队
+0x44e295	0x44bc35	创建受限且采用通用提示	You must appoint / somebody first / to create a squad.	合并原生三行，必须先任命人选，才能创建小队。
+0x44e324	0x44bcc4	创建受限且有具体职位	You must appoint a / {position title} / to create a squad.	合并原生三行，使用实体职位的现有译名
+0x9b3e70	0x9b1480	职位字段按通用或配偶、性别和单复数选择，特定名称为空时回落到同数通用名	{RAW position title}	使用职位词表，侧栏建队提示取通用单数
+0x44aa60	0x448400	解散确认提示	Really disband?	确定解散吗？
+0x44b2f9 / 0x44b3e1	0x448c99 / 0x448d81	解散确认按钮	Disband | Cancel	解散 | 取消
+0x44f111 / 0x44f1f3	0x44cab1 / 0x44cb93	命令确认按钮	Confirm | Cancel	确认 | 取消
+0x44f69b / 0x44f77e	0x44d03b / 0x44d11e	目标确认按钮	Confirm | Cancel	确认 | 取消
+0x44f88a / 0x44f98d	0x44d22a / 0x44d32d	选点等取消按钮	Cancel	取消
+0x44f4ec	0x44ce8c	目标数为零	No target	无目标
+0x44f4a0	0x44ce40	目标数为一	{d} target	{d}个目标
+0x44f4d1	0x44ce71	目标数大于一	{d} targets	{d}个目标
+0x44f9e7	0x44d387	在地图选择驻守目的地	Move: click on the map.	移动：在地图上点击目的地。
+0x44fb19 / 0x44fb5d / 0x44fba1 / 0x44fbe5	0x44d4b9 / 0x44d4fd / 0x44d541 / 0x44d585	未选小队或成员	Select a squad or squad / member to give orders, / change equipment, and / assign schedules.	合并原生四行，使用完整操作提示译文
+0x450111 / 0x4501f4	0x44dab1 / 0x44db94	装备与日程导航	Equip | Schedule	装备 | 日程
+0x44d320	0x44acc0	成员名单返回	Back to squads	返回小队
+0x44ddf9	0x44b799	首个空缺席位允许任命	Assign leader	指派队长
+0x44de21	0x44b7c1	后续空缺席位允许任命	Assign position {d}	指派第{d}名队员
+0x44de91 / 0x44ded6 / 0x44df1b	0x44b831 / 0x44b876 / 0x44b8bb	必须先任命队长	Cannot appoint / until commander / is selected	合并原生三行，必须先选定指挥官，才能进行任命。
+0x44db0f	0x44b4af	成员只在历史人物记录中可用	{historical figure identity}	使用历史人物姓名译法
+0x44db47	0x44b4e7	可用成员或候选者	{unit identity}	使用现有成员身份、职业与性别译法，保留原生裁切范围
+0x44cd4e	0x44a6ee	日程中的成员席位空缺	Vacant position	空缺职位
+0x44ce68 / 0x44ce94	0x44a808 / 0x44a834	未匹配到命令或命令对象为空	No orders	无命令
+0x44ce63	0x44a803	成员已分配有效命令	{order description}	使用下方命令文本分支
+0x44b6e0	0x449080	结束编辑	Done editing	完成编辑
+0x44b848	0x4491e8	命令组未命名	(unnamed orders)	（未命名命令）
+0x44b8b9 / 0x44d49a	0x449259 / 0x44ae3a	编辑中的标题或别名	{draft}[_]	保留输入和闪烁光标
+0x44ba9f	0x44943f	正在编辑有效日程	Editing routine / {routine name}	编辑日程：{日程名}，两次原生绘制
+0x44bb42 / 0x78c980	0x4494e2 / 0x78a180	月份编号 0 至 11	Granite | Slate | Felsite | Hematite | Malachite | Galena | Limestone | Sandstone | Timber | Moonstone | Opal | Obsidian	此绘制调用使用 day.toml 的月份词表
+0x78ca9e	0x78a29e	月份编号越界		不写月份文字
+0x44bd8c / 0x44bd60	0x44972c / 0x449700	装备策略 0 / 1	Equip/always | Equip/orders only	始终穿戴装备 | 仅执行命令时穿戴
+0x44bf21 / 0x44bef5 / 0x44bec9	0x4498c1 / 0x449895 / 0x449869	睡眠策略 0 / 1 / 2	Sleep/room at will | Sleep/barracks at will | Sleep/barracks at need	使用完整睡眠策略词条，其他策略值无文本
+0x44bf8e / 0x44bfd5 / 0x44c01c	0x44992e / 0x449975 / 0x4499bc	编辑最少参加人数	Minimum number of / soldiers to follow / new order	合并原生三行，执行新命令所需的最少士兵人数
+0x44c787 / 0x44c8c8	0x44a127 / 0x44a268	日程命令未点选具体成员	At least / {d} / {order description}	分别保留数字与译文，命令在原生缩短前捕获完整内容
+0x44c87c / 0x44ce63	0x44a21c / 0x44a803	日程按指定成员分配或提供最低人数命令	{selected unit identity} / {order description}	身份与命令分别按原生字段翻译
+0x1bdf50	0x1bdee0	基类命令说明	Squad Order	小队命令
+0x110bb80	0x11068d0	训练	Train	训练
+0x110b110	0x1105e60	驻守点不存在	Station	驻守
+0x110b152	0x1105ea2	驻守点存在且有名称	Station at {point name}	驻守{驻守点名称}
+0x110b192	0x1105ee2	驻守点存在且未命名	Station at Point {d}	驻守地点 {d}
+0x110bae0	0x1106830	巡逻路线不存在	Patrol	巡逻
+0x110bb29	0x1106879	巡逻路线存在且未命名	Patrol Route {d}	巡逻路线 {d}
+0x110bb63	0x11068b3	巡逻路线存在且有名称	Patrol {route name}	巡逻{路线名称}
+0x110b7d6	0x1106526	防卫目标为空或仅一个已失效的活动区	Defend	保卫活动区
+0x110b82b	0x110657b	首个活动区未命名	Defend Burrow {d}	保卫活动区 {d}
+0x110b85d	0x11065ad	首个活动区有名称	Defend {burrow name}	保卫{活动区名称}
+0x110b887	0x11065d7	防卫列表含后续项	Defend {first burrow caption} etc.	保卫{首个活动区名称或编号}等
+0x110b887	0x11065d7	首个活动区已失效且防卫列表含后续项	Defend  etc.	保卫活动区
+0x110b760	0x11064b0	击杀列表已缓存标题	{stored kill-list title}	沿完整命令文本解析
+0x110b45d	0x11061ad	击杀列表无可用单个单位，且原始目标数至多一	Kill	杀死目标
+0x110b526	0x1106276	击杀列表恰好一个目标且该单位可用	Kill {unit identity}	杀死{单位身份}
+0x110b6a1	0x11063f1	多个目标中查到的单位同种	Kill {creature caption}	共同亚种可用时取亚种，否则取物种
+0x110b722	0x1106472	多个目标异种或全部无法解析	Kill various	杀死多个目标
+0x110b1c0	0x1105f10	击杀历史人物已有缓存标题	{stored figure-order title}	沿完整命令文本解析
+0x110b1ed	0x1105f3d	击杀历史人物生成标题	Kill {historical figure}	使用人物身份译法
+0x110ba86	0x11067d6	营救历史人物	Rescue {historical figure}	使用人物身份译法
+0xbaafdb / 0xbab415	0xba7dfb / 0xba8235	无名目标使用生物描述	Kill / Rescue + a / the {creature caption}	去掉冠词，使用现有状态与物种译法
+0xbab211	0xba8031	有名击杀目标同时输出物种说明	Kill {historical figure} the {creature caption}	杀死{姓名}（{生物描述}），状态前缀沿用现有僵尸与幽灵词表
+0xbaad33 / 0xbaadce / 0xbab59c	0xba7b53 / 0xba7bee / 0xba83bc	人物描述回退	Nameless | an unidentified creature | an unknown creature	无名者 | 身份不明的生物 | 未知生物，沿历史人物及生物词表
+0x110b8d3	0x1106623	取回造物	Retrieve {artifact caption}	使用造物、物品或书名译法
+0xbac270 / 0xbac39e	0xba9090 / 0xba91be	造物描述回退	Untitled | an unknown artifact	无题 | 未知造物
+0x110ba24	0x1106774	远征目标 0	Raze {site}	夷平：{地点}
+0x110ba30	0x1106780	远征目标 1	Take Over {site}	占领：{地点}
+0x110ba42	0x1106792	远征目标 2	Seize {site}	夺取：{地点}
+0x110ba12	0x1106762	远征目标 3	Demand Tribute from {site}	向{地点}索取贡品
+0x110b98a	0x11066da	远征目标 4、未找到任务或目标越界	Raid {site}	突袭：{地点}
+0x110b9f4	0x1106744	远征目标 5	Explore {site}	探索：{地点}
+0x110ba03	0x1106753	远征目标 6	Pillage {site}	劫掠：{地点}
+0x110b286	0x1105fd6	逐出组织成员，标题为空时构造	Drive any members of {entity} out of {site}	将{政权}的所有成员逐出{地点}
+0x110b326	0x1106076	逐出组织，标题为空时构造	Drive {entity} from {site}	将{政权}逐出{地点}
+0x110b3c6	0x1106116	制造麻烦，标题为空时构造	Cause trouble for {entity}	给{政权}制造麻烦
+0x110b260 / 0x110b300 / 0x110b3a0	0x1105fb0 / 0x1106050 / 0x11060f0	逐出或制造麻烦已有缓存标题	{stored mission title}	沿完整命令文本解析
+0xbaa70c	0xba752c	政权查找失败	an unknown civilization	未知政权
+0xbab71e	0xba853e	地点查找失败	an unknown site	未知地点
+0x40ab90	0x408530	提示 0x149，装备策略	The soldiers can either keep their equipment on at all times, or only when an order is active.	tooltip-translations.tsv 完整提示
+0x40abc1	0x408561	提示 0x14a，睡眠策略	The soldiers can be allowed to sleep in their rooms whenever they way, or in the barracks either when they want or only when they must.	tooltip-translations.tsv 完整提示
+0x40abf2	0x408592	提示 0x14b，取消日程命令	Cancel this scheduled order.	tooltip-translations.tsv 完整提示
+0x40ac23	0x4085c3	提示 0x14c，取消该席位日程	Cancel this position's scheduled orders.	tooltip-translations.tsv 完整提示
+0x40ac54	0x4085f4	提示 0x14d，修改标志	Change the squad's symbol.	tooltip-translations.tsv 完整提示
+0x40ac85	0x408625	提示 0x14e，打开队长详情	View the leader's sheet.	tooltip-translations.tsv 完整提示
+0x40acb6	0x408656	提示 0x14f，队长不在当地	The squad leader is traveling or otherwise occupied off-site.	tooltip-translations.tsv 完整提示
+0x40ace7	0x408687	提示 0x150，打开成员页	View the positions in this squad.	tooltip-translations.tsv 完整提示
+0x40ad18	0x4086b8	提示 0x151，打开命名编辑器	Customize the squad's name.	tooltip-translations.tsv 完整提示
+0x40ad49	0x4086e9	提示 0x152，下达驻守命令	Assign a station order.  The soldiers will stand near the point selected and engage any hostile creatures that come near.	tooltip-translations.tsv 完整提示
+0x40ad7a	0x40871a	提示 0x153，下达击杀命令	Assign a kill order.  The soldiers will attempt to kill a targeted creature.	tooltip-translations.tsv 完整提示
+0x40adab	0x40874b	提示 0x154，下达巡逻命令	Assign a patrol order.  The soldiers will walk a specified route repeatedly.	tooltip-translations.tsv 完整提示
+0x40addc	0x40877c	提示 0x155，下达活动区防卫命令	Assign a burrow defense order.  The soldiers will patrol the burrow and attack any hostile creatures.	tooltip-translations.tsv 完整提示
+0x40ae0d	0x4087ad	提示 0x156，下达训练命令	Assign a training order.  The squad must be assigned to a barracks zone with the training option set.	tooltip-translations.tsv 完整提示
+0x40ae3e	0x4087de	提示 0x157，取消命令	Cancel an order.  Does not affect scheduled orders.	tooltip-translations.tsv 完整提示
+0x40ae6f	0x40880f	提示 0x158，解散小队	Disband the squad.	tooltip-translations.tsv 完整提示

@@ -107206,6 +107206,7 @@ Fortress activity: Bring crutch	送来拐杖	li
 Fortress activity: Collect clay	收集黏土	li
 Fortress activity: Collect sand	收集沙	li
 Fortress activity: Collect webs	收集网	li
+Fortress activity: Defend  etc.	保卫活动区	li
 Fortress activity: Detail floor	雕刻地板	li
 Fortress activity: Domesticated	已驯化	li
 Fortress activity: Kill various	杀死多个目标	li
@@ -126620,6 +126621,7 @@ Move to {n} ({s}/Water)	移动到{n1}（{s1}／水）	hPt
 Move to {s} ({s}/Magma)	移动到{s1}（{s2}／岩浆）	hPt
 Move to {s} ({s}/Water)	移动到{s1}（{s2}／水）	hPt
 Move view/cursor up (z)	向上移动视野/光标（z）	w
+Move: click on the map.	移动：在地图上点击目的地。	hP
 Musical Competition of.	音乐比赛。	hEi
 Musical Performance of.	音乐表演。	hEi
 Must be after Dwarvemon	必须置于 Dwarvemon 之后
@@ -152444,6 +152446,7 @@ Morale/Fear Off	士气/恐惧：关闭	wl
 Mount {n} ({s})	骑乘{n1}（{s1}）	hPt
 Move the camera	移动镜头	hqO
 Move the camera	移动镜头	w
+Multiple orders	多条命令	wl
 Must be outside	必须放置在室外	wli
 Must set colors	必须指定颜色	wl
 My condolences.	请节哀。	hPD

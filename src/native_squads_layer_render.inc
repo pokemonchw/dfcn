@@ -2,7 +2,22 @@
 // before its frame, controls, list records and child pages write to gps.
 static NativeUiLayerTarget g_native_squads_target;
 static NativeEntryHook g_native_squads_draw_hook;
-static NativeCallHook g_native_squads_member_cursor_hook;
+static NativeCallHook g_native_squads_source_hooks;
+#ifdef _WIN32
+using NativeSquadsOrderShrinkFn = void (*)(NativeString *, size_t);
+static NativeSquadsOrderShrinkFn g_native_squads_order_shrink_original = nullptr;
+
+static void capture_native_squads_order_shrink(NativeString *source, size_t width) {
+    NativeInputCallbackScope callback;
+    const auto original = g_native_squads_order_shrink_original;
+    if (!original) return;
+    // The minimum-participant row calls the string size setter directly,
+    // then writes its ellipsis inline. Other order rows call resize.
+    if (g_native_squads_write_graphics && native_graphics() == g_native_squads_write_graphics)
+        remember_native_clipped_resize(source, width, 0, false, width <= 3);
+    callback.call_native([&] { original(source, width); });
+}
+#endif
 #ifndef _WIN32
 static NativeInlineObserverHook g_native_squads_member_elf_hook;
 static void native_squads_member_elf(const NativeInlineRegisters *r) noexcept {
@@ -137,10 +152,10 @@ static void native_squads_draw(void *squads, uint32_t tick, int32_t screen_left,
 static bool install_native_squads_layer_hook() {
 #ifdef _WIN32
     if (g_native_squads_draw_hook.installed &&
-            g_native_squads_member_cursor_hook.installed) return true;
-    if (g_native_squads_draw_hook.active() || g_native_squads_member_cursor_hook.active()) {
+            g_native_squads_source_hooks.installed) return true;
+    if (g_native_squads_draw_hook.active() || g_native_squads_source_hooks.active()) {
         uninstall_native_squads_layer_hook();
-        if (g_native_squads_draw_hook.active() || g_native_squads_member_cursor_hook.active())
+        if (g_native_squads_draw_hook.active() || g_native_squads_source_hooks.active())
             return false;
     }
     constexpr const char *label = "Native fortress Squads component draw entry";
@@ -182,9 +197,28 @@ static bool install_native_squads_layer_hook() {
         {0x44434d, 0xbb120,
             reinterpret_cast<const void *>(&capture_native_squads_member_cursor)},
     };
-    if (!native_reference_calls(calls, 0) ||
-            !g_native_squads_member_cursor_hook.install(base, calls,
-                "Native Squads member column source")) return false;
+    if (!native_reference_calls(calls, 0)) return false;
+
+    // The caller identifies this string size setter. Its leaf body has no
+    // independent address evidence in the PE catalog.
+    const auto shrink_call = native_reference_address(base, 0x443328);
+    std::array<unsigned char, 5> instruction{};
+    if (!shrink_call || !native_history_copy(shrink_call, instruction) || instruction[0] != 0xe8)
+        return false;
+    int32_t displacement = 0;
+    std::memcpy(&displacement, instruction.data() + 1, sizeof(displacement));
+    const auto shrink = static_cast<uintptr_t>(static_cast<intptr_t>(shrink_call + instruction.size()) + displacement);
+    constexpr std::array<unsigned char, 24> shrink_body{
+        0x48,0x89,0x51,0x10,0x48,0x83,0x79,0x18,0x0f,0x76,0x08,0x48,
+        0x8b,0x01,0xc6,0x04,0x10,0x00,0xc3,0xc6,0x04,0x11,0x00,0xc3};
+    std::array<unsigned char, shrink_body.size()> body{};
+    if (shrink < base || shrink - base >= pe_runtime::state().size ||
+            !native_history_copy(shrink, body) || body != shrink_body) return false;
+    g_native_squads_order_shrink_original = reinterpret_cast<NativeSquadsOrderShrinkFn>(shrink);
+    calls.push_back({shrink_call - base, shrink - base,
+        reinterpret_cast<const void *>(&capture_native_squads_order_shrink)});
+    if (!g_native_squads_source_hooks.install(base, calls,
+                "Native Squads member column and order sources")) return false;
     if (!g_native_squads_draw_hook.install(label)) return false;
     guard.committed = true;
 #else
@@ -223,11 +257,14 @@ static void uninstall_native_squads_layer_hook() {
     if (g_native_squads_member_elf_hook.active()) return;
 #endif
     g_native_squads_draw_hook.uninstall("Native fortress Squads draw entry restore");
-    g_native_squads_member_cursor_hook.uninstall("Native Squads member column source restore");
-    if (!g_native_squads_draw_hook.active() && !g_native_squads_member_cursor_hook.active()) {
+    g_native_squads_source_hooks.uninstall("Native Squads member column and order sources restore");
+    if (!g_native_squads_draw_hook.active() && !g_native_squads_source_hooks.active()) {
         g_native_squads_owner = 0;
         g_native_squads_heading_caller = 0;
         g_native_squads_member_cursor_original = nullptr;
+#ifdef _WIN32
+        g_native_squads_order_shrink_original = nullptr;
+#endif
         g_native_squads_member_name_caller = 0;
         g_native_squads_member_order_caller = 0;
         g_native_squads_equipment_callers = {};
@@ -238,7 +275,7 @@ static void uninstall_native_squads_layer_hook() {
     }
 }
 static bool native_squads_layer_hook_active() {
-    return g_native_squads_draw_hook.active() || g_native_squads_member_cursor_hook.active()
+    return g_native_squads_draw_hook.active() || g_native_squads_source_hooks.active()
 #ifndef _WIN32
         || g_native_squads_member_elf_hook.active()
 #endif

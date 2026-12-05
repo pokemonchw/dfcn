@@ -34,11 +34,14 @@ base = "activities"
 "Promote {value}" = "宣扬{value}"
 "Inveigh Against {value}" = "抨击{value}"
 "Station at {::text::activity_place}" = "驻守{::text::activity_place}"
-"Defend {::text::activity_place} etc." = "保卫{::text::activity_place}等活动区"
+"Defend {::text::activity_place} etc." = "保卫{::text::activity_place}等"
 "Defend {::text::activity_place}" = "保卫{::text::activity_place}"
 "Patrol {::text::activity_place}" = "巡逻{::text::activity_place}"
 "Retrieve {::text::artifact}" = "取回{::text::artifact}"
+"Rescue the {::creatures::caste::name}" = "营救{::creatures::caste::name}"
 "Rescue {::text::person}" = "营救{::text::person}"
+"Kill {::text::person} the {::creatures::caste::name}" = "杀死{::text::person}（{::creatures::caste::name}）"
+"Kill the {::creatures::caste::name}" = "杀死{::creatures::caste::name}"
 "Kill {::creatures::caste::name}" = "杀死{::creatures::caste::name}"
 "Kill {::text::person}" = "杀死{::text::person}"
 "Raid {site}" = "突袭：{site}"
@@ -48,14 +51,21 @@ base = "activities"
 "Seize {site}" = "夺取：{site}"
 "Take Over {site}" = "占领：{site}"
 "Raze {site}" = "夷平：{site}"
-"Drive any members of {::text::name} out of {site}" = "将{::text::name}的所有成员逐出{site}"
-"Drive {::text::name} from {site}" = "将{::text::name}逐出{site}"
-"Cause trouble for {::text::name}" = "给{::text::name}制造麻烦"
+"Drive any members of {order_entity} out of {site}" = "将{order_entity}的所有成员逐出{site}"
+"Drive {order_entity} from {site}" = "将{order_entity}逐出{site}"
+"Cause trouble for {order_entity}" = "给{order_entity}制造麻烦"
 
 [[rulesets]]
 name = "site"
 [rulesets.rules]
+"an unknown site" = "未知地点"
 "{::text::english_site}" = "{::text::english_site}"
+
+[[rulesets]]
+name = "order_entity"
+[rulesets.rules]
+"an unknown civilization" = "未知政权"
+"{::text::name}" = "{::text::name}"
 
 [[rulesets]]
 name = "training"
