@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.17-20261207.2[/h2]\n[list]\n[*]修正 Windows 53.17 版“生物”列表的名称排序。中文界面按显示名称的拼音排序，英文界面沿用原有排序规则。\n[*]切换界面语言时保留列表顺序，再次按名称排序时采用当前界面的语言。\n[/list]\n",
-  "release_tag": "v53.17-20261207.2",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207.2",
+  "changelog": "[h2]DFCN v53.17-20261207.3[/h2]\n[list]\n[*]修复要塞模式下神器制造完成弹窗被其他界面元素遮挡的问题。弹窗置顶显示，并汉化正文与“更多”“确定”按钮。\n[*]补齐奇异情绪公告中占据工坊、开始神秘制作及陷入忧郁、发疯、发狂等状态的译文。\n[*]完善神器制造完成公告中的人物、物品和归属说明翻译。有无人物名称时，公告正文均可显示译文。\n[/list]\n",
+  "release_tag": "v53.17-20261207.3",
+  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207.3",
   "github_url": "https://github.com/pokemonchw/dfcn"
 }
