@@ -524,7 +524,7 @@ std::optional<std::string> Overlay::translate_announcement_combat(
             value(leaf_key, leaf_mode);
             value(leaf_key, scope.size()); leaf_key.append(scope);
             value(leaf_key, original.size()); leaf_key.append(original);
-            const bool report_binding = scope == "$unit" || scope == "$person" ||
+            const bool report_binding = scope == "$unit" || scope == "$mood-unit" || scope == "$person" ||
                 scope == "$speech-person" || scope == "$speech-first-name";
             // A return report's history body is bound to its complete parent
             // just like the party; identical prose alone cannot reuse that
@@ -632,6 +632,47 @@ std::optional<std::string> Overlay::translate_announcement_combat(
             auto result = translate_creative_title(input);
             return finish(translation_complete_with_native_nicknames(result, input)
                 ? std::move(result) : std::nullopt);
+        }
+        if (scope == "$mood-unit") {
+            // These report constructors supply a complete unit caption. An
+            // archived caption can contain both the native name and its
+            // quoted English gloss, even with no live unit to bind it to.
+            if (auto result = native_announcement_unit_identity_target(raw_source, input))
+                return finish(std::move(result));
+            if (input.starts_with('"')) {
+                // An assumed identity can wrap the entire displayed name in
+                // quotes. Its occupation follows the closing quote.
+                const size_t close = input.rfind('"');
+                const auto suffix = trim_view(input.substr(close + 1));
+                if (close > 1 && (suffix.empty() || suffix.starts_with(','))) {
+                    const auto name = input.substr(1, close - 1);
+                    auto target = translate_dfhack_readable_unit_name(name);
+                    if (!target) target = translate_unit_identity(name, true);
+                    if (target) {
+                        auto label = "“" + *target + "”";
+                        if (suffix.size() > 1) {
+                            const auto role = trim_view(suffix.substr(1));
+                            auto occupation = translate_ui_message_capture(role, true);
+                            if (!occupation) occupation = translate_unit_profession(role, true);
+                            if (occupation) label += "，" + *occupation;
+                        }
+                        return finish(std::move(label));
+                    }
+                }
+            }
+            if (input.find('"') != std::string_view::npos)
+                if (auto result = translate_dfhack_readable_unit_name(input))
+                    return finish(std::move(result));
+            if (auto result = translate_ui_message_capture(input, true))
+                return finish(std::move(result));
+            if (auto result = translate_unit_identity(input, true))
+                return finish(std::move(result));
+            return finish(native_text_to_utf8(input));
+        }
+        if (scope == "$mood-workshop") {
+            if (auto result = translate_ui_message_capture(input, false))
+                return finish(std::move(result));
+            return finish("“" + native_text_to_utf8(input) + "”");
         }
         if (scope == "$unit") {
             bool bound = false;

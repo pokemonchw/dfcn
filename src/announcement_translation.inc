@@ -230,6 +230,10 @@ std::optional<std::string> Overlay::translate_complete_announcement(
     const bool combat_record = (native_type >= 6 && native_type <= 48) ||
         native_type == 166 || native_type == 167;
     const bool completed_job_record = native_type == 270;
+    // STRANGE_MOOD, MOOD_BUILDING_CLAIMED, ARTIFACT_BEGUN,
+    // BERSERK_CITIZEN and CITIZEN_LOST_TO_STRESS.
+    const bool mood_record = native_type == 85 || native_type == 91 ||
+        native_type == 92 || native_type == 96 || native_type == 182;
     // SOMEBODY_GROWS_UP owns its name and post-growth unit label. Text-only
     // callers retain the same existing growth-constructor boundary. A CJK
     // nickname must not let the rumor rule "{person} has {book}." claim the
@@ -251,6 +255,16 @@ std::optional<std::string> Overlay::translate_complete_announcement(
     const auto translate_block = [&](std::string_view block, const std::vector<int> &colors,
             std::vector<int> &translated_colors) -> std::optional<std::string> {
         translated_colors.clear();
+        const auto translate_owned = [&](std::string_view scope) {
+            auto target = translate_announcement_combat(block, scope);
+            if (target) for (unsigned char ch : *target)
+                if ((ch & 0xc0) != 0x80) translated_colors.push_back(colors.front());
+            return target;
+        };
+        if (mood_record || native_type < 0)
+            if (auto target = translate_owned("strange-mood")) return target;
+        if (native_type == 86)
+            if (auto target = translate_owned("fortress-announcement")) return target;
         if (auto target = native_journal_translation(block)) {
             for (unsigned char ch : *target)
                 if ((ch & 0xc0) != 0x80) translated_colors.push_back(colors.front());
@@ -262,12 +276,7 @@ std::optional<std::string> Overlay::translate_complete_announcement(
         // tree; a name/item grammar must never reinterpret strike as a name.
         // Growth likewise keeps its complete typed constructor, including
         // literal custom names inside the result's translated state wrapper.
-        if (owned_scope_record) {
-            auto native = translate_announcement_combat(block, native_scope);
-            if (native) for (unsigned char ch : *native)
-                if ((ch & 0xc0) != 0x80) translated_colors.push_back(colors.front());
-            return native;
-        }
+        if (owned_scope_record) return translate_owned(native_scope);
         // A reviewed complete message owns its entire native record before
         // recursive grammar or display composition can split it into fields.
         // Probe only literal catalogue rules here, retaining the shared

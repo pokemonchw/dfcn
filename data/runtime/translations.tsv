@@ -7606,6 +7606,7 @@ Announcement combat attack-reinforcement-group [attack-reinforcement-kind]: come
 Announcement combat dialogue-judgement [dialogue-judgement-person,dialogue-judgement-person]: {s} boldly slew {s}.	{s1}曾英勇杀死{s2}。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person,dialogue-judgement-person]: {s} justly slew {s}.	{s1}曾正当地诛杀{s2}。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: I never liked {s}, and now we can all see why.	我从来就不喜欢{s1}，现在大家都知道原因了。	l
+Announcement combat fortress-announcement [$mood-unit,$book,$item,artifact-claim]: {s} has created {s}, a {s}! {s}	{s1}创造了{s2}，一件{s3}！{s4}	l
 Announcement combat fortress-arrival []: No one else even considered making the journey to this cursed death-trap.	其他人连前往这个受诅咒的死亡陷阱的念头都没有。	l
 Announcement combat journal-event-title [journal-event-object,journal-event-place]: The absence of {s} from 's {s}	{s1}从{s2}消失	l
 Announcement combat justice-interrogation-response []: could not accept the uncertainty following death and agreed	无法接受死后的未知，因而答应了	l
@@ -8464,7 +8465,6 @@ Announcement combat conversation-conflict-death [conversation-conflict-person]: 
 Announcement combat dialogue-judgement []: I loathe with every fiber of my being, and now we can all see why.	我从骨子里厌恶未具名者，现在大家都知道原因了。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person,dialogue-judgement-person]: {s} killed {s}.	{s1}曾杀死{s2}。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person,dialogue-judgement-person]: {s} robbed {s}.	{s1}曾抢劫{s2}。	l
-Announcement combat fortress-announcement [$unit,$book,$item,artifact-claim]: {s} has created {s}, a {s}! {s}	{s1}创造了{s2}，一件{s3}！{s4}	l
 Announcement combat journal-event-title [journal-event-actor,journal-event-actor]: The reunion of {s} and {s}	{s1}与{s2}的重逢	l
 Announcement combat justice-interrogation-factor [$unit,justice-interrogation-relationship-factor]: {s}'s {s}	{s1}{s2}	l
 Announcement combat justice-interrogation-sentence [$person]: Subject has used "{s}" as an alias in the past.	受审者过去曾使用“{s1}”这个化名。	l
@@ -10377,6 +10377,7 @@ Announcement combat conversation-conflict-death [conversation-conflict-caste]: w
 Announcement combat dialogue-battle-attacker [$creature,conversation-conflict-entity]: a {s} of {s}	{s2}的一只{s1}	l
 Announcement combat dialogue-battle-death [dialogue-battle-person,$creature]: {s} was slainby a {s}	{s1}被一只{s2}杀死了	l
 Announcement combat dialogue-battle-deaths [dialogue-battle-death,dialogue-battle-deaths]: {s}, {s}	{s1}、{s2}	l
+Announcement combat fortress-announcement [$book,$item,artifact-claim]: has created {s}, a {s}! {s}	创造了{s1}，一件{s2}！{s3}	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Area became inappropriate.	{s1}取消了{s2}：区域已变得不合适。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: No appropriate ammunition.	{s1}取消了{s2}：没有合适的弹药。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Not responsible for trade.	{s1}取消了{s2}：不负责贸易。	l
@@ -11182,6 +11183,7 @@ Announcement combat spoken-sentence [boast-victim,boast-slain-clause]: I am the 
 Announcement combat spoken-sentence [dialogue-family-indef,speech-person]: I have {s} named {s}.	我有{s1}，名叫{s2}。	l
 Announcement combat spoken-sentence [speech-place,$date]: I started my pilgrimage in {s} in {s}.	我于{s2}在{s1}开始朝圣。	l
 Announcement combat spoken-sentence [speech-place,speech-journey-purpose]: I'm going to {s} {s}.	我正前往{s1}{s2}。	l
+Announcement combat strange-mood [$mood-unit]: {s} looses a roaring laughter, fell and terrible!	{s1}放声狂笑，笑声凶恶骇人！	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} was will be speaking to .	{s1}当时将正在说话。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} were will be destroying .	{s1}当时将正在毁灭。	l
 Archery targets, siege weapons, and some ornamental display items can be found in this category.	此类别包含射箭靶、攻城武器和一些装饰展示物品。	hj
@@ -11406,6 +11408,7 @@ Announcement combat dialogue-judgement [dialogue-judgement-person,$book]: {s} br
 Announcement combat dialogue-judgement [dialogue-judgement-person,$item]: {s} brought back {s}.	{s1}曾带回{s2}。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} bravely put an end to .	{s1}曾英勇除掉未具名者。	l
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} gave an unwelcome name.	{s1}起了个不受欢迎的名字。	l
+Announcement combat fortress-announcement [$mood-unit,$book,$item]: {s} has created {s}, a {s}!	{s1}创造了{s2}，一件{s3}！	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Animal not restrained.	{s1}取消了{s2}：动物未被拴住。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Building inaccessible.	{s1}取消了{s2}：无法到达建筑。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Drop-off inaccessible.	{s1}取消了{s2}：无法到达交付地点。	l
@@ -12935,7 +12938,6 @@ Announcement combat dialogue-judgement [dialogue-judgement-person]: ended the da
 Announcement combat dialogue-judgement [dialogue-judgement-person]: {s} took the life of .	{s1}曾夺去未具名者的性命。	l
 Announcement combat dialogue-trouble-list [dialogue-trouble,dialogue-trouble]: {s} and {s}	{s1}和{s2}	l
 Announcement combat diplomatic-event-core [diplomatic-event-core,$travel-site]: {s} at {s}	{s1}，地点为{s2}	l
-Announcement combat fortress-announcement [$unit,$book,$item]: {s} has created {s}, a {s}!	{s1}创造了{s2}，一件{s3}！	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Nothing to catch.	{s1}取消了{s2}：没有可捕捉的生物。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Seeking artifact.	{s1}取消了{s2}：正在寻找造物。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Throwing tantrum.	{s1}取消了{s2}：正在发脾气。	l
@@ -13285,6 +13287,7 @@ Announcement combat spoken-sentence []: They consider you a key figure in the op
 Announcement combat spoken-sentence []: Try to focus on the practical side of the matter.	尽量多考虑事情实际的一面。	l
 Announcement combat spoken-sentence [boast-slain-clause]: I am the extinguisher of , {s}!	终结对方生命的正是我，{s1}！	l
 Announcement combat spoken-sentence [dialogue-family,speech-person]: My {s} is named {s}.	我的{s1}名叫{s2}。	l
+Announcement combat strange-mood [$mood-unit]: {s} has stopped responding to the world...	{s1}已不再对外界作出反应……	l
 Announcement combat threat-family-list [threat-family-group,threat-family-list]: {s}, {s}	{s1}、{s2}	l
 Announcement combat visitor-statement [visitor-statement-object]: will be destroying {s}.	将正在毁灭{s1}。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} were speaking to .	{s1}当时正在说话。	l
@@ -13940,6 +13943,7 @@ Announcement combat spoken-sentence []: I so love the performing arts. It's time
 Announcement combat spoken-sentence []: The performing arts are so important. Let's go!	表演艺术多重要啊。我们走吧！	l
 Announcement combat spoken-sentence []: The trouble started because of a dispute over .	最初是起了争执，才引发冲突。	l
 Announcement combat spoken-sentence [boast-slain-clause]: I am the vanquisher of , {s}!	战胜对方的正是我，{s1}！	l
+Announcement combat strange-mood [$mood-unit]: {s} has begun a mysterious construction!	{s1}动手制作起了什么神秘的东西！	l
 Announcement combat visitor-statement [visitor-statement-object]: were speaking to {s}.	当时正在对{s1}说话。	l
 Announcement combat visitor-statement [visitor-statement-object]: will be flooding {s}.	将正在淹没{s1}。	l
 Announcement combat visitor-statement [visitor-statement-subject]: {s} am speaking to .	{s1}正在说话。	l
@@ -14991,6 +14995,7 @@ Announcement combat spoken-sentence [dialogue-query-person]: You should talk to 
 Announcement combat spoken-sentence [memory-person,memory-person]: {s} attacked {s}.	{s1}攻击了{s2}。	l
 Announcement combat spoken-sentence [memory-person]: {s} escalated a conflict with .	{s1}升级了与未具名者的冲突。	l
 Announcement combat spoken-sentence [speech-place]: I'm returning to my home in {s}.	我正返回{s1}的家。	l
+Announcement combat strange-mood [$mood-unit,$mood-workshop]: {s} has claimed a {s}.	{s1}占据了一座{s2}。	l
 Announcement combat visitor-statement [visitor-statement-object]: am destroying {s}.	正在毁灭{s1}。	l
 Announcement combat visitor-statement [visitor-statement-object]: are appearing {s}.	正在出现在{s1}。	l
 Announcement combat visitor-statement [visitor-statement-object]: are rewarding {s}.	正在奖赏{s1}。	l
@@ -15734,6 +15739,7 @@ Announcement combat spoken-sentence [diplomacy-groups]: {s} are vying for contro
 Announcement combat spoken-sentence [memory-person]: demanded submission from {s}.	未具名者要求{s1}臣服。	l
 Announcement combat spoken-sentence [speech-room,speech-room-bearing]: {s} is {s}.	{s1}在{s2}。	l
 Announcement combat spoken-sentence [threat-fiend]: This {s} fiend even murdered !	这个{s1}恶徒甚至杀害了某个人！	l
+Announcement combat strange-mood []: looses a roaring laughter, fell and terrible!	放声狂笑，笑声凶恶骇人！	l
 Announcement combat travel-report-task []: You should report the task as complete.	你应该报告任务已完成。	l
 Announcement combat travel-role-main [travel-squad-role]: You are a {s} based in .	你是一名{s1}，驻地为未具名地点。	l
 Announcement combat visitor-statement [visitor-statement-object]: am flooding {s}.	正在淹没{s1}。	l
@@ -16511,6 +16517,7 @@ Announcement combat diplomacy-cause [$book]: a dispute over the ownership of {s}
 Announcement combat diplomacy-cause [$item]: a dispute over the ownership of {s}	对{s1}的所有权存在争议	l
 Announcement combat diplomacy-cause []: a first contact that went horribly wrong	初次接触出了严重差错	l
 Announcement combat diplomacy-cause []: the adversary's refusal to form treaties	对方拒绝缔结条约	l
+Announcement combat fortress-announcement [$book,$item]: has created {s}, a {s}!	创造了{s1}，一件{s2}！	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Shaken.	{s1}取消了{s2}：震惊不已。	l
 Announcement combat fortress-announcement [$unit,$job]: {s} cancels {s}: Webbed.	{s1}取消了{s2}：被蛛网缠住。	l
 Announcement combat fortress-arrival [$mission-return-party]: {s} have returned.	{s1}回来了。	l
@@ -16922,6 +16929,7 @@ Announcement combat spoken-sentence []: I'm giving up on this hopeless venture.	
 Announcement combat spoken-sentence [boast-victim]: I am the murderer of {s}, !	谋杀{s1}的正是我！	l
 Announcement combat spoken-sentence [boast-victim]: I am the vanquisher of {s}!	战胜{s1}的正是我！	l
 Announcement combat spoken-sentence [speech-place,$date]: I visited {s} in {s}.	我于{s2}到访了{s1}。	l
+Announcement combat strange-mood [$mood-unit]: {s} begins to stalk and brood...	{s1}开始阴森地踱步、沉思……	l
 Announcement combat travel-beast-main [travel-actor]: {s} is rumored to be in .	据说{s1}在一处未具名地点。	l
 Announcement combat travel-drive-main []: You have been ordered to drive from .	你奉命将未具名势力赶出未具名地点。	l
 Announcement combat visitor-statement [visitor-statement-emotion]: will be {s}.	将{s1}。	l
@@ -17735,6 +17743,8 @@ Announcement combat spoken-sentence [diplomacy-group]: {s} is at war with us.	{s
 Announcement combat spoken-sentence [merchant-hawk]: {s}! Best price in town!	{s1}！全镇最低价！	l
 Announcement combat spoken-sentence [speech-place]: You should travel to {s}.	你应该前往{s1}。	l
 Announcement combat spoken-sentence [threat-fiend]: This {s} fiend murdered !	这个{s1}恶徒杀害了某个人！	l
+Announcement combat strange-mood [$mood-unit]: {s} has gone stark raving mad!	{s1}彻底疯了！	l
+Announcement combat strange-mood [$mood-unit]: {s} is stricken by melancholy!	{s1}陷入了忧郁！	l
 Announcement combat travel-empty-caste-actor [$travel-person]: the zombie {s}	活尸·{s1}	l
 Announcement combat visitor-statement [visitor-statement-object]: appear {s}.	出现在{s1}。	l
 Announcement combat visitor-statement [visitor-statement-object]: burned {s}.	曾焚烧{s1}。	l
@@ -18196,6 +18206,7 @@ Announcement combat spoken-sentence [boast-victim]: I am the nemesis of {s}!	我
 Announcement combat spoken-sentence [material]: Is that {s} falling outside?	外面下的是{s1}吗？	l
 Announcement combat spoken-sentence [material]: {s} is falling from the sky.	{s1}正从天空落下。	l
 Announcement combat spoken-sentence [threat-crimes]: Knowing no mercy, {s} !	这个恶徒毫不留情，{s1}！	l
+Announcement combat strange-mood [$mood-unit]: {s} withdraws from society...	{s1}开始远离人群……	l
 Announcement combat travel-known-dead []: This creature is known to be dead.	已知这个生物已经死亡。	l
 Announcement combat travel-role-main [$travel-site]: You are a based in {s}.	你的驻地在{s1}。	l
 Announcement combat visitor-statement [visitor-statement-emotion]: were {s}.	曾{s1}。	l
@@ -18614,6 +18625,7 @@ Announcement combat spoken-sentence [boast-victim]: I am the slayer of {s}!	杀�
 Announcement combat spoken-sentence [dialogue-family]: She was also my {s}.	她也是我已故的{s1}。	l
 Announcement combat spoken-sentence [dialogue-query-person]: I worship {s}.	我崇拜{s1}。	l
 Announcement combat spoken-sentence [threat-crimes]: Knowing no mercy, {s}!	这个恶徒毫不留情，{s1}！	l
+Announcement combat strange-mood []: has stopped responding to the world...	已不再对外界作出反应……	l
 Announcement combat visitor-statement [visitor-statement-emotion]: are {s}.	{s1}。	l
 Announcement combat visitor-statement [visitor-statement-emotion]: was {s}.	曾{s1}。	l
 Announcement combat visitor-statement [visitor-statement-object]: burn {s}.	焚烧{s1}。	l
@@ -19066,6 +19078,7 @@ Announcement combat spoken-sentence [dialogue-family]: She is also my {s}.	她�
 Announcement combat spoken-sentence [memory-person,memory-death]: {s} {s}.	{s1}{s2}。	l
 Announcement combat spoken-sentence [rumor-time,dialogue-battle]: {s} {s}.	{s1}，{s2}。	l
 Announcement combat spoken-sentence [threat-name]: Knowing no mercy, {s} !	{s1}毫不留情地作恶，具体罪行不明！	l
+Announcement combat strange-mood [$mood-unit]: {s} is taken by a fey mood!	{s1}陷入了古怪心境！	l
 Announcement combat threat-crimes [threat-crime,threat-crime]: {s} and {s}	{s1}，还{s2}	l
 Announcement combat visitor-statement [visitor-statement-emotion]: am {s}.	{s1}。	l
 Announcement combat visitor-statement [visitor-statement-emotion]: is {s}.	{s1}。	l
@@ -19526,6 +19539,7 @@ Announcement combat spoken-sentence [diplomacy-group]: {s} is unknown us.	{s1}�
 Announcement combat spoken-sentence [merchant-hawk]: {s}! Limited supply!	{s1}！数量有限！	l
 Announcement combat spoken-sentence [speech-place]: I'm traveling to {s}.	我正在前往{s1}。	l
 Announcement combat spoken-sentence [speech-service-person]: I serve {s}.	我为{s1}效力。	l
+Announcement combat strange-mood []: has begun a mysterious construction!	动手制作起了什么神秘的东西！	l
 Announcement combat threat-crimes [threat-crime,threat-crimes]: {s} , {s}	{s1}、{s2}	l
 Announcement combat trade-places [trade-places,$travel-site]: {s} and {s}	{s1}与{s2}	l
 Announcement combat visitor-statement [visitor-statement-object]: am {s}.	……{s1}。	l
@@ -20989,6 +21003,7 @@ Announcement combat spoken-sentence []: There is also a family matter.	另外还
 Announcement combat spoken-sentence []: Yes, I can see it clearly now.	是的，我现在看清楚了。	l
 Announcement combat spoken-sentence [boast-victim]: I am the of {s}, !	击败{s1}的正是我！	l
 Announcement combat spoken-sentence [rumor-time,rumor-event]: {s}, {s}	{s1}，{s2}	l
+Announcement combat strange-mood [$mood-unit]: {s} has been possessed!	{s1}被附身了！	l
 Announcement combat threat-victim [$kinship,speech-person]: my {s} {s}	我的{s1}{s2}	l
 Announcement combat trade-places [$travel-site,trade-places]: {s}, {s}	{s1}、{s2}	l
 Announcement combat visitor-statement [visitor-statement-object]: {s}.	……{s1}。	l
@@ -21542,6 +21557,7 @@ Announcement combat spoken-sentence []: The enemy will be driven off.	敌人会�
 Announcement combat spoken-sentence []: You don't care, so don't ask.	既不关心，就不必过问。	l
 Announcement combat spoken-sentence [merchant-hawk]: {s}! Today only!	{s1}！仅限今天！	l
 Announcement combat spoken-sentence [speech-place]: I'm going to {s}.	我正前往{s1}。	l
+Announcement combat strange-mood [$mood-workshop]: has claimed a {s}.	占据了一座{s1}。	l
 Announcement combat threat-crime [threat-building]: prayed inside {s}	在{s1}中祈祷	l
 Announcement combat threat-killing [threat-victim]: even murdered {s}	甚至杀害了{s1}	l
 Announcement combat visitor-statement-reference [$speech-person]: {s}	{s1}	l
@@ -22054,6 +22070,7 @@ Announcement combat spoken-sentence [boast-victim]: I am the of {s}!	击败{s1}�
 Announcement combat spoken-sentence [dialogue-object]: Where is {s}?	{s1}在哪里？	l
 Announcement combat spoken-sentence [greeting-state]: I'm doing {s}.	我过得{s1}。	l
 Announcement combat spoken-sentence [greeting-state]: I've been {s}.	我最近过得{s1}。	l
+Announcement combat strange-mood [$mood-unit]: {s} has gone berserk!	{s1}发狂了！	l
 Announcement combat training-community [$creature,$name]: {s} of {s}	{s2}的{s1}	l
 Announcement combat visitor-statement []: were will be speaking to .	当时将正在说话。	l
 Announcement combat visitor-statement-emotion []: feeling admiration	心怀钦佩	l
@@ -23198,6 +23215,7 @@ Announcement combat spoken-sentence [dialogue-stock]: We have {s}.	我们有{s1}
 Announcement combat spoken-sentence [material]: What is this? {s}?	这是什么？{s1}？	l
 Announcement combat spoken-sentence [memory-person]: attacked {s}.	未具名者攻击了{s1}。	l
 Announcement combat spoken-sentence [speech-room-bearing]: is {s}.	那个房间在{s1}。	l
+Announcement combat strange-mood [$mood-unit]: {s} has claimed a .	{s1}占据了工坊。	l
 Announcement combat visitor-statement []: was will be destroying .	当时将正在毁灭。	l
 Announcement combat visitor-statement []: were will be appearing .	当时将正在出现。	l
 Announcement combat visitor-statement []: were will be destroying.	当时将正在毁灭。	l
@@ -23757,6 +23775,7 @@ Announcement combat spoken-sentence []: Try to keep an open mind.	不妨多听�
 Announcement combat spoken-sentence []: You are bound to obey me.	你受我约束，必须服从我。	l
 Announcement combat spoken-sentence [biography-office]: I am {s}.	我是{s1}。	l
 Announcement combat spoken-sentence [greeting-state]: I feel {s}.	我感觉{s1}。	l
+Announcement combat strange-mood []: begins to stalk and brood...	开始阴森地踱步、沉思……	l
 Announcement combat threat-crime [threat-building]: destroyed {s}	毁坏了{s1}	l
 Announcement combat threat-crime [threat-building]: disturbed {s}	扰乱了{s1}	l
 Announcement combat threat-crime [threat-livestock]: devoured {s}	吞食了{s1}	l
@@ -24902,6 +24921,8 @@ Announcement combat spoken-sentence []: Please guide me to you.	请带我去找�
 Announcement combat spoken-sentence []: Take me away from here.	带我离开这里吧。	l
 Announcement combat spoken-sentence []: Welcome home, my child.	欢迎回家，我的孩子。	l
 Announcement combat spoken-sentence [speech-room]: This is {s}.	这里是{s1}。	l
+Announcement combat strange-mood []: has gone stark raving mad!	彻底疯了！	l
+Announcement combat strange-mood []: is stricken by melancholy!	陷入了忧郁！	l
 Announcement combat visitor-statement []: was will be burning .	当时将正在燃烧。	l
 Announcement combat visitor-statement []: was will be flooding.	当时将正在泛滥。	l
 Announcement combat visitor-statement []: was will be speaking.	当时将正在说话。	l
@@ -25615,6 +25636,7 @@ Announcement combat spoken-sentence []: We will fight no more.	我们不会再�
 Announcement combat spoken-sentence []: What did you just say?	你刚才说什么？	l
 Announcement combat spoken-sentence []: You must be convinced.	我非得让你心服口服。	l
 Announcement combat spoken-sentence [greeting-state]: I'm {s}.	我{s1}。	l
+Announcement combat strange-mood []: withdraws from society...	开始远离人群……	l
 Announcement combat visitor-statement []: was will be burning.	当时将正在燃烧。	l
 Announcement combat visitor-statement []: will be destroying .	将正在毁灭。	l
 Announcement combat visitor-statement-emotion []: contemptuous	心怀轻蔑	l
@@ -27070,6 +27092,7 @@ Announcement combat spoken-sentence []: Who do you work for?	你为谁效力？	
 Announcement combat spoken-sentence []: Wow! That's amazing!	哇！太惊人了！	l
 Announcement combat spoken-sentence []: You are bound to me!	你已受我约束！	l
 Announcement combat spoken-sentence []: You should talk to .	你应该找未具名者谈谈。	l
+Announcement combat strange-mood []: is taken by a fey mood!	陷入了古怪心境！	l
 Announcement combat threat-stolen-item [$memorial-item]: {s}	{s1}	l
 Announcement combat travel-empty-caste-actor []: the ghostly	幽灵	l
 Announcement combat unit-list [unit,unit-list]: {s}, and {s}	{s1}和{s2}	l
@@ -30768,6 +30791,7 @@ Announcement combat spoken-sentence []: What's the rush?	何必着急？	l
 Announcement combat spoken-sentence []: Yes! It is done.	太好了！大功告成。	l
 Announcement combat spoken-sentence []: You are amazing.	你真了不起。	l
 Announcement combat spoken-sentence [memory-death]: {s}.	未具名者{s1}。	l
+Announcement combat strange-mood []: has been possessed!	被附身了！	l
 Announcement combat threat-building []: a counting house	一座账房	l
 Announcement combat threat-crime []: destroyed our homes	毁坏了我们的家园	l
 Announcement combat threat-crime []: stole our treasures	偷走了我们的宝物	l
@@ -32954,6 +32978,7 @@ Announcement combat spoken-sentence []: That's absurd!	太荒谬了！	l
 Announcement combat spoken-sentence []: Vile creature!	卑劣的生物！	l
 Announcement combat spoken-sentence []: You are right.	你说得对。	l
 Announcement combat spoken-sentence [rumor-event]: {s}	{s1}	l
+Announcement combat strange-mood []: has gone berserk!	发狂了！	l
 Announcement combat threat-victim [speech-person]: {s}	{s1}	l
 Announcement combat training-community [$name]: of {s}	{s1}的居民	l
 Announcement combat visitor-statement []: am burning .	正在燃烧。	l
@@ -35330,6 +35355,7 @@ Announcement combat site-rumor-building [$name]: {s}	{s1}	l
 Announcement combat spoken-greeting []: Welcome to .	欢迎来到这里。	l
 Announcement combat spoken-sentence []: I hate them.	我恨他们。	l
 Announcement combat spoken-sentence []: Welcome to !	欢迎加入剧团！	l
+Announcement combat strange-mood []: has claimed a .	占据了工坊。	l
 Announcement combat threat-kill-count [$number]: {s}	{s1}人	l
 Announcement combat threat-name [speech-person]: {s}	{s1}	l
 Announcement combat trade-places [$travel-site]: {s}	{s1}	l

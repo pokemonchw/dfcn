@@ -1,5 +1,31 @@
 # Complete native status reports, shared by hover, expanded alerts and report history.
 # scope	source	target	field scopes	native provenance
+# Strange-mood progression from the paired PE producers; complete paths are
+# listed in data/extracted/fortress-strange-mood-announcements.tsv.
+strange-mood	{s} is taken by a fey mood!	{s1}陷入了古怪心境！	$mood-unit	STRANGE_MOOD 85; mood 0; Steam aec13b / Classic ae8f9b
+strange-mood	{s} withdraws from society...	{s1}开始远离人群……	$mood-unit	STRANGE_MOOD 85; mood 1; Steam aec105 / Classic ae8f65
+strange-mood	{s} has been possessed!	{s1}被附身了！	$mood-unit	STRANGE_MOOD 85; mood 2; Steam aec0c8 / Classic ae8f28
+strange-mood	{s} begins to stalk and brood...	{s1}开始阴森地踱步、沉思……	$mood-unit	STRANGE_MOOD 85; mood 3; Steam aec006 / Classic ae8e66
+strange-mood	{s} looses a roaring laughter, fell and terrible!	{s1}放声狂笑，笑声凶恶骇人！	$mood-unit	STRANGE_MOOD 85; mood 4; Steam aec045 / Classic ae8ea5
+strange-mood	{s} is stricken by melancholy!	{s1}陷入了忧郁！	$mood-unit	Type 182; mood 5; Steam 136187b / Classic 135c5cb
+strange-mood	{s} has gone stark raving mad!	{s1}彻底疯了！	$mood-unit	Type 182; mood 6; Steam 136179b / Classic 135c4eb
+strange-mood	{s} has gone berserk!	{s1}发狂了！	$mood-unit	BERSERK_CITIZEN 96; mood 7; Steam 13616bd / Classic 135c40d
+strange-mood	{s} has stopped responding to the world...	{s1}已不再对外界作出反应……	$mood-unit	Type 182; mood 9; Steam 136155b / Classic 135c2ab
+strange-mood	{s} has claimed a {s}.	{s1}占据了一座{s2}。	$mood-unit,$mood-workshop	MOOD_BUILDING_CLAIMED 91; name and virtual building caption; Steam dc42b6..dc43be / Classic dbf006..dbf10e
+strange-mood	has claimed a {s}.	占据了一座{s1}。	$mood-workshop	MOOD_BUILDING_CLAIMED 91; visible name absent; Steam dc42cb..dc42e5 / Classic dbf01b..dbf035
+strange-mood	{s} has claimed a .	{s1}占据了工坊。	$mood-unit	MOOD_BUILDING_CLAIMED 91; an empty building caption leaves only the article and period
+strange-mood	has claimed a .	占据了工坊。		MOOD_BUILDING_CLAIMED 91; both optional name and appended caption empty
+strange-mood	{s} has begun a mysterious construction!	{s1}动手制作起了什么神秘的东西！	$mood-unit	ARTIFACT_BEGUN 92; Steam dc491f / Classic dbf66f
+strange-mood	has begun a mysterious construction!	动手制作起了什么神秘的东西！		ARTIFACT_BEGUN 92; visible name absent; Steam dc4905..dc491f / Classic dbf655..dbf66f
+strange-mood	is taken by a fey mood!	陷入了古怪心境！		STRANGE_MOOD 85; mood 0; Steam aec13b / Classic ae8f9b; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	withdraws from society...	开始远离人群……		STRANGE_MOOD 85; mood 1; Steam aec105 / Classic ae8f65; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	has been possessed!	被附身了！		STRANGE_MOOD 85; mood 2; Steam aec0c8 / Classic ae8f28; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	begins to stalk and brood...	开始阴森地踱步、沉思……		STRANGE_MOOD 85; mood 3; Steam aec006 / Classic ae8e66; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	looses a roaring laughter, fell and terrible!	放声狂笑，笑声凶恶骇人！		STRANGE_MOOD 85; mood 4; Steam aec045 / Classic ae8ea5; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	is stricken by melancholy!	陷入了忧郁！		Type 182; mood 5; Steam 136187b / Classic 135c5cb; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	has gone stark raving mad!	彻底疯了！		Type 182; mood 6; Steam 136179b / Classic 135c4eb; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	has gone berserk!	发狂了！		BERSERK_CITIZEN 96; mood 7; Steam 13616bd / Classic 135c40d; caption empty (unit formatter returns empty string in raw-name mode)
+strange-mood	has stopped responding to the world...	已不再对外界作出反应……		Type 182; mood 9; Steam 136155b / Classic 135c2ab; caption empty (unit formatter returns empty string in raw-name mode)
 sentence	Work order queued for {s} {s}.	已下达生产订单：{s1} 件{s2}。	$digits,$buildingplan-item	buildingplan/planneroverlay.lua:1134-1199; missing count plus singular cached get_desc or item
 # ANIMAL_TRAINING_KNOWLEDGE (160) uses the shared announcement dispatcher.
 # 53.17 Steam regions a16355..a16650 / dc6921..dc6c22 and Classic

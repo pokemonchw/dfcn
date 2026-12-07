@@ -1,0 +1,29 @@
+# Ghidra decompilation and original instruction operands from the configured Steam and Classic Windows images.
+# RVAs below refer to the respective images on disk. An empty report ID indicates a field producer or a path that submits no announcement.
+# {unit} uses the complete unit-caption supplier, whose raw-name branch may be empty.
+# {name} uses the visible-name supplier (Steam aadad0 / Classic aaa930) when the visible name exists.
+# {artifact} uses that same language_name supplier. {item} uses the full native item description (Steam c7d140).
+# The four ownership sentences each select He, She or It from the creator's sex.
+producer	type	branch	steam_text_rva	classic_text_rva	steam_submit_rva	classic_submit_rva	source
+STRANGE_MOOD	85	0	aec13b	ae8f9b	aec227	ae9087	{unit} is taken by a fey mood!
+STRANGE_MOOD	85	1	aec105	ae8f65	aec227	ae9087	{unit} withdraws from society...
+STRANGE_MOOD	85	2	aec0c8	ae8f28	aec227	ae9087	{unit} has been possessed!
+STRANGE_MOOD	85	3	aec006	ae8e66	aec227	ae9087	{unit} begins to stalk and brood...
+STRANGE_MOOD	85	4	aec045	ae8ea5	aec227	ae9087	{unit} looses a roaring laughter, fell and terrible!
+CITIZEN_LOST_TO_STRESS	182	5; fortress citizen	136187b	135c5cb	1361992	135c6e2	{unit} is stricken by melancholy!
+CITIZEN_LOST_TO_STRESS	182	6; fortress citizen	136179b	135c4eb	1361992	135c6e2	{unit} has gone stark raving mad!
+BERSERK_CITIZEN	96	7	13616bd	135c40d	1361992	135c6e2	{unit} has gone berserk!
+CITIZEN_LOST_TO_STRESS	182	9; fortress citizen	136155b	135c2ab	1361992	135c6e2	{unit} has stopped responding to the world...
+breakdown		Other final mood or failed citizen/mode gate	1361509..1361997	135c259..135c6e7			
+MOOD_BUILDING_CLAIMED	91	Visible name present or empty; append full building caption from vtable +0x188, then period	dc42b6..dc4344	dbf006..dbf094	dc43be	dbf10e	{name} has claimed a {workshop}.
+ARTIFACT_BEGUN	92	Visible name present or empty	dc48f0..dc492d	dbf640..dbf67d	dc4991	dbf6e1	{name} has begun a mysterious construction!
+MADE_ARTIFACT	86	Historical figure or soul absent; no ownership sentence	ab01af..ab02dc	aad00f..aad13c	ab09b5	aad815	{unit} has created {artifact}, a {item}!
+MADE_ARTIFACT	86	Personal ownership	ab0718	aad578	ab09b5	aad815	{unit} has created {artifact}, a {item}! {He|She|It} claims it as a personal treasure.
+MADE_ARTIFACT	86	Family heirloom; the creator is the recorded ancestor	ab0608	aad468	ab09b5	aad815	{unit} has created {artifact}, a {item}! {He|She|It} claims it as a family heirloom.
+MADE_ARTIFACT	86	Family heirloom; another historical figure is the ancestor	ab05bd	aad41d	ab09b5	aad815	{unit} has created {artifact}, a {item}! {He|She|It} claims it as an heirloom in the name of the family ancestor {ancestor}.
+MADE_ARTIFACT	86	Offered to the entity	ab086c	aad6cc	ab09b5	aad815	{unit} has created {artifact}, a {item}! {He|She|It} offers it to {entity}.
+unit		Raw-name modes copy the active name or disguise string, which can be empty	1349540..1349595	1344290..13442e5			{raw name}
+unit		Other modes supply the optional visible name (plain or enclosed in quotes) and complete occupation/caste. Mode 1 gates name disclosure on the viewer's knowledge.	1349595..134995b	13442e5..13446ab			{name}, {occupation} | "{name}", {occupation} | {occupation}
+unit		Caption format shown in the screenshot	screenshot	screenshot			{native name} "{English surname}", {occupation}
+unit		Tame facet uses training level 0..7; other levels use Semi-Wild	13499a6..1349b09	13446f6..1344859			 (Semi-Wild) | (Trained) | (-Trained-) | (+Trained+) | (*Trained*) | (≡Trained≡) | (☼Trained☼) | (Tame)
+occupation		Authored profession, RAW occupation and caste; fixed status prefixes/suffixes	1348290	1342fe0			Agitated | Fierce | Stray | Slave | Prisoner | Ghostly | Ghost | Corpse | deity | force

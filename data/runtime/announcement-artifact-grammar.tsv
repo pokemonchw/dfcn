@@ -1,8 +1,10 @@
 # Artifact-creation records from both configured Windows 53.16 PE images.
 # Complete producer and all field producers: data/extracted/fortress-announcement-artifacts/.
 # scope	source	target	semantic field scopes	native construction evidence
-fortress-announcement	{s} has created {s}, a {s}!	{s1}创造了{s2}，一件{s3}！	$unit,$book,$item	steam 0xa95780:0xa9670f..0xa967f4 -> 0xa96f15; classic 0xa92800:0xa9378f..0xa93874 -> 0xa93f95; empty claim branch when historical figure or soul is absent
-fortress-announcement	{s} has created {s}, a {s}! {s}	{s1}创造了{s2}，一件{s3}！{s4}	$unit,$book,$item,artifact-claim	steam 0xa95780:0xa9670f..0xa96e0d -> 0xa96f15; classic 0xa92800:0xa9378f..0xa93e8d -> 0xa93f95; one optional native ownership sentence, fully consumed
+fortress-announcement	{s} has created {s}, a {s}!	{s1}创造了{s2}，一件{s3}！	$mood-unit,$book,$item	Steam ab01af..ab0286 / Classic aad00f..aad0e6; absent historical figure or soul skips the ownership sentence
+fortress-announcement	{s} has created {s}, a {s}! {s}	{s1}创造了{s2}，一件{s3}！{s4}	$mood-unit,$book,$item,artifact-claim	Steam ab01af..ab09b5 / Classic aad00f..aad815; one optional native ownership sentence
+fortress-announcement	has created {s}, a {s}!	创造了{s1}，一件{s2}！	$book,$item	Steam ab01af / Classic aad00f; raw-name display can leave only the predicate
+fortress-announcement	has created {s}, a {s}! {s}	创造了{s1}，一件{s2}！{s3}	$book,$item,artifact-claim	Steam ab01af / Classic aad00f; empty creator can precede any ownership sentence
 artifact-claim	{s} claims it as a personal treasure.	{s1}宣布将其作为私人珍宝。	artifact-pronoun	steam 0xa9697a..0xa969d4 -> 0xa96bd5..0xa96c86; classic 0xa939fa..0xa93a54 -> 0xa93c55..0xa93d06
 artifact-claim	{s} claims it as a family heirloom.	{s1}宣布将其作为传家宝。	artifact-pronoun	steam 0xa969f1..0xa96b15 -> 0xa96b62..0xa96b85; classic 0xa93a71..0xa93b95 -> 0xa93be2..0xa93c05; artifact family ancestor equals current historical figure
 artifact-claim	{s} claims it as an heirloom in the name of the family ancestor {s}.	{s1}以家族先祖{s2}之名，宣布将其作为传家宝。	artifact-pronoun,artifact-ancestor	steam 0xa96b0f..0xa96b60 -> 0xb92f10; classic 0xa93b8f..0xa93be0 -> 0xb8ff50; distinct historical ancestor ID
