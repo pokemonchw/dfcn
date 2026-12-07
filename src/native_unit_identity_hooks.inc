@@ -902,7 +902,7 @@ static bool capture_native_unit_identity_direct_field(uintptr_t unit,
 
 template<size_t Index>
 static std::optional<std::string> finish_native_unit_identity_call(NativeUnitIdentityCall &call,
-        NativeString *output, bool option) noexcept {
+        NativeString *output, bool option, bool sort_name = false) noexcept {
     bool english_name = Index == 1 && option;
     // A separately drawn profession belongs to the unit but is not its name.
     // Only captured names participate in native/English header pairing.
@@ -925,7 +925,7 @@ static std::optional<std::string> finish_native_unit_identity_call(NativeUnitIde
                 remember_native_announcement_log_speech_identity(call.unit, {}, source);
             return std::nullopt;
         }
-        if (!g_overlay.translation_enabled()) return std::nullopt;
+        if (!sort_name && !g_overlay.translation_enabled()) return std::nullopt;
         const std::string original(source);
         std::optional<std::string> translated;
         NativeUnitIdentity snapshot;
@@ -943,17 +943,18 @@ static std::optional<std::string> finish_native_unit_identity_call(NativeUnitIde
             snapshot.native_name_words_valid = call.native_name_words_valid;
             snapshot.native_role = std::move(call.native_role);
             snapshot.name_quoted = call.name_quoted;
-            snapshot.form = Index == 1 ? NativeUnitIdentityForm::Name :
+            snapshot.form = Index == 1 || sort_name ? NativeUnitIdentityForm::Name :
                 Index == 2 ? NativeUnitIdentityForm::NameOnly :
                 Index == 4 ? NativeUnitIdentityForm::Full : NativeUnitIdentityForm::Role;
             snapshot.use_custom = Index == 0 ? option : true;
             snapshot.name_fallback = Index == 1;
             snapshot.english_name = english_name;
-            snapshot.show_gender = (Index == 3 || Index == 4) && option;
-            snapshot.include_status = Index == 3 || Index == 4;
+            snapshot.show_gender = !sort_name && (Index == 3 || Index == 4) && option;
+            snapshot.include_status = !sort_name && (Index == 3 || Index == 4);
             // A missing nested role is not permission to parse a displayed
             // caption. Preserve the native result on unsupported branches.
-            const bool needs_role = Index == 0 || Index == 3 || Index == 4 ||
+            const bool needs_role = sort_name ? snapshot.native_name.empty() :
+                Index == 0 || Index == 3 || Index == 4 ||
                 (Index == 1 && snapshot.native_name.empty());
             typed = (!needs_role || call.role_seen) &&
                 capture_native_unit_identity(call.unit, snapshot);

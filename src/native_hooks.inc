@@ -69,6 +69,9 @@ static NativeString *native_burrow_edit_draw(uintptr_t caller, const graphicst *
 #include "native_stocks_search_hooks.inc"
 #include "native_unit_search_hooks.inc"
 #include "native_unit_identity_hooks.inc"
+#ifdef _WIN32
+#include "native_creature_name_sort.inc"
+#endif
 #include "native_fortress_zone_capture.inc"
 #include "native_justice_organizations.inc"
 #include "native_justice_plots.inc"
@@ -166,6 +169,9 @@ static bool install_sdl_hooks() {
         {"Translated Stocks search", install_native_stocks_search_hook},
         {"Translated unit search", install_native_unit_search_hook},
         {"Native unit identity fields", install_native_unit_identity_hooks},
+#ifdef _WIN32
+        {"Native creature roster name sort", install_native_creature_name_sort},
+#endif
         {"Native authored squad names", install_native_squad_name_hooks},
         {"Native save-list name slots", install_native_save_name_hook},
         {"Native adventure charge fields", install_native_adventure_charge_hooks},
@@ -316,6 +322,9 @@ static void uninstall_sdl_hooks() {
     uninstall_native_overview_event_hooks();
     uninstall_native_adventure_introduction_hooks();
     uninstall_native_adventure_charge_hooks();
+#ifdef _WIN32
+    uninstall_native_creature_name_sort();
+#endif
     uninstall_native_unit_identity_hooks();
     clear_native_unit_identities();
     uninstall_native_squad_name_hooks();
@@ -382,6 +391,9 @@ static bool native_hooks_detached() {
         !native_item_search_hook_active() &&
         !native_stocks_search_hook_active() &&
         !native_unit_search_hook_active() &&
+#ifdef _WIN32
+        !native_creature_name_sort_active() &&
+#endif
         !native_unit_identity_hooks_active() &&
         !native_squad_name_hooks_active() &&
         !native_adventure_charge_hooks_active() &&
