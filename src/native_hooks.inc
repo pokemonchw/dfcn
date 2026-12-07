@@ -117,6 +117,9 @@ static NativeString *native_burrow_edit_draw(uintptr_t caller, const graphicst *
 #include "native_dfhack_layer_present.inc"
 #include "native_ui_cache_context.inc"
 #include "native_help_layer_render.inc"
+#ifdef _WIN32
+#include "native_fortress_popup_layer.inc"
+#endif
 #include "native_resolution_layer_render.inc"
 #include "native_tooltip_layer_render.inc"
 #include "native_notification_layer_render.inc"
@@ -210,6 +213,9 @@ static bool install_sdl_hooks() {
         {"Native resolution selector layer", install_native_resolution_layer_hook},
         {"Native fortress management layer", install_native_info_layer_hook},
         {"Native character sheet layer", install_native_character_layer_hook},
+#ifdef _WIN32
+        {"Native fortress announcement modal layer", install_native_fortress_popup_layer_hook},
+#endif
         {"Native Stocks layer", install_native_stocks_layer_hook},
         {"Native display item assignment layer", install_native_display_layer_hook},
         {"Native fortress Squads layer", install_native_squads_layer_hook},
@@ -270,6 +276,9 @@ static void uninstall_sdl_hooks() {
     uninstall_native_display_layer_hook();
     uninstall_native_info_layer_hook();
     uninstall_native_character_layer_hook();
+#ifdef _WIN32
+    uninstall_native_fortress_popup_layer_hook();
+#endif
     uninstall_native_resolution_layer_hook();
     uninstall_native_help_layer_hook();
     uninstall_native_dfhack_sitemap_hook();
@@ -351,6 +360,9 @@ static bool native_hooks_detached() {
         !native_embark_civilization_layer_hook_active() &&
         !native_info_layer_hook_active() &&
         !native_character_layer_hook_active() &&
+#ifdef _WIN32
+        !g_native_fortress_popup_hook.active() &&
+#endif
         !native_stocks_layer_hook_active() &&
         !native_display_layer_hook_active() &&
         !native_squads_layer_hook_active() &&

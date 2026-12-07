@@ -95,6 +95,9 @@ static void native_help_reset_frame(void *renderer) {
     native_map_begin_frame();
     native_tooltip_begin_frame();
     native_notification_begin_frame();
+#ifdef _WIN32
+    native_fortress_popup_begin_frame();
+#endif
     native_announcement_log_begin_frame();
     auto &layer = g_native_help_layer;
     layer.ready = false;

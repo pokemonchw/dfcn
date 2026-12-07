@@ -2815,6 +2815,11 @@ static thread_local const graphicst *g_native_embark_civilization_write_graphics
 static bool native_embark_civilization_cell_outside(const graphicst *, int, int) noexcept;
 static bool native_embark_civilization_layer_hook_active();
 static thread_local const graphicst *g_native_worldgen_write_graphics = nullptr;
+#ifdef _WIN32
+static thread_local const graphicst *g_native_fortress_popup_write_graphics = nullptr;
+static void native_fortress_popup_begin_frame();
+static void native_fortress_popup_release_layer();
+#endif
 static SDL_Rect g_native_worldgen_panel{};
 static bool native_worldgen_main_view(const graphicst *) noexcept;
 static bool native_worldgen_output_active(const graphicst *) noexcept;
@@ -2846,6 +2851,9 @@ static bool native_reports_background_cell_hidden(const graphicst *, int, int) n
 static bool native_reports_background_copy_hidden(SDL_Renderer *, const SDL_Rect *) noexcept;
 static bool native_private_ui_write_active(const graphicst *gps) noexcept {
     return gps && (gps == g_native_help_write_graphics ||
+#ifdef _WIN32
+        gps == g_native_fortress_popup_write_graphics ||
+#endif
         gps == g_native_resolution_write_graphics ||
         gps == g_native_topbar_write_graphics ||
         gps == g_native_petition_write_graphics ||
@@ -4145,6 +4153,9 @@ public:
     void render_native_resolution_layer(SDL_Renderer *renderer);
     void render_native_tooltip_layer(SDL_Renderer *renderer);
     void render_native_notification_layer(SDL_Renderer *renderer);
+#ifdef _WIN32
+    void render_native_fortress_popup_layer(SDL_Renderer *renderer);
+#endif
     void render_native_pause_layer(SDL_Renderer *renderer);
     void render_native_topbar_layer(SDL_Renderer *renderer);
     void render_native_petition_layer(SDL_Renderer *renderer);
@@ -6129,6 +6140,9 @@ private:
         int native_type = -1) const;
     std::optional<std::string> translate_spoken_dialogue_body(std::string_view source) const;
     std::optional<std::string> translate_announcement_items(std::string_view source) const;
+    std::optional<std::string> translate_announcement_popup_body(
+        const NativeAnnouncementPopup &popup, std::vector<int> &target_colors,
+        int native_type = -1) const;
     TranslationResult translate_adventure_barter_artifact_report_result(std::string_view source) const;
     std::optional<std::string> translate_complete_announcement(std::string_view source,
         const std::vector<int> &source_colors, std::vector<int> &target_colors,
@@ -18370,6 +18384,9 @@ std::vector<Match> Overlay::resolve_native_knowledge_matches(
 #include "native_panel_layout.inc"
 #include "adventure_crafting.inc"
 #include "native_help_layers.inc"
+#ifdef _WIN32
+static NativeUiLayerStorage g_native_fortress_popup_layer;
+#endif
 #include "native_settings_announcements_source.inc"
 static bool native_settings_announcements_active(const graphicst &gps) {
     return !NativeUiReadScope::active && !NativeTooltipPageScope::active &&
@@ -45221,6 +45238,9 @@ static void native_tooltip_present_layer(SDL_Renderer *renderer,
     void (*draw_tooltips)(SDL_Renderer *));
 static void native_notification_present_layer(SDL_Renderer *renderer,
     void (*draw_notifications)(SDL_Renderer *));
+#ifdef _WIN32
+static void native_fortress_popup_present_layer(SDL_Renderer *renderer);
+#endif
 static void native_petition_present_layer(SDL_Renderer *renderer,
     void (*draw_petition)(SDL_Renderer *));
 static void native_announcement_log_present_layer(SDL_Renderer *renderer,
@@ -45367,6 +45387,9 @@ extern "C" void dfcn_render_present(SDL_Renderer *renderer) {
         g_overlay.render_settings_menu(renderer);
         // This independent fortress HUD remains visible above modal pages.
         native_mouse_coordinates_present(renderer);
+#ifdef _WIN32
+        native_fortress_popup_present_layer(renderer);
+#endif
     }
     if (g_real_present) g_real_present(renderer);
     boundary.checkpoint("native_present");

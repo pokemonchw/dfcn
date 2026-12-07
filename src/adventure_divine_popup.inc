@@ -14,7 +14,13 @@
         const bool embark_owned = std::any_of(result.begin(), result.end(), [](const Match &match) {
             return match.rule == kEmbarkIntroductionRule;
         });
-        if (const auto popup = embark_owned ? std::optional<NativeAnnouncementPopup>{}
+        const bool isolated =
+#ifdef _WIN32
+            g_native_fortress_popup_layer.ready;
+#else
+            false;
+#endif
+        if (const auto popup = embark_owned || isolated ? std::optional<NativeAnnouncementPopup>{}
                 : native_announcement_popup(); popup && popup->width <= gps_->dimx) {
             const auto &words = popup->words;
             // Graphical map tiles can cover a popup glyph in the completed
@@ -134,39 +140,8 @@
                         const int length = extent == row_extents.end() ? 0 : extent->second.second - x;
                         rows.push_back({x, y, length, kUiMessageRule, {}, native_row(y).substr(x, length)});
                     }
-                    bool top = false;
-                    const auto &first = row_extents.begin()->second;
-                    const auto *cell = cell_at(first.first, row_extents.begin()->first, &top);
-                    const int foreground = cell ? (cell[1] << 16) | (cell[2] << 8) | cell[3] : 0xffffff;
-                    const auto complete = native_announcement_display_source(popup->source);
-                    // Markup has already mapped its palette to RGB. The
-                    // popup sets use_old_16_colors=0 and draws these bytes
-                    // directly. Preserve them across paragraph reflow.
-                    std::vector<int> source_colors(complete.size(), foreground);
-                    size_t source_at = 0;
-                    bool same_source = true;
-                    for (const auto &word : words) {
-                        const int color = word.color;
-                        for (const unsigned char ch : word.source) {
-                            if (native_prose_space(ch)) continue;
-                            while (source_at < complete.size() && native_prose_space(
-                                    static_cast<unsigned char>(complete[source_at])))
-                                source_colors[source_at++] = color;
-                            if (source_at == complete.size() ||
-                                    static_cast<unsigned char>(complete[source_at]) != ch) {
-                                same_source = false;
-                                break;
-                            }
-                            source_colors[source_at++] = color;
-                        }
-                        if (!same_source) break;
-                    }
-                    while (source_at < complete.size() && native_prose_space(
-                            static_cast<unsigned char>(complete[source_at]))) ++source_at;
                     std::vector<int> colors;
-                    const auto target = same_source && source_at == complete.size()
-                        ? translate_complete_announcement(complete, source_colors, colors)
-                        : std::optional<std::string>{};
+                    const auto target = translate_announcement_popup_body(*popup, colors);
                     std::optional<NativeParagraphViewport> viewport;
                     if (first_y != origin.second || last_y != origin.second + popup->max_y + 1)
                         viewport = NativeParagraphViewport{first_y - origin.second, popup->max_y + 1};

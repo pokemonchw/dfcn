@@ -369,10 +369,10 @@ static std::optional<std::string> translate_native_unit_identity_reference(
 struct NativeAnnouncementPopup {
     std::string source;
     int width = 0, max_y = 0, grid_height = 0;
-    bool portrait = false;
+    bool portrait = false, has_more = false;
     std::vector<NativeHistoryToken> words;
 };
-static std::optional<NativeAnnouncementPopup> native_announcement_popup();
+static std::optional<NativeAnnouncementPopup> native_announcement_popup(uintptr_t manager = 0);
 struct NativeAdventureQuestTitle {
     std::string source;
     std::string displayed;

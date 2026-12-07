@@ -965,6 +965,9 @@ std::optional<std::string> Overlay::native_embark_civilization_cache_context() c
 
 static std::optional<std::string> native_ui_layer_cache_context(
         const NativeUiLayerStorage &layer) {
+#ifdef _WIN32
+    if (&layer == &g_native_fortress_popup_layer) return std::nullopt;
+#endif
     // This list resolves its own typed unit captions, including pending
     // identity results, at presentation. Never borrow the whole page's
     // semantic key or freeze those results in another component's cache.

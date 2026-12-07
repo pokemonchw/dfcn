@@ -49,6 +49,7 @@ static void native_reset_render_resources() {
     reset_layer(g_native_tooltip_target, g_native_tooltip_layer);
     reset_layer(g_native_notification_target, g_native_notification_layer);
 #ifdef _WIN32
+    native_fortress_popup_release_layer();
     reset_layer(g_native_map_target, g_native_map_layer);
     g_native_map_glyph_target.release();
     // The next allocation follows NativeMapGpuFrame's full-redraw branch.

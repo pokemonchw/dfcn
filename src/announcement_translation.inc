@@ -125,6 +125,32 @@ std::optional<std::string> Overlay::translate_native_announcement_log_record(
     return target;
 }
 
+std::optional<std::string> Overlay::translate_announcement_popup_body(
+        const NativeAnnouncementPopup &popup, std::vector<int> &target_colors,
+        int native_type) const {
+    if (popup.words.empty()) return std::nullopt;
+    const auto source = native_announcement_display_source(popup.source);
+    // The native markup renderer uses the word's RGB directly. Map it onto
+    // the complete unwrapped source before applying the announcement grammar.
+    std::vector<int> source_colors(source.size(), popup.words.front().color);
+    size_t offset = 0;
+    for (const auto &word : popup.words) {
+        for (const unsigned char ch : word.source) {
+            if (native_prose_space(ch)) continue;
+            while (offset < source.size() && native_prose_space(
+                    static_cast<unsigned char>(source[offset])))
+                source_colors[offset++] = word.color;
+            if (offset == source.size() || static_cast<unsigned char>(source[offset]) != ch)
+                return std::nullopt;
+            source_colors[offset++] = word.color;
+        }
+    }
+    while (offset < source.size() && native_prose_space(
+            static_cast<unsigned char>(source[offset]))) ++offset;
+    if (offset != source.size()) return std::nullopt;
+    return translate_complete_announcement(source, source_colors, target_colors, false, native_type);
+}
+
 std::optional<std::string> Overlay::translate_complete_announcement(
         std::string_view source, const std::vector<int> &source_colors,
         std::vector<int> &target_colors, bool barter_reply, int native_type,
