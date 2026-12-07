@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.17-20261207[/h2]\n[list]\n[*]修复熔炉“添加新任务”列表中的漏译，完整和被截短的任务名称均按各自条目翻译。\n[*]熔炼任务按实际使用的矿石显示中文名称，材料要求随对应任务显示。\n[*]将熔炉任务和活动提示中的金属物品回炉译名统一为“熔化一件金属物品”。\n[/list]\n",
-  "release_tag": "v53.17-20261207",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207",
+  "changelog": "[h2]DFCN v53.17-20261207.2[/h2]\n[list]\n[*]修正 Windows 53.17 版“生物”列表的名称排序。中文界面按显示名称的拼音排序，英文界面沿用原有排序规则。\n[*]切换界面语言时保留列表顺序，再次按名称排序时采用当前界面的语言。\n[/list]\n",
+  "release_tag": "v53.17-20261207.2",
+  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207.2",
   "github_url": "https://github.com/pokemonchw/dfcn"
 }
