@@ -814,7 +814,7 @@ static std::vector<LogicalTextField> workshop_task_tab_fields(const std::string 
 // Capture each complete native control, including its disabled-action reason,
 // before matching consumes the source. Vocabulary never determines geometry.
 std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
-        const std::vector<std::string> &rows) const {
+        const std::vector<std::string> &rows, bool native_only) const {
     std::vector<WorkshopTaskCard> choices;
     const auto drawn = captured_native_drawn_text_view();
     bool queued_jobs = false;
@@ -1043,19 +1043,21 @@ std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
     // when a dye swatch, the scrollbar or the map interrupts the panel skin.
     bool native_choices = false;
     for (const auto &draw : drawn) {
-        if (draw.workshop_choice_right <= draw.x || !task_choice_draw(draw) ||
-                draw.complete_source.empty()) continue;
+        // The registry omits complete_source when the draw is unshortened.
+        // The live candidate still owns that full source and its native inset.
+        if (!draw.workshop_choice || draw.workshop_choice->right <= draw.x) continue;
         native_choices = true;
-        auto card = capture_choice_draw(draw, draw.workshop_choice_right, draw.y + 2);
+        const auto &caption = *draw.workshop_choice;
+        auto card = capture_choice_draw(draw, caption.right, draw.y + 2);
         if (!card) continue;
         card->ellipsize = true;
         WorkshopTaskCard choice(std::move(*card));
-        choice.native_choice_title = native_workshop_choice_field(draw.native_caller) ==
-            NativeWorkshopChoiceField::Title;
+        choice.native_choice_title = caption.field == NativeWorkshopChoiceField::Title;
         choice.condition_choice = !choice.native_choice_title;
+        if (choice.native_choice_title) choice.native_ore_name = caption.ore_name;
         choices.push_back(std::move(choice));
     }
-    if (native_choices) return choices;
+    if (native_choices || native_only) return choices;
 
     // The trait renderer submits the record's display_string directly. Use
     // the addst call sequence already identified by the material-search
@@ -1113,8 +1115,7 @@ std::vector<WorkshopTaskCard> Overlay::capture_workshop_task_rows(
                 });
                 if (owned) continue;
                 for (const auto &draw : drawn) {
-                    if (draw.y != y || !task_choice_draw(draw) || draw.x < search.x ||
-                            draw.complete_source.empty()) continue;
+                    if (draw.y != y || !task_choice_draw(draw) || draw.x < search.x) continue;
                     auto card = capture_choice_draw(draw, right - 1, bottom);
                     if (!card) continue;
                     WorkshopTaskCard choice(std::move(*card));
@@ -1487,7 +1488,7 @@ void Overlay::append_workshop_task_translations(const WorkshopTaskCard &card,
         // flags are semantic constraints, not independent dictionary words.
         TranslationResult result;
         if (card.condition_choice || requirement) result = translate_workshop_recipe_source_display(source);
-        else if (card.native_choice_title) result = translate_workshop_choice_title(source);
+        else if (card.native_choice_title) result = translate_workshop_choice_title(source, card.native_ore_name);
         else if (card.category) {
             const auto target = exact_literal_translation(source);
             result = target ? TranslationResult::translated(source, *target, "workshop-category")

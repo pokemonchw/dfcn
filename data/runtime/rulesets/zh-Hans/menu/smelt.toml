@@ -4,16 +4,10 @@ base = "menu::smelt"
 [rulesets.rules]
 "Make coke from bituminous coal" = "使用烟煤制作焦炭"
 "Make coke from lignite" = "使用褐煤制作焦炭"
-"Melt a metal object" = "融炼一件金属物品"
-"{kind}{main}" = "{kind}{main}"
+"Melt a metal object" = "熔化一件金属物品"
+"{kind} {::materials::state::shared::main} ore" = "{kind}{::materials::state::shared::main}"
 
 [[rulesets]]
 name = "kind"
 [rulesets.rules]
 "Smelt" = "熔炼"
-
-[[rulesets]]
-name = "main"
-[rulesets.rules]
-" {::materials::state::shared::main} ore" = "{::materials::state::shared::main}矿石"
-" {::materials::item_qualifier} ore" = "{::materials::item_qualifier}矿石"

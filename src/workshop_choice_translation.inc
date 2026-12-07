@@ -38,13 +38,24 @@ TranslationResult Overlay::translate_memorial_activity_display(
 // Material menus select a complete material/category subject. Memorial
 // titles share the activity entry above, including their partial results.
 TranslationResult Overlay::translate_workshop_choice_title(
-        std::string_view raw_source) const {
+        std::string_view raw_source, std::string_view ore_name) const {
     TranslationStateScope state;
     TranslationWorkScope work;
     const std::string source(raw_source);
     if (source.empty()) return {};
     try {
         TranslationWorkFrame frame("workshop choice title", source);
+        if (!ore_name.empty()) {
+            // The job's inorganic index selects the RAW solid noun. The
+            // formatter's material adjective and the metal it yields are
+            // separate fields with different meanings.
+            std::vector<size_t> origins;
+            const auto ore_caption = "Smelt " + native_text_to_utf8(ore_name) + " ore";
+            if (const auto target = RULESETS.translate_with_origins(
+                    ore_caption, "::menu::smelt", origins))
+                return TranslationResult::translated(source, *target, "workshop-ore");
+            return preserved_item_field(source, "workshop-ore");
+        }
         if (auto memorial = translate_memorial_activity_display(source); memorial.usable())
             return memorial;
         const std::string folded = lower(source);

@@ -3236,7 +3236,7 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
         native_caller, reinterpret_cast<uintptr_t>(source));
     const auto barter_field = native_adventure_barter_field(native_caller);
     const auto workshop_choice_field = native_workshop_choice_field(native_caller);
-    int workshop_choice_right = -1;
+    std::optional<NativeWorkshopChoiceCaption> workshop_choice;
 #ifdef _WIN32
     struct WorkshopChoiceClip {
         graphicst *graphics = nullptr;
@@ -3246,12 +3246,12 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
     if (graphics && source && width == 0 && g_overlay.translation_enabled() &&
             workshop_choice_field != NativeWorkshopChoiceField::None) {
         try {
-            workshop_choice_right = capture_native_workshop_choice_right(
+            workshop_choice = capture_native_workshop_choice(
                 *graphics, source, workshop_choice_field, top_layer);
-            if (workshop_choice_right > graphics->screenx) {
+            if (workshop_choice && workshop_choice->right > graphics->screenx) {
                 choice_clip.graphics = graphics;
                 choice_clip.right = graphics->clipx[1];
-                graphics->clipx[1] = std::min(choice_clip.right, long(workshop_choice_right - 1));
+                graphics->clipx[1] = std::min(choice_clip.right, long(workshop_choice->right - 1));
                 if (capture_clip) (*capture_clip)[1] = std::min((*capture_clip)[1], graphics->clipx[1]);
             }
         } catch (...) {}
@@ -3451,7 +3451,7 @@ static void capture_native_limited_caption_draw(graphicst *graphics, const Nativ
                 travel_building_field, native_caller,
                 first == x ? squad_alias_target : squad_alias_target
                     ? std::optional<std::string>(native_text_to_utf8(visible)) : std::nullopt,
-                std::nullopt, std::nullopt, {}, workshop_choice_right);
+                std::nullopt, std::nullopt, {}, std::move(workshop_choice));
         if (first == x && visible != complete)
             remember_clipped_caption(x, y, visible, complete);
     } catch (...) {}

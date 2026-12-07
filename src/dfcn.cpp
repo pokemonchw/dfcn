@@ -1181,10 +1181,22 @@ struct NativeTextCard {
     bool trade_request_commodity = false;
     bool ellipsize = false;
 };
+enum class NativeWorkshopChoiceField : uint8_t {
+    None, Title, Requirement, Additional,
+};
+struct NativeWorkshopChoiceCaption {
+    NativeWorkshopChoiceField field = NativeWorkshopChoiceField::None;
+    uintptr_t sheet = 0, candidate = 0, supplier = 0;
+    int right = -1;
+    int16_t job_type = -1, material_type = -1;
+    int32_t material_index = -1;
+    std::string ore_name;
+};
 struct WorkshopTaskCard : NativeTextCard {
     bool category = false;
     bool condition_choice = false;
     bool native_choice_title = false;
+    std::string native_ore_name;
     WorkshopTaskCard(NativeTextCard card, bool is_category = false)
         : NativeTextCard(std::move(card)), category(is_category) {}
 };
@@ -2523,9 +2535,6 @@ struct NativeSlabMemorial {
 };
 static std::shared_ptr<const NativeSlabMemorial> capture_native_slab_memorial(
     uintptr_t caller, uintptr_t source, int x, int y);
-enum class NativeWorkshopChoiceField : uint8_t {
-    None, Title, Requirement, Additional,
-};
 static NativeWorkshopChoiceField native_workshop_choice_field(uintptr_t caller);
 
 struct NativeArenaTreeCaption {
@@ -2592,7 +2601,7 @@ struct NativeDrawnTextRow {
     // Keep a proven pre-shortening source with its actual draw. Retained
     // logical frames can outlive the clipping registry's capture epoch.
     std::string complete_source{};
-    int workshop_choice_right = -1; // exclusive native list boundary
+    std::optional<NativeWorkshopChoiceCaption> workshop_choice{};
     // The trade formatter supplies the actual item, before name clipping.
     std::optional<NativeTradeItemCaption> trade_item_caption{};
     std::optional<NativeEmbarkListItem> embark_list_item{};
@@ -3135,7 +3144,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         std::optional<NativeTradeItemCaption> trade_item_caption = std::nullopt,
         std::optional<NativeEmbarkListItem> embark_list_item = std::nullopt,
         std::shared_ptr<const NativeRangedTargetCaption> ranged_target = {},
-        int workshop_choice_right = -1) {
+        std::optional<NativeWorkshopChoiceCaption> workshop_choice = std::nullopt) {
     if (native_private_ui_write_active(graphics)) return;
     const bool character = graphics && graphics == g_native_character_write_graphics;
     const bool display = graphics && graphics == g_native_display_write_graphics;
@@ -3250,7 +3259,7 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
         row.fortress_zone_caption = std::move(fortress_zone_caption);
         row.workshop_task_caption = std::move(workshop_task_caption);
         row.slab_memorial = std::move(slab_memorial);
-        row.workshop_choice_right = workshop_choice_right;
+        row.workshop_choice = std::move(workshop_choice);
         row.arena_tree_caption = std::move(arena_tree_caption);
         row.embark_list_item = std::move(embark_list_item);
         row.uniform_member_right = capture_native_uniform_member_right(native_caller, address, x);
@@ -3422,7 +3431,8 @@ static void remember_native_drawn_text_row(int x, int y, std::string_view source
 #ifdef _WIN32
                 !row.mission_roster_owner.screen &&
 #endif
-                !row.workshop_task_caption && !row.slab_memorial && !row.arena_tree_caption)
+                !row.workshop_task_caption && !row.workshop_choice &&
+                !row.slab_memorial && !row.arena_tree_caption)
             row.picture_frame = capture_native_picture_caption_frame(*graphics, x, y);
         positions.insert(position);
         try {
@@ -5684,10 +5694,11 @@ private:
     void append_fortress_creature_activities(std::vector<std::string> &rows,
         std::vector<Match> &matches, int only_y) const;
     std::vector<WorkshopTaskCard> capture_workshop_task_rows(
-        const std::vector<std::string> &rows) const;
+        const std::vector<std::string> &rows, bool native_only = false) const;
     void append_workshop_task_translations(const WorkshopTaskCard &card,
         std::vector<std::string> &rows, std::vector<Match> &matches, int only_y) const;
-    TranslationResult translate_workshop_choice_title(std::string_view source) const;
+    TranslationResult translate_workshop_choice_title(std::string_view source,
+        std::string_view ore_name) const;
     void layout_workshop_task_rows(SDL_Renderer *renderer);
     std::vector<NativeTextCard> capture_workshop_material_fields(
         const std::vector<std::string> &rows, bool task_detail_only = false) const;
@@ -19510,8 +19521,7 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
     // The chooser owns complete category names and separate task controls.
     // Capture them before caption, item and paragraph readers consume the
     // labels needed to recognize its category column and search field.
-    const auto workshop_choices = local_fortress_hud ? std::vector<WorkshopTaskCard>{}
-        : capture_workshop_task_rows(screen_rows);
+    const auto workshop_choices = capture_workshop_task_rows(screen_rows, local_fortress_hud);
     for (const auto &choice : workshop_choices)
         append_workshop_task_translations(choice, screen_rows, result, only_y);
     const auto mod_list = native_mod_list_layout(*gps_, [&](int x, int y) {

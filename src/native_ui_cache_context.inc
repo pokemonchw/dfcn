@@ -372,6 +372,13 @@ public:
             address(caption.building); address(caption.job);
             rect(caption.box); text(caption.complete_source);
         });
+        optional(input.workshop_choice, [&](const auto &caption) {
+            value(caption.field);
+            address(caption.sheet); address(caption.candidate); address(caption.supplier);
+            value(caption.right); value(caption.job_type);
+            value(caption.material_type); value(caption.material_index);
+            text(caption.ore_name);
+        });
         optional(input.slab_memorial, [&](const auto &memorial) {
             address(memorial.slab); value(memorial.figure_id); value(memorial.right);
             name(memorial.name); text(memorial.creature); value(memorial.caste);
