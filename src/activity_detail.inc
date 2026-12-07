@@ -1,5 +1,6 @@
-// ELF 53.16 0x15c1200 builds one rich-text activity document. Its event
-// caption is a cyan heading; [B] introduces every subsequent native record.
+// The native activity producer builds a cyan heading followed by rich text.
+// The story branch supplies a complete history event, including any breaks
+// and related records the event's formatter appends.
 // Provenance, complete switches and suppliers: data/extracted/activity-detail.
 std::optional<std::string> Overlay::translate_activity_detail_paragraph(
         std::string_view raw, bool heading) const {
@@ -71,8 +72,24 @@ void Overlay::append_activity_detail_matches(std::vector<std::string> &screen_ro
     for (size_t index = 0; index < document->paragraphs.size(); ++index) {
         std::string source = document->paragraphs[index].source;
         size_t last = index;
+        TranslationResult story;
+        if (index == 1 && document->story) {
+            try {
+                if (const auto pieces = translate_history_event(*document->story)) {
+                    std::string target;
+                    for (const auto &piece : *pieces) target += piece.target;
+                    if (!target.empty()) {
+                        source = document->story->native_source;
+                        story = TranslationResult::translated(source, std::move(target), "activity story");
+                        last = document->paragraphs.size() - 1;
+                    }
+                }
+            } catch (const TranslationWorkLimit &) {
+                if (!work.owns_budget()) throw;
+            }
+        }
         const std::string poetic_identity = " " + source;
-        const bool poetry = index > 0 && !is_written_work_description(source) &&
+        const bool poetry = index > 0 && !document->story && !is_written_work_description(source) &&
             (poetic_identity.find(" is a poetic ") != std::string::npos ||
              poetic_identity.find(" is a dramatic poetic form") != std::string::npos ||
              poetic_identity.find(" is a reflective poetic form") != std::string::npos ||
@@ -126,9 +143,12 @@ void Overlay::append_activity_detail_matches(std::vector<std::string> &screen_ro
         TranslationResult translated;
         try {
             if (index == 0) translated = TranslationResult::translated(source, *heading, "activity heading");
+            else if (story.usable()) translated = std::move(story);
             else if (poetry) translated = translate_poetic_form_description_result(source);
-            else if (auto target = translate_activity_detail_paragraph(source))
-                translated = TranslationResult::translated(source, *target, "activity detail");
+            else if (!document->story) {
+                if (auto target = translate_activity_detail_paragraph(source))
+                    translated = TranslationResult::translated(source, *target, "activity detail");
+            }
         } catch (const TranslationWorkLimit &) {
             if (!work.owns_budget()) throw;
             translated = preserve_native_translation(source, "activity detail", false, TranslationStatus::WorkLimited);

@@ -280,8 +280,9 @@ struct NativeHistoryToken {
     int32_t link_type = -1, link_id = -1, link_subid = -1;
 };
 
-// The activity popup uses a markup_text_boxst, with complete retained word
-// objects and native blank-line controls. It is independent of history events.
+// The activity popup retains native words and blank-line controls. A story
+// can attach a history event to the body produced by its formatter.
+struct NativeHistoryDocument;
 struct NativeActivityDetailParagraph {
     std::string source;
     std::vector<NativeHistoryToken> tokens;
@@ -289,6 +290,7 @@ struct NativeActivityDetailParagraph {
 struct NativeActivityDetailDocument {
     int width = 0;
     std::vector<NativeActivityDetailParagraph> paragraphs;
+    std::shared_ptr<const NativeHistoryDocument> story;
 };
 
 #include "native_history_page_data.h"

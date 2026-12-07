@@ -418,22 +418,24 @@ static bool copy_native_history_tokens(const NativeHistoryRichBox *box, size_t b
     return true;
 }
 
+static std::atomic_uintptr_t g_native_activity_detail_box{0};
+static std::shared_ptr<const NativeHistoryDocument> g_native_activity_story;
+
 static std::optional<NativeActivityDetailDocument> native_activity_detail_document(
         const std::unordered_set<uintptr_t> &visible_words) {
     // Read the resident/pet selectors' retained markup, including a popup
     // that was already open before capture. Visible word identities below
     // tie this shared box to the current draws instead of a guessed frame.
     if (visible_words.empty()) return std::nullopt;
-    const uintptr_t base = native_history_profile_base();
+    uintptr_t address = g_native_activity_detail_box.load(std::memory_order_acquire);
+    if (!address) {
+        const uintptr_t base = native_history_profile_base();
 #ifdef _WIN32
-    // PE 53.16: creatures_interfacest+0x180. Both selectors clear this box
-    // at 0x1427fb1/0x14287f9, then pass it in R9 to 0x26b800. The existing
-    // edition binding maps the Steam global to Classic RVA 0x18a04d0.
-    const uintptr_t address = native_reference_address(base, 0x18a6500);
+        address = native_reference_address(base, 0x18a6500);
 #else
-    // ELF selectors pass this box to 0x15c1200 at 0x204e655/0x204f1e5.
-    const uintptr_t address = base ? native_reference_address(base, 0x26fb2f8 - 0x400000) : 0;
+        address = native_reference_address(base, 0x26fb2f8 - 0x400000);
 #endif
+    }
     NativeHistoryRichBox box{};
     if (!address || !native_history_copy(address, box) ||
             !box.words.valid(16384) || box.words.size() == 0 ||
@@ -446,6 +448,15 @@ static std::optional<NativeActivityDetailDocument> native_activity_detail_docume
             })) return std::nullopt;
     NativeActivityDetailDocument document;
     document.width = box.current_width;
+    std::shared_ptr<const NativeHistoryDocument> story;
+    {
+        std::lock_guard<std::mutex> lock(g_native_history_mutex);
+        story = g_native_activity_story;
+    }
+    size_t story_begin = words.size();
+    if (story && story->owner == address && story->tokens.size() < words.size())
+        story_begin = words.size() - story->tokens.size();
+    else story.reset();
     NativeActivityDetailParagraph paragraph;
     size_t bytes = 0;
     const auto flush = [&] {
@@ -463,6 +474,12 @@ static std::optional<NativeActivityDetailDocument> native_activity_detail_docume
         if (!word || !native_history_copy_string(word, token.source) ||
                 !native_history_copy(word + offsetof(NativeHistoryRichWord, red), fields)) return std::nullopt;
         if (fields.flags & 7) flush(); // Native [R], [B] and [P] controls.
+        if (story && index >= story_begin) {
+            const auto &captured = story->tokens[index - story_begin];
+            if (captured.identity != word || captured.source != token.source ||
+                    (index == story_begin && (!(fields.flags & 2) || document.paragraphs.size() != 1)))
+                story.reset();
+        }
         if (token.source.empty()) continue;
         if (fields.x < 0 || fields.y < 0 || fields.x > 262144 || fields.y > 262144 ||
                 token.source.size() > 262144 - bytes) return std::nullopt;
@@ -482,6 +499,7 @@ static std::optional<NativeActivityDetailDocument> native_activity_detail_docume
         paragraph.tokens.push_back(std::move(token));
     }
     flush();
+    document.story = std::move(story);
     return document.paragraphs.size() >= 2
         ? std::optional<NativeActivityDetailDocument>(std::move(document)) : std::nullopt;
 }
@@ -560,6 +578,48 @@ static void capture_native_history_sentence_range(void *event, NativeString *sou
 static void capture_native_history_sentence(void *event, NativeString *source,
         void *context, bool translated, bool glyphs_only) {
     capture_native_history_sentence_range(event, source, context, translated, glyphs_only, 0);
+}
+
+static void capture_native_activity_heading(NativeHistoryRichBox *box, const NativeString *source) {
+    NativeHistoryCallbackScope scope;
+    if (reinterpret_cast<uintptr_t>(box) == g_native_activity_detail_box.load(std::memory_order_acquire)) {
+        std::lock_guard<std::mutex> lock(g_native_history_mutex);
+        g_native_activity_story.reset();
+    }
+    g_real_native_history_append(box, source);
+}
+
+static void capture_native_activity_story(NativeHistoryRichBox *box, const NativeString *source) {
+    NativeHistoryCallbackScope scope;
+    NativeHistoryPending captured;
+    size_t before = SIZE_MAX;
+    try {
+        captured = std::exchange(pending_native_history(), {});
+        std::string_view text;
+        // The activity producer copies the sentence into a separate [B]
+        // string immediately before appending it to this box.
+        if (reinterpret_cast<uintptr_t>(box) == g_native_activity_detail_box.load(std::memory_order_acquire) &&
+                captured.event && captured.generation ==
+                    g_native_history_capture_generation.load(std::memory_order_acquire) &&
+                native_string_view(source, &text, kNativeHistorySourceLimit + 3) &&
+                text.starts_with("[B]") && text.substr(3) == captured.native_source)
+            before = native_history_word_count(box);
+    } catch (...) {}
+    g_real_native_history_append(box, source);
+    if (before == SIZE_MAX) return;
+    try {
+        if (!native_history_tree_within_limits(*captured.event)) return;
+        auto story = std::make_shared<NativeHistoryDocument>();
+        if (!copy_native_history_tokens(box, before, story->tokens) || story->tokens.empty()) return;
+        story->owner = reinterpret_cast<uintptr_t>(box);
+        story->event = std::move(*captured.event);
+        story->native_source = std::move(captured.native_source);
+        std::lock_guard<std::mutex> lock(g_native_history_mutex);
+        g_native_history_sequence = g_native_history_sequence == UINT64_MAX
+            ? 1 : g_native_history_sequence + 1;
+        story->sequence = g_native_history_sequence;
+        g_native_activity_story = std::move(story);
+    } catch (...) {}
 }
 
 static void capture_native_history_append(NativeHistoryRichBox *box, const NativeString *source) {
@@ -722,6 +782,53 @@ struct NativeHistoryProfile {
     void **legends_render_slot = nullptr;
     std::vector<NativeCall> calls;
 };
+
+static uintptr_t bind_native_activity_story(NativeHistoryProfile &profile) {
+    struct Calls {
+        uintptr_t heading, sentence, body, box;
+    };
+#ifdef _WIN32
+    // Each row is a native RVA tuple from the resident/pet selectors and
+    // their shared activity producer. Match the original append destination
+    // and the paragraph virtual call in the running image.
+    constexpr Calls layouts[] = {
+        {0x26f852, 0x270edc, 0x270eff, 0x18c8550},
+        {0x26d1f2, 0x26e87c, 0x26e89f, 0x18c2520},
+        {0x26b922, 0x26cfac, 0x26cfcf, 0x18a6500},
+        {0x2694e2, 0x26ab6c, 0x26ab8f, 0x18a04d0},
+    };
+#else
+    const Calls layouts[] = {{
+        native_reference_va(0x15c1392), native_reference_va(0x15c318b),
+        native_reference_va(0x15c31af), native_reference_va(0x26fb2f8),
+    }};
+#endif
+    const uintptr_t append = reinterpret_cast<uintptr_t>(profile.append);
+    const auto appends = [&](uintptr_t site) {
+        std::array<unsigned char, 5> bytes{};
+        int32_t displacement = 0;
+        if (!site || !native_history_copy_bytes(profile.base + site, bytes.data(), bytes.size()) ||
+                bytes.front() != 0xe8) return false;
+        std::memcpy(&displacement, bytes.data() + 1, sizeof(displacement));
+        return profile.base + site + bytes.size() + displacement == append;
+    };
+    const std::vector<unsigned char> virtual_call{0xff, 0x90, 0xd0, 0x00, 0x00, 0x00};
+    for (const auto &layout : layouts) {
+        std::array<unsigned char, 6> bytes{};
+        if (!layout.box || !layout.sentence || !appends(layout.heading) || !appends(layout.body) ||
+                !native_history_copy_bytes(profile.base + layout.sentence, bytes.data(), bytes.size()) ||
+                !std::equal(bytes.begin(), bytes.end(), virtual_call.begin())) continue;
+        profile.calls.push_back({layout.heading, append - profile.base,
+            reinterpret_cast<const void *>(&capture_native_activity_heading)});
+        profile.calls.push_back({layout.sentence, 0,
+            reinterpret_cast<const void *>(&capture_native_history_sentence), {}, virtual_call});
+        profile.calls.push_back({layout.body, append - profile.base,
+            reinterpret_cast<const void *>(&capture_native_activity_story)});
+        return profile.base + layout.box;
+    }
+    return 0;
+}
+
 #include "native_history_legends.inc"
 #include "native_mission_report.inc"
 #include "native_performance_form_description.inc"
@@ -746,6 +853,11 @@ static bool uninstall_native_history_hooks() {
     g_real_native_history_building_label = nullptr;
     g_native_history_box = nullptr;
     g_native_history_sentence_slot = 0;
+    g_native_activity_detail_box.store(0, std::memory_order_release);
+    {
+        std::lock_guard<std::mutex> lock(g_native_history_mutex);
+        g_native_activity_story.reset();
+    }
     g_native_history_capture_generation.fetch_add(1, std::memory_order_acq_rel);
     clear_native_history_legends();
     clear_native_history_documents();
@@ -771,6 +883,7 @@ static bool install_native_history_hooks() {
     g_real_native_history_append = profile.append;
     g_real_native_history_layout = profile.layout;
     g_real_native_history_draw = profile.draw;
+    g_native_activity_detail_box.store(bind_native_activity_story(profile), std::memory_order_release);
     if (!g_native_history_hooks.install(profile.base, profile.calls, "Native history calls")) {
         uninstall_native_history_hooks();
         return false;
