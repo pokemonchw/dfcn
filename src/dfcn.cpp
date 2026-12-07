@@ -8755,9 +8755,9 @@ void Overlay::run_settings_menu_action(int action) {
                 SDL_HINT_OVERRIDE) != SDL_TRUE)
             log_line("ERROR", "Settings menu: cannot request core reload");
         break;
-    case 6: native_mouse_coordinates_toggle(); break;
-    case 7: native_map_preview_toggle(); break;
-    case 8: native_riding_open(); break;
+    case 7: native_mouse_coordinates_toggle(); break;
+    case 8: native_map_preview_toggle(); break;
+    case 9: native_riding_open(); break;
     }
 }
 
@@ -45432,6 +45432,7 @@ static void native_settings_menu_release();
 #include "native_hooks.inc"
 #include "native_text_editor_render.inc"
 #include "native_blueprint_export.inc"
+#include "native_game_info_export.inc"
 #include "native_settings_menu.inc"
 #include "native_journal_action.inc"
 #include "native_mouse_coordinates.inc"
