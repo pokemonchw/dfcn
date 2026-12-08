@@ -1,6 +1,6 @@
 # Mod 简体中文汉化扩展
 
-目前公开提供 8 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
+目前公开提供 9 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
 
 | 原模组 | 汉化数据 |
 | --- | --- |
@@ -12,12 +12,15 @@
 | [Mcnuggy's Mythical Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3010868752) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3828679581) |
 | [Item Tagger](https://steamcommunity.com/sharedfiles/filedetails/?id=3745671482) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487) |
 | [万邦生息（Living Realms）](https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491) |
+| [矮人低语者（Dwarf Whisperer）](https://steamcommunity.com/sharedfiles/filedetails/?id=3851402010) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3853164969) |
 
 Dwarvemon 与 Dwarvemon Beta 各有完整的汉化数据。Entity Type、Entity All 提供各自模组名称与文明配置简介的翻译，生物和物品译文由 Dwarvemon 汉化数据提供。
 
 Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文，需同时安装原模组、DFHack 与 DFCN 汉化核心。随包提供的性能兼容脚本由 DFHack 自动加载，减少生成手册时重复遍历世界历史和查询脚本的等待；本地安装需保留包含 `scripts_modinstalled` 的整个 mod 文件夹。
 
 万邦生息汉化包涵盖世界见闻、贸易情报、要塞声誉、地图助手、商路、账本、订单与运输委托。运行需要 DFHack 和支持独立提示框图层的 DFCN 汉化核心，创建世界时需启用 Living Realms。[包内说明](living-realms-zh-hans/content/README.zh-CN.md)
+
+矮人低语者汉化包涵盖工作、军事、社交、居民概况、个人档案和自定义专精。需安装 DFHack、Dwarf Whisperer 和 DFCN 汉化核心，已有要塞可使用。[包内说明](dwarf-whisperer-zh-hans/content/README.zh-CN.md)
 
 其余 16 个汉化数据包已下架（设为私密），本地资源与源码目录保留。[mod汉化扩展数据合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3815793930)也已设为私密。以下链接仅保留发布记录。
 

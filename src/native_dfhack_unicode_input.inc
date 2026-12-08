@@ -61,6 +61,16 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
                 api.pushstring(state, "1");
                 api.rawset(state, 6);
             }
+        } else if (op == "translate" && g_overlay.translation_enabled() && extensions::enabled()) {
+            api.rawgeti(state, 6, 2);
+            const auto source = native_dfhack_overlay_lua_string(state, -1, 4096);
+            if (source) {
+                if (const auto target = g_overlay.exact_literal_translation(*source)) {
+                    api.pushstring(state, "result");
+                    api.pushstring(state, target->c_str());
+                    api.rawset(state, 6);
+                }
+            }
         }
         return;
     }

@@ -1641,8 +1641,10 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
             if ((!extensions::enabled() && !inside_popup) || !stack.getstack(state, 1, &painter) ||
                     !stack.getinfo(state, "S", &painter)) return;
             const auto path = native_dfhack_lua_text(painter.source, 32768);
-            if (!path || !native_dfhack_lua_source_key(*path).ends_with(
-                    "/scripts_modinstalled/internal/dfcn-living-realms/painter.lua") ||
+            if (!path) return;
+            const auto source = native_dfhack_lua_source_key(*path);
+            if ((!source.ends_with("/scripts_modinstalled/internal/dfcn-living-realms/painter.lua") &&
+                 !source.ends_with("/scripts_modinstalled/internal/dfcn-dwarf-whisperer/painter.lua")) ||
                     !native_dfhack_overlay_local(state, painter, "display_list")) return;
             auto data = native_dfhack_overlay_lua_string(state, -1, 1024 * 1024);
             if (!data || data->empty()) return;

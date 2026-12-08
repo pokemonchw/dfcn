@@ -1,0 +1,10 @@
+{
+  "appid": 975370,
+  "title": "矮人低语者（Dwarf Whisperer）简体中文扩展包",
+  "description_file": "workshop/dwarf-whisperer-zh-hans/description.bbcode.txt",
+  "content_folder": "workshop/dwarf-whisperer-zh-hans/content",
+  "preview_file": "workshop/dwarf-whisperer-zh-hans/preview.png",
+  "tags": ["mod", "translation", "Chinese"],
+  "visibility": 0,
+  "required_items": [3851402010, 3811193379]
+}

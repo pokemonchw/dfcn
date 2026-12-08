@@ -1,0 +1,5 @@
+schema = 1
+id = "dwarf-whisperer-zh-hans"
+language = "zh-Hans"
+name = "矮人低语者（Dwarf Whisperer）简体中文扩展包"
+translations = "dfcn/translations.tsv"

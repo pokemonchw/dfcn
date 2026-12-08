@@ -1,0 +1,4 @@
+Sauoros 的 Dwarf Whisperer 简体中文扩展。可用中文查看工作、军事、社交和居民概况，打开矮人档案，编辑自定义专精，并阅读批量分派、传统模式切换与恢复游戏工作组的确认提示。
+
+[h2]使用方法[/h2]
+安装 DFHack 和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379]DFCN 汉化核心[/url]。订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851402010]Dwarf Whisperer 原模组[/url]和本扩展后，可在已有要塞中使用。DFHack 会自动读取两个模组的脚本。

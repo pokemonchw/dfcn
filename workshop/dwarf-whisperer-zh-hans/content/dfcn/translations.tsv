@@ -1,0 +1,9 @@
+# Workshop metadata and DFHack launcher text. In-game fields use the local catalog.
+Dwarf Whisperer	矮人低语者	l
+Dwarf Whisperer (DFHack)	矮人低语者（DFHack）	l
+Dwarf Whisperer (DFHack) - a Dwarf Therapist-style labor manager	矮人低语者（DFHack）· Dwarf Therapist 风格的工作管理器	l
+The one who whispers in dwarves' ears. An independent mod inspired by Dwarf Therapist, inside the game: one button to see all your dwarves, who is good at what, assign jobs with a click, and jump to them. Requires DFHack.	受 Dwarf Therapist 启发的游戏内工作管理器。可一键查看矮人及其所长、分派工作，也可跳转到矮人的位置。需要 DFHack。	lP
+DFHack GUI Overlay control: Icone Dwarf Whisperer sur l'ecran de la forteresse : liste des nains, competences, profils.||I|0|-1|0	在要塞界面添加矮人低语者入口，可查看居民、技能和档案。|	l
+DFHack help: Icone Dwarf Whisperer sur l'ecran de la forteresse : liste des nains, competences, profils.	在要塞界面添加矮人低语者入口，可查看居民、技能和档案。	l
+DFHack output: Whisperer : aucune forteresse chargee.	矮人低语者：尚未载入要塞。	l
+DFHack output: Dwarf Whisperer : aucune forteresse chargee.	矮人低语者：尚未载入要塞。	l
