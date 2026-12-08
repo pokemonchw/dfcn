@@ -37,7 +37,10 @@ static std::optional<NativeAnnouncementPopup> native_announcement_popup(uintptr_
         return std::move(popup);
     };
     if (!native_history_copy_string(native_history_vector_at(queue, 0), popup.source) ||
-            popup.source.empty()) return std::nullopt;
+            popup.source.empty()) {
+        popup.source.clear();
+        return unreadable_body();
+    }
     if (box.max_y < 0 || box.current_width <= 0 || box.current_width > 1000 ||
             !box.words.valid(16384) || !box.words.size()) return unreadable_body();
     for (size_t at = 0; at < box.words.size(); ++at) {

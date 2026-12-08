@@ -234,6 +234,11 @@ std::optional<std::string> Overlay::translate_complete_announcement(
     // BERSERK_CITIZEN and CITIZEN_LOST_TO_STRESS.
     const bool mood_record = native_type == 85 || native_type == 91 ||
         native_type == 92 || native_type == 96 || native_type == 182;
+    // MEGABEAST_ARRIVAL, WEREBEAST_ARRIVAL and BEAST_AMBUSH append the entire
+    // caste description. The modal queue retains the same construction as text.
+    const bool beast_arrival = (native_type >= 93 && native_type <= 95) ||
+        (native_type < 0 && (source.ends_with(" has come!") ||
+            source.find(" has come! ") != std::string_view::npos));
     // SOMEBODY_GROWS_UP owns its name and post-growth unit label. Text-only
     // callers retain the same existing growth-constructor boundary. A CJK
     // nickname must not let the rumor rule "{person} has {book}." claim the
@@ -244,6 +249,8 @@ std::optional<std::string> Overlay::translate_complete_announcement(
     const bool owned_scope_record = combat_record || growth_record;
     std::string_view native_scope;
     if (combat_record) native_scope = "sentence";
+    else if (beast_arrival)
+        native_scope = "attack-notice";
     else if (native_type == 301)
         native_scope = "fortress-arrival";
     else if (native_type == 86 || native_type == 104 || growth_record)
@@ -263,8 +270,8 @@ std::optional<std::string> Overlay::translate_complete_announcement(
         };
         if (mood_record || native_type < 0)
             if (auto target = translate_owned("strange-mood")) return target;
-        if (native_type == 86)
-            if (auto target = translate_owned("fortress-announcement")) return target;
+        if (native_type == 86 || beast_arrival)
+            if (auto target = translate_owned(native_scope)) return target;
         if (auto target = native_journal_translation(block)) {
             for (unsigned char ch : *target)
                 if ((ch & 0xc0) != 0x80) translated_colors.push_back(colors.front());

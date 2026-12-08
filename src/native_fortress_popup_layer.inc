@@ -8,20 +8,20 @@ static NativeAnnouncementPopup g_native_fortress_popup;
 static SDL_Rect g_native_fortress_popup_frame{};
 static constexpr int kNativeMadeArtifact = 86;
 
-static bool native_fortress_artifact_popup(std::string_view raw_source) {
-    const auto source = native_announcement_display_source(raw_source);
+static int native_fortress_popup_translation_type(std::string_view source) {
     // The popup queue stores only strings. Match the complete producer's
     // artifact-name/item boundary, including its empty creator form.
     constexpr std::string_view verb = "has created ";
     size_t name = verb.size();
     if (!source.starts_with(verb)) {
         const auto predicate = source.find(" has created ");
-        if (predicate == std::string::npos) return false;
+        if (predicate == std::string_view::npos) return -1;
         name = predicate + 1 + verb.size();
     }
     const auto item = source.find(", a ", name);
-    return item != std::string::npos && item > name &&
-        source.find('!', item + 4) != std::string::npos;
+    if (item != std::string_view::npos && item > name &&
+            source.find('!', item + 4) != std::string_view::npos) return kNativeMadeArtifact;
+    return -1;
 }
 
 static void native_fortress_popup_begin_frame() {
@@ -47,7 +47,15 @@ static void native_fortress_popup_draw(uintptr_t manager, int32_t left, int32_t 
         if (!manager || !gps || !gps->screen || !gps->screen_top ||
                 g_native_fortress_popup_write_graphics) return false;
         auto popup = native_announcement_popup(manager);
-        if (!popup || !native_fortress_artifact_popup(popup->source)) return false;
+        if (!popup) return false;
+        // The embark introduction has its own document layout on the native grid.
+        // Every other queue entry shares this renderer and its modal input owner.
+        const auto source = native_announcement_display_source(popup->source);
+        if ((source.ends_with("Strike the earth!") &&
+                source.find(" Outpost: You have arrived.") != std::string::npos) ||
+            (source.ends_with("Will you strike the earth again?") &&
+                source.find(" Outpost Revisited: You have returned.") != std::string::npos))
+            return false;
         // Use the renderer's own integer midpoint and portrait reservation.
         // The hitbox uses these same native coordinates in the feed handler.
         const int center = static_cast<int>((int64_t(left) + right) / 2);
@@ -57,7 +65,7 @@ static void native_fortress_popup_draw(uintptr_t manager, int32_t left, int32_t 
             std::max(rows, popup->portrait ? 10 : 0)};
         const auto visible = native_notification_visible_bounds(*gps,
             frame.x, frame.y, int64_t(frame.x) + frame.w - 1, frame.y + frame.h - 1);
-        if (!visible) return false;
+        if (!visible || !NativeDfhackLayerNativeRenderer::current().sdl) return false;
         layer.foreground.prepare(*gps);
         native_ui_detach_map_output(*layer.foreground.graphics());
         layer.foreground.clear(*visible);
@@ -160,8 +168,9 @@ void Overlay::render_native_fortress_popup_layer(SDL_Renderer *renderer) {
         SDL_Rect text{};
         if (SDL_IntersectRect(&body, &visible, &text) && !popup.words.empty()) {
             std::vector<int> colors;
-            if (const auto target = translate_announcement_popup_body(
-                    popup, colors, kNativeMadeArtifact)) {
+            const int type = native_fortress_popup_translation_type(
+                native_announcement_display_source(popup.source));
+            if (const auto target = translate_announcement_popup_body(popup, colors, type)) {
                 std::vector<std::string> rows(graphics->dimy);
                 std::vector<Match> spans;
                 for (int y = text.y; y < text.y + text.h; ++y) {
@@ -177,6 +186,9 @@ void Overlay::render_native_fortress_popup_layer(SDL_Renderer *renderer) {
                     right, right, colors, false, text.x);
             }
         }
+    } catch (...) { matches.clear(); }
+
+    try {
         const int center = (frame.x * 2 + frame.w - 1) / 2;
         const int x = center - 1, y = frame.y + frame.h - 3;
         if (x >= visible.x && x + 4 <= visible.x + visible.w &&
@@ -198,7 +210,7 @@ void Overlay::render_native_fortress_popup_layer(SDL_Renderer *renderer) {
                 }
             }
         }
-    } catch (...) { matches.clear(); }
+    } catch (...) {}
 
     {
         NativeDfhackLayerRendererGrid input(layer.native_renderer, *graphics);
