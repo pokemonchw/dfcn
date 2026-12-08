@@ -1,4 +1,4 @@
-# Living Realms 0.4.0 (3848401900). Gameplay text is scoped to the mod in the accompanying JSON catalogs.
+# Living Realms (3848401900). Gameplay text is scoped to the mod in the accompanying JSON catalogs.
 Living Realms	万邦生息	l
 Every site in the world works its own land, sets its own prices and trades what it makes along real roads. Requires DFHack.	世界各地的聚落耕作自己的土地，按供需定价，并沿实际商路交易本地产物。需要 DFHack。	lP
 Every town, fortress and hamlet in your world works its own land, makes real goods, pays its people and trades along real roads. Merchant houses send convoys with real cargo, prices follow supply and demand, every realm mints its own coin, and your fortress trades, borrows, takes orders and sends convoys of its own. Requires DFHack. Start a new world with Living Realms in its mod list. Before removing the mod from a world, switch the economy off on the Living Realms tab of the settings window and save.	城镇、要塞和村庄会耕种土地、生产货物、支付工钱，并沿实际商路贸易。商行派遣满载实货的运输队，物价随供需涨落，各邦自行铸币。要塞可以贸易、借贷、接单，也可以派出自己的运输队。需要 DFHack。请在创建世界时启用 Living Realms。从世界中移除原模组前，需在设置的「万邦生息」页关闭经济功能并保存。	lP
@@ -19,6 +19,8 @@ DFHack GUI Overlay control: Shows the broker's notes of Living Realms in the tra
 DFHack help: Shows the broker's notes of Living Realms in the trade window.	在交易窗口中显示万邦生息的交易员手记。	l
 DFHack GUI Overlay control: Shows the news of Living Realms and the coin of the realms on the world map.||I|0|-1|0	在世界地图上显示万邦生息的世界见闻和各邦货币。|	l
 DFHack help: Shows the news of Living Realms and the coin of the realms on the world map.	在世界地图上显示万邦生息的世界见闻和各邦货币。	l
+DFHack GUI Overlay control: Opens the world map on your fort, finds places by name and tells of what you choose on it.||I|0|-1|0	打开世界地图时定位到要塞，按名称查找地点并显示选择的地点详情。|	l
+DFHack help: Opens the world map on your fort, finds places by name and tells of what you choose on it.	打开世界地图时定位到要塞，按名称查找地点并显示选择的地点详情。	l
 DFHack help: Runs the Living Realms mod in the loaded fortress.	在当前要塞运行万邦生息。	l
 DFHack help: Living Realms starts by itself in every world that was made with the mod. Run the command to see what the mod is doing; its first line names the version of the mod's files that run. Disabling it stops the mod in the loaded world, which then plays as it does without the mod: what the mod changed in the game is put back. Enabling it starts the mod again.	在创建时启用了原模组的世界中，万邦生息会自动启动。输入 living-realms 可查看运行情况，首行显示正在使用的文件版本。停用时会撤销模组对当前世界的改动，恢复原版玩法。再次启用可继续运行。	l
 DFHack help: Each part of the mod can also be switched on and off by itself, on the page Living Realms in the game's settings window or with its own command, such as living-realms-economy.	可在游戏设置的「万邦生息」页独立切换各项功能，也可使用各自的命令，例如 living-realms-economy。	l
@@ -76,6 +78,7 @@ DFHack output: ; in winter none can be reached	，冬季无集市可达	l
 DFHack output: ; in winter site {d}, {s} days away	，冬季最近的是聚落{d1}，距此{s1}天	l
 DFHack output: , and {s} in winter	，冬季为{s1}天	l
 DFHack output: site {d} for civilization {d}	文明{d2}的聚落{d1}	l
+DFHack output: site {d} for civilization {d}, by word	文明{d2}的聚落{d1}（依贸易情报确定）	l
 DFHack output: realm {d} by {d}	邦国{d1}的货币由{d2}家持有	l
 DFHack output value: missing	缺失	l
 DFHack output value: damaged	损坏	l
@@ -83,6 +86,28 @@ DFHack output value: Economy	经济	l
 DFHack output value: economy	经济	l
 DFHack output value: Logistics	物流	l
 DFHack output value: logistics	物流	l
+DFHack output value: quality of made goods	制作品质	l
+DFHack output value: Quality of made goods	制作品质	l
+DFHack output value: trade reports	贸易情报	l
+DFHack output value: the helpers of the world map	世界地图助手	l
+DFHack output value: World map helpers	世界地图助手	l
+DFHack output value: the levels of quality of made items and what each is worth	制作品质等级及其价值	l
+DFHack output value: by word	依贸易情报确定	l
+DFHack output: Word: no site has begun to hear word of others yet.	贸易情报：暂时没有聚落收到其他地方的情报。	l
+DFHack output: Word: {d} {s} word and {d} {s} of other places, at most {d} at one site.	贸易情报：{d1}处聚落收到情报，合计掌握外地情报{d2}份，单个聚落最多{d3}份。	l
+DFHack output: Word: {d} {s} word; since the load {d} {s} began to hear word, {d} {s} at a market, {d} {s} came home with word and {d} {s} told of streets.	贸易情报：{d1}支运输队携带情报。载入以来，{d2}处聚落开始收到情报，有{d3}次市场交易带来情报，{d4}支运输队带回情报，{d5}批移民带来街头见闻。	l
+DFHack output: Word: {d} {s} known for fine work in {s} neighborhood, {d} throughout {s} realm, {d} in other realms and {d} far and wide.	贸易情报：精品闻名于近邻的有{d1}处，传遍本邦的有{d2}处，远传他邦的有{d3}处，广传各邦的有{d4}处。	l
+DFHack output: Word: the fort holds {d} {s} of other places.	贸易情报：要塞掌握外地情报{d1}份。	l
+DFHack output: Word: the fort holds no word of other places yet.	贸易情报：要塞尚无其他地方的情报。	l
+DFHack output: Word: since the load the fort heard merchants {d} {s} and migrants {d} {s}, and merchants took word of it away {d} {s}.	贸易情报：载入以来，要塞从商人处得到消息{d1}次，从移民处得到消息{d2}次，商人带走本地情报{d3}次。	l
+DFHack output: Word: {d} {s} on {s} way home with word of the fort.	贸易情报：{d1}支商队正带着要塞的情报返乡。	l
+DFHack output: Depot: the season between two arrivals of civilization {d} is {d} days, not {d}: the largest word of the fort's market among its houses is of size {d}.	贸易站：文明{d1}的来访间隔从{d3}天缩短到{d2}天，其商行掌握的要塞市场情报最高规模为{d4}。	l
+DFHack output: Depot: a convoy of site {d}, a guest, {s}.	贸易站：来访的聚落{d1}运输队{s1}。	l
+DFHack output: Depot: {d} {s} of guests sent to the fort since the load.	贸易站：载入以来已有{d1}支来宾运输队出发前往要塞。	l
+DFHack output: Convoys: {d} on the road with {d} {s}, {d} {s} and {d} {s}, carrying goods worth {d} and {d} in coin; {d} left with {d} {s} and {d} came home since the load, and {d} of their people died of hunger.	运输队：{d1}支在途，有{d2}头牲畜、{d3}辆货车和{d4}人，货值{d5}，携币{d6}。载入以来有{d7}支运输队共{d8}人出发，{d9}支返乡，途中饿死{d10}人。	l
+DFHack output: Depot: {d} {s} laid out at the depot since the load: {d} {s} of the game's goods kept, {d} made, {d} {s} taken away, {d} {s} laid out; the last took {s} ms on {d} {s}.	贸易站：载入以来卸下{d1}批货。保留原版货物{d2}份，新建{d3}件，移走{d4}件，摆出{d5}枚钱币。最近一次用{d6}帧、{s5}毫秒。	l
+DFHack output: Depot: since the load {d} {s} home with what left with {s} merchants: {d} {s} of goods, {d} {s} and other things worth {d}; {d} {s} of theirs stayed behind.	贸易站：载入以来有{d1}支队伍带着实际离站货物返乡，包括{d2}份货物、{d3}枚钱币和价值{d4}的其他物品。另有{d5}件物品留在要塞。	l
+DFHack output: Depot: {d} {s} of {s} lost at the fort, other than to merchants.	贸易站：除被商人带走的以外，要塞共损失{d1}枚{s2}钱币。	l
 DFHack output: has called for its merchants	已召集商人	l
 DFHack output: has its merchants at the fort	的商人已抵达要塞	l
 DFHack output: has its cargo laid out at the depot	已在贸易站卸下货物	l

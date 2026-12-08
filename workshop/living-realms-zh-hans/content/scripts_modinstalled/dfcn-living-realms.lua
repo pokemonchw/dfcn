@@ -1,8 +1,6 @@
 --@ module = true
 local folder = debug.getinfo(1,'S').source:gsub('^@',''):gsub('\\','/'):match('^(.*)/scripts_modinstalled/')
 if not folder then return end
-local display_revision=6
-if realm_compat and realm_compat.display_only==display_revision then return end
 local json = require('json')
 local function read(name) return json.decode_file(folder..'/dfcn/'..name..'.zh-Hans.json') end
 local vocabulary = read('vocabulary')
@@ -11,7 +9,7 @@ local project = reqscript('internal/dfcn-living-realms/projection').new(read('li
 local name_translation = reqscript('internal/dfcn-living-realms/names').translated
 local render = reqscript('internal/dfcn-living-realms/painter').recorder(project)
 local prefix = 'internal/living-realms/'
-local pages = {settings_page=true, ledger_page=true, world_page=true, trade_page=true,
+local pages = {settings_page=true, ledger_page=true, world_page=true, world_helpers_page=true, trade_page=true,
     convoy_page=true, meeting_page=true, orders_page=true}
 
 -- Retire the previous package's accessor wrappers, including those already
@@ -61,7 +59,7 @@ if legacy or previous_display then
 end
 realm_compat=realm_compat or {}
 local state=realm_compat
-state.display_only=display_revision
+state.display_only=true
 state.installed=state.installed or setmetatable({}, {__mode='k'})
 local function wrap(env,key,decorate)
     local old=env[key]
@@ -144,7 +142,11 @@ local function register_layout(env)
     wrap(env,'clipped',function(clip)
         return function(text,width)
             local english=clip(text,width)
-            if english~=text then project.remember(english,translated(text)) end
+            if english~=text then
+                local name=project.name(text)
+                if name then project.remember(english,name)
+                else project.remember(english,translated(text)) end
+            end
             return english
         end
     end)
@@ -210,6 +212,37 @@ local function register_page(class)
         end
     end)
 end
+local function register_finder(class)
+    wrap(class,'find',function(original)
+        return function(view,text)
+            original(view,text)
+            for i,match in ipairs(view.found) do
+                local source=view.lines[i].spans[2].text:sub(3)
+                local name=match.name
+                local prefix=name..', '
+                local shown,details
+                if source:sub(1,#prefix)==prefix then
+                    shown,details=name,source:sub(#prefix+1)
+                else
+                    shown,details=source:match('^(.-), (.+)$')
+                end
+                if shown then
+                    local detail=translated(details)
+                    if not detail then
+                        local kind,distance=details:match('^(.-), (.+)$')
+                        local first,last=translated(kind),translated(distance)
+                        if first and last then detail=first..'，'..last end
+                    end
+                    if detail then
+                        local label=project.name(match.entry.names[1]) or translated(shown) or shown
+                        if not utf8.len(label) then label=dfhack.df2utf(label) end
+                        project.remember(source,label..'，'..detail)
+                    end
+                end
+            end
+        end
+    end)
+end
 function attach_realms(name,env)
     if type(env)~='table' or name:sub(1,#prefix)~=prefix then return end
     local key=name:sub(#prefix+1)
@@ -246,6 +279,7 @@ function attach_realms(name,env)
         end)
     elseif pages[key] and env.Page then
         register_page(env.Page)
+        if key=='world_helpers_page' then register_finder(env.Page) end
         if env.RoadPage then register_page(env.RoadPage) end
     end
 end

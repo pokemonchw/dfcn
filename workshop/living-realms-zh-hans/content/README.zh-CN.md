@@ -1,6 +1,6 @@
 # 万邦生息 · Living Realms 简体中文扩展包
 
-本包对应 Render 的 Living Realms 0.4.0（工坊项目 3848401900，数字版本 4）。中文页面包括模组设置、世界新闻、各邦货币、商路、联络员会谈、要塞账本、交易员手记、交货订单、运输委托和在途任务。悬停词条解释沿用原模组的界面。聚落与邦国的生成名按存档中的构词和 DFCN 名称词表显示中文。商行以所在地命名时沿用该地的译名。
+本包为 Render 的 Living Realms 提供简体中文。可以用中文查看世界见闻、贸易情报、要塞声誉、各邦货币和商路，使用世界地图助手，翻阅要塞账本和交易员手记，处理交货订单与运输委托。模组设置、联络员会谈、术语解释和帮助也有译文。聚落与邦国的生成名按存档中的构词和 DFCN 名称词表显示中文，商行以所在地命名时沿用该地译名。
 
 运行需要 DFHack、DFCN 汉化核心，以及在世界模组列表中启用的 Living Realms。安装 ZIP 时，将其中完整的 `dfcn_living_realms_zh_hans` 文件夹解压到游戏使用的用户数据目录的 `mods` 下。汉化包本身无需加入世界模组列表。[Living Realms 原模组](https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900) · [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)
 

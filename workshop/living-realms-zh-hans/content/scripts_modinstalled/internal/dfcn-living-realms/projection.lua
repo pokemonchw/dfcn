@@ -26,6 +26,9 @@ function new(catalog, vocabulary, report)
     function api.remember_name(source,target)
         if source and target then named[source]=target end
     end
+    function api.name(source)
+        return named[source]
+    end
     function api.remember(source, target)
         if not target or source == target or source == '' then return end
         if not current[source] then count = count + 1 end
@@ -65,6 +68,7 @@ function new(catalog, vocabulary, report)
     end
     local function sentence(source)
         local target=exact(source) or exact((source:gsub('^%u',string.lower)))
+            or exact((source:gsub('^%l',string.upper)))
         if target then return value_of(target) end
         local body=source:match('^(.-)%.$')
         if body then
@@ -78,6 +82,11 @@ function new(catalog, vocabulary, report)
         if target then return target end
         target=sentence(source)
         if target then return target end
+        local date,age=source:match('^(.-) (%([^()]+%))$')
+        if date then
+            local first,last=exact(date),exact(age)
+            if first and last then return value_of(first)..value_of(last) end
+        end
         -- The overview appends full sentences. ways_view.road_text joins its
         -- already formatted counts with "; " before layout wraps the value.
         if source:find('[.;] ') then
@@ -110,7 +119,8 @@ function new(catalog, vocabulary, report)
     -- their English spelling is also an authored label.
     local names = {site=true, realm=true, house=true, person=true, fort=true,
         origin=true, destination=true, civilization=true, name=true, town=true,
-        buyer=true, taker=true, teller=true, from=true, to=true}
+        buyer=true, taker=true, teller=true, from=true, to=true, camp=true,
+        group=true, holder=true, whose=true}
     function api.formatted(fill, template, values, source)
         local target = fixed[template]
         if not target then return end
@@ -123,6 +133,10 @@ function new(catalog, vocabulary, report)
                     target_value=named[value]
                 else
                     target_value=value_of(api.lookup(value))
+                end
+                if key=='where' and value:sub(1,2)==', ' then
+                    local distance=value_of(api.lookup(value:sub(3)))
+                    if distance then target_value='，'..distance end
                 end
                 translated[key] = target_value or (utf8.len(value) and value or dfhack.df2utf(value))
                 if key == 'day' then translated[key] = value:match('^(%d+)[a-z]+$') or value end

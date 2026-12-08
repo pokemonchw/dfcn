@@ -5,5 +5,5 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:0.4.0-zh-Hans.1]
 [AUTHOR:DFCN Community]
 [NAME:万邦生息（Living Realms）简体中文扩展包]
-[DESCRIPTION:Living Realms 0.4.0 的简体中文汉化。涵盖世界经济、商路、要塞账本、商行业务、运输委托、术语说明和 DFHack 命令。需要 Living Realms、DFHack 与 DFCN 汉化核心。]
+[DESCRIPTION:Living Realms 的简体中文汉化。涵盖世界见闻、贸易情报、要塞声誉、地图助手、商路、要塞账本、商行业务、运输委托、术语说明和 DFHack 命令。需要 Living Realms、DFHack 与 DFCN 汉化核心。]
 [STEAM_FILE_ID:3849198491]

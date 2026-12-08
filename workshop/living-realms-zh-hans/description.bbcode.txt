@@ -1,4 +1,4 @@
-Render 的 Living Realms 0.4.0 简体中文汉化。你可以用中文查看世界新闻、各邦货币与商路，翻阅要塞账本和交易员手记，处理交货订单与运输委托。模组设置、联络员会谈、术语提示、帮助和 DFHack 命令说明也已汉化。聚落与邦国的生成名按存档中的构词显示中文，同一地点在简报、商路和账本中使用同一译名。
+Render 的 Living Realms 简体中文汉化。你可以用中文查看世界见闻、贸易情报、要塞声誉、各邦货币与商路，使用世界地图助手，翻阅要塞账本和交易员手记，处理交货订单与运输委托。模组设置、联络员会谈、术语提示、帮助和 DFHack 命令说明也有译文。聚落与邦国的生成名按存档中的构词显示中文，同一地点在简报、商路和账本中使用同一译名。
 
 [h2]使用方法[/h2]
 安装 DFHack 和支持独立提示框图层的 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379]DFCN 汉化核心[/url]。订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900]Living Realms 原模组[/url]和本扩展，在创建世界时启用 Living Realms 即可。汉化扩展由 DFCN 和 DFHack 自动读取，无需单独加入世界模组列表。

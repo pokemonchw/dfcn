@@ -4,6 +4,35 @@
       "偏贵",
       "高价"
     ],
+    "Expensive": [
+      "高价",
+      "涨价"
+    ],
+    "Forecast": [
+      "预测",
+      "推算"
+    ],
+    "Reputation": [
+      "要塞声誉",
+      "声名"
+    ],
+    "Trade report": [
+      "情报"
+    ],
+    "Secondhand report": [
+      "转述"
+    ],
+    "Quality": [
+      "普通",
+      "精制",
+      "优质",
+      "卓越",
+      "杰出",
+      "大师级"
+    ],
+    "Masterworks": [
+      "大师级"
+    ],
     "Cheap": [
       "低价"
     ],
@@ -124,6 +153,7 @@
     "picks": "矿镐",
     "weapons": "武器",
     "armour": "护甲",
+    "armor": "护甲",
     "ammunition": "弹药",
     "wood": "木材",
     "blocks": "砌块",
@@ -132,6 +162,7 @@
     "crops": "作物",
     "fruit": "果蔬",
     "fibre plants": "纤维作物",
+    "fiber plants": "纤维作物",
     "grain": "可磨作物",
     "flour": "面粉",
     "dye": "染料",
@@ -174,8 +205,11 @@
     "brewing from fruit": "水果酿酒",
     "growing fibre plants": "种植纤维作物",
     "growing fibre plants underground": "地下种植纤维作物",
+    "growing fiber plants": "种植纤维作物",
+    "growing fiber plants underground": "地下种植纤维作物",
     "threshing": "脱粒",
     "gathering plant fibre": "采集植物纤维",
+    "gathering plant fiber": "采集植物纤维",
     "shearing and spinning": "剪毛纺线",
     "weaving": "织布",
     "sewing": "制衣",
@@ -209,6 +243,7 @@
     "forging picks": "锻造矿镐",
     "forging weapons": "锻造武器",
     "forging armour": "锻造护甲",
+    "forging armor": "锻造护甲",
     "forging ammunition": "锻造弹药",
     "forging anvils": "锻造铁砧",
     "cutting blocks": "切制砌块",
@@ -300,6 +335,7 @@
     "blind cave ogre": "盲眼洞穴食人魔"
   },
   "controls": {
+    "Find:": "查找：",
     "Help": "帮助",
     "Back": "返回",
     "Okay": "确定",
