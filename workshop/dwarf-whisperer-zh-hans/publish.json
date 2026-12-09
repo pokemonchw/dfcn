@@ -6,5 +6,6 @@
   "preview_file": "workshop/dwarf-whisperer-zh-hans/preview.png",
   "tags": ["mod", "translation", "Chinese"],
   "visibility": 0,
+  "changelog": "[list]\n[*]修复工作、军事、社交和居民概况界面的中文排版，避免较长的标签遮住相邻内容。\n[*]任务栏按完整任务名称翻译，居民姓名沿用 DFCN 的人名翻译与音译设置。\n[/list]\n",
   "required_items": [3851402010, 3811193379]
 }
