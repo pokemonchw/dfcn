@@ -3,7 +3,7 @@ Byayoi 同人社区：https://byayoi.org/
 GitHub：https://github.com/pokemonchw/dfcn
 Releases：https://github.com/pokemonchw/dfcn/releases
 
-当前工坊版本：53.17-20261207.4（2026-12-07）。完整更新日志见本目录 CHANGELOG.txt。
+当前工坊版本：53.17-20261209（2026-12-09）。完整更新日志见本目录 CHANGELOG.txt。
 适用：Windows x64，Dwarf Fortress Steam 53.17 / 53.16 与官网免费版 53.17 / 53.16。
 运行文件位于 DFCN/。Shift+F6 可临时停用或恢复扩展数据；Shift+F5 再次开启时重新读取核心与数据。
 首次订阅后运行 install.bat 自动安装引导；无需在创建世界时启用本工坊项目。
@@ -84,7 +84,7 @@ https://github.com/pokemonchw/dfcn/releases
 汉化数据包无需在创建世界的模组列表中启用；原始玩法模组按其作者说明使用。
 本体运行包不合并独立数据扩展或原始玩法模组，不修改原模组 RAW 或世界规则。
 
-四个公开汉化数据包分别提供：
+Dwarvemon 系列汉化数据包：
 Dwarvemon 2.22 基础汉化：
 https://steamcommunity.com/sharedfiles/filedetails/?id=3815355177
 Dwarvemon Beta 2.22 及随包可选模块汉化：
@@ -96,8 +96,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3815791235
 Entity All、Entity Type 的生物和物品译文需配合 Dwarvemon 汉化数据。
 四个包分别订阅或安装，宝可梦专用词条保存在各自的独立数据包中。
 工坊订阅后自动识别，无需复制其中的数据到本体目录。
-GitHub Releases 提供这四个包的独立 ZIP，整个 mod 文件夹解压至游戏 mods 目录即可。
-其余 18 个汉化数据包保持私密。
+GitHub Releases 提供公开汉化扩展的独立 ZIP，整个 mod 文件夹解压至游戏 mods 目录即可。
+万邦生息（Living Realms）简体中文扩展：https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491
+矮人低语者（Dwarf Whisperer）简体中文扩展：https://steamcommunity.com/sharedfiles/filedetails/?id=3853164969
+完整扩展索引：https://github.com/pokemonchw/dfcn/blob/main/workshop/README.local-zh-CN.md
 模组名称和内容使用通用译文匹配，没有完整译文的名称及简介保留原文；用户自定义小队名称始终原样显示。
 其他汉化扩展的安装与支持范围以各自说明为准。
 

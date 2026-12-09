@@ -3,7 +3,7 @@
 DFCN 是 Byayoi 同人社区的《Dwarf Fortress（矮人要塞）》汉化作品，结合社区译文与本地修订，翻译游戏界面、人物信息、物品描述和传说故事，支持简体中文与台湾正体中文。
 
 [b]适配 Windows x64 的 Dwarf Fortress Steam 53.17 / 53.16 与官网免费版 53.17 / 53.16。[/b]
-当前工坊版本 [b]53.17-20261207.4[/b]（2026-12-07）。
+当前工坊版本 [b]53.17-20261209[/b]（2026-12-09）。
 游戏内按 [b]Shift+F1[/b] 打开汉化设置菜单，可切换中英文、繁简体、四族语言原文／音译，开关已安装的 DFHack、重新载入汉化，或导出游戏版本及生效模组。
 更新内容见 CHANGELOG.txt。
 
@@ -48,6 +48,9 @@ GitHub Windows 运行包 [b]DFCN-Windows-x64-minimal.zip[/b] 整包解压到游�
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3815791319]Dwarvemon Entity All 汉化数据[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3815789657]Real Book/Scroll Content! 汉化扩展[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3828679581]Mcnuggy's Mythical Beasts 汉化扩展[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487]Item Tagger 汉化扩展[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491]万邦生息（Living Realms）汉化扩展[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3853164969]矮人低语者（Dwarf Whisperer）汉化扩展[/url]
 [/list]
 Dwarvemon 与 Beta 各有独立完整数据；Entity Type 与 Entity All 翻译各自名称和文明配置简介，生物与物品译文由 Dwarvemon 汉化数据提供。
 Real Book 汉化扩展翻译阅读界面、书名和生成的书籍正文，并附带性能兼容脚本；需要安装 Real Book/Scroll Content! 原模组及 DFHack。

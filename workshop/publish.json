@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.17-20261207.4[/h2]\n[list]\n[*]补全生物活动详情中“讲故事”的汉化，居民和宠物的活动弹窗可显示故事正文译文。\n[*]汉化设置（Shift+F1）新增“输出游戏信息”。将游戏版本、汉化版本和当前生效的模组按加载顺序写入游戏目录下的 dfcn-game-info.txt。\n[/list]\n",
-  "release_tag": "v53.17-20261207.4",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207.4",
+  "changelog": "[h2]DFCN v53.17-20261209[/h2]\n[list]\n[*]修复要塞来袭通报弹窗被其他界面遮挡的问题，补全巨兽来袭、被兽化诅咒的生物来袭和野兽伏击通报的中文正文。\n[*]更新万邦生息（Living Realms）简体中文扩展，补译贸易情报、要塞声誉、世界地图查找和地点详情，并更新商路警告、制作品质、来宾商人、帮助及 DFHack 状态文本。\n[*]新增矮人低语者（Dwarf Whisperer）简体中文扩展，覆盖工作、军事、社交、居民概况、矮人档案、自定义专精和批量分派。\n[/list]\n",
+  "release_tag": "v53.17-20261209",
+  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261209",
   "github_url": "https://github.com/pokemonchw/dfcn"
 }
