@@ -100,7 +100,7 @@ Linux 宿主打包已有的 Windows 交叉编译产物时，使用固定 Python 
 Windows 工坊包和公开扩展 ZIP，不编译或生成数据。
 工坊发布工具 `tools/publish-workshop.py` 支持 Linux 已安装的 Steamworks 库及现有登录会话。
 
-当前 Windows 创意工坊版本为 **v53.17-20261207.4**。[更新日志](https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261207.4)
+当前 Windows 创意工坊版本为 **v53.17-20261209**。[更新日志](https://steamcommunity.com/sharedfiles/filedetails/changelog/3811193379)
 
 ## Linux 交叉编译 Windows x64
 
