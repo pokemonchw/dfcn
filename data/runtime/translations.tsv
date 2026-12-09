@@ -127526,6 +127526,7 @@ tsintaosaurus hatchlings	独角冠龙幼崽	wi
 two-legged rhino lizards	双足犀蜥蜴	wi
 tyrannosaurus hatchlings	霸王龙幼崽	wi
 unknown frozen substance	未知冻结物质	wi
+unloaded matchlock balls	未装填的火绳枪弹丸	wi
 used good tactics at {p}	在{p1}采用了良好的战术	ht
 used good tactics in {p}	在{p1}采用了良好的战术	ht
 used poor tactics at {p}	在{p1}采用了糟糕的战术	ht
@@ -129765,6 +129766,7 @@ tyrannosaurus hatchling	霸王龙幼崽	wi
 underground communities	地下社群	wi
 unknown frozen creature	未知生物质	wi
 unknown plant substance	未知植物衍生品	wi
+unloaded matchlock ball	未装填的火绳枪弹丸	wi
 velociraptor hatchlings	伶盗龙幼崽	wi
 viewed {p} in the wilds	在荒野中观赏了{p1}	ht
 visited {p} during {e}.	在{e1}期间造访了{p1}。	ht
@@ -137278,6 +137280,7 @@ two-grain wheat leaf	双粒小麦叶	wi
 two-humped camel man	双峰骆驼人	wi
 two-humped camel men	双峰骆驼人	wi
 unknown frozen plant	未知冻结植属	wi
+unloaded cannonballs	未装填的炮弹	wi
 utahraptor hatchling	巨型盗龙幼崽	wi
 vanished during {e}.	在{e1}期间消失了。	ht
 vanished within {p}.	在{p1}消失了。	ht
@@ -140745,6 +140748,7 @@ tunnel commissioner	隧道专员	hi
 tunnel commissioner	隧道专员	wi
 tyrannosaurus woman	霸王龙人	wi
 tyrannosaurus women	霸王龙人	wi
+unloaded cannonball	未装填的炮弹	wi
 vanished during {e}	在{e1}期间消失了	ht
 vanished within {p}	在{p1}消失了	ht
 versatile mercenary	多才多艺的佣兵	h
@@ -156525,6 +156529,7 @@ loathsome slush	令人厌恶的泥地	wim
 long and narrow	修长狭窄	hv
 long and shaggy	修长蓬乱	hv
 long and sparse	修长稀疏	hv
+long matchlocks	长火绳枪	wi
 long yam flower	长山药花	wi
 long yam leaves	长山药叶	wi
 long yam plants	长山药植株	wi
@@ -156544,6 +156549,7 @@ mangrove leaves	红树叶	wi
 martial prowess	武艺	wi
 masked lovebird	蒙面爱情鸟	wi
 massive schools	大型学校	wi
+matchlock balls	火绳枪弹丸	wi
 material goods.	物质财富。	wl
 meadowsweet bud	绣线菊花苞	wi
 megacerops calf	巨角犀幼崽	wi
@@ -161873,6 +161879,7 @@ loathsome muck	令人厌恶的污泥	wim
 loathsome ooze	令人厌恶的污泥制	hMi
 loathsome ooze	令人厌恶的污泥	wim
 long and broad	修长宽阔	hv
+long matchlock	长火绳枪	wi
 long yam plant	长山药植株	wi
 long yam seeds	长山药种子	wi
 long, straight	修长笔直的	hv
@@ -161898,6 +161905,7 @@ mangrove fruit	红树果实	wi
 manta ray pups	蝠鲼幼崽	wi
 many tentacles	许多触手	wi
 marsh thistles	沼泽蓟	wi
+matchlock ball	火绳枪弹丸	wi
 medical ethics	医学伦理	h
 megacerops man	巨角犀人	wi
 megacerops men	巨角犀人	wi
@@ -170494,6 +170502,7 @@ guava leaves	番石榴叶	wi
 gutter cruor	凝血酒	wi
 half-sibling	同父异母或同母异父的兄弟姐妹	wi
 hallucigenia	怪诞虫	wi
+hand cannons	手炮	wi
 hatch covers	活动盖板	wi
 haunting ash	萦绕不散的灰烬制	hMi
 haunting ash	萦绕不散的灰烬	wim
@@ -173323,6 +173332,7 @@ buzzard man	秃鹰人	wi
 buzzard men	秃鹰人	wi
 cacao beans	可可豆	wi
 cacao trees	可可树	wi
+cannonballs	炮弹	wi
 cap hoppers	菌盖跳螈	wi
 caper berry	刺山柑浆果	wi
 caper seeds	刺山柑种子	wi
@@ -174450,6 +174460,7 @@ halibut fry	大比目鱼幼崽	wi
 hammerdwarf	矮人战锤手	wi
 hamster man	仓鼠人	wi
 hamster men	仓鼠人	wi
+hand cannon	手炮	wi
 hatch cover	活动盖板	wi
 hazel trees	榛树	wi
 head butler	首席管家	hi
@@ -177265,6 +177276,7 @@ cacao pods	可可豆荚	wi
 cacao tree	可可树	wi
 cacao wood	可可树	wi
 calamities	灾难	wi
+cannonball	炮弹	wi
 cap hopper	菌盖跳螈	wi
 caper bush	刺山柑灌木	wi
 caper leaf	刺山柑叶	wi
@@ -179587,6 +179599,7 @@ marksdwarf	矮人弩手	wi
 marlin fry	枪鱼幼崽	wi
 master {n}	师傅{n1}	htu
 masterwork	杰作级的	h
+matchlocks	火绳枪	wi
 meditation	沉思	wi
 megacerops	巨角犀	wi
 megalodons	巨齿鲨	wi
@@ -182000,6 +182013,7 @@ many arms	许多触手	wi
 maple log	枫树原木	wi
 marcasite	白铁矿	wi
 mastering	达到精通水平	wi
+matchlock	火绳枪	wi
 megalania	古巨蜥	wi
 megalodon	巨齿鲨	wi
 meganeura	巨脉蜻蜓	wi
