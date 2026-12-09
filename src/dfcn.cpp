@@ -4147,6 +4147,11 @@ public:
     }
     void render_dfhack_layer(SDL_Renderer *renderer, const NativeDfhackTranslatedFrame &frame,
         uint16_t popup_id);
+    std::optional<std::string> translate_dfhack_activity(std::string_view source) const {
+        auto activity = translate_fortress_activity_display(source, true);
+        if (activity.changed()) return std::move(activity.target);
+        return std::nullopt;
+    }
     std::shared_ptr<const NativeDfhackTranslatedFrame> completed_dfhack_layer_frame(
         std::shared_ptr<const NativeDfhackLayerStorage> latest) noexcept;
     void render_native_help_layer(SDL_Renderer *renderer);

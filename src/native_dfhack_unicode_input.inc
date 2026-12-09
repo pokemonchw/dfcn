@@ -17,6 +17,72 @@ static void install_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
         log_line("WARN", "DFHack Unicode widgets: " + std::string(error, length));
 }
 
+static void attach_native_dfhack_whisperer_renderer(NativeDfhackLuaState *state,
+        int caller_depth) {
+    static thread_local auto next = std::chrono::steady_clock::time_point{};
+    const auto now = std::chrono::steady_clock::now();
+    if (now < next) return;
+    const auto &api = g_native_dfhack_sitemap_lua_api;
+    const auto &stack = api.stack;
+    NativeDfhackLuaDebug caller{};
+    if (!stack.getstack(state, caller_depth, &caller) ||
+            !stack.getinfo(state, "S", &caller)) return;
+    const auto source = native_dfhack_lua_text(caller.source, 32768);
+    if (!source || !source->starts_with('@')) return;
+    constexpr std::string_view suffix = "/scripts_modinstalled/internal/dfcn-dwarf-whisperer/painter.lua";
+    if (!native_dfhack_lua_source_key(*source).ends_with(suffix)) return;
+    // The Lua source names the package DFHack is actually drawing from.
+    // Store the sibling path with its original case for case-sensitive hosts.
+    std::string renderer(source->substr(1, source->size() - 1 - std::string_view("painter.lua").size()));
+    renderer += "renderer.lua";
+    next = now + std::chrono::seconds(3);
+    NativeDfhackOverlayLuaStackRestore restore{state, stack.gettop(state)};
+    // A window can still own the previous Lua closures. Attach the renderer
+    // after the current draw returns, with the window and its model intact.
+    static constexpr char attach[] = R"lua(
+        local path = ...
+        local internal = dfhack.internal
+        local function owns_names()
+            local binding = internal.dfcn_whisperer_bind
+            return type(binding) == 'table' and type(binding.unit_name) == 'function'
+        end
+        if owns_names() or internal.dfcn_whisperer_pending then return end
+        internal.dfcn_whisperer_pending = dfhack.timeout(1, 'frames', function()
+            internal.dfcn_whisperer_pending = nil
+            if owns_names() then return end
+            local env = setmetatable({}, {__index = dfhack.BASE_G})
+            local chunk, err = loadfile(path, 't', env)
+            if chunk then chunk() else dfhack.printerr(err) end
+        end)
+    )lua";
+    if (api.loadbuffer(state, attach, sizeof(attach) - 1, "=dfcn-whisperer-attach", "t") == 0) {
+        api.pushstring(state, renderer.c_str());
+        api.pcall(state, 1, 0, 0, 0, nullptr);
+    }
+}
+
+static std::optional<std::string> translate_native_dfhack_unit_name(
+        NativeDfhackLuaState *state, const std::string &source) {
+    const auto &api = g_native_dfhack_sitemap_lua_api;
+    if (source.empty() || !api.get_df_object || !api.language_name_identity)
+        return std::nullopt;
+    api.rawgeti(state, 6, 3);
+    if (api.stack.type(state, -1) != 7) return std::nullopt;
+    const auto address = reinterpret_cast<uintptr_t>(
+        api.get_df_object(state, api.language_name_identity, -1, false));
+    const auto base = native_history_profile_base();
+    NativeUnitIdentity identity;
+    std::array<int32_t, 7> words;
+    if (!base || !address || !capture_native_history_name(base, address, identity.name, &words) ||
+            !identity.name.has_name) return std::nullopt;
+    identity.native_name = source;
+    identity.form = NativeUnitIdentityForm::NameOnly;
+    identity.native_name_words_valid = capture_native_unit_identity_name_words(
+        address, identity.name, identity.native_name_words, &words);
+    auto target = g_overlay.translate_native_unit_identity(identity);
+    return target && *target != native_text_to_utf8(source) ? std::move(target) : std::nullopt;
+}
+
 // Extra Lua paint arguments are ignored by DFHack. Its normal paint calls
 // still write the pens and backgrounds into the same private UI frame.
 static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
@@ -26,7 +92,7 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
     if (kind == 5) {
         if (!api.rawset) return;
         api.rawgeti(state, 6, 1);
-        const auto op = native_dfhack_overlay_lua_string(state, -1, 8);
+        const auto op = native_dfhack_overlay_lua_string(state, -1, std::string_view("translate").size());
         stack.settop(state, 6);
         if (op == "copy") {
             api.rawgeti(state, 6, 2);
@@ -61,11 +127,27 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
                 api.pushstring(state, "1");
                 api.rawset(state, 6);
             }
-        } else if (op == "translate" && g_overlay.translation_enabled() && extensions::enabled()) {
+        } else if (op == "fields" && g_overlay.translation_enabled() && extensions::enabled()) {
+            api.rawgeti(state, 6, 2);
+            const bool owns_names = stack.type(state, -1) == 6;
+            stack.settop(state, 6);
+            if (!owns_names) attach_native_dfhack_whisperer_renderer(state, 1);
+            api.pushstring(state, "result");
+            api.pushstring(state, "1");
+            api.rawset(state, 6);
+        } else if ((op == "translate" || op == "activity" || op == "unitname") &&
+                g_overlay.translation_enabled()) {
             api.rawgeti(state, 6, 2);
             const auto source = native_dfhack_overlay_lua_string(state, -1, 4096);
             if (source) {
-                if (const auto target = g_overlay.exact_literal_translation(*source)) {
+                if (op == "translate" && *source == "Dwarf Whisperer")
+                    attach_native_dfhack_whisperer_renderer(state, 1);
+                if (!extensions::enabled()) return;
+                const auto target = op == "unitname"
+                    ? translate_native_dfhack_unit_name(state, *source)
+                    : op == "activity" ? g_overlay.translate_dfhack_activity(*source)
+                                       : g_overlay.exact_literal_translation(*source);
+                if (target) {
                     api.pushstring(state, "result");
                     api.pushstring(state, target->c_str());
                     api.rawset(state, 6);
@@ -89,6 +171,8 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
     const auto glyph = native_dfhack_overlay_lua_string(state, 6, 4);
     const auto decoded = glyph ? decode_utf8_at(*glyph, 0) : std::nullopt;
     if (!decoded || decoded->first < 128 || decoded->second != glyph->size()) return;
+    // Per-glyph fallback: native paint -> UTF-8 paint -> Painter:string -> widget.
+    attach_native_dfhack_whisperer_renderer(state, 3);
     const auto *gps = native_dfhack_graphics();
     if (!gps) return;
     const size_t plane = gps->top_in_use ? 1 : 0;

@@ -119,7 +119,7 @@ def native_edition_sources(project_root: Path | None = None) -> dict:
         return {}
     config = json.loads(config_path.read_text(encoding="utf-8"))
     return {**config, **{name: (root / Path(config[name]).expanduser()).resolve()
-                        for name in ("game", "reference", "classic", "bootstrap") if config.get(name)}}
+                        for name in ("game", "reference", "classic", "bootstrap", "user_data") if config.get(name)}}
 
 
 def native_game_directory(project_root: Path | None = None) -> Path:

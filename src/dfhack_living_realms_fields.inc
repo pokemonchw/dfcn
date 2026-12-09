@@ -38,7 +38,11 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
                 std::fill_n(realms_owned.begin() + size_t(y)*gps_->dimx + left, right-left, 1);
                 realms_fields.push_back({left,y,right-left,1});
             }
-            if (mode >= 3 || (only_y >= 0 && only_y != y) || source.empty() || source.size() > 2000 ||
+            // Bounded captions can be left aligned, centered in one row,
+            // or centered across an illustrated two-row control.
+            constexpr unsigned fitted_left = 3, fitted_center = 4, fitted_two_rows = 5;
+            if (mode > fitted_two_rows || (only_y >= 0 && only_y != y) ||
+                source.empty() || source.size() > 2000 ||
                 left < x || right-x > static_cast<int>(source.size())) continue;
             auto slice = source.substr(left-x, right-left);
             auto translation = mode == 2 ? exact_literal_translation(source)
@@ -49,12 +53,17 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
             field.realms_popup_id = popup_id;
             field.layout_x = std::max(0, x);
             field.layout_length = static_cast<int>(source.size());
-            field.layout_left = mode == 0;
+            field.layout_left = mode == 0 || mode == fitted_left;
+            field.layout_ellipsize = mode == fitted_left || mode == fitted_center ||
+                mode == fitted_two_rows;
             const int tw = gps_->tile_pixel_x, th = gps_->tile_pixel_y;
             const int ox = (gps_->screen_pixel_x - gps_->dimx * tw) / 2;
             const int oy = (gps_->screen_pixel_y - gps_->dimy * th) / 2;
-            field.layout_native_clip = SDL_Rect{ox + left * tw, mode ? 0 : oy + y * th,
-                (right - left) * tw, mode ? gps_->screen_pixel_y : th};
+            const int rows = mode == fitted_two_rows ? 2 : 1;
+            const bool bounded_rows = mode == 0 || field.layout_ellipsize;
+            if (rows == 2) field.layout_line_height_pixels = 2 * th;
+            field.layout_native_clip = SDL_Rect{ox + left * tw, bounded_rows ? oy + y * th : 0,
+                (right - left) * tw, bounded_rows ? rows * th : gps_->screen_pixel_y};
             const auto rgb = [&](unsigned index) {
                 const auto *c = gps_->uccolor[index];
                 return (c[0] << 16) | (c[1] << 8) | c[2];
