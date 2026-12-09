@@ -74,36 +74,60 @@ def translation_extension_sources():
     return packages
 
 
+def publish_translation_extension(content: Path, destination: Path, mods: Path,
+                                  *, keep_metadata: bool = False) -> None:
+    destination.resolve().relative_to(mods)
+    for source in sorted(content.rglob("*")):
+        if source.is_symlink():
+            raise RuntimeError(f"Refusing extension publication through a symlink: {source}")
+        relative = source.relative_to(content)
+        if not source.is_file() or (keep_metadata and relative == Path("info.txt")):
+            continue
+        target = destination / relative
+        target.resolve().relative_to(mods)
+        if target.is_symlink():
+            raise RuntimeError(f"Refusing extension publication through a symlink: {target}")
+        payload = source.read_bytes()
+        if target.is_file() and target.read_bytes() == payload:
+            continue
+        target.parent.mkdir(parents=True, exist_ok=True)
+        staged = target.with_name(target.name + ".publish")
+        if staged.is_symlink():
+            raise RuntimeError(f"Refusing extension staging through a symlink: {staged}")
+        try:
+            staged.write_bytes(payload)
+            os.replace(staged, target)
+        finally:
+            staged.unlink(missing_ok=True)
+    print(f"Translation data mod deployed separately to {destination}", flush=True)
+
+
 def deploy_translation_extensions(game: Path) -> None:
     """Install each data package as its own local mod, using this same entry."""
-    mods = (game / "mods").resolve()
-    if mods != game.resolve() / "mods":
+    mods = game.resolve() / "mods"
+    if mods.resolve() != mods:
         raise RuntimeError(f"Refusing translation extension publication through a symlink: {mods}")
     for identity, content, _ in translation_extension_sources():
-        destination = mods / identity
-        destination.resolve().relative_to(mods)
-        for source in sorted(content.rglob("*")):
-            if source.is_symlink():
-                raise RuntimeError(f"Refusing extension publication through a symlink: {source}")
-            if not source.is_file():
+        publish_translation_extension(content, mods / identity, mods)
+
+
+def deploy_user_data_translation_extensions(user_data: Path) -> None:
+    """Update installed copies in DFHack's mod roots without replacing mod metadata."""
+    contents = {identity: content for identity, content, _ in translation_extension_sources()}
+    for mods in (user_data / "mods", user_data / "data/installed_mods"):
+        if mods.resolve() != mods:
+            raise RuntimeError(f"Refusing translation extension publication through a symlink: {mods}")
+        if not mods.is_dir():
+            continue
+        for destination in sorted(mods.iterdir()):
+            if not destination.is_dir() or destination.resolve() != destination:
                 continue
-            target = destination / source.relative_to(content)
-            target.resolve().relative_to(mods)
-            if target.is_symlink():
-                raise RuntimeError(f"Refusing extension publication through a symlink: {target}")
-            payload = source.read_bytes()
-            if target.is_file() and target.read_bytes() == payload:
+            info = destination / "info.txt"
+            if info.is_symlink() or not info.is_file():
                 continue
-            target.parent.mkdir(parents=True, exist_ok=True)
-            staged = target.with_name(target.name + ".publish")
-            if staged.is_symlink():
-                raise RuntimeError(f"Refusing extension staging through a symlink: {staged}")
-            try:
-                staged.write_bytes(payload)
-                os.replace(staged, target)
-            finally:
-                staged.unlink(missing_ok=True)
-        print(f"Translation data mod deployed separately to {destination}", flush=True)
+            identity = re.search(r"\[ID:([A-Za-z0-9_-]+)\]", info.read_text(encoding="utf-8-sig", errors="replace"))
+            if identity and identity[1] in contents:
+                publish_translation_extension(contents[identity[1]], destination, mods, keep_metadata=True)
 
 
 def package_translation_extensions() -> None:
@@ -1198,6 +1222,8 @@ def main() -> int:
             deploy_runtime_data(directory)
         for directory in native_game_directories():
             deploy_translation_extensions(directory)
+        if sources.get("user_data"):
+            deploy_user_data_translation_extensions(sources["user_data"])
         package_translation_extensions()
         if switch_mod:
             for directory in edition_destinations():

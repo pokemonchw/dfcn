@@ -27,6 +27,7 @@ struct NativeDfhackSitemapLuaApi {
     std::string autotraining_source, autofarm_source, pedestal_source;
     void *(*get_df_object)(NativeDfhackLuaState *, const void *, int, bool) = nullptr;
     const void *item_identity = nullptr;
+    const void *language_name_identity = nullptr;
 };
 static NativeDfhackSitemapLuaApi g_native_dfhack_sitemap_lua_api;
 static std::atomic_bool g_native_dfhack_sitemap_lua_bound{false};
@@ -1937,6 +1938,8 @@ static bool bind_native_dfhack_sitemap_lua(HMODULE module) {
         "?GetDFObject@Lua@DFHack@@YAPEAXPEAUlua_State@@PEBVtype_identity@2@H_N@Z"));
     api.item_identity = reinterpret_cast<const void *>(GetProcAddress(module,
         "?_identity@item@df@@2V?$type_identity_for@Uitem@df@@@DFHack@@B"));
+    api.language_name_identity = reinterpret_cast<const void *>(GetProcAddress(module,
+        "?_identity@language_name@df@@2V?$type_identity_for@Ulanguage_name@df@@@DFHack@@B"));
     api.label_source = key(hack / L"lua" / L"gui" / L"widgets" / L"labels" / L"label.lua");
     api.wrapped_source = key(hack / L"lua" / L"gui" / L"widgets" / L"labels" / L"wrapped_label.lua");
     api.control_panel_source = key(hack / L"scripts" / L"gui" / L"control-panel.lua");

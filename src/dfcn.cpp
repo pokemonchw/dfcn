@@ -4147,6 +4147,11 @@ public:
     }
     void render_dfhack_layer(SDL_Renderer *renderer, const NativeDfhackTranslatedFrame &frame,
         uint16_t popup_id);
+    std::optional<std::string> translate_dfhack_activity(std::string_view source) const {
+        auto activity = translate_fortress_activity_display(source, true);
+        if (activity.changed()) return std::move(activity.target);
+        return std::nullopt;
+    }
     std::shared_ptr<const NativeDfhackTranslatedFrame> completed_dfhack_layer_frame(
         std::shared_ptr<const NativeDfhackLayerStorage> latest) noexcept;
     void render_native_help_layer(SDL_Renderer *renderer);
@@ -16399,17 +16404,27 @@ static size_t character_preference_boundary(std::string_view source,
     return std::string_view::npos;
 }
 
+static std::optional<std::string_view> character_preference_body(
+        std::string_view sentence, std::string_view opening) {
+    if (!sentence.starts_with(opening)) return std::nullopt;
+    const auto body = sentence.substr(opening.size());
+    if (body.empty() || body == "." || body.starts_with(". "))
+        return std::string_view{};
+    if (body.starts_with(' ')) return trim_view(body);
+    return std::nullopt;
+}
+
 static std::optional<std::string_view> character_preference_likes_body(
         std::string_view sentence) {
-    // Unnamed creatures can omit the subject entirely and begin with "likes".
-    // Share this boundary between paragraph parsing and native row recovery.
-    constexpr std::string_view bare_prefix = "likes ";
-    if (sentence.starts_with(bare_prefix))
-        return sentence.substr(bare_prefix.size());
-    constexpr std::string_view named_marker = " likes ";
-    const size_t at = character_preference_boundary(sentence, named_marker);
-    if (at != std::string_view::npos && at > 0)
-        return sentence.substr(at + named_marker.size());
+    // The name and every field in the native list can be empty independently.
+    if (const auto body = character_preference_body(sentence, "likes")) return body;
+    constexpr std::string_view marker = " likes";
+    for (size_t at = character_preference_boundary(sentence, marker, 1);
+         at != std::string_view::npos;
+         at = character_preference_boundary(sentence, marker, at + marker.size())) {
+        if (const auto body = character_preference_body(sentence.substr(at + 1), "likes"))
+            return body;
+    }
     return std::nullopt;
 }
 
@@ -16706,18 +16721,7 @@ std::optional<std::string> Overlay::translate_character_preference_term(
 
     auto translate_term = [&](std::string_view raw)
             -> std::optional<std::string> {
-        std::string source = trim(std::string(raw));
-        while (!source.empty() &&
-               (source.front() == ',' || source.front() == ';')) {
-            source = trim(source.substr(1));
-        }
-        if (source.starts_with("and ")) source.erase(0, 4);
-        source = trim(std::move(source));
-        while (!source.empty() &&
-               (source.back() == ',' || source.back() == ';')) {
-            source.pop_back();
-            source = trim(std::move(source));
-        }
+        const std::string source = trim(std::string(raw));
         if (source.empty()) return std::nullopt;
 
         // Invalid descriptor/form IDs can leave the native prefix without a
@@ -16848,53 +16852,68 @@ Overlay::translate_character_preference_paragraph(
         normalized.push_back(static_cast<char>(ch));
     }
     paragraph = normalized;
-    if (!character_preference_likes_body(paragraph) &&
-        !paragraph.starts_with("When possible, ") &&
-        !paragraph.starts_with("She absolutely detests ") &&
-        !paragraph.starts_with("He absolutely detests ") &&
-        !paragraph.starts_with("It absolutely detests ")) {
-        return std::nullopt;
-    }
+    if (paragraph.empty()) return std::nullopt;
 
-    auto pronoun_in = [](std::string_view source) -> std::string_view {
-        if (character_preference_boundary(source,
-                "When possible, she prefers to consume ") != std::string_view::npos ||
-            source.starts_with("She ") ||
-            character_preference_boundary(source, ". She absolutely detests ") !=
-                std::string_view::npos) {
-            return "她";
-        }
-        if (character_preference_boundary(source,
-                "When possible, he prefers to consume ") != std::string_view::npos ||
-            source.starts_with("He ") ||
-            character_preference_boundary(source, ". He absolutely detests ") !=
-                std::string_view::npos) {
-            return "他";
-        }
-        if (character_preference_boundary(source,
-                "When possible, it prefers to consume ") != std::string_view::npos ||
-            source.starts_with("It ") ||
-            character_preference_boundary(source, ". It absolutely detests ") !=
-                std::string_view::npos) {
-            return "它";
-        }
-        return "此人";
+    struct Clause {
+        std::string_view opening;
+        std::string_view subject;
+        bool food;
     };
-    const std::string_view translated_subject = pronoun_in(paragraph);
+    static constexpr Clause clauses[] = {
+        {"When possible, she prefers to consume", "她", true},
+        {"When possible, he prefers to consume", "他", true},
+        {"When possible, it prefers to consume", "它", true},
+        {"She absolutely detests", "她", false},
+        {"He absolutely detests", "他", false},
+        {"It absolutely detests", "它", false},
+    };
+
+    // The producer ends each emitted group with a period and two spaces.
+    // A fixed opening after a period proves the boundary even after reflow.
+    struct ClauseStart { size_t period, start; const Clause* clause; };
+    std::vector<ClauseStart> clause_starts;
+    std::string_view translated_subject = "此人";
+    for (const Clause& clause : clauses) {
+        if (character_preference_body(paragraph, clause.opening)) {
+            clause_starts.push_back({0, 0, &clause});
+            translated_subject = clause.subject;
+            continue;
+        }
+        for (const std::string& separator : {". " + std::string(clause.opening),
+                                             "." + std::string(clause.opening)}) {
+            const size_t at = character_preference_boundary(paragraph, separator);
+            if (at == std::string_view::npos) continue;
+            const size_t start = at + separator.size() - clause.opening.size();
+            if (!character_preference_body(paragraph.substr(start), clause.opening)) continue;
+            clause_starts.push_back({at, start, &clause});
+            translated_subject = clause.subject;
+        }
+    }
+    std::sort(clause_starts.begin(), clause_starts.end(), [](const auto& a, const auto& b) {
+        return a.start < b.start;
+    });
+    const size_t paragraph_end = paragraph.size() - (paragraph.ends_with('.') ? 1 : 0);
+    const size_t likes_end = clause_starts.empty() ? paragraph_end : clause_starts.front().period;
+    const auto likes_sentence = paragraph.substr(0, likes_end);
+    const auto likes = character_preference_likes_body(likes_sentence);
+    if (!likes && (clause_starts.empty() || clause_starts.front().start != 0))
+        return std::nullopt;
 
     const auto translate_term = [this](std::string_view value) {
         return translate_character_preference_term(value);
     };
 
-    // A list delimiter is only a *candidate* boundary. PREFSTRING values
-    // contain commas and conjunctions, and generated titles contain "and".
-    // Resolve the longest complete semantic item before accepting a split;
-    // memoize suffixes so ambiguous titles cannot trigger exponential work.
+    struct PreferenceList {
+        std::string text;
+        size_t translated_bytes = 0;
+        size_t untranslated_items = 0;
+    };
+    // Raw names and reasons can contain the same punctuation as the list.
+    // Prefer a complete known field and retain unknown fields in place, so
+    // one modded name does not wipe out the translation of its neighbours.
     auto translate_sequence = [](std::string_view source, const auto &resolve,
-                                std::string_view unnamed)
-            -> std::optional<std::string> {
-        const auto trimmed = trim_view(source);
-        if (trimmed.empty() || trimmed == "and") return std::string(unnamed);
+                                 std::string_view unnamed) -> PreferenceList {
+        source = trim_view(source);
         struct Boundary { size_t end; size_t next; };
         std::vector<Boundary> boundaries;
         for (size_t at = 0; at < source.size(); ++at) {
@@ -16902,195 +16921,102 @@ Overlay::translate_character_preference_paragraph(
                 const auto close = character_preference_nickname_end(source, at);
                 if (close != std::string_view::npos) { at = close; continue; }
             }
-            if (source.substr(at).starts_with(", ")) {
-                size_t next = at + 2;
-                if (source.substr(next).starts_with("and ")) next += 4;
-                boundaries.push_back({at, next});
-            } else if (source.substr(at).starts_with(" and ")) {
-                boundaries.push_back({at, at + 5});
+            const auto tail = source.substr(at);
+            if (tail == "," || tail.starts_with(", ") || tail.starts_with(",,")) {
+                boundaries.push_back({at, at + 1});
+            } else if ((at == 0 || source[at - 1] == ' ') &&
+                       (tail == "and" || tail.starts_with("and "))) {
+                boundaries.push_back({at, at + 3});
             }
         }
         boundaries.push_back({source.size(), source.size()});
-        std::vector<bool> visited(source.size() + 1, false);
-        std::vector<std::optional<std::string>> memo(source.size() + 1);
-        std::function<std::optional<std::string>(size_t)> parse;
-        parse = [&](size_t start) -> std::optional<std::string> {
-            if (start >= source.size()) return std::string(unnamed);
-            if (visited[start]) return memo[start];
-            visited[start] = true;
-            for (auto it = boundaries.rbegin(); it != boundaries.rend(); ++it) {
-                if (it->end < start) continue;
-                const auto raw = trim_view(source.substr(start, it->end - start));
-                const auto item = raw.empty() || raw == "and"
-                    ? std::optional<std::string>(std::string(unnamed)) : resolve(raw);
-                if (!item) continue;
-                if (it->end == source.size()) {
-                    memo[start] = item;
-                    break;
-                }
-                if (const auto rest = parse(it->next)) {
-                    memo[start] = *item + "、" + *rest;
-                    break;
-                }
+        std::vector<PreferenceList> suffixes(boundaries.size() + 1);
+        for (size_t first = boundaries.size(); first-- > 0;) {
+            const size_t start = first ? boundaries[first - 1].next : 0;
+            auto& best = suffixes[first];
+            for (size_t last = boundaries.size(); last-- > first;) {
+                const auto raw = trim_view(source.substr(start, boundaries[last].end - start));
+                const auto term = raw.empty()
+                    ? std::optional<std::string>(unnamed) : resolve(raw);
+                const auto& rest = suffixes[last + 1];
+                const size_t translated_bytes = rest.translated_bytes + (term ? raw.size() : 0);
+                const size_t untranslated_items = rest.untranslated_items + (term ? 0 : 1);
+                if (untranslated_items && !best.text.empty() &&
+                    (translated_bytes < best.translated_bytes ||
+                     (translated_bytes == best.translated_bytes &&
+                      untranslated_items >= best.untranslated_items))) continue;
+
+                best = {term ? *term : native_text_to_utf8(raw), translated_bytes, untranslated_items};
+                if (!rest.text.empty()) best.text += "、" + rest.text;
+                if (untranslated_items == 0) break;
             }
-            return memo[start];
-        };
-        // Normalization collapses an empty first item's separating space
-        // into the likes/consume prefix. The remaining leading conjunction
-        // still denotes that missing record.
-        if (source.starts_with("and ")) {
-            if (const auto rest = parse(4)) return std::string(unnamed) + "、" + *rest;
-            return std::nullopt;
         }
-        return parse(0);
+        return std::move(suffixes.front());
     };
 
-    auto translate_list = [&](std::string_view source, std::string_view unnamed) {
-        return translate_sequence(source, translate_term, unnamed);
-    };
-
-    auto translate_likes = [&](std::string_view source)
+    auto translate_liked_item = [&](std::string_view item)
             -> std::optional<std::string> {
-        auto translate_item = [&](std::string_view item)
-                -> std::optional<std::string> {
-            static constexpr std::array<std::string_view, 4> markers = {{
-                " for their ", " for its ", " for his ", " for her ",
-            }};
-            size_t reason_at = std::string_view::npos;
-            size_t reason_size = 0;
-            if (item == "for their") return "未命名对象";
-            if (item.ends_with(" for their"))
-                return translate_term(item.substr(0, item.size() - 10));
-            if (item.starts_with("for their ")) {
-                reason_at = 0;
-                reason_size = std::string_view("for their ").size();
+        static constexpr std::string_view reason_opening = "for their";
+        auto reason_source = character_preference_body(item, reason_opening);
+        size_t at = 0;
+        if (!reason_source) {
+            at = character_preference_boundary(item, " for their");
+            if (at != std::string_view::npos)
+                reason_source = character_preference_body(item.substr(at + 1), reason_opening);
+        }
+        if (!reason_source) return translate_term(item);
+        const auto noun = at == 0
+            ? std::optional<std::string>("未命名对象") : translate_term(item.substr(0, at));
+        if (!noun || reason_source->empty()) return noun;
+
+        // The selected PREFSTRING is one complete RAW field.
+        auto reason = exact_literal_translation("Preference reason: " + std::string(*reason_source));
+        if (!reason) {
+            if (const auto found = preference_reasons.find(*reason_source);
+                found != preference_reasons.end()) {
+                reason = std::string(found->second);
+            } else {
+                reason = exact_literal_translation(*reason_source);
             }
-            for (std::string_view marker : markers) {
-                const size_t at = character_preference_boundary(item, marker);
-                if (at == std::string_view::npos) continue;
-                // The selected PREFSTRING is a whole RAW field, and can
-                // itself contain the same words. Its complete dictionary
-                // entry, rather than repeated marker text, proves the field.
-                if (reason_at != std::string_view::npos && reason_at <= at) continue;
-                reason_at = at;
-                reason_size = marker.size();
-            }
-            if (reason_at == std::string_view::npos) return translate_term(item);
-            const std::string_view reason_source = item.substr(reason_at + reason_size);
-            // Complete reason phrases take priority over UI/name word senses.
-            // In particular, never split "fruit and nuts" into two likes or
-            // turn "wool" into the textile/yarn sense from the item dictionary.
-            std::optional<std::string> reason = exact_literal_translation(
-                "Preference reason: " + std::string(reason_source));
-            if (!reason) {
-                if (const auto found = preference_reasons.find(reason_source);
-                        found != preference_reasons.end()) {
-                    reason = std::string(found->second);
-                } else {
-                    // Local/mod-added complete phrases can still use user rules.
-                    // Do not guess a reason by transliterating an ordinary word.
-                    reason = exact_literal_translation(reason_source);
-                }
-            }
-            if (!reason) return std::nullopt;
-            const auto creature_or_plant = reason_at == 0
-                ? std::optional<std::string>("未命名对象")
-                : translate_term(item.substr(0, reason_at));
-            if (!creature_or_plant) return std::nullopt;
-            return *creature_or_plant + "（欣赏它们的" + *reason + "）";
-        };
-        if (const auto items = translate_sequence(source, translate_item, "未命名对象"))
-            return "喜欢" + *items;
-        return std::nullopt;
+        }
+        if (!reason) return std::nullopt;
+        return *noun + "（欣赏它们的" + *reason + "）";
     };
 
     PersonalityParagraphTranslation translated;
-    auto append_sentence = [&](std::string_view sentence,
-                               std::optional<std::string> target) {
+    auto append_sentence = [&](std::string_view sentence, std::string subject_and_verb,
+                               const PreferenceList& items, bool known_clause) {
         ++translated.sentence_count;
-        if (target) {
-            translated.main.push_back(std::move(*target));
+        if (known_clause || items.translated_bytes > 0 || items.untranslated_items == 0) {
+            translated.main.push_back(subject_and_verb + items.text + "。");
             ++translated.translated_sentence_count;
         } else {
-            // One unknown material, creature reason or generated title must
-            // not discard the independent food and dislike sentences (nor
-            // may an unknown food discard an already translated likes list).
             translated.main.push_back(native_text_to_utf8(sentence) + ".");
+        }
+        if (items.untranslated_items) {
             ++translated.passthrough_sentence_count;
             if (translated.first_passthrough_sentence.empty())
                 translated.first_passthrough_sentence = sentence;
         }
     };
-    // Any of the three independent preference sentences may be absent.
-    // Start at the first sentence instead of requiring a leading likes list.
-    size_t cursor = 0;
-    while (cursor < paragraph.size()) {
-        while (cursor < paragraph.size() && paragraph[cursor] == ' ') ++cursor;
-        if (cursor == paragraph.size()) break;
-        // Native appends ".  " only between the three independently emitted
-        // groups. RAW names, reasons and titles can contain periods of their
-        // own. A following fixed group opening proves a sentence boundary;
-        // any other punctuation stays in the semantic field it belongs to.
-        size_t period = std::string_view::npos;
-        for (const std::string_view boundary : {
-                ". When possible, she prefers to consume ",
-                ". When possible, he prefers to consume ",
-                ". When possible, it prefers to consume ",
-                ". She absolutely detests ", ". He absolutely detests ",
-                ". It absolutely detests "}) {
-            const size_t at = character_preference_boundary(paragraph, boundary, cursor);
-            if (at != std::string_view::npos &&
-                (period == std::string_view::npos || at < period)) period = at;
-        }
-        const size_t end = period != std::string_view::npos ? period
-            : paragraph.ends_with('.') ? paragraph.size() - 1 : paragraph.size();
-        const std::string_view sentence = paragraph.substr(cursor, end - cursor);
-
-        std::optional<std::string> part;
-        if (!sentence.starts_with("When possible, ") &&
-            !sentence.starts_with("She absolutely detests ") &&
-            !sentence.starts_with("He absolutely detests ") &&
-            !sentence.starts_with("It absolutely detests ")) {
-            if (const auto body = character_preference_likes_body(sentence)) {
-                if (const auto likes = translate_likes(*body))
-                    part = std::string(translated_subject) + *likes + "。";
-            }
-        }
-        static constexpr std::array<std::pair<std::string_view,
-                                               std::string_view>, 3>
-            consume_prefixes = {{
-                {"When possible, she prefers to consume ", "她"},
-                {"When possible, he prefers to consume ", "他"},
-                {"When possible, it prefers to consume ", "它"},
-            }};
-        for (const auto &[prefix, subject] : consume_prefixes) {
-            if (!sentence.starts_with(prefix)) continue;
-            if (const auto foods = translate_list(sentence.substr(prefix.size()), "不明食物")) {
-                part = "条件允许时，" + std::string(subject) +
-                    "更喜欢食用" + *foods + "。";
-            }
-            break;
-        }
-        static constexpr std::array<std::pair<std::string_view,
-                                               std::string_view>, 3>
-            detest_prefixes = {{
-                {"She absolutely detests ", "她"},
-                {"He absolutely detests ", "他"},
-                {"It absolutely detests ", "它"},
-            }};
-        if (!part) {
-            for (const auto &[prefix, subject] : detest_prefixes) {
-                if (!sentence.starts_with(prefix)) continue;
-                if (const auto detested =
-                        translate_list(sentence.substr(prefix.size()), "未命名生物")) {
-                    part = std::string(subject) + "极其厌恶" +
-                        *detested + "。";
-                }
-                break;
-            }
-        }
-        append_sentence(sentence, std::move(part));
-        cursor = period == std::string_view::npos ? paragraph.size() : period + 1;
+    if (likes) {
+        const auto items = translate_sequence(*likes, translate_liked_item, "未命名对象");
+        append_sentence(likes_sentence, std::string(translated_subject) + "喜欢", items,
+                        !clause_starts.empty());
+    }
+    for (size_t index = 0; index < clause_starts.size(); ++index) {
+        const auto& [period, start, clause] = clause_starts[index];
+        const size_t end = index + 1 < clause_starts.size()
+            ? clause_starts[index + 1].period : paragraph_end;
+        const auto sentence = paragraph.substr(start, end - start);
+        const auto body = character_preference_body(sentence, clause->opening);
+        if (!body) continue;
+        const auto items = translate_sequence(*body, translate_term,
+            clause->food ? "不明食物" : "未命名生物");
+        const std::string subject(clause->subject);
+        append_sentence(sentence, clause->food ? "条件允许时，" + subject + "更喜欢食用"
+                                              : subject + "极其厌恶",
+                        items, true);
     }
     return translated;
 }
