@@ -246,7 +246,27 @@ std::optional<std::string> Overlay::translate_complete_announcement(
     const bool growth_record = native_type == 278 ||
         (native_type < 0 && source.find(" has grown to become a ") != std::string_view::npos &&
             source.ends_with('.'));
-    const bool owned_scope_record = combat_record || growth_record;
+    // Strange-weather reports insert one complete material state caption.
+    // Bind both ends for text-only callers before the book-title grammar
+    // can interpret the opening "It is" as a title template.
+    const bool typed_weather = native_strange_weather_type(native_type);
+    std::string_view weather_pattern, weather_material;
+    if (typed_weather || native_type < 0) {
+        for (const std::string_view pattern : {"It is raining {s}!", "It is snowing {s}!",
+                "A cloud of {s} has drifted nearby!"}) {
+            const size_t slot = pattern.find("{s}");
+            const auto prefix = pattern.substr(0, slot);
+            const auto suffix = pattern.substr(slot + 3);
+            if (source.size() <= prefix.size() + suffix.size() ||
+                    !source.starts_with(prefix) || !source.ends_with(suffix)) continue;
+            weather_pattern = pattern;
+            weather_material = trim_view(source.substr(prefix.size(),
+                source.size() - prefix.size() - suffix.size()));
+            break;
+        }
+    }
+    const bool weather_record = typed_weather || !weather_pattern.empty();
+    const bool owned_scope_record = combat_record || growth_record || weather_record;
     std::string_view native_scope;
     if (combat_record) native_scope = "sentence";
     else if (beast_arrival)
@@ -257,11 +277,26 @@ std::optional<std::string> Overlay::translate_complete_announcement(
         native_scope = "fortress-announcement";
     else if (native_type == 233 || native_type == 234 || native_type == 258)
         native_scope = "read-announcement";
-    else if (native_type >= 0)
+    else if (native_type >= 0 && !weather_record)
         native_scope = "adventure-announcement";
     const auto translate_block = [&](std::string_view block, const std::vector<int> &colors,
             std::vector<int> &translated_colors) -> std::optional<std::string> {
         translated_colors.clear();
+        if (weather_record) {
+            const auto found = ui_message_template_sources_.find(weather_pattern);
+            if (found == ui_message_template_sources_.end() || weather_material.empty())
+                return std::nullopt;
+            const auto &rule = rules_[static_cast<size_t>(found->second)];
+            const std::vector<std::optional<std::string>> material{
+                translate_material_name(weather_material)};
+            // A modded material can lack a translation. Keep that entire
+            // caption inside the weather sentence with its original spelling.
+            auto target = fill_template(rule, {std::string(weather_material)}, nullptr,
+                nullptr, &material);
+            for (unsigned char ch : target)
+                if ((ch & 0xc0) != 0x80) translated_colors.push_back(colors.front());
+            return target;
+        }
         const auto translate_owned = [&](std::string_view scope) {
             auto target = translate_announcement_combat(block, scope);
             if (target) for (unsigned char ch : *target)
@@ -484,7 +519,7 @@ std::optional<std::string> Overlay::translate_complete_announcement(
         if (!budget.owns_budget()) throw;
         work_limited = true;
     }
-    if (!target && !work_limited && !completed_job_record && !growth_record) {
+    if (!target && !work_limited && !completed_job_record && !growth_record && !weather_record) {
         // One submitted record may combine an attack, a status change, and a
         // spoken reaction. Candidate sentence boundaries do not imply a valid
         // split: both sides must resolve completely. Full-paragraph rules get

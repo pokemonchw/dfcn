@@ -93795,7 +93795,7 @@ you were caught up in a new romance	你陷入新的恋情	wi
 "We must be careful not to waste."	“我们必须留心，不能浪费。”	l
 "What's this about proper living?"	“所谓合乎规矩的生活，究竟是什么？”	l
 (no other folders will be deleted)	（不会删除其他文件夹）	hP
-A cloud of {s} has drifted nearby!	一团{s1}云飘到了附近！	hPt
+A cloud of {s} has drifted nearby!	附近飘来一团由{s1}形成的云！	hPt
 A group of {s} has been disturbed.	一群{s1}受到了惊扰。	hPt
 A kidnapper has made off with {n}!	{n1}被绑匪掳走了！	hPt
 A large python with arms of a man.	一种形似巨型蟒蛇的人形生物，长有手臂。	lP
@@ -141268,8 +141268,8 @@ Inspect the route.	查看路线。	hj
 Interaction (user)	互动（发起者）	w
 It has no writing.	上面没有文字。	h
 It has no writing.	上面没有文字。	hP
-It is raining {s}!	天空正降下{s1}雨！	hPt
-It is snowing {s}!	天空正降下{s1}雪！	hPt
+It is raining {s}!	天空正降下由{s1}形成的雨！	hPt
+It is snowing {s}!	天空正飘落由{s1}形成的雪！	hPt
 It started at {p}.	从{p1}出发。	ht
 It was inevitable.	这是不可避免的。	hPD
 It's for the best.	这样最好。	hPD

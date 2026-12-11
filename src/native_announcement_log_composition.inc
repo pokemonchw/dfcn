@@ -1,3 +1,7 @@
+static bool native_strange_weather_type(int type) {
+    return type == 154 || type == 155; // STRANGE_RAIN_SNOW, STRANGE_CLOUD
+}
+
 // Report composition consumes retained fields and complete native constructors.
 // Common native constructors bind their fixed outer literals before resolving
 // typed fields; they never enumerate sentence/word boundaries or search world
@@ -8,6 +12,9 @@ std::optional<std::string> Overlay::compose_native_announcement_log_record(
     target_colors.clear();
     if (source.empty() || source != native_announcement_display_source(document.report.source))
         return std::nullopt;
+    // These records carry their complete material caption in the weather text.
+    // Let the shared announcement translator bind it for both typed and text-only views.
+    if (native_strange_weather_type(document.report.type)) return std::nullopt;
     if (auto speech = compose_native_announcement_log_speech(document, source,
             foreground, target_colors)) return speech;
 

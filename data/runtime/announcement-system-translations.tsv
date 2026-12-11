@@ -23,9 +23,9 @@ You are melting!	你正在熔化！
 A snow storm has come.	暴风雪来了。
 It has started raining.	开始下雨了。
 The weather has cleared.	天气放晴了。
-It is raining {s}!	天空正降下{s1}雨！
-It is snowing {s}!	天空正降下{s1}雪！
-A cloud of {s} has drifted nearby!	一团{s1}云飘到了附近！
+It is raining {s}!	天空正降下由{s1}形成的雨！
+It is snowing {s}!	天空正飘落由{s1}形成的雪！
+A cloud of {s} has drifted nearby!	附近飘来一团由{s1}形成的云！
 You have died in a cage.	你死在了笼子里。
 {n} has died in a cage.	{n1}死在了笼子里。
 You have died of old age.	你老死了。
