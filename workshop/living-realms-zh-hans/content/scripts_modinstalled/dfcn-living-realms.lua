@@ -10,7 +10,7 @@ local name_translation = reqscript('internal/dfcn-living-realms/names').translat
 local render = reqscript('internal/dfcn-living-realms/painter').recorder(project)
 local prefix = 'internal/living-realms/'
 local pages = {settings_page=true, ledger_page=true, world_page=true, world_helpers_page=true, trade_page=true,
-    convoy_page=true, meeting_page=true, orders_page=true}
+    convoy_page=true, meeting_page=true, orders_page=true, farm_page=true}
 
 -- Retire the previous package's accessor wrappers, including those already
 -- installed in the save's selected script namespace.
@@ -243,6 +243,34 @@ local function register_finder(class)
         end
     end)
 end
+local function register_farm(class)
+    local known=setmetatable({}, {__mode='k'})
+    wrap(class,'refresh',function(original)
+        return function(view,...)
+            local complete=original(view,...)
+            local lines=view.open_lines
+            if complete and lines and not known[lines] then
+                known[lines]=true
+                for _,line in ipairs(lines) do
+                    local spans=line.spans
+                    local label=spans and spans[1] and spans[1].text:match('^(%a+)%s+$')
+                    if label=='Water' or label=='Sun' or label=='Soil' then
+                        local parts={}
+                        for i=2,#spans do parts[#parts+1]=spans[i].text end
+                        -- The soil row splits Rich/Tired from the rest to
+                        -- highlight its term. Translate the complete value.
+                        local value=project.row_lookup(table.concat(parts))
+                        if value then
+                            local text=translated(label)..'：'..(type(value)=='table' and value.text or value)
+                            project.distribute({line},1,1,text)
+                        end
+                    end
+                end
+            end
+            return complete
+        end
+    end)
+end
 function attach_realms(name,env)
     if type(env)~='table' or name:sub(1,#prefix)~=prefix then return end
     local key=name:sub(#prefix+1)
@@ -280,6 +308,7 @@ function attach_realms(name,env)
     elseif pages[key] and env.Page then
         register_page(env.Page)
         if key=='world_helpers_page' then register_finder(env.Page) end
+        if key=='farm_page' then register_farm(env.Page) end
         if env.RoadPage then register_page(env.RoadPage) end
     end
 end

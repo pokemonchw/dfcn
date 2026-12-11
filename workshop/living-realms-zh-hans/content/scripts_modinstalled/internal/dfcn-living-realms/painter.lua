@@ -1,7 +1,7 @@
 --@ module = true
 -- Publish the source, origin and visible slices of actual widget draws.
 -- DFHack always paints the original English, including both tab halves.
-local popup = {intro=true, intro_bar=true, term_box=true}
+local popup = {intro=true, intro_bar=true, term_box=true, helper=true, tip=true}
 local pen = dfhack.pen.parse{fg=COLOR_WHITE}
 
 local function submit(display_list)

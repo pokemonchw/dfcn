@@ -110,5 +110,9 @@
   "Ways: the fort has %d ways; %d convoys heard since the load.": "商路：要塞有$1条商路，载入以来收到过$2支运输队的消息。",
   "Work: %d sites at work, %d of them short of something their people need.": "生产：$1处聚落正在生产，其中$2处有居民必需品短缺。",
   "realm %d: its coin buys %.3f of its face; its people hold %.0f against a need of %.0f.": "邦国$1：钱币购买力为面额的$2倍，居民持币$3，需求为$4。",
-  "Worth of coin: %d realms reckoned, whose people hold %.0f in coin against a need of %.0f; the coin of %d of them buys less than its face.": "币值：已估算$1个邦国，居民持币$2，需求为$3。共有$4邦的货币购买力已低于面额。"
+  "Worth of coin: %d realms reckoned, whose people hold %.0f in coin against a need of %.0f; the coin of %d of them buys less than its face.": "币值：已估算$1个邦国，居民持币$2，需求为$3。共有$4邦的货币购买力已低于面额。",
+  "Farming has stopped until the fort is loaded again: %s": "农耕已暂停至下次载入要塞：$1",
+  "Farming: %s, %d %s dry and %d parched; %s died of thirst since the load.": "农耕：$1，干燥$2格、干枯$4格；载入以来因缺水死亡$5。",
+  "Fields: %s dug at the towns, %d being dug.": "农田：各城镇已挖好$1，正在开挖$2条。",
+  "Fields: in the year of grace, the towns farm as they did before.": "农田：当前处于一年宽限期，各城镇仍按先前方式耕作。"
 }

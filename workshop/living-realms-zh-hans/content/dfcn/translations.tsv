@@ -249,3 +249,87 @@ DFHack output value: the news on the world map	世界地图上的消息	l
 DFHack output value: the work of the sites	聚落生产	l
 DFHack output value: the ways of the fort	要塞商路	l
 DFHack output value: the charts over the seasons	季度图表	l
+DFHack GUI Overlay control: Shows how the crops of a farm plot fare, beside its sheet.||I|0|-1|0	在农田面板旁显示作物状态。|	l
+DFHack help: Shows how the crops of a farm plot fare, beside its sheet.	在农田面板旁显示作物状态。	l
+The crops of a farm plot are drying out.	一块农田的作物正在缺水。	l
+The crops of a farm plot have stopped growing: they need water.	一块农田的作物已停止生长，需要浇水。	l
+Seedlings have died of thirst in a farm plot.	一块农田中有幼苗因缺水死亡。	l
+The soil of a farm plot is tired.	一块农田的地力已经衰退。	l
+A farm plot needs water, but there is no free bucket.	一块农田需要浇水，但没有空闲的水桶。	l
+A farm plot needs water, but your dwarves can reach none.	一块农田需要浇水，但矮人无法取到水。	l
+DFHack output: Farming has stopped until the fort is loaded again: {s}	农耕已暂停至下次载入要塞：{s1}	l
+DFHack output: Farming: {s}, {d} {s} dry and {d} parched; {s} died of thirst since the load.	农耕：{s1}，干燥{d1}格、干枯{d2}格；载入以来因缺水死亡{s3}。	l
+DFHack output: Fields: {s} dug at the towns, {d} being dug.	农田：各城镇已挖好{s1}，正在开挖{d1}条。	l
+DFHack output: Fields: in the year of grace, the towns farm as they did before.	农田：当前处于一年宽限期，各城镇仍按先前方式耕作。	l
+DFHack output: farming stopped: {s}	农耕已暂停：{s1}	l
+DFHack output: World: {s}, {s}, {s}.	世界：{s1}、{s2}、{s3}。	l
+DFHack output: Still reading the world: {s} left.	正在读取世界，还剩{s1}。	l
+DFHack output: Cost: {s} microseconds per tick on average over {s}, longest tick {d} ms, longest hand-over to the save {d} ms.	耗时：统计{s2}，平均每刻{s1}微秒，单刻最长{d1}毫秒，提交存档最长{d2}毫秒。	l
+DFHack output: {s} {s}, {s} microseconds each, longest {d} ms	{s1}：执行{s2}，每次{s3}微秒，最长{d1}毫秒	l
+DFHack output: Quality comes with the {s}. Switch the {s} on first.	制作品质需要{s1}。请先开启{s2}。	l
+DFHack output: The arrow comes with the world map helpers. Switch them on first.	指向箭头需要世界地图助手。请先开启世界地图助手。	l
+DFHack output: Living Realms started over in this world. An older version of the mod saved its numbers the way this PC writes decimals and could not read them back. This version reads and writes them correctly, so everything it saves from now on is kept. Your switches on the mod's settings page are as you left them.	万邦生息已在此世界重新开始。旧模组按本机的小数格式保存数值，导致数据无法读回。当前模组已修正读写方式，此后保存的数据均可保留。模组设置页中的开关保持原状。	l
+DFHack output: {d} farm plot	{d1}块农田	l
+DFHack output: {d} farm plots	{d1}块农田	l
+DFHack output: {d} seedling	{d1}株幼苗	l
+DFHack output: {d} seedlings	{d1}株幼苗	l
+DFHack output: {d} ditch	{d1}条水渠	l
+DFHack output: {d} ditches	{d1}条水渠	l
+DFHack output: {d} civilization	{d1}个文明	l
+DFHack output: {d} civilizations	{d1}个文明	l
+DFHack output: {d} site	{d1}处聚落	l
+DFHack output: {d} sites	{d1}处聚落	l
+DFHack output: {d} built route	{d1}条已建路线	l
+DFHack output: {d} built routes	{d1}条已建路线	l
+DFHack output: {d} job	{d1}项任务	l
+DFHack output: {d} jobs	{d1}项任务	l
+DFHack output: {d} tick	{d1}刻	l
+DFHack output: {d} ticks	{d1}刻	l
+DFHack output: {d} run	{d1}次	l
+DFHack output: {d} runs	{d1}次	l
+DFHack output value: Farming	农耕	l
+DFHack output value: farming	农耕	l
+DFHack output value: the farming helper on a farm plot's sheet	农田面板中的农务助手	l
+DFHack output value: the fields of the towns	城镇农田	l
+DFHack output value: the farm plots and their crops	农田与作物	l
+DFHack output value: the water, frost and roofs of the map	地图中的水体、冻结状态与屋顶	l
+DFHack output value: the climate of the land	当地气候	l
+DFHack output value: the weather	天气	l
+DFHack output value: the ponds, wells, buckets and water haulers	池塘、水井、水桶与运水工	l
+DFHack output value: the announcements of the farms	农田公告	l
+DFHack output: In its file {s} {s}.	文件 {s1} 中存在问题：{s2}。	l
+DFHack output: is missing	缺失	l
+DFHack output: is damaged	损坏	l
+DFHack output: drying.rainfall must be a list of bands	drying.rainfall 必须为降雨量分档列表	l
+DFHack output: band {d} of drying.rainfall must be its least rainfall and its factor	drying.rainfall 的第{d1}档须包含最低降雨量与系数	l
+DFHack output: the bands of drying.rainfall must go from the most rain to the least	drying.rainfall 各档须按降雨量从高到低排列	l
+DFHack output: the last band of drying.rainfall must start at 0	drying.rainfall 的最后一档必须从0开始	l
+DFHack output: {s} must be a list of names of biomes	{s1} 必须为生态群系名称列表	l
+DFHack output: {s} holds {s}, which is no name of a biome	{s1} 中的 {s2} 不是生态群系名称	l
+DFHack output: drying.no_crop must be hardy, normal or thirsty	drying.no_crop 必须为 hardy、normal 或 thirsty	l
+DFHack output: thirst must be a table of plants	thirst 必须为植物数据表	l
+DFHack output: thirst names {s}, which must be a plant of the game and hardy, normal or thirsty	thirst 中的 {s1} 必须是游戏内植物，且标为 hardy、normal 或 thirsty	l
+DFHack output: soil.on must be true or false	soil.on 必须为 true 或 false	l
+DFHack output: the number {s} is missing or not whole	数值 {s1} 缺失或不是整数	l
+DFHack output: the number {s} must lie from {d} to {d}	数值 {s1} 必须在{d1}至{d2}之间	l
+DFHack output: the number {s} must lie above {s}	数值 {s1} 必须大于 {s2}	l
+DFHack output: the number moisture.new_plot must not lie above moisture.most	moisture.new_plot 不得大于 moisture.most	l
+DFHack output: the rules of farming are not loaded	农耕规则尚未载入	l
+DFHack output: the plant {s} has no sound marks	植物 {s1} 的标记数据无效	l
+DFHack output: has a tile without a place	有格子缺少坐标	l
+DFHack output: has the tile {d},{d} outside its rectangle	的格子{d1},{d2}位于农田范围之外	l
+DFHack output: has two tiles at {s}	在{s1}处有重复格子	l
+DFHack output: has the tile {s} without sound facts	的格子{s1}缺少有效数据	l
+DFHack output: has an unsound crop at {s}	在{s1}处的作物数据无效	l
+DFHack output: has a crop at {s} of a plant the facts do not name	在{s1}处的作物对应未知植物	l
+DFHack output: a plot has no sound id	有农田的编号无效	l
+DFHack output: the plot {d} has no sound rectangle	农田{d1}的范围无效	l
+DFHack output: the plot {d} lacks a fact	农田{d1}缺少数据	l
+DFHack output: the plot {d} {s}	农田{d1}{s1}	l
+DFHack output: the plot {d} has unsound water	农田{d1}的水体数据无效	l
+DFHack output: the plot {d} has an unsound pond	农田{d1}的池塘数据无效	l
+DFHack output: the facts of the day are missing	缺少当日数据	l
+DFHack output: the facts of the day have no sound date	当日数据中的日期无效	l
+DFHack output: the facts of the day lack a fact of the fort	当日数据缺少要塞信息	l
+DFHack output: the facts of the day name a plant without a sound id	当日数据中有植物的编号无效	l
+DFHack output: the plot {d} is named twice	农田{d1}重复出现	l

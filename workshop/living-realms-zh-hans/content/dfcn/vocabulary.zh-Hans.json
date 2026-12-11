@@ -137,6 +137,24 @@
     ],
     "How old the news is": [
       "消息来自"
+    ],
+    "Moisture": [
+      "水分"
+    ],
+    "Irrigation ditch": [
+      "水渠"
+    ],
+    "Sunlight": [
+      "光照"
+    ],
+    "Thirsty": [
+      "需水"
+    ],
+    "Rich soil": [
+      "肥沃"
+    ],
+    "Tired soil": [
+      "地力"
     ]
   },
   "goods": {
