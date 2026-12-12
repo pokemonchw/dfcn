@@ -76,7 +76,7 @@ DFHack 独立绘制层已补入 Linux 53.17-r1 绑定，覆盖原生界面与 Lu
 
 Windows 本版可用 **Shift+F6** 临时停用或恢复全部扩展数据，并立即重新载入汉化；扩展停用时继续使用本体词表和规则。当前 Linux 发布包尚未包含此快捷键。
 
-目前公开提供 **Dwarvemon、Dwarvemon Entity Type、Dwarvemon Entity All、Dwarvemon Beta、Real Book/Scroll Content!、Mcnuggy's Mythical Beasts、Item Tagger、万邦生息（Living Realms）、矮人低语者（Dwarf Whisperer）** 九个独立创意工坊汉化数据包。其余 16 个 Mod 汉化数据包已下架（设为私密），本地资源与源码目录保留。公开数据包的订阅链接见 [Mod 汉化数据扩展索引](workshop/README.local-zh-CN.md)。
+目前公开提供 **Dwarvemon、Dwarvemon Entity Type、Dwarvemon Entity All、Dwarvemon Beta、Real Book/Scroll Content!、Mcnuggy's Mythical Beasts、Item Tagger、石材着色（Stone Tint）、万邦生息（Living Realms）、矮人低语者（Dwarf Whisperer）** 十个独立创意工坊汉化数据包。其余 15 个 Mod 汉化数据包已下架（设为私密），本地资源与源码目录保留。公开数据包的订阅链接见 [Mod 汉化数据扩展索引](workshop/README.local-zh-CN.md)。
 
 使用扩展需要安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)，并订阅对应的原模组和汉化数据包。DFCN 自动读取已下载的数据，无需手工复制，也无需在创建世界的模组列表中启用汉化数据包；原模组按其作者说明使用。
 

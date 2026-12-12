@@ -1,4 +1,4 @@
-翻译石材着色设置、界面说明和脚本提示。
+翻译石材与土层着色设置，包括地面、雕刻、楼梯、斜坡、边缘模式和混色方式，以及 DFHack 帮助和状态信息。
 
 需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379]DFCN 汉化核心[/url]和[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3782099990]Stone Tint[/url]。原模组需 DFHack。
 订阅后由 DFCN 自动读取，无需在创建世界时启用本汉化包。

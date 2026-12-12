@@ -1,12 +1,29 @@
-# Dwarvemon 2.22 translation extension; merges into the base namespace.
 base = "creatures::name"
 
 [[rulesets]]
 name = "singular"
 [rulesets.rules]
+"Farfetchd" = "大葱鸭"
+"baby Mega Kangaskhan" = "超级袋兽幼崽"
+"Substitute Doll" = "替身玩偶"
+"Removed Decoy" = "已移除的替身"
+"Alpha {dwarvemon::singular}" = "头目{dwarvemon::singular}"
+"Totem {dwarvemon::singular}" = "霸主{dwarvemon::singular}"
+"Noble {dwarvemon::singular}" = "王{dwarvemon::singular}"
+"Vermin {dwarvemon::singular}" = "小型{dwarvemon::singular}"
+"were{dwarvemon::singular}" = "兽化{dwarvemon::singular}"
 "{dwarvemon::singular}" = "{dwarvemon::singular}"
 
 [[rulesets]]
 name = "plural"
 [rulesets.rules]
+"Farfetchd" = "大葱鸭"
+"baby Mega Kangaskhan" = "超级袋兽幼崽"
+"Substitute Doll" = "替身玩偶"
+"Removed Decoy" = "已移除的替身"
+"Alpha {dwarvemon::plural}" = "头目{dwarvemon::plural}"
+"Totem {dwarvemon::plural}" = "霸主{dwarvemon::plural}"
+"Noble {dwarvemon::plural}" = "王{dwarvemon::plural}"
+"Vermin {dwarvemon::plural}" = "小型{dwarvemon::plural}"
+"were{dwarvemon::plural}" = "兽化{dwarvemon::plural}"
 "{dwarvemon::plural}" = "{dwarvemon::plural}"

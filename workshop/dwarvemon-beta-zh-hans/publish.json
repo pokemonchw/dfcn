@@ -10,12 +10,10 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]Dwarvemon Beta 简体中文汉化 2.22-zh-Hans.10（2026-11-14）[/h2]\n[list]\n[*]修复“巢穴”材料干扰巢箱等复合物品名称翻译的问题。\n[*]修复材料规则引起的全局漏译。\n[*]补齐复数形式“巢穴球”的翻译。\n[/list]\n",
+  "changelog": "同步原模组的 Lua 生成内容，补译宝可梦形态、图鉴、偏好、道具和工坊任务，新增特性、招式、口味分析及战斗提示的中文。保留旧存档使用的可选模块译文。",
   "github_url": "https://github.com/pokemonchw/dfcn",
   "required_items": [
     3811193379,
     2902397057
-  ],
-  "release_tag": "v53.17-20261114.2",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261114.2"
+  ]
 }

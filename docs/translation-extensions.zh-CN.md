@@ -10,7 +10,7 @@ Windows [v53.16-20261009](https://github.com/pokemonchw/dfcn/releases/tag/v53.16
 
 ## 已发布的数据包
 
-公开提供 Dwarvemon、Dwarvemon Beta、Dwarvemon Entity All、Dwarvemon Entity Type、Real Book/Scroll Content! 和 Mcnuggy's Mythical Beasts 六个独立汉化数据包。[DFCN 本体工坊项目](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)提供通用扩展自动加载能力。订阅对应原模组和汉化数据包后自动识别，无需手工复制数据，也无需在创建世界时启用汉化数据包。
+公开的汉化数据包及对应原模组见[汉化扩展索引](../workshop/README.local-zh-CN.md)，包括 [Dwarvemon Beta 汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3815791420)和 [Stone Tint 汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902)。[DFCN 本体工坊项目](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)提供通用扩展自动加载能力。订阅对应原模组和汉化数据包后自动识别，无需手工复制数据，也无需在创建世界时启用汉化数据包。
 
 [GitHub Release v53.16-20261027](https://github.com/pokemonchw/dfcn/releases/tag/v53.16-20261027)提供 Windows 核心运行包 `DFCN-Windows-x64-minimal.zip` 及以下五个独立数据 ZIP：
 

@@ -1,6 +1,6 @@
 # Mod 简体中文汉化扩展
 
-目前公开提供 9 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
+目前公开提供 10 个独立汉化数据包，需安装 [DFCN 汉化核心](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379)及对应原模组。数据由核心自动读取，无需在创建世界的模组列表中启用汉化包。
 
 | 原模组 | 汉化数据 |
 | --- | --- |
@@ -11,6 +11,7 @@
 | [Real Book/Scroll Content!](https://steamcommunity.com/sharedfiles/filedetails/?id=3752219300) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789657) |
 | [Mcnuggy's Mythical Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3010868752) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3828679581) |
 | [Item Tagger](https://steamcommunity.com/sharedfiles/filedetails/?id=3745671482) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789487) |
+| [石材着色（Stone Tint）](https://steamcommunity.com/sharedfiles/filedetails/?id=3782099990) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902) |
 | [万邦生息（Living Realms）](https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491) |
 | [矮人低语者（Dwarf Whisperer）](https://steamcommunity.com/sharedfiles/filedetails/?id=3851402010) | [订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3853164969) |
 
@@ -22,7 +23,9 @@ Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文�
 
 矮人低语者汉化包涵盖工作、军事、社交、居民概况、个人档案和自定义专精。需安装 DFHack、Dwarf Whisperer 和 DFCN 汉化核心，已有要塞可使用。[包内说明](dwarf-whisperer-zh-hans/content/README.zh-CN.md)
 
-其余 16 个汉化数据包已下架（设为私密），本地资源与源码目录保留。[mod汉化扩展数据合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3815793930)也已设为私密。以下链接仅保留发布记录。
+石材着色汉化包翻译地面、楼梯、斜坡和土层的着色设置、边缘模式、混色方式及命令提示。原模组需要 DFHack。[包内说明](stone-tint-zh-hans/content/README.zh-CN.md)
+
+其余 15 个汉化数据包已下架（设为私密），本地资源与源码目录保留。[mod汉化扩展数据合集](https://steamcommunity.com/sharedfiles/filedetails/?id=3815793930)也已设为私密。以下链接仅保留发布记录。
 
 | 原模组 | 汉化数据状态 |
 | --- | --- |
@@ -37,7 +40,6 @@ Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文�
 | [Fumo item](https://steamcommunity.com/sharedfiles/filedetails/?id=3033128365) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789405) |
 | [SoundSense Originals](https://steamcommunity.com/sharedfiles/filedetails/?id=2997006603) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789747) |
 | [Squad & Burrow Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2898973979) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789827) |
-| [Stone Tint](https://steamcommunity.com/sharedfiles/filedetails/?id=3782099990) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902) |
 | [Temple Rituals (procgen)](https://steamcommunity.com/sharedfiles/filedetails/?id=3642982349) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815789989) |
 | [Topples' Smoking](https://steamcommunity.com/sharedfiles/filedetails/?id=3479452579) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815790069) |
 | [Topples' Workshop Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=3468962984) | [已下架（私密）](https://steamcommunity.com/sharedfiles/filedetails/?id=3815790161) |

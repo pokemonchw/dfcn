@@ -5,5 +5,5 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:2.22-zh-Hans.1]
 [AUTHOR:Byayoi Community]
 [NAME:Dwarvemon Beta 简体中文汉化]
-[DESCRIPTION:Dwarvemon Beta 的简体中文汉化数据。翻译宝可梦、道具、工坊及随包的 PMD、TCG、MissingNo 和其他可选模块。需要原模组与 DFCN 汉化核心。]
+[DESCRIPTION:翻译 Dwarvemon Beta 中由 Lua 生成的宝可梦、地区形态、图鉴描述、偏好、招式与特性，以及工坊分类、任务效果和道具说明。需要原模组与 DFCN 汉化核心。]
 [STEAM_FILE_ID:3815791420]

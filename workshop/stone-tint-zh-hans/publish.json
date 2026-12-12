@@ -9,8 +9,8 @@
     "translation",
     "Chinese"
   ],
-  "visibility": 2,
-  "changelog": "发布 Stone Tint 简体中文汉化数据。",
+  "visibility": 0,
+  "changelog": "恢复公开订阅。补译雕刻地面、楼梯、斜坡、土层、着色强度、地面边缘和混色设置，以及 DFHack 命令帮助与状态输出。",
   "required_items": [
     3811193379,
     3782099990

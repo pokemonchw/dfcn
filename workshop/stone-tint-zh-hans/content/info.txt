@@ -5,5 +5,5 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0.0-zh-Hans.1]
 [AUTHOR:DFCN Community]
 [NAME:石材着色汉化数据]
-[DESCRIPTION:Stone Tint 的简体中文翻译数据。翻译石材着色设置、界面说明和脚本提示。需要 DFCN 汉化核心和原模组。]
+[DESCRIPTION:Stone Tint 的简体中文翻译数据。翻译石材与土层着色设置，包括地面、雕刻、楼梯、斜坡、边缘模式和混色方式，以及 DFHack 帮助和状态信息。需要 DFCN 汉化核心和原模组。]
 [STEAM_FILE_ID:3815789902]

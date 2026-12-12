@@ -1,5 +1,20 @@
-# Local subscribed source 3782099990, numeric version 1. No Lua is bundled.
 Stone Tint	石材着色	l
+DFHack GUI Title: Stone Tint	石材着色	l
+Adds subtle per-material colors to natural stone and soil floors, engraved floors, stairs and ramps in graphics mode, including the levels seen below. Includes a DFHack GUI with a live tint-strength slider and switches for each kind of tile. Requires DFHack.	在图形模式下，按材质为天然石地、泥地、雕刻地面、楼梯和斜坡着色，也适用于下方可见的楼层。可通过 DFHack 设置界面实时调节着色强度，分别开关各类地块的着色。需要 DFHack。	lP
+Natural stone and soil floors, engraved floors, stairs and ramps display subtle colors based on their actual material, on your level and the ones you can see below it. Live strength slider from 10% to 100% and switches for rough, smooth and engraved floors, stairs, ramps and soil. Requires DFHack 53.15-r3 or compatible. Open settings with the DFHack command: stone-tint	当前楼层和下方可见楼层的天然石地、泥地、雕刻地面、楼梯与斜坡会按实际材质呈现淡淡的色彩。可在 10% 至 100% 之间实时调节着色强度，并分别设置粗糙、平滑及雕刻地面、楼梯、斜坡和土层的着色。需要 DFHack 53.15-r3 或兼容版本。设置命令：stone-tint。	lP
+Natural stone and soil floors, engraved floors, stairs and ramps display subtle colors based on their actual material, on your level and the ones you can see below it. Live strength slider from 10% to 100% and switches for rough, smooth and engraved floors, stairs, ramps and soil. Requires DFHack 53.15-r3 or compatible. Open settings with the DFHack command	按实际材质为当前及下方可见楼层的天然石地、泥地、雕刻地面、楼梯和斜坡着色。可实时调节强度（10% 至 100%），分别设置各类地块。需要 DFHack 53.15-r3 或兼容版本。设置命令：stone-tint。	lP
+Tint natural stone and soil floors, stairs and ramps by their material.	按材质为天然石地、泥地、楼梯和斜坡着色。	lP
+Tint natural stone and soil floors, engraved floors, stairs and ramps by their material.	按材质为天然石地、泥地、雕刻地面、楼梯和斜坡着色。	lP
+Mod description: Adds subtle per-material colors to natural stone and soil floors, engraved floors, stairs and ramps in graphics mode, including the levels seen below. Includes a DFHack GUI with a live tint-strength slider and switches for each kind of tile. Requires DFHack.	在图形模式下，按材质为天然石地、泥地、雕刻地面、楼梯和斜坡着色，也适用于下方可见的楼层。可通过 DFHack 设置界面实时调节着色强度，分别开关各类地块的着色。需要 DFHack。	lP
+Mod description: Natural stone and soil floors, engraved floors, stairs and ramps display subtle colors based on their actual material, on your level and the ones you can see below it. Live strength slider from 10% to 100% and switches for rough, smooth and engraved floors, stairs, ramps and soil. Requires DFHack 53.15-r3 or compatible. Open settings with the DFHack command: stone-tint	当前楼层和下方可见楼层的天然石地、泥地、雕刻地面、楼梯与斜坡会按实际材质呈现淡淡的色彩。可在 10% 至 100% 之间实时调节着色强度，并分别设置粗糙、平滑及雕刻地面、楼梯、斜坡和土层的着色。需要 DFHack 53.15-r3 或兼容版本。设置命令：stone-tint。	lP
+Mod description: Natural stone and soil floors, engraved floors, stairs and ramps display subtle colors based on their actual material, on your level and the ones you can see below it. Live strength slider from 10% to 100% and switches for rough, smooth and engraved floors, stairs, ramps and soil. Requires DFHack 53.15-r3 or compatible. Open settings with the DFHack command	按实际材质为当前及下方可见楼层的天然石地、泥地、雕刻地面、楼梯和斜坡着色。可实时调节强度（10% 至 100%），分别设置各类地块。需要 DFHack 53.15-r3 或兼容版本。设置命令：stone-tint。	lP
+Tint engraved floors:	雕刻地面着色：	l
+Engraving faces:	显示雕刻人脸：	l
+Tint stairs:	楼梯着色：	l
+Tint ramps:	斜坡着色：	l
+Include soil:	包含土层：	l
+Hide ramp overlays:	隐藏斜坡叠图：	l
+Floor edges:	地面边缘：	l
 Adds subtle per-material colors to natural stone floors in graphics mode. Includes a DFHack GUI with live tint-strength presets and rough/smooth floor toggles. Requires DFHack.	在图形模式下，按材质为天然石质地面添加淡淡的颜色。附带 DFHack 设置界面，可即时调整着色强度，并分别开关粗糙与平滑地面的着色。需要 DFHack。	lP
 Natural stone floors display subtle colors based on their actual material. Includes a live strength slider and rough/smooth floor controls. Requires DFHack 53.15-r3 or compatible. Open settings with the DFHack command: stone-tint	天然石质地面会按实际材质显示淡淡的颜色。提供即时生效的强度滑块与粗糙、平滑地面开关。需要 DFHack 53.15-r3 或兼容版本。设置命令：stone-tint。	lP
 Tint natural stone floors according to their material.	按材质为天然石质地面着色。	lP
@@ -24,6 +39,23 @@ DFHack GUI Overlay control: Strength:|25%|I|1|-1|1	强度：|25%	l
 DFHack GUI Overlay control: Strength:|30%|I|1|-1|1	强度：|30%	l
 DFHack GUI Overlay control: Strength:|40%|I|1|-1|1	强度：|40%	l
 DFHack GUI Overlay control: Strength:|50%|I|1|-1|1	强度：|50%	l
+DFHack GUI Overlay control: Tint engraved floors:|On|I|1|-1|1	雕刻地面着色：|开启	l
+DFHack GUI Overlay control: Tint engraved floors:|Off|I|1|-1|1	雕刻地面着色：|关闭	l
+DFHack GUI Overlay control: Engraving faces:|On|I|1|-1|1	显示雕刻人脸：|开启	l
+DFHack GUI Overlay control: Engraving faces:|Off|I|1|-1|1	显示雕刻人脸：|关闭	l
+DFHack GUI Overlay control: Tint stairs:|On|I|1|-1|1	楼梯着色：|开启	l
+DFHack GUI Overlay control: Tint stairs:|Off|I|1|-1|1	楼梯着色：|关闭	l
+DFHack GUI Overlay control: Tint ramps:|On|I|1|-1|1	斜坡着色：|开启	l
+DFHack GUI Overlay control: Tint ramps:|Off|I|1|-1|1	斜坡着色：|关闭	l
+DFHack GUI Overlay control: Include soil:|On|I|1|-1|1	包含土层：|开启	l
+DFHack GUI Overlay control: Include soil:|Off|I|1|-1|1	包含土层：|关闭	l
+DFHack GUI Overlay control: Hide ramp overlays:|On|I|1|-1|1	隐藏斜坡叠图：|开启	l
+DFHack GUI Overlay control: Hide ramp overlays:|Off|I|1|-1|1	隐藏斜坡叠图：|关闭	l
+DFHack GUI Overlay control: Strength:|75%|I|1|-1|1	强度：|75%	l
+DFHack GUI Overlay control: Strength:|100%|I|1|-1|1	强度：|100%	l
+DFHack GUI Overlay control: Floor edges:|Smart|I|1|-1|1	地面边缘：|智能	l
+DFHack GUI Overlay control: Floor edges:|Simple|I|1|-1|1	地面边缘：|简单	l
+DFHack GUI Overlay control: Floor edges:|Off|I|1|-1|1	地面边缘：|关闭	l
 DFHack GUI Overlay control: Tint rough floors:|On|I|1|-1|1	粗糙地面着色：|开启	l
 DFHack GUI Overlay control: Tint rough floors:|Off|I|1|-1|1	粗糙地面着色：|关闭	l
 DFHack GUI Overlay control: Tint smooth floors:|On|I|1|-1|1	平滑地面着色：|开启	l
@@ -35,3 +67,52 @@ DFHack output:      overlay disable stone-tint.map	禁用着色：overlay disabl
 DFHack output:      stone-tint clear-cache	清除材质缓存：stone-tint clear-cache	l
 DFHack output:      stone-tint status	查看状态：stone-tint status	l
 DFHack output:      stone-tint set <0|10|15|20|25|30|40|50>	设置强度：stone-tint set <0|10|15|20|25|30|40|50>	l
+DFHack output: strength must be one of: 0, 10, 15, 20, 25, 30, 40, 50, 75, 100	强度必须为以下值之一：0、10、15、20、25、30、40、50、75、100	l
+DFHack output:      stone-tint set <0|10|15|20|25|30|40|50|75|100>	设置强度：stone-tint set <0|10|15|20|25|30|40|50|75|100>	l
+DFHack output:      stone-tint blend <default|legacy>	混色方式：stone-tint blend <default|legacy>	l
+DFHack output:      stone-tint edges <smart|simple|off>	地面边缘：stone-tint edges <smart|simple|off>	l
+DFHack output: use: stone-tint blend <default|legacy>	用法：stone-tint blend <default|legacy>	l
+DFHack output: use: stone-tint edges <smart|simple|off>	用法：stone-tint edges <smart|simple|off>	l
+DFHack output: stone-tint: blend is default	stone-tint：当前混色方式为默认	l
+DFHack output: stone-tint: blend set to default	stone-tint：混色方式已设为默认	l
+DFHack output: stone-tint: strength is {d}%, default blend, smart edges	stone-tint：强度 {d1}%，混色：默认，地面边缘：智能	l
+DFHack output: stone-tint: strength is {d}%, default blend, simple edges	stone-tint：强度 {d1}%，混色：默认，地面边缘：简单	l
+DFHack output: stone-tint: strength is {d}%, default blend, off edges	stone-tint：强度 {d1}%，混色：默认，地面边缘：关闭	l
+DFHack output: stone-tint: blend is legacy	stone-tint：当前混色方式为旧式	l
+DFHack output: stone-tint: blend set to legacy	stone-tint：混色方式已设为旧式	l
+DFHack output: stone-tint: strength is {d}%, legacy blend, smart edges	stone-tint：强度 {d1}%，混色：旧式，地面边缘：智能	l
+DFHack output: stone-tint: strength is {d}%, legacy blend, simple edges	stone-tint：强度 {d1}%，混色：旧式，地面边缘：简单	l
+DFHack output: stone-tint: strength is {d}%, legacy blend, off edges	stone-tint：强度 {d1}%，混色：旧式，地面边缘：关闭	l
+DFHack output: stone-tint: edges are smart	stone-tint：当前地面边缘模式为智能	l
+DFHack output: stone-tint: edges set to smart	stone-tint：地面边缘已设为智能	l
+DFHack output: stone-tint: edges are simple	stone-tint：当前地面边缘模式为简单	l
+DFHack output: stone-tint: edges set to simple	stone-tint：地面边缘已设为简单	l
+DFHack output: stone-tint: edges are off	stone-tint：当前地面边缘模式为关闭	l
+DFHack output: stone-tint: edges set to off	stone-tint：地面边缘已设为关闭	l
+DFHack output: stone-tint: art read from the loaded graphics: {d} cells from {s}, {d} kept vanilla	stone-tint：从已载入的图像 {s1} 读取了 {d1} 个图块，另有 {d2} 个沿用原版	l
+DFHack output: stone-tint: art is vanilla	stone-tint：使用原版图像	l
+DFHack output: stone-tint: art is vanilla (live art modules did not load)	stone-tint：使用原版图像（未能载入实时图像模块）	l
+DFHack output: stone-tint: art is vanilla ({s})	stone-tint：使用原版图像（{s1}）	l
+DFHack output: stone-tint: world loads {d} object folders, {d} of them mods:	stone-tint：世界载入了 {d1} 个对象目录，其中有 {d2} 个模组目录：	l
+DFHack output:   not found: {s}	  未找到：{s1}	l
+DFHack output: stone-tint: {d} of the world object folders were not found on disk	stone-tint：在磁盘上找不到该世界的 {d1} 个对象目录	l
+DFHack output: stone-tint: could not read {s}	stone-tint：无法读取 {s1}	l
+DFHack output: stone-tint: could not read the loaded graphics, using vanilla art: {s}	stone-tint：无法读取已载入的图像，改用原版图像：{s1}	l
+DFHack output: stone-tint: could not load stone-tint/art-vanilla.lua; nothing will be tinted	stone-tint：无法加载 stone-tint/art-vanilla.lua，不会为地块着色	l
+DFHack output: stone-tint: art data stone-tint/art-vanilla.lua did not load; nothing is tinted	stone-tint：未能载入图像数据 stone-tint/art-vanilla.lua，地块未着色	l
+DFHack output: stone-tint: tinted in the last drawn frame: {d} floor, {d} engraved, {d} stair, {d} ramp tiles, {d} of them on levels below; {d} floor edges	stone-tint：上一帧着色的地块：地面 {d1} 格、雕刻地面 {d2} 格、楼梯 {d3} 格、斜坡 {d4} 格，其中 {d5} 格位于下方楼层；另有 {d6} 处地面边缘着色	l
+DFHack output: stone-tint: engraved floor pages found: {d} of {d}; engraved art loaded	stone-tint：找到 {d1}/{d2} 张雕刻地面图页；已载入雕刻图像	l
+DFHack output: stone-tint: engraved floor pages found: {d} of {d}; engraved art missing from stone-tint/art-vanilla.lua	stone-tint：找到 {d1}/{d2} 张雕刻地面图页；stone-tint/art-vanilla.lua 中缺少雕刻图像	l
+DFHack output: stone-tint: textures made this session: {d}	stone-tint：本次共创建 {d1} 张纹理	l
+DFHack output: stone-tint: ramp overlays hidden ({d} DF table entries)	stone-tint：已隐藏斜坡叠图（游戏表中共 {d1} 项）	l
+DFHack output: stone-tint: ramp overlays shown	stone-tint：已显示斜坡叠图	l
+DFHack help: Tint natural stone and soil floors, stairs and ramps by their material.	按材质为天然石地、泥地、楼梯和斜坡着色。	l
+DFHack help: Tint natural stone and soil floors, engraved floors, stairs and ramps by their material.	按材质为天然石地、泥地、雕刻地面、楼梯和斜坡着色。	l
+DFHack help: Tints natural stone and soil floors, engraved floors, stairs and ramps in the colour of what they are made of, on your level and the levels you can see below. Works with graphics mods: it tints whatever floor art your world loads.	按实际材质为当前楼层和下方可见楼层的天然石地、泥地、雕刻地面、楼梯及斜坡着色。兼容图像模组，使用当前世界载入的地面图像。	l
+DFHack help: Open the settings window: strength, which tiles to tint, and floor edges.	打开设置窗口，调整强度、着色地块类型及地面边缘效果。	l
+DFHack help: Set the strength: 0 (off), 10, 15, 20, 25, 30, 40, 50, 75 or 100.	设置强度：0（关闭）、10、15、20、25、30、40、50、75 或 100。	l
+DFHack help: How tinted floor edges are drawn. smart (default) keeps snow, mud, leaves and grass edges on top of them; simple draws them on top of everything; off leaves edges untinted.	地面边缘绘制方式：smart（默认）让积雪、泥浆、落叶和草地边缘盖住着色边缘；simple 将着色边缘画在最上层；off 不给边缘着色。	l
+DFHack help: legacy is the flatter tint from before 1.2.0.	legacy 使用早期较为平淡的着色效果。	l
+DFHack help: What was tinted last frame and which art was read.	查看上一帧着色的地块和读取的图像。	l
+DFHack help: Reread the materials, if a changed tile shows a stale colour.	若地块变化后仍显示旧颜色，可重新读取材质。	l
+DFHack help: If nothing is tinted, enable the overlay with overlay enable stone-tint.map. Settings are saved with each fortress.	若未出现着色效果，请用 overlay enable stone-tint.map 启用叠加层。各要塞分别保存设置。	l

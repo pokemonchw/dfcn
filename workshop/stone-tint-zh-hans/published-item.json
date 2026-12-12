@@ -4,12 +4,6 @@
   "title": "Stone Tint 简体中文汉化",
   "release_tag": "",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902",
-  "phase": "private",
-  "needs_workshop_legal_agreement": false,
-  "required_items": [
-    "3811193379",
-    "3782099990"
-  ],
-  "visibility": 2,
-  "withdrawn_at": "2026-10-08T21:48:04+08:00"
+  "phase": "published",
+  "needs_workshop_legal_agreement": false
 }
