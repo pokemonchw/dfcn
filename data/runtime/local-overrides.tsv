@@ -9775,8 +9775,11 @@ Soap (Desired):	肥皂（期望数量）：	wl
 Screw Pump	螺杆泵	w
 Active	运行中	wl
 Inactive	未运行	wl
+Frozen Here	此处冻结	wl
+Frozen Elsewhere	别处冻结	wl
 Hanging	悬空	wl
 Stable Foundation	地基稳固	wl
+Disengaged	已脱开	wl
 Total Power: {d}	总动力：{d}	wtl
 Total Power Needed: {d}	总动力需求：{d}	wtl
 Start Pump Manually	启动手动抽水	wl

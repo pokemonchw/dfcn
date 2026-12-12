@@ -19994,6 +19994,8 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
     append_fortress_justice_rows(screen_rows, result, only_y);
     }
     context_detail.checkpoint(RenderTimingStage::ItemCaptions);
+    // Reserve machine statuses before material and item phrase matching.
+    append_fortress_machine_power_rows(screen_rows, result, only_y);
     if (!announcement_panel_only)
         append_fortress_remembered_material(screen_rows, result, only_y, screen_override);
     if (!announcement_panel_only) append_fortress_item_captions(screen_rows, result, only_y);
@@ -20010,7 +20012,6 @@ std::vector<Match> Overlay::find_native_matches(int only_y,
     // Hover documents have already reserved their foreground source above.
     append_adventure_skill_matches(screen_rows, result, only_y, screen_override);
     append_embark_skill_matches(screen_rows, result, only_y, screen_override);
-    append_fortress_machine_power_rows(screen_rows, result, only_y);
     if (!announcement_panel_only)
         append_fortress_pressure_plate(screen_rows, result, only_y);
     if (!announcement_panel_only)
@@ -29295,10 +29296,9 @@ void Overlay::normalize_native_split_text() {
             return fold_case && ch >= 'A' && ch <= 'Z'
                 ? static_cast<unsigned char>(ch - 'A' + 'a') : ch;
         };
-        const bool machine_power = match.rule >= 0 &&
+        const bool machine_field = match.rule >= 0 &&
             static_cast<size_t>(match.rule) < rules_.size() &&
-            (rules_[static_cast<size_t>(match.rule)].source == "Total Power: {d}" ||
-             rules_[static_cast<size_t>(match.rule)].source == "Total Power Needed: {d}");
+            is_fortress_machine_field(rules_[static_cast<size_t>(match.rule)].source);
         const bool structured_span = match.native_adventure_target_row ||
             match.native_animal_picker_row ||
             match.rule == kWorkOrderShopFieldRule ||
@@ -29309,7 +29309,7 @@ void Overlay::normalize_native_split_text() {
             match.rule == kAdventureSkillFieldRule ||
             match.rule == kAdventurePersonalityFieldRule ||
             match.rule == kRatedSkillRule ||
-            machine_power || is_credits_row(match) || match.rule == kSaveListCaptionRule ||
+            machine_field || is_credits_row(match) || match.rule == kSaveListCaptionRule ||
             match.rule == kNativeSettingsAnnouncementRule ||
             match.rule == kColorPickerChoiceRule || match.rule == kArenaTreePlantRule ||
             match.rule == kCharacterHeaderRule ||

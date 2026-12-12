@@ -646,16 +646,30 @@ void Overlay::layout_fortress_build_materials(SDL_Renderer *renderer) {
     }
 }
 
+// The screw pump and general machine branches draw the same four mutually
+// exclusive states. A disengaged gear adds a separate line below its footing.
+static constexpr std::string_view fortress_machine_states[] = {
+    "Active", "Inactive", "Frozen Here", "Frozen Elsewhere",
+    "Stable Foundation", "Hanging", "Disengaged",
+};
+static constexpr std::string_view fortress_machine_totals[] = {
+    "Total Power: {d}", "Total Power Needed: {d}",
+};
+
+static bool is_fortress_machine_field(std::string_view source) {
+    return std::find(std::begin(fortress_machine_states), std::end(fortress_machine_states),
+                     source) != std::end(fortress_machine_states) ||
+           std::find(std::begin(fortress_machine_totals), std::end(fortress_machine_totals),
+                     source) != std::end(fortress_machine_totals);
+}
+
 // Machine totals are whole numeric fields. Native layout can pad their words
 // and colon independently; retain those physical cells while reading the
 // existing complete dictionary template, before generic Power/name matches.
 void Overlay::append_fortress_machine_power_rows(std::vector<std::string> &rows,
         std::vector<Match> &matches, int only_y) const {
-    static constexpr std::string_view sources[] = {
-        "Total Power: {d}", "Total Power Needed: {d}",
-    };
     std::vector<std::pair<int, int>> power_fields;
-    for (const auto source : sources) {
+    for (const auto source : fortress_machine_totals) {
         const auto entry = history_semantic_templates_.find(std::string(source));
         if (entry == history_semantic_templates_.end()) continue;
         const Rule &rule = rules_[static_cast<size_t>(entry->second)];
@@ -671,9 +685,12 @@ void Overlay::append_fortress_machine_power_rows(std::vector<std::string> &rows,
                 if (!prefix_end) continue;
                 size_t number = *prefix_end;
                 while (number < row.size() && row[number] == ' ') ++number;
-                size_t end = number;
+                // Both values are drawn separately with the signed integer formatter.
+                size_t digits = number;
+                if (digits < row.size() && row[digits] == '-') ++digits;
+                size_t end = digits;
                 while (end < row.size() && row[end] >= '0' && row[end] <= '9') ++end;
-                if (end == number || !has_word_boundaries(row, start, end)) continue;
+                if (end == digits || !has_word_boundaries(row, start, end)) continue;
                 power_fields.emplace_back(static_cast<int>(start), y);
                 if (only_y >= 0 && only_y != y) continue;
                 const std::string target = translate_template_captures(
@@ -688,9 +705,8 @@ void Overlay::append_fortress_machine_power_rows(std::vector<std::string> &rows,
             }
         }
     }
-    // The operation/foundation states sit immediately above/below the two
-    // totals in the same column. Own those complete UI fields before any
-    // name recovery, including both physical halves of a tall native font.
+    // Keep the complete field, including any native padding between Frozen
+    // and Here/Elsewhere. Otherwise the material adjective can win on its own.
     // Scan anchors even for a single-row suppression call, so it recognizes
     // the same state as the full-frame pass.
     for (const auto &[left, power_y] : power_fields) {
@@ -698,12 +714,18 @@ void Overlay::append_fortress_machine_power_rows(std::vector<std::string> &rows,
                 y <= std::min(static_cast<int>(rows.size()) - 1, power_y + 2); ++y) {
             if (only_y >= 0 && only_y != y) continue;
             auto &row = rows[y];
-            for (const auto &field : split_text_fields(row)) {
-                if (field.start != left ||
-                    (field.text != "Active" && field.text != "Inactive" &&
-                     field.text != "Hanging" && field.text != "Stable Foundation")) continue;
+            if (left >= static_cast<int>(row.size()) || row[left] == ' ') continue;
+            const auto fields = split_text_fields(row);
+            if (std::none_of(fields.begin(), fields.end(),
+                    [&](const auto &field) { return field.start == left; })) continue;
+            for (const auto source : fortress_machine_states) {
+                if (row[left] != source.front()) continue;
+                const auto end = catalog_literal_end(row, left, source, false);
+                if (!end || std::none_of(fields.begin(), fields.end(),
+                        [&](const auto &field) { return field.end == static_cast<int>(*end); }))
+                    continue;
                 int node = 0;
-                for (const unsigned char ch : field.text) {
+                for (const unsigned char ch : source) {
                     const auto next = trie_[node].next.find(ch);
                     if (next == trie_[node].next.end()) { node = -1; break; }
                     node = next->second;
@@ -712,11 +734,13 @@ void Overlay::append_fortress_machine_power_rows(std::vector<std::string> &rows,
                 const int index = trie_[node].rule;
                 const Rule &rule = rules_[static_cast<size_t>(index)];
                 if (rule.target.empty()) continue;
-                Match state{left, y, field.end - left, index, rule.target, field.text};
+                Match state{left, y, static_cast<int>(*end) - left, index, rule.target,
+                    row.substr(left, *end - left)};
                 state.layout_x = left;
                 state.layout_left = true;
                 matches.push_back(std::move(state));
-                std::fill(row.begin() + left, row.begin() + field.end, ' ');
+                std::fill(row.begin() + left, row.begin() + *end, ' ');
+                break;
             }
         }
     }
@@ -741,7 +765,6 @@ void Overlay::layout_fortress_building_status(SDL_Renderer *renderer) {
         "* output restricted", "* no output",
         "* requires wild colony or", "* existing hive",
         "* destroys colony", "* requires a jug", "* saves colony for split",
-        "active", "inactive", "hanging", "stable foundation",
         "pumps from the north", "pumps from the east",
         "pumps from the south", "pumps from the west",
     };
@@ -760,11 +783,10 @@ void Overlay::layout_fortress_building_status(SDL_Renderer *renderer) {
             match.source.size() != static_cast<size_t>(match.length)) continue;
         const std::string source = lower(trim(match.source));
         const Rule &rule = rules_[static_cast<size_t>(match.rule)];
-        const bool power = rule.source == "Total Power: {d}" ||
-            rule.source == "Total Power Needed: {d}";
+        const bool machine = is_fortress_machine_field(rule.source);
         const bool action = std::find(std::begin(actions), std::end(actions), source)
             != std::end(actions);
-        if (!power && !action && std::find(std::begin(statuses), std::end(statuses), source)
+        if (!machine && !action && std::find(std::begin(statuses), std::end(statuses), source)
                 == std::end(statuses)) continue;
 
         // Recovered metadata cannot claim a hidden or already changed field.

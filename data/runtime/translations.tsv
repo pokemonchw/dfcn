@@ -149552,6 +149552,7 @@ Forbid your dead	禁用己方尸体	wi
 Former mercenary	前雇佣兵	w
 Forming lakes...	正在生成湖泊……
 Friendly fighter	友军	w
+Frozen Elsewhere	别处冻结	wl
 Furnace Operator	火炉操作员	wi
 Gained knowledge	获得知识	w
 General's Office	将军办公室	wli
@@ -172936,6 +172937,7 @@ Fisherdwarf	捕鱼矮人	hq
 Fisherdwarf	捕鱼矮人	w
 Floor grate	地板格栅	w
 Forge three	锻造三个	wi
+Frozen Here	此处冻结	wl
 Frustration	挫败	w
 Gem Cutters	宝石切割师	wi
 Gem Cutting	宝石切割	wi
@@ -176916,6 +176918,7 @@ Difficulty	难度	w
 Dig deeper	向下再挖	hq
 Dig deeper	向下再挖	w
 Discipline	遵守纪律	wi
+Disengaged	已脱开	wl
 Displayed:	正在被展示：	w
 Distressed	痛苦	w
 Done ({k})	完成（{k1}）	hPt

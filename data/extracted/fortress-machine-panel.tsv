@@ -1,0 +1,37 @@
+# 两处共用的文本按螺杆泵、其他机械的顺序列出指令地址。地址只标示原文出处。
+# 动力系统标志取自系统 +0x3c，部件标志取自建筑虚函数 +0xb8 返回值的 +4。冻结状态优先于运行状态。
+区域	显示条件	原文或动态字段	译文或处理方式	Steam RVA	Classic RVA
+分派	建筑类型 33	螺杆泵	动力、地基、手动抽水、取水方向	0x18b736	0x18b6c6
+分派	其他类型进入共用分支，建筑虚函数 +0xb8 返回空	无机械信息	直接转到建筑内容区	0x19c35e	0x19c2ee
+分派	螺杆泵或有机械部件的建筑，未取得动力系统	无运行状态和动力数值	仍显示地基及适用的齿轮或泵信息	0x18baec / 0x19c728	0x18ba7c / 0x19c6b8
+状态	系统标志 & 2，部件标志 & 1	Frozen Here	此处冻结	0x18b839 / 0x19c475	0x18b7c9 / 0x19c405
+状态	系统标志 & 2，部件标志最低位为零	Frozen Elsewhere	别处冻结	0x18b879 / 0x19c4b5	0x18b809 / 0x19c445
+状态	系统标志 & 3 等于 1	Active	运行中	0x18b8e8 / 0x19c524	0x18b878 / 0x19c4b4
+状态	系统标志 & 3 等于 0	Inactive	未运行	0x18b93f / 0x19c57b	0x18b8cf / 0x19c50b
+动力	系统 +0x30，标签与有符号整数分开绘制	Total Power: {d}	总动力：{d}	0x18b9be / 0x19c5fa	0x18b94e / 0x19c58a
+动力	系统 +0x34，标签与有符号整数分开绘制	Total Power Needed: {d}	总动力需求：{d}	0x18ba6a / 0x19c6a6	0x18b9fa / 0x19c636
+地基	建筑占地内所有地块均通过支撑判定	Stable Foundation	地基稳固	0x18bb2b / 0x19c767	0x18babb / 0x19c6f7
+地基	有地块未通过支撑判定	Hanging	悬空	0x18bb6b / 0x19c7a7	0x18bafb / 0x19c737
+齿轮组	类型 0x28 且建筑 +0x150 最低位置位，地基下一行	Disengaged	已脱开	0x19c85b	0x19c7eb
+齿轮组	未脱开或其他类型	无附加文字	转到建筑内容区	0x19c899	0x19c829
+螺杆泵	建筑 +0x152 为零	Start Pump Manually	启动手动抽水	0x18bc4e	0x18bbde
+螺杆泵	建筑 +0x152 非零	Stop Pumping Manually	停止手动抽水	0x18bc0e	0x18bb9e
+螺杆泵	建筑 +0x151 等于 0	Pumps from the north	从北侧抽水	0x18be4a	0x18bdda
+螺杆泵	建筑 +0x151 等于 1	Pumps from the east	从东侧抽水	0x18be8d	0x18be1d
+螺杆泵	建筑 +0x151 等于 2	Pumps from the south	从南侧抽水	0x18becd	0x18be5d
+螺杆泵	建筑 +0x151 等于 3	Pumps from the west	从西侧抽水	0x18bf0d	0x18be9d
+螺杆泵	建筑 +0x151 为其他值	无方向文字	转到建筑内容区	0x18be45	0x18bdd5
+标题	编辑中或建筑名称非空	{建筑名}	沿用原名和编辑光标	0x181ac2	0x181a52
+标题	未命名螺杆泵	Screw Pump	螺杆泵	0x56c4c7	0x569cc7
+标题	未命名水车	Water Wheel	水车	0x56c527	0x569d27
+标题	未命名风车	Windmill	风车	0x56c587	0x569d87
+标题	未命名齿轮组	{material} Gear Assembly	{material}齿轮组	0x56c85d	0x56a05d
+标题	未命名滚链	{material} Rollers	{material}滚链	0x56cb8d	0x56a38d
+标题	未命名横轴	Horizontal {material} Axle	横向{material}传动轴	0x56cc68 / 0x56cebd	0x56a468 / 0x56a6bd
+标题	未命名竖轴	Vertical {material} Axle	垂直{material}传动轴	0x56cf98 / 0x56d1ed	0x56a798 / 0x56a9ed
+材质	齿轮组、滚链、横轴、竖轴，有具名来源	{person}'s {material}	{person}的{material}	0x56c768 / 0x56ca98 / 0x56cdc8 / 0x56d0f8	0x569f68 / 0x56a298 / 0x56a5c8 / 0x56a8f8
+材质	材质有前缀时在固态形容词前加入前缀和空格	{prefix} {adjective}	沿用建筑材质规则	0x56c800 / 0x56cb30 / 0x56ce60 / 0x56d190	0x56a000 / 0x56a330 / 0x56a660 / 0x56a990
+材质	材质查询失败	unknown material	未知材料	0x56c827 / 0x56cb57 / 0x56ce87 / 0x56d1b7	0x56a027 / 0x56a357 / 0x56a687 / 0x56a9b7
+公共区	标题禁用标记、拆除、在建、物品和连接提示	见 door-mechanisms/branches.tsv 中的 header、removal、construction、contents、tooltip	沿用建筑公共规则	0x181ac2 / 0x1821e3 / 0x19c8bf	0x181a52 / 0x182173 / 0x19c84f
+页签	存在机关连接，连接页	Show linked buildings	显示已连接建筑	0x19cfb5	0x19cf45
+页签	存在机关连接，物品页	Show items	显示物品	0x19d000	0x19cf90
