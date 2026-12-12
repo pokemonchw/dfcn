@@ -16,6 +16,9 @@ name = "main"
 [rulesets.rules]
 "tool" = "工具"
 "tools" = "工具"
+# Stocks and trade supply the material separately. Keep the complete RAW
+# noun here so a material named Nest cannot turn "nest box" into a box.
+"{::items::nestbox::main}" = "{::items::nestbox::main}"
 # Vanilla item_tool.txt types without a dedicated items namespace. The
 # nouns follow the existing data/runtime/local-overrides.tsv tool vocabulary, while
 # material composition is shared with every other manufactured item.
