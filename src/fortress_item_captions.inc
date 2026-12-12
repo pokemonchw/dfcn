@@ -127,6 +127,11 @@ std::optional<std::string> Overlay::translate_written_item_caption(
                     const auto title = translate_legends_nested(
                         rules_[static_cast<size_t>(index)], value, depth);
                     if (translation_complete_with_native_nicknames(title, value)) {
+                        // A broad title like "Great {b}" also matches the complete
+                        // equipment type "great axes". Leave such captions to the
+                        // item grammar unless the caller or copy mark proved a book.
+                        if (RULESETS.translate_equipment_type(native_text_to_utf8(subject), false))
+                            return std::nullopt;
                         book_context = true;
                         break;
                     }
