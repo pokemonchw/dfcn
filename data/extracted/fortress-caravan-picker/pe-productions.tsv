@@ -1,0 +1,42 @@
+owner	steam_rva	classic_rva	branch	text_or_production
+open-trade	0x374870	0x372210	missing depot or current site	no trade window
+open-trade	0x3748fd	0x37229d	(caravan.flags & 0x100) == 0 and caravan.state == 2	append caravan to merlist in native order
+open-trade	0x374953	0x3722f3	no eligible caravan	return without opening
+open-trade	0x374b11	0x3724b1	one eligible caravan	select the only caravan directly
+open-trade	0x374b04	0x3724a4	at least two eligible caravans	choosing_merchant = true
+trade-render	0x38d9f1	0x38b391	choosing_merchant, before row iteration	Select a merchant group to trade with:
+trade-render	0x38da42	0x38b3e2	capacity = (dimy - 13) / 3	first = max(0, min(scroll_position_merlist, count - capacity))
+trade-render	0x38da5e	0x38b3fe	empty viewport or list exhausted	no further row text
+trade-render	0x38dbb2	0x38b552	first <= index < min(count, first + capacity)	entity = historical_entity(merlist[index].civ_id)
+trade-render	0x38dc15	0x38b5b5	row start	capitalize_first_word(creature_raw[entity.race].name[1])
+trade-render	0x38dc42	0x38b5e2	after plural, even when empty	" from "
+trade-render	0x38dc78	0x38b618	after connector	OriginalName(entity.name) in the plural buffer
+trade-render	0x38dd11	0x38b6b1	count > capacity	scrollbar without additional text
+plural-species	0xabd811	0xaba671	plural = true, caste = -1, race negative or outside the RAW vector	empty string
+plural-species	0xabd82d	0xaba68d	plural = true, caste = -1, valid race	RAW plural including custom species
+original-name	0xaadafd	0xaaa95d	has_name = false	leave previous plural unchanged
+original-name	0xaadb24	0xaaa984	has_name = true	clear buffer before adding any components
+original-name	0xaadb14	0xaaa974	game mode outside 0..10	nickname policy defaults to 0
+original-name	0xaadb7d	0xaaa9dd	nickname empty or policy 1	capitalized first_name if present
+original-name	0xaadb47	0xaaa9a7	nickname present and policy 0 or 2	`nickname' replaces first_name
+original-name	0xaadbcc	0xaaaa2c	nickname present and policy 1	append `nickname' after first_name with one space if needed
+original-name	0xaadc23	0xaaaa83	nickname present and policy 2	return nickname alone
+original-name	0xaadc3b	0xaaaa9b	slot 0 or 1 present	append capitalized group of native spellings 0..1
+original-name	0xaadd91	0xaaabf1	slot 2, 3 or 5 present	append capitalized group of native spellings 2..5, slot 4 alone cannot open this group
+original-name	0xaae031	0xaaae91	slot 6 present	append capitalized native spelling 6
+original-name	0xaadc57	0xaaaab7	each WORD slot	missing WORD or language contributes no bytes, join nonempty groups with one space
+draw-string	0xaf341d	0xaf023d	zero length	no drawn cells or cursor advance
+draw-string	0xaf3466	0xaf0286	right edge reached	stop drawing, source remains complete
+chooser-input	0x318fee	0x31698e	scroll event with more entries than rows	change selection viewport without text
+chooser-input	0x31923e	0x316bde	scrollbar pressed	change scroll position or start dragging
+chooser-drag	0x8d0c8f	0x8ce2ef	drag active	update scroll position without text
+chooser-input	0x319367	0x316d07	hit within a three-cell row	select the corresponding merlist entry
+chooser-input	0x3193eb	0x316d8b	cancel	close without further text
+select-merchant	0x3744c3	0x371e63	site title	"Your fortress of " + OriginalName(site.name)
+select-merchant	0x37461d	0x371fbd	merchant entity found	"Merchants from " + OriginalName(entity.name)
+select-merchant	0x374768	0x372108	eligible talker	UnitName(unit), fall back to capitalized first_name and truncate to 20 bytes if needed
+trade-render	0x3933c0	0x390d60	unavailable trade with merchant_trader	UnitName(merchant_trader)
+trade-render	0x393439	0x390dd9	stillunloading and havetalker	My apologies, but we're still unloading.
+trade-render	0x393486	0x390e26	stillunloading and havetalker	We'll be ready soon!
+trade-render	0x3934d6	0x390e76	no talker	There are no merchants present with which to trade.
+trade-render	0x38ebf2	0x38c592	normal trade with a talker	talkline 0..28, including empty quotes for 21..23, assembled separately in fortress-trade
