@@ -1,0 +1,40 @@
+source	structure_line	site_id	structure_id	site_type	site_name	english	native	A_word	A_pos	N_word	N_pos	Q_word	Q_pos	language_by_roots
+region3-00100-01-01-legends_plus.xml	104955	408	3	fortress	goldenclimates	The Knowing Palace	Musarkosoth	KNOW	Adjective	PALACE	Noun			DWARF
+region3-00100-01-01-legends_plus.xml	105239	416	2	town	keywad	The Houses of Genius	Ettad Sula			HOUSE	NounPlural	GENIUS	Noun	HUMAN
+region3-00100-01-01-legends_plus.xml	105294	417	0	fortress	staffbolt	The True Sanctuary	Atolrovol	TRUTH	Adjective	SANCTUARY	Noun			DWARF
+region3-00100-01-01-legends_plus.xml	105554	424	1	fortress	fountainroar	The Oracular Sanctuary	Somrovol	ORACLE	Adjective	SANCTUARY	Noun			DWARF
+region3-00100-01-01-legends_plus.xml	105657	428	1	fortress	craftedslings	The Oracular Treasury	Somzutthan	ORACLE	Adjective	TREASURY	Noun			DWARF
+region3-00100-01-01-legends_plus.xml	106350	446	1	town	auburnrhythmic	The Home of Genius	Umcos Sula			HOME	Noun	GENIUS	Noun	HUMAN
+region3-00100-01-01-legends_plus.xml	107020	466	1	town	rabbitgales	The Vault of Teachers	Pamnot Rossu			VAULT PLACE	Noun	TEACH	NounPlural	HUMAN
+region3-00100-01-01-legends_plus.xml	107713	491	3	town	tickgarlic	The Strategic Bastion	Ormolshodec	STRATEGY	Adjective	BASTION	Noun			HUMAN
+region3-00100-01-01-legends_plus.xml	107933	497	1	town	hummedtile	The Home of Poetry	Umcos Saquar			HOME	Noun	POETRY	Noun	HUMAN
+region3-00100-01-01-legends_plus.xml	108928	577	3	town	godstern	The Poetic Treasury	Saquarsomlis	POETRY	Adjective	TREASURY	Noun			HUMAN
+region3-00100-01-01-legends_plus.xml	110325	724	3	town	dreamfondles	The Homes of Focusing	Umcos Ahdo			HOME	NounPlural	FOCUS	VerbGerund	HUMAN
+region3-00100-01-01-legends_plus.xml	111815	850	5	town	boredtakers	The Watchful Sanctuary	Staddatdari	WATCHFUL	Adjective	SANCTUARY	Noun			HUMAN
+region3-00100-01-01-legends_plus.xml	112222	885	1	fortress	slingbones	The Insightful Homes	Lûkbom	INSIGHT	Adjective	HOME	NounPlural			DWARF
+region3-00100-01-01-legends_plus.xml	115370	1127	3	town	chewentranced	The Knowing House	Agalettad	KNOW	Adjective	HOUSE	Noun			HUMAN
+region3-00100-01-01-legends_plus.xml	117558	1317	4	town	bearddented	The Palace of Teaching	Belza Rossu			PALACE	Noun	TEACH	VerbGerund	HUMAN
+region3-00100-01-01-legends_plus.xml	120330	1566	2	fortress	craftswilt	The Watchful Palace	Isdenkosoth	WATCHFUL	Adjective	PALACE	Noun			DWARF
+region3-00100-01-01-legends_plus.xml	120417	1571	2	town	bluntedhides	The Poetic Palace	Saquarbelza	POETRY	Adjective	PALACE	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	211940	426	2	town	clenchgarlics	The Mindful Home	Muboumcos	MIND	Adjective	HOME	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	212200	428	4	fortress	pickopens	The Library of Learning	Koshosh Turel			LIBRARY	Noun	LEARN	Noun|VerbGerund	DWARF
+region3-00500-01-01-legends_plus.xml	212637	433	0	fortress	trottedpaint	The Library of Prophecies	Koshosh Arkoth			LIBRARY	Noun	PROPHECY	NounPlural	DWARF
+region3-00500-01-01-legends_plus.xml	212739	433	16	fortress	trottedpaint	The Mansion of Savants	Moto Enthep			MANSION	Noun	SAVANT	NounPlural	HUMAN
+region3-00500-01-01-legends_plus.xml	214001	453	1	town	weighttours	The Library of Truth	Adith Cusal			LIBRARY	Noun	TRUTH	Noun	HUMAN
+region3-00500-01-01-legends_plus.xml	215035	468	2	town	pleatcrest	The House of Minds	Ettad Mubo			HOUSE	Noun	MIND	NounPlural	HUMAN
+region3-00500-01-01-legends_plus.xml	215754	479	9	town	flankcounsels	The Knowing Mansion	Agalmoto	KNOW	Adjective	MANSION	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	216235	487	7	forest retreat	flashbucks	The Treasury of Pondering	Somlis Atem			TREASURY	Noun	PONDER	VerbGerund	HUMAN
+region3-00500-01-01-legends_plus.xml	216686	492	2	town	moistenedentered	The Scholarly Home	Rushánumcos	SCHOLAR	Adjective	HOME	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	217135	495	7	town	gulfdeath	The Vault of Wondering	Pamnot Cathi			VAULT PLACE	Noun	WONDER_VERB	VerbGerund	HUMAN
+region3-00500-01-01-legends_plus.xml	217712	504	8	town	scaldpresent	The Bastion of Scholars	Shodec Rushán			BASTION	Noun	SCHOLAR	NounPlural	HUMAN
+region3-00500-01-01-legends_plus.xml	218112	530	6	town	controlsizzle	The Palace of Reasoning	Belza Kabár			PALACE	Noun	REASON	VerbGerund	HUMAN
+region3-00500-01-01-legends_plus.xml	224101	912	2	town	vigorgifts	The Scholarly Bastion	Rushánshodec	SCHOLAR	Adjective	BASTION	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	226657	1030	1	fortress	inkedproblems	The Knowing Vault	Musarubbul	KNOW	Adjective	VAULT PLACE	Noun			DWARF
+region3-00500-01-01-legends_plus.xml	228180	1111	3	town	puzzlewill	The Houses of Knowing	Ettad Agal			HOUSE	NounPlural	KNOW	VerbGerund	HUMAN
+region3-00500-01-01-legends_plus.xml	229792	1204	1	fortress	clinchgirder	The Mansion of Meditation	Mûthkat An			MANSION	Noun	MEDITATION	Noun	DWARF
+region3-00500-01-01-legends_plus.xml	230663	1230	3	fortress	endrazors	The Palace of Learning	Kosoth Turel			PALACE	Noun	LEARN	Noun|VerbGerund	DWARF
+region3-00500-01-01-legends_plus.xml	231882	1295	3	town	blockedmatched	The Vault of Teachers	Pamnot Rossu			VAULT PLACE	Noun	TEACH	NounPlural	HUMAN
+region3-00500-01-01-legends_plus.xml	232082	1302	1	fortress	lanternbowels	The Treasury of Orbs	Zutthan Vabôk			TREASURY	Noun	ORB	NounPlural	DWARF
+region3-00500-01-01-legends_plus.xml	233605	1377	13	forest retreat	cycloneroasted	The Poetic Bastion	Saquarshodec	POETRY	Adjective	BASTION	Noun			HUMAN
+region3-00500-01-01-legends_plus.xml	234062	1398	13	fortress	floorarmors	The Mindful Sanctuary	Ottanrovol	MIND	Adjective	SANCTUARY	Noun			DWARF
+region3-00500-01-01-legends_plus.xml	238778	1711	3	fortress	stancetorch	The Poetic Houses	Dimshaszoden	POETRY	Adjective	HOUSE	NounPlural			DWARF

@@ -5,6 +5,15 @@ bool Overlay::load_river_names() {
     return river_names_.load(runtime::data_path(), english_character_names_);
 }
 
+std::string Overlay::native_name_word_gloss(const NativeHistoryWord &word) const {
+    const int pos = word.part_of_speech;
+    const char *part = pos == 0 || pos == 1 ? "NOUN" : pos == 2 ? "ADJ" :
+        pos == 3 ? "PREFIX" : pos >= 4 && pos <= 8 ? "VERB" : nullptr;
+    if (!part) return {};
+    const auto sense = procedural_word_senses_.find(word.id + "\t" + part);
+    return sense == procedural_word_senses_.end() ? "" : sense->second;
+}
+
 RiverNames::Result Overlay::localize_river_name(const NativeHistoryName &name,
         RiverNames::InputKind kind) const {
     const TavernFoodHead *tavern_head = nullptr;
@@ -15,14 +24,8 @@ RiverNames::Result Overlay::localize_river_name(const NativeHistoryName &name,
         if (food != tavern_food_heads_.end()) tavern_head = &food->second;
     }
     auto result = river_names_.semantic(name, english_character_names_,
-        [&](const NativeHistoryWord &word) -> std::string {
-            const int pos = word.part_of_speech;
-            const char *part = pos == 0 || pos == 1 ? "NOUN" : pos == 2 ? "ADJ" :
-                pos == 3 ? "PREFIX" : pos >= 4 && pos <= 8 ? "VERB" : nullptr;
-            if (!part) return {};
-            const auto sense = procedural_word_senses_.find(word.id + "\t" + part);
-            return sense == procedural_word_senses_.end() ? "" : sense->second;
-        }, [&](const NativeHistoryWord &left, const NativeHistoryWord &right) {
+        [&](const NativeHistoryWord &word) { return native_name_word_gloss(word); },
+        [&](const NativeHistoryWord &left, const NativeHistoryWord &right) {
             const auto token_word = [](std::string_view form) {
                 return std::all_of(form.begin(), form.end(), [](unsigned char ch) {
                     return (ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') || ch == '\'';

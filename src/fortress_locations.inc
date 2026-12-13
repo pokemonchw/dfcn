@@ -3,7 +3,7 @@ static std::string_view fortress_location_label_below(const std::vector<std::str
     if (y + 1 >= static_cast<int>(rows.size())) return {};
     const std::string_view row(rows[y + 1]);
     if (x < 0 || static_cast<size_t>(x) >= row.size()) return {};
-    for (std::string_view kind : {"Hospital", "Tavern"}) {
+    for (std::string_view kind : {"Hospital", "Tavern", "Library"}) {
         if (!row.substr(x).starts_with(kind)) continue;
         const size_t end = x + kind.size();
         if (end == row.size() || row[end] == ' ' || is_cp437_box_separator(row, end)) return kind;
@@ -358,7 +358,7 @@ void Overlay::append_fortress_location_matches(std::vector<std::string> &rows,
         }
     }
     static constexpr std::string_view location_kinds[] = {
-        "Temple Complex", "Temple complex", "Temple", "Shrine", "Tavern", "Hospital",
+        "Temple Complex", "Temple complex", "Temple", "Shrine", "Tavern", "Hospital", "Library",
     };
     const auto is_location_kind = [](std::string_view text) {
         return std::find(std::begin(location_kinds), std::end(location_kinds), text) !=

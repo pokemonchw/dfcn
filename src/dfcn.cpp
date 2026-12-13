@@ -4549,6 +4549,8 @@ private:
     std::string site_name_core(const NativeHistoryName &name) const;
     std::optional<std::string> localize_name_slots(const NativeHistoryName &name,
         std::string_view suffix = {}) const;
+    std::optional<std::string> localize_library_name(const NativeHistoryName &name) const;
+    std::string native_name_word_gloss(const NativeHistoryWord &word) const;
     std::optional<std::string> translate_world_artifact_name(std::string_view source) const;
     std::optional<std::string> translate_world_artifact_row_location(
         std::string_view status, int row_offset, int panel_height) const;
@@ -4795,6 +4797,10 @@ private:
         bool allows_plural;
     };
     std::unordered_map<std::string, TavernFoodHead> tavern_food_heads_;
+    struct LibraryNameTerm {
+        std::string bound, full;
+    };
+    std::unordered_map<std::string, LibraryNameTerm> library_name_terms_;
     fs::file_time_type site_name_imagery_mtime_{};
     RiverNames river_names_;
     VolcanoNames volcano_names_;
@@ -5343,6 +5349,7 @@ private:
     bool load_site_name_decisions();
     bool load_site_name_imagery();
     bool load_tavern_food_heads();
+    bool load_library_name_terms();
     bool load_river_names();
     bool load_civilization_name_terms();
     bool load_site_government_name_terms();
@@ -7996,6 +8003,8 @@ bool Overlay::load_procedural_terms() {
         log_line("ERROR", "Cannot load site name imagery relations");
     if (!load_tavern_food_heads())
         log_line("ERROR", "Cannot load tavern food head meanings");
+    if (!load_library_name_terms())
+        log_line("ERROR", "Cannot load library-name-terms.tsv");
     if (!load_river_names())
         log_line("ERROR", "Cannot load river naming resources: " + river_names_.error());
     if (!volcano_names_.load(runtime::data_path()))
@@ -11078,6 +11087,7 @@ static std::optional<std::string> reconstruct_site_english_name(
     const NativeHistoryName &name, std::optional<bool> title_group = std::nullopt);
 
 #include "history_names.inc"
+#include "library_names.inc"
 #include "site_names.inc"
 #include "river_names.inc"
 #include "volcano_names.inc"

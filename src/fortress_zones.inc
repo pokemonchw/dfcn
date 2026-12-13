@@ -906,8 +906,9 @@ void Overlay::append_fortress_location_card_names(std::vector<std::string> &rows
             if (x + width > row.size()) continue;
             const int left = static_cast<int>(x);
             const auto first_char = visible_char_at(left, y + 1);
-            if (first_char != 'H' && first_char != 'T') continue;
-            const std::string_view kind = first_char == 'H' ? "Hospital" : "Tavern";
+            if (first_char != 'H' && first_char != 'T' && first_char != 'L') continue;
+            const std::string_view kind = first_char == 'H' ? "Hospital" :
+                first_char == 'L' ? "Library" : "Tavern";
             bool matches_kind = true;
             for (int i = 0; i < width; ++i) {
                 const auto ch = visible_char_at(left + i, y + 1);
@@ -960,7 +961,8 @@ void Overlay::append_fortress_location_card_names(std::vector<std::string> &rows
                         break;
                     }
             }
-            auto target = identity && (identity->tavern_name || !hospital_name_head(*identity).empty())
+            auto target = identity && (kind == "Library" ? identity->is_library_name() :
+                    identity->tavern_name || !hospital_name_head(*identity).empty())
                 ? translate_history_name(*identity) : std::nullopt;
             if (!target) target = translate_fortress_location_reference(complete, kind);
             if (!target) continue;
@@ -1031,7 +1033,8 @@ void Overlay::append_fortress_zone_details(std::vector<std::string> &rows,
         if (!description && caption.location_name && caption.location_name->has_name)
             target = translate_history_name(*caption.location_name);
         if (!description && !target) target = translate_fortress_location_reference(complete);
-        if (description && complete == "Hospital") target = exact_literal_translation(complete);
+        if (description && (complete == "Hospital" || complete == "Library"))
+            target = exact_literal_translation(complete);
         if (description) {
             for (const std::string_view suffix : {
                     " grand guildhall", " guildhall", " meeting place"}) {

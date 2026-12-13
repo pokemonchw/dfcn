@@ -107,10 +107,19 @@ std::optional<std::string> Overlay::translate_fortress_location_reference(
         std::string_view source, std::string_view kind) const {
     const bool tavern = kind == "Tavern";
     const bool hospital = kind == "Hospital";
-    if (source.empty() || (!kind.empty() && !tavern && !hospital)) return std::nullopt;
-    if (!tavern && !source.starts_with("The ")) return std::nullopt;
+    const bool library = kind == "Library";
+    if (source.empty() || (!kind.empty() && !tavern && !hospital && !library)) return std::nullopt;
+    const auto preserve = [&]() -> std::optional<std::string> {
+        return tavern || library ? std::optional<std::string>(native_text_to_utf8(source))
+                                 : std::nullopt;
+    };
+    if (!tavern && !source.starts_with("The ")) {
+        if (library && source == "Unnamed location") return exact_literal_translation(std::string(source));
+        return preserve();
+    }
     const bool shortened = source.ends_with("...");
-    if (shortened && (source.size() <= 3 || (!tavern && (!hospital || source.size() != 22))))
+    if (shortened && (source.size() <= 3 ||
+            (!tavern && !library && (!hospital || source.size() != 22))))
         return std::nullopt;
 
     const auto hospital_title = [&](std::string_view english) -> std::optional<std::string> {
@@ -128,6 +137,8 @@ std::optional<std::string> Overlay::translate_fortress_location_reference(
         return std::nullopt;
     };
     const auto from_label = [&]() -> std::optional<std::string> {
+        // A library label cannot establish WORD/POS or distinguish an authored title.
+        if (library) return preserve();
         if (tavern) {
             if (!shortened)
                 if (auto title = translate_tavern_title(source)) return title;
@@ -176,10 +187,11 @@ std::optional<std::string> Overlay::translate_fortress_location_reference(
     std::optional<std::string> result;
     const auto accept = [&](std::string_view english, std::vector<Entry> &entries) {
         for (auto &entry : entries) {
-            if ((tavern && entry.type != 8) || (hospital && entry.type != 13)) continue;
-            if (entry.type != 8 && entry.type != 13) return false;
+            if ((tavern && entry.type != 8) || (hospital && entry.type != 13) ||
+                    (library && entry.type != 9)) continue;
+            if (entry.type != 8 && entry.type != 13 && entry.type != 9) return false;
             if (!entry.target) {
-                if (entry.type == 8) entry.target = translate_history_name(entry.name);
+                if (entry.type == 8 || entry.type == 9) entry.target = translate_history_name(entry.name);
                 else if (!hospital_name_head(entry.name, true).empty()) {
                     if (entry.name.type == 54) entry.target = translate_history_name(entry.name);
                     if (!entry.target) entry.target = hospital_title(english);
@@ -196,14 +208,13 @@ std::optional<std::string> Overlay::translate_fortress_location_reference(
         for (auto &[english, entries] : locations.names)
             if (english.size() > (tavern ? prefix.size() : source.size()) &&
                     english.starts_with(prefix) && !accept(english, entries))
-                return tavern ? std::optional(native_text_to_utf8(source)) : std::nullopt;
+                return preserve();
     } else {
         const auto found = locations.names.find(std::string(source));
         if (found == locations.names.end()) return from_label();
-        if (!accept(found->first, found->second))
-            return tavern ? std::optional(native_text_to_utf8(source)) : std::nullopt;
+        if (!accept(found->first, found->second)) return preserve();
     }
-    return !result && tavern ? from_label() : result;
+    return !result && (tavern || library) ? from_label() : result;
 }
 
 // Visitor Overview names abstract buildings. Rumours use plotinfo.site_id,

@@ -1,0 +1,456 @@
+slot	word	pos_id	bound_zh	name_zh
+N	HOME	0		图书室
+N	HOME	1		图书室
+N	HOUSE	0		藏书馆
+N	HOUSE	1		藏书馆
+N	LIBRARY	0		图书馆
+N	SANCTUARY	0		藏书阁
+N	MANSION	0		藏书楼
+N	PALACE	0		书殿
+N	BASTION	0		藏书堡
+N	VAULT PLACE	0		书库
+N	TREASURY	0		宝书楼
+A	ARMOR	2		披甲
+A	CRYSTAL	2	晶	晶莹
+A	GEAR	2		机轮
+A	GLOVE	2		手套
+A	GOLD	2	金	金辉
+A	HELM	2		盔饰
+A	INK	2	墨	墨染
+A	ROUGH	2		粗砺
+A	SILVER	2	银	银辉
+A	EARTH	2	土	土筑
+A	DIAMOND	2		钻石
+A	TIN	2	锡	锡制
+A	COPPER	2	铜	赤铜
+A	BRONZE	2		青铜
+A	GRANITE	2		花岗岩
+A	MOUNTAIN	2		群峰
+A	LABOR	2		辛劳
+A	CONSTRUCT	2		营造
+A	WALL	2		环墙
+A	GILD	2		镀金
+A	OIL	2		油润
+A	FENCE	2		围栏
+A	BARRICADE	2		设垒
+A	BLOCKADE	2		封锁
+A	MECHANISM	2		机械
+A	CREATE	2		匠心
+A	BRASS	2		黄铜
+A	COBALT	2		钴蓝
+A	OCHRE	2	赭	赭色
+A	TURQUOISE	2		松石青
+H	ARMOR	2		披甲
+H	ARROW	0	箭	箭矢
+H	AXE	0		斧
+H	BOAT	0	舟	小舟
+H	BOAT	1	舟	小舟
+H	BODICE	0		紧身衣
+H	BOLT	0		弩矢
+H	BOLT	1		弩矢
+H	BOOK	0	卷	卷帙
+H	BOOT	0	靴	长靴
+H	BUST_NOUN	0		半身像
+H	CANYON	0		峡谷
+H	CASTLE	0	堡	城堡
+H	CAVE	0	洞	岩洞
+H	CHAMBER	0	室	内室
+H	CLASP	0	扣	环扣
+H	CLOISTER	0		修院
+H	CRYPT	0		地穴
+H	CRYPT	1		地穴
+H	CRYSTAL	0	晶	水晶
+H	CUDGEL	0	棍	棍棒
+H	DAGGER	0	匕	匕首
+H	DOOR	0	门	门扉
+H	DYE	0		染料
+H	FORTIFY	0		工事
+H	FORTRESS	0	塞	要塞
+H	GATE	0	门	门楼
+H	GEAR	0		齿轮
+H	GEAR	1		齿轮
+H	GEAR	2		机轮
+H	GLAZE	0	釉	釉彩
+H	GLAZE	1	釉	釉彩
+H	GLOVE	0		手套
+H	GOLD	0	金	黄金
+H	GOLD	2	金	金辉
+H	GORGE_NOUN	0	峡	深峡
+H	HAME	0	轭	颈轭
+H	HAMMER	0		锤
+H	HATCHET	0		短斧
+H	HELM	0	盔	头盔
+H	HELM	1	盔	头盔
+H	INK	0	墨	墨汁
+H	INK	1	墨	墨汁
+H	IRON	0		铁
+H	KEY	0	钥	锁钥
+H	KNIFE	0	刀	小刀
+H	LENS	0		透镜
+H	LENS	1		透镜
+H	LETTER	0		字母
+H	METAL	0		金属
+H	MIRROR	0	镜	明镜
+H	MIRROR	1	镜	明镜
+H	NET	0	网	罗网
+H	OAR	0	桨	船桨
+H	OAR	1	桨	船桨
+H	ORB	0	球	圆珠
+H	ORB	1	球	圆珠
+H	PAGE	0	页	篇页
+H	PAGE	1	页	篇页
+H	PAINT	0	漆	油彩
+H	PAPER	0	纸	纸张
+H	PORTAL	0		门户
+H	PULLEY	0		滑轮
+H	QUAKE	0		震颤
+H	RACK	0	架	支架
+H	RAG	0		碎布
+H	RAG	1		碎布
+H	RAZOR	0		剃刀
+H	RIM	0	边	边缘
+H	RING_OBJECT	0	环	圆环
+H	ROCK	0	岩	岩石
+H	ROOM	0	室	屋室
+H	ROUGH	0		粗粝
+H	ROUGH	2		粗砺
+H	SABRE	0		军刀
+H	SACK	0	袋	布袋
+H	SACK	1	袋	布袋
+H	SALVE	0	膏	药膏
+H	SEAL_ART	0	印	印章
+H	SHIELD	0	盾	盾牌
+H	SHIP	0	船	大船
+H	SILVER	0	银	白银
+H	SLING	0		投石索
+H	SMITH	0		铁匠
+H	SPEAR	0	矛	长矛
+H	STAFF	0	杖	手杖
+H	STEEL	0	钢	精钢
+H	SWORD	0		剑
+H	SYRUP	0		糖浆
+H	TOMB	0	墓	陵墓
+H	TOMB	1	墓	陵墓
+H	TOME	0	典	典籍
+H	TOME	1	典	典籍
+H	TOUR	0		巡游
+H	TOWER	0	塔	高塔
+H	TREATY	0	约	盟约
+H	URN	0		瓮
+H	VOLCANO	0		火山
+H	WHEEL	0	轮	车轮
+H	WHEEL	1	轮	车轮
+H	WHIP	0	鞭	长鞭
+H	WORK	0		工作
+H	WORK	1		作品
+H	EARTH	0	地	大地
+H	EARTH	2	土	土筑
+H	DIAMOND	0		钻石
+H	TIN	2	锡	锡制
+H	COPPER	2	铜	赤铜
+H	BRONZE	2		青铜
+H	GRANITE	2		花岗岩
+H	MOUNTAIN	0	山	山岳
+H	BOULDER	0		巨石
+H	CRAFT	0		工艺
+H	LABOR	0		劳作
+H	LABOR	2		辛劳
+H	PICK	0	镐	矿镐
+H	TONGS	0	钳	夹钳
+H	TONGS	1	钳	夹钳
+H	CONSTRUCT	0		构造物
+H	CONSTRUCT	2		营造
+H	PADDLE	0		短桨
+H	MINE	0	矿	矿井
+H	FLAG	0	旗	旗帜
+H	BANNER	0	旌	旌旗
+H	STANDARD FLAG	0		军旗
+H	TRUMPET	0	角	号角
+H	AVALANCHE	0		雪崩
+Q	ABBEY	1		修道院
+Q	ARMOR	0		甲胄
+Q	AXE	1		斧
+Q	BOAT	1		小舟
+Q	BODICE	1		紧身衣
+Q	BOLT	1		弩矢
+Q	BOLT	8		落闩
+Q	BOOK	1		群籍
+Q	BOOT	1		长靴
+Q	BUST_NOUN	1		半身像
+Q	CANYON	1		峡谷
+Q	CASTLE	1		城堡
+Q	CAVE	1		岩洞
+Q	CHAMBER	1		内室
+Q	CLASP	1		环扣
+Q	CLASP	8		扣合
+Q	CLOISTER	1		修院
+Q	CLOISTER	8		幽居
+Q	CRYPT	1		地穴
+Q	CRYSTAL	0		水晶
+Q	CRYSTAL	1		水晶
+Q	CUDGEL	1		棍棒
+Q	DAGGER	1		匕首
+Q	DOOR	1		门扉
+Q	DYE	0		染料
+Q	DYE	1		染料
+Q	FORTIFY	1		工事
+Q	FORTIFY	8		筑防
+Q	FORTRESS	1		要塞
+Q	GATE	1		门楼
+Q	GEAR	1		齿轮
+Q	GLAZE	0		釉彩
+Q	GLAZE	1		釉彩
+Q	GLAZE	8		施釉
+Q	GLOVE	1		手套
+Q	GOLD	0		黄金
+Q	GORGE_NOUN	1		深峡
+Q	HAME	1		颈轭
+Q	HAMMER	1		锤
+Q	HATCHET	1		短斧
+Q	HELM	1		头盔
+Q	INK	0		墨汁
+Q	INK	1		墨汁
+Q	INK	8		着墨
+Q	IRON	0		铁
+Q	IRON	1		铁
+Q	KEY	1		锁钥
+Q	KNIFE	1		小刀
+Q	LENS	1		透镜
+Q	LETTER	1		字母
+Q	METAL	0		金属
+Q	MIRROR	1		明镜
+Q	MIRROR	8		映照
+Q	NET	1		罗网
+Q	OAR	1		船桨
+Q	ORB	1		圆珠
+Q	PAGE	1		篇页
+Q	PAGE	8		编页
+Q	PAINT	0		油彩
+Q	PAINT	8		彩绘
+Q	PAPER	0		纸张
+Q	PAPER	1		纸张
+Q	PORTAL	1		门户
+Q	PULLEY	1		滑轮
+Q	QUAKE	1		震颤
+Q	RACK	1		支架
+Q	RAG	1		碎布
+Q	RAZOR	1		剃刀
+Q	RIM	1		边缘
+Q	RING_OBJECT	1		圆环
+Q	RING_OBJECT	8		围合
+Q	ROCK	0		岩石
+Q	ROCK	1		岩石
+Q	ROOM	1		屋室
+Q	ROUGH	0		粗粝
+Q	SABRE	1		军刀
+Q	SACK	1		布袋
+Q	SALVE	1		药膏
+Q	SEAL_ART	1		印章
+Q	SHIELD	1		盾牌
+Q	SHIELD	8		守护
+Q	SHIP	1		大船
+Q	SHOOT	8		射击
+Q	SILVER	0		白银
+Q	SLING	1		投石索
+Q	SMITH	1		铁匠
+Q	SPEAR	1		长矛
+Q	STAFF	1		手杖
+Q	STEEL	0		精钢
+Q	SWORD	1		剑
+Q	SYRUP	1		糖浆
+Q	TOMB	1		陵墓
+Q	TOME	1		典籍
+Q	TOUR	1		巡游
+Q	TOWER	1		高塔
+Q	TREATY	1		盟约
+Q	URN	1		瓮
+Q	VOLCANO	1		火山
+Q	WHEEL	1		车轮
+Q	WHEEL	8		回旋
+Q	WHIP	1		长鞭
+Q	WHIP	8		鞭打
+Q	WORK	0		工作
+Q	WORK	8		做工
+Q	EARTH	0		大地
+Q	ARTIFACT	1		奇物
+Q	DIAMOND	0		钻石
+Q	DIAMOND	1		钻石
+Q	TIN	0		锡
+Q	COPPER	0		赤铜
+Q	BRONZE	0		青铜
+Q	GRANITE	0		花岗岩
+Q	MOUNTAIN	1		群山
+Q	BOULDER	1		巨石
+Q	CRAFT	0		工艺
+Q	CRAFT	1		工艺
+Q	CRAFT	8		精制
+Q	LABOR	0		劳作
+Q	LABOR	1		劳作
+Q	LABOR	8		劳作
+Q	PICK	1		矿镐
+Q	TONGS	0		夹钳
+Q	TONGS	1		夹钳
+Q	CONSTRUCT	1		构造物
+Q	CONSTRUCT	8		建造
+Q	PADDLE	1		短桨
+Q	PADDLE	8		划桨
+Q	WALL	1		高墙
+Q	LANTERN	1		灯笼
+Q	TORCH	1		火炬
+Q	MINE	1		矿井
+Q	MINE	8		采矿
+Q	BELL	1		铃铛
+Q	GILD	8		镀金
+Q	GUILD	1		行会
+Q	MERCHANT	1		商贾
+Q	TRADE	0		商贸
+Q	TRADE	1		商贸
+Q	TRADE	8		交易
+Q	GIRDER	1		横梁
+Q	ROAD	1		道路
+Q	FOUNTAIN	1		喷泉
+Q	ROPE	0		绳索
+Q	ROPE	1		绳索
+Q	WIRE	0		金属丝
+Q	WIRE	1		金属丝
+Q	LASH	1		皮鞭
+Q	LASH	8		鞭笞
+Q	LANCE	1		骑枪
+Q	LANCE	8		枪刺
+Q	LANCER	1		枪骑士
+Q	WIND CLOCK	8		上弦
+Q	TOOL	1		工具
+Q	GRAVEL	0		砂砾
+Q	CHANNEL	1		水道
+Q	CHANNEL	8		引流
+Q	FLAG	1		旗帜
+Q	BANNER	1		旌旗
+Q	STANDARD FLAG	1		军旗
+Q	TRUMPET	1		号角
+Q	AVALANCHE	1		雪崩
+Q	PILLAR	1		立柱
+Q	ARCH NOUN	1		拱门
+Q	RELIC	1		遗物
+Q	CITADEL	1		城垒
+Q	CITY	1		城池
+Q	TOWN	1		市镇
+Q	MANOR	1		庄园
+Q	MANSION	1		华宅
+Q	PALACE	1		宫阙
+Q	FURNACE	1		熔炉
+Q	ANVIL	1		铁砧
+Q	BRIDGE	1		桥梁
+Q	BRIDGE	8		架桥
+Q	MACHINE	1		机械
+Q	OIL	0		油脂
+Q	OIL	1		油脂
+Q	OIL	8		涂油
+Q	ROOF	1		屋顶
+Q	CEILING	1		天花板
+Q	FLOOR	1		地板
+Q	CORRIDOR	1		长廊
+Q	HALL	1		厅堂
+Q	GALLEY	1		桨帆船
+Q	ARENA	1		角斗场
+Q	ARMORY	1		武库
+Q	THEATER	0		剧场
+Q	THEATER	1		剧场
+Q	VESTIBULE	1		前厅
+Q	FENCE	1		围栏
+Q	BARRICADE	1		街垒
+Q	BARRICADE	8		设障
+Q	BLOCKADE	1		封锁
+Q	BLOCKADE	8		封锁
+Q	BOARD PLANK	1		木板
+Q	PLANK	1		厚板
+Q	DIKE	1		堤堰
+Q	PALISADE	1		木栅
+Q	POST	1		木柱
+Q	RAMPART	1		城垣
+Q	STAKE	1		木桩
+Q	STOCKADE	1		栅寨
+Q	VESSEL	1		舟船
+Q	COAL	0		煤
+Q	HANDLE OBJECT	1		握柄
+Q	GEM	1		宝石
+Q	MECHANISM	1		机关
+Q	ATTIC	1		阁楼
+Q	BASEMENT	1		地窖
+Q	CREATE	0		创造
+Q	CREATE	1		造物
+Q	CREATE	8		创制
+Q	BRASS	0		黄铜
+Q	COBALT	0		钴
+Q	TURQUOISE	0		绿松石
+Q	FIGURE_OBJECT	1		人像
+Q	VAULT PLACE	1		秘库
+Q	TREASURY	1		宝库
+A	MIND	2		专心
+A	WATCHFUL	2		守望
+A	INSIGHT	2		洞明
+A	SCHOLAR	2		博学
+A	ORACLE	2		神谕
+A	STRATEGY	2		韬略
+A	TRUTH	2		求真
+A	POETRY	2		诗韵
+A	LEARN	2		渊博
+A	WISDOM	2		明智
+A	KNOW	2		博识
+H	BRAIN	0	脑	头脑
+H	FOCUS	0		焦点
+H	MEDITATION	0		静思
+H	MIND	0	心	心思
+H	MIND	2		专心
+H	NUMBER	0	数	数目
+H	PROPHECY	0		预言
+H	PROPHET	0		先知
+H	WATCHFUL	0		警觉
+H	GENIUS	0		才智
+H	INSIGHT	0		洞见
+H	INSIGHT	2		洞明
+H	LIBRARY	0		书馆
+Q	BRAIN	1		头脑
+Q	FOCUS	0		焦点
+Q	FOCUS	8		凝神
+Q	LISTEN	8		倾听
+Q	MEDITATION	0		静思
+Q	MEDITATION	8		冥想
+Q	MIND	1		心智
+Q	NUMBER	1		数目
+Q	PROPHECY	0		预言
+Q	PROPHECY	1		预言
+Q	PROPHET	1		先知
+Q	WATCHFUL	0		警觉
+Q	WONDER_VERB	8		探奇
+Q	GENIUS	0		才智
+Q	GENIUS	1		奇才
+Q	INSIGHT	0		洞见
+Q	INSIGHT	1		洞见
+Q	SAVANT	1		硕学
+Q	PONDER	8		沉思
+Q	SCHOLAR	1		学人
+Q	VISIONARY	1		先觉者
+Q	ORACLE	1		神谕
+Q	LIBRARY	1		群馆
+Q	PLAN	1		计策
+Q	PLAN	8		谋划
+Q	STRATEGY	0		方略
+Q	STRATEGY	1		方略
+Q	LESSON	1		课业
+Q	TEACH	1		群师
+Q	TEACH	8		授业
+Q	TRUTH	0		真理
+Q	TRUTH	1		真理
+Q	POEM	1		诗篇
+Q	POETRY	0		诗歌
+Q	POET	1		诗人
+Q	SCRIBE	1		抄书人
+Q	SCRIBE	8		誊抄
+Q	MONK	1		修士
+Q	LEARN	0		问学
+Q	LEARN	8		问学
+Q	WISDOM	0		智慧
+Q	KNOW	8		致知
+Q	KNOWLEDGE	0		学识
+Q	REASON	0		缘由
+Q	REASON	8		推理

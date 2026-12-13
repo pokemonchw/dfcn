@@ -80,6 +80,13 @@ struct NativeHistoryName {
     bool has_name = false;
     // FoodStore is a shared name type. Only an inn/tavern object owns its food head.
     bool tavern_name = false;
+    // A building profile and a language_name type use different enumerations.
+    int16_t structure_type = -1;
+    bool is_library_name() const {
+        return !tavern_name && site_id < 0 && entity_id < 0 && entity_type < 0 &&
+            (type == 43 ? structure_type < 0 || structure_type == 9 :
+                          type < 0 && structure_type == 9);
+    }
     // A unit's own UTTERANCES first_name can have no language table or WORDs.
     bool utterance_first_name = false;
     bool uses_native_pronunciation() const { return language >= 0 || utterance_first_name; }

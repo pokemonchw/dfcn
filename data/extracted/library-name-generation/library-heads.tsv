@@ -1,0 +1,10 @@
+word	gloss_zh	allowed_N	raw_singular	raw_plural	THE_NOUN_SING	THE_NOUN_PLUR	initial_pct	MOUNTAIN_accepted_pct	WORLDGEN_accepted_pct	FOREST_accepted_pct	PLAINS_accepted_pct	EVIL_accepted_pct	SUBTERRANEAN_ANIMAL_PEOPLES_accepted_pct	DWARF	ELF	HUMAN	GOBLIN	symbol_line	word_line
+HOME	家	home|homes	home	homes	1	1	18.1818182	16.0271471	16.5833234	16.1951834	16.6157912	16.7091758	16.6961223	bom	elomi	umcos	udung	3346	3864
+HOUSE	房子	house|houses	house	houses	1	1	18.1818182	16.0271471	16.5833234	16.1951834	16.6208644	16.7091758	16.6999985	zoden	feretha	ettad	usnu	3347	12560
+LIBRARY	图书馆	library	library	libraries	1	0	9.0909091	9.7193562	9.4692112	9.6585190	9.5378656	9.5116641	9.5150309	koshosh	dethara	adith	ruspdo	3348	13742
+SANCTUARY	圣所	sanctuary	sanctuary	sanctuaries	1	0	9.0909091	9.7193562	9.5606903	9.6585190	9.5356201	9.5116641	9.5133062	rovol	ralimi	dari	usper	3349	14354
+MANSION	豪宅	mansion	mansion	mansions	1	0	9.0909091	9.6969093	9.5606903	9.6585190	9.5379718	9.5116641	9.5151084	mûthkat	deri	moto	odux	3350	14796
+PALACE	宫	palace	palace	palaces	1	0	9.0909091	9.6969093	9.5606903	9.6585190	9.5379718	9.5116641	9.5151084	kosoth	silera	belza	mosp	3351	14804
+BASTION	堡垒	bastion	bastion	bastions	1	0	9.0909091	9.7193562	9.5606903	9.6585190	9.5379718	9.5116641	9.5151084	bërûl	quemera	shodec	sasal	3352	14842
+VAULT PLACE	秘库	vault	vault	vaults	1	0	9.0909091	9.6969093	9.5606903	9.6585190	9.5379718	9.5116641	9.5151084	ubbul	thenaca	pamnot	ötak	3353	19741
+TREASURY	国库	treasury	treasury	treasuries	1	0	9.0909091	9.6969093	9.5606903	9.6585190	9.5379718	9.5116641	9.5151084	zutthan	thenelì	somlis	uzto	3354	19749

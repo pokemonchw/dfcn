@@ -1,0 +1,40 @@
+proposed_zh	english	native	modifier_slot	modifier_word	modifier_pos	modifier_zh	N_word	N_pos	head_zh	site_name	site_id	structure_id	source	structure_line
+博识书殿	The Knowing Palace	Musarkosoth	A	KNOW	Adjective	博识	PALACE	Noun	书殿	goldenclimates	408	3	region3-00100-01-01-legends_plus.xml	104955
+才智藏书馆	The Houses of Genius	Ettad Sula	Q	GENIUS	Noun	才智	HOUSE	NounPlural	藏书馆	keywad	416	2	region3-00100-01-01-legends_plus.xml	105239
+求真藏书阁	The True Sanctuary	Atolrovol	A	TRUTH	Adjective	求真	SANCTUARY	Noun	藏书阁	staffbolt	417	0	region3-00100-01-01-legends_plus.xml	105294
+神谕藏书阁	The Oracular Sanctuary	Somrovol	A	ORACLE	Adjective	神谕	SANCTUARY	Noun	藏书阁	fountainroar	424	1	region3-00100-01-01-legends_plus.xml	105554
+神谕宝书楼	The Oracular Treasury	Somzutthan	A	ORACLE	Adjective	神谕	TREASURY	Noun	宝书楼	craftedslings	428	1	region3-00100-01-01-legends_plus.xml	105657
+才智图书室	The Home of Genius	Umcos Sula	Q	GENIUS	Noun	才智	HOME	Noun	图书室	auburnrhythmic	446	1	region3-00100-01-01-legends_plus.xml	106350
+群师书库	The Vault of Teachers	Pamnot Rossu	Q	TEACH	NounPlural	群师	VAULT PLACE	Noun	书库	rabbitgales	466	1	region3-00100-01-01-legends_plus.xml	107020
+韬略藏书堡	The Strategic Bastion	Ormolshodec	A	STRATEGY	Adjective	韬略	BASTION	Noun	藏书堡	tickgarlic	491	3	region3-00100-01-01-legends_plus.xml	107713
+诗歌图书室	The Home of Poetry	Umcos Saquar	Q	POETRY	Noun	诗歌	HOME	Noun	图书室	hummedtile	497	1	region3-00100-01-01-legends_plus.xml	107933
+诗韵宝书楼	The Poetic Treasury	Saquarsomlis	A	POETRY	Adjective	诗韵	TREASURY	Noun	宝书楼	godstern	577	3	region3-00100-01-01-legends_plus.xml	108928
+凝神图书室	The Homes of Focusing	Umcos Ahdo	Q	FOCUS	VerbGerund	凝神	HOME	NounPlural	图书室	dreamfondles	724	3	region3-00100-01-01-legends_plus.xml	110325
+守望藏书阁	The Watchful Sanctuary	Staddatdari	A	WATCHFUL	Adjective	守望	SANCTUARY	Noun	藏书阁	boredtakers	850	5	region3-00100-01-01-legends_plus.xml	111815
+洞明图书室	The Insightful Homes	Lûkbom	A	INSIGHT	Adjective	洞明	HOME	NounPlural	图书室	slingbones	885	1	region3-00100-01-01-legends_plus.xml	112222
+博识藏书馆	The Knowing House	Agalettad	A	KNOW	Adjective	博识	HOUSE	Noun	藏书馆	chewentranced	1127	3	region3-00100-01-01-legends_plus.xml	115370
+授业书殿	The Palace of Teaching	Belza Rossu	Q	TEACH	VerbGerund	授业	PALACE	Noun	书殿	bearddented	1317	4	region3-00100-01-01-legends_plus.xml	117558
+守望书殿	The Watchful Palace	Isdenkosoth	A	WATCHFUL	Adjective	守望	PALACE	Noun	书殿	craftswilt	1566	2	region3-00100-01-01-legends_plus.xml	120330
+诗韵书殿	The Poetic Palace	Saquarbelza	A	POETRY	Adjective	诗韵	PALACE	Noun	书殿	bluntedhides	1571	2	region3-00100-01-01-legends_plus.xml	120417
+专心图书室	The Mindful Home	Muboumcos	A	MIND	Adjective	专心	HOME	Noun	图书室	clenchgarlics	426	2	region3-00500-01-01-legends_plus.xml	211940
+问学图书馆	The Library of Learning	Koshosh Turel	Q	LEARN	Noun|VerbGerund	问学	LIBRARY	Noun	图书馆	pickopens	428	4	region3-00500-01-01-legends_plus.xml	212200
+预言图书馆	The Library of Prophecies	Koshosh Arkoth	Q	PROPHECY	NounPlural	预言	LIBRARY	Noun	图书馆	trottedpaint	433	0	region3-00500-01-01-legends_plus.xml	212637
+硕学藏书楼	The Mansion of Savants	Moto Enthep	Q	SAVANT	NounPlural	硕学	MANSION	Noun	藏书楼	trottedpaint	433	16	region3-00500-01-01-legends_plus.xml	212739
+真理图书馆	The Library of Truth	Adith Cusal	Q	TRUTH	Noun	真理	LIBRARY	Noun	图书馆	weighttours	453	1	region3-00500-01-01-legends_plus.xml	214001
+心智藏书馆	The House of Minds	Ettad Mubo	Q	MIND	NounPlural	心智	HOUSE	Noun	藏书馆	pleatcrest	468	2	region3-00500-01-01-legends_plus.xml	215035
+博识藏书楼	The Knowing Mansion	Agalmoto	A	KNOW	Adjective	博识	MANSION	Noun	藏书楼	flankcounsels	479	9	region3-00500-01-01-legends_plus.xml	215754
+沉思宝书楼	The Treasury of Pondering	Somlis Atem	Q	PONDER	VerbGerund	沉思	TREASURY	Noun	宝书楼	flashbucks	487	7	region3-00500-01-01-legends_plus.xml	216235
+博学图书室	The Scholarly Home	Rushánumcos	A	SCHOLAR	Adjective	博学	HOME	Noun	图书室	moistenedentered	492	2	region3-00500-01-01-legends_plus.xml	216686
+探奇书库	The Vault of Wondering	Pamnot Cathi	Q	WONDER_VERB	VerbGerund	探奇	VAULT PLACE	Noun	书库	gulfdeath	495	7	region3-00500-01-01-legends_plus.xml	217135
+学人藏书堡	The Bastion of Scholars	Shodec Rushán	Q	SCHOLAR	NounPlural	学人	BASTION	Noun	藏书堡	scaldpresent	504	8	region3-00500-01-01-legends_plus.xml	217712
+推理书殿	The Palace of Reasoning	Belza Kabár	Q	REASON	VerbGerund	推理	PALACE	Noun	书殿	controlsizzle	530	6	region3-00500-01-01-legends_plus.xml	218112
+博学藏书堡	The Scholarly Bastion	Rushánshodec	A	SCHOLAR	Adjective	博学	BASTION	Noun	藏书堡	vigorgifts	912	2	region3-00500-01-01-legends_plus.xml	224101
+博识书库	The Knowing Vault	Musarubbul	A	KNOW	Adjective	博识	VAULT PLACE	Noun	书库	inkedproblems	1030	1	region3-00500-01-01-legends_plus.xml	226657
+致知藏书馆	The Houses of Knowing	Ettad Agal	Q	KNOW	VerbGerund	致知	HOUSE	NounPlural	藏书馆	puzzlewill	1111	3	region3-00500-01-01-legends_plus.xml	228180
+静思藏书楼	The Mansion of Meditation	Mûthkat An	Q	MEDITATION	Noun	静思	MANSION	Noun	藏书楼	clinchgirder	1204	1	region3-00500-01-01-legends_plus.xml	229792
+问学书殿	The Palace of Learning	Kosoth Turel	Q	LEARN	Noun|VerbGerund	问学	PALACE	Noun	书殿	endrazors	1230	3	region3-00500-01-01-legends_plus.xml	230663
+群师书库	The Vault of Teachers	Pamnot Rossu	Q	TEACH	NounPlural	群师	VAULT PLACE	Noun	书库	blockedmatched	1295	3	region3-00500-01-01-legends_plus.xml	231882
+圆珠宝书楼	The Treasury of Orbs	Zutthan Vabôk	Q	ORB	NounPlural	圆珠	TREASURY	Noun	宝书楼	lanternbowels	1302	1	region3-00500-01-01-legends_plus.xml	232082
+诗韵藏书堡	The Poetic Bastion	Saquarshodec	A	POETRY	Adjective	诗韵	BASTION	Noun	藏书堡	cycloneroasted	1377	13	region3-00500-01-01-legends_plus.xml	233605
+专心藏书阁	The Mindful Sanctuary	Ottanrovol	A	MIND	Adjective	专心	SANCTUARY	Noun	藏书阁	floorarmors	1398	13	region3-00500-01-01-legends_plus.xml	234062
+诗韵藏书馆	The Poetic Houses	Dimshaszoden	A	POETRY	Adjective	诗韵	HOUSE	NounPlural	藏书馆	stancetorch	1711	3	region3-00500-01-01-legends_plus.xml	238778

@@ -255,6 +255,8 @@ std::optional<std::string> Overlay::translate_history_name(
         const NativeHistoryName &name, bool character, bool polity_role,
         bool government_role, const NativeSiteGovernmentContext *government_context) const {
     if (!name.has_name) return std::nullopt;
+    if (!character && (name.is_library_name() || name.structure_type == 9))
+        return localize_library_name(name);
     if (!character && name.tavern_name) {
         if (auto localized = localize_name_slots(name)) return localized;
         const auto english = reconstruct_site_english_name(name);

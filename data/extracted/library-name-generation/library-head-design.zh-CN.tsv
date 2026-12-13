@@ -1,0 +1,12 @@
+slot	word	pos_id	english	gloss_zh	head_zh	motif_zh	reference_zh
+N	HOME	0	home	家	图书室	小而亲近的阅读空间	通用名词
+N	HOME	1	homes	家	图书室	小而亲近的阅读空间	通用名词
+N	HOUSE	0	house	房子	藏书馆	独立的藏书处	文溯阁《四库全书》藏书馆
+N	HOUSE	1	houses	房子	藏书馆	独立的藏书处	文溯阁《四库全书》藏书馆
+N	LIBRARY	0	library	图书馆	图书馆	直称图书馆	通用名词
+N	SANCTUARY	0	sanctuary	圣所	藏书阁	庇护典籍的阁	书院藏书阁
+N	MANSION	0	mansion	豪宅	藏书楼	宽大的藏书楼宇	徐家汇藏书楼
+N	PALACE	0	palace	宫	书殿	宫殿中的藏书处	唐代集贤院有“书殿”之称
+N	BASTION	0	bastion	堡垒	藏书堡	守护典籍的堡垒	按游戏意象拟译
+N	VAULT PLACE	0	vault	秘库	书库	入库庋藏	通用名词
+N	TREASURY	0	treasury	国库	宝书楼	视藏书为珍宝	宁波天一阁宝书楼

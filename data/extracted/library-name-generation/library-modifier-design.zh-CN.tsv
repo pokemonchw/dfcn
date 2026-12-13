@@ -1,0 +1,445 @@
+slot	word	pos_id	pos	english	gloss_zh	name_zh	bound_zh	MOUNTAIN	WORLDGEN	note_zh
+A	ARMOR	2	Adjective	armored	装甲	披甲		1	0	
+A	CRYSTAL	2	Adjective	crystalline	晶莹	晶莹	晶	1	0	
+A	GEAR	2	Adjective	geared	齿轮驱动	机轮		1	0	机轮概括齿轮传动
+A	GLOVE	2	Adjective	gloved	戴手套	手套		1	0	保留器物，略去佩戴动作
+A	GOLD	2	Adjective	golden	金	金辉	金	1	0	金辉取色泽
+A	HELM	2	Adjective	helmed	戴头盔	盔饰		1	0	盔饰取外观联想，弱化佩戴动作
+A	INK	2	Adjective	inky	墨水	墨染	墨	1	0	取着墨之色
+A	ROUGH	2	Adjective	rough	粗糙	粗砺		1	0	
+A	SILVER	2	Adjective	silvery	像银	银辉	银	1	0	银辉取色泽
+A	EARTH	2	Adjective	earthen	土质	土筑	土	1	0	取土制义
+A	DIAMOND	2	Adjective	diamond	钻石	钻石		1	0	
+A	TIN	2	Adjective	tin	锡制	锡制	锡	1	0	
+A	COPPER	2	Adjective	copper	铜	赤铜	铜	1	0	
+A	BRONZE	2	Adjective	bronze	青铜色	青铜		1	0	
+A	GRANITE	2	Adjective	granite	花岗岩	花岗岩		1	0	
+A	MOUNTAIN	2	Adjective	mountainous	多山	群峰		1	0	群峰取多山之貌
+A	LABOR	2	Adjective	laborious	艰苦	辛劳		1	0	
+A	CONSTRUCT	2	Adjective	constructive	建设性	营造		1	0	借营造意象表现建设性
+A	WALL	2	Adjective	walled	有城墙	环墙		1	0	
+A	GILD	2	Adjective	gilded	镀金	镀金		1	0	
+A	OIL	2	Adjective	oily	油	油润		1	0	
+A	FENCE	2	Adjective	fenced	围栏	围栏		1	0	
+A	BARRICADE	2	Adjective	barricaded	街垒	设垒		1	0	
+A	BLOCKADE	2	Adjective	blockaded	封锁	封锁		1	0	
+A	MECHANISM	2	Adjective	mechanical	机械	机械		1	0	
+A	CREATE	2	Adjective	creative	创造	匠心		1	0	取善于创造义
+A	BRASS	2	Adjective	brass	黄铜色	黄铜		1	0	
+A	COBALT	2	Adjective	cobalt	钴蓝	钴蓝		1	0	
+A	OCHRE	2	Adjective	ochre	赭黄	赭色	赭	1	0	
+A	TURQUOISE	2	Adjective	turquoise	绿松石色	松石青		1	0	
+H	ARMOR	2	Adjective	armored	装甲	披甲		1	0	
+H	ARROW	0	Noun	arrow	箭	箭矢	箭	1	0	
+H	AXE	0	Noun	axe	斧	斧		1	0	
+H	BOAT	0	Noun	boat	船	小舟	舟	1	0	
+H	BOAT	1	NounPlural	boats	船	小舟	舟	1	0	
+H	BODICE	0	Noun	bodice	紧身衣	紧身衣		1	0	
+H	BOLT	0	Noun	bolt	弩矢	弩矢		1	0	
+H	BOLT	1	NounPlural	bolts	弩矢	弩矢		1	0	
+H	BOOK	0	Noun	book	书	卷帙	卷	1	1	卷帙代书册，和藏书楼等馆称相接
+H	BOOT	0	Noun	boot	长靴	长靴	靴	1	0	
+H	BUST_NOUN	0	Noun	bust	半身像	半身像		1	0	
+H	CANYON	0	Noun	canyon	峡谷	峡谷		1	0	
+H	CASTLE	0	Noun	castle	城堡	城堡	堡	1	0	
+H	CAVE	0	Noun	cave	洞	岩洞	洞	1	0	
+H	CHAMBER	0	Noun	chamber	房间	内室	室	1	0	
+H	CLASP	0	Noun	clasp	扣子	环扣	扣	1	0	
+H	CLOISTER	0	Noun	cloister	修道院	修院		1	0	
+H	CRYPT	0	Noun	crypt	地穴	地穴		1	0	
+H	CRYPT	1	NounPlural	crypts	地穴	地穴		1	0	
+H	CRYSTAL	0	Noun	crystal	水晶	水晶	晶	1	0	
+H	CUDGEL	0	Noun	cudgel	棍棒	棍棒	棍	1	0	
+H	DAGGER	0	Noun	dagger	匕首	匕首	匕	1	0	
+H	DOOR	0	Noun	door	门	门扉	门	1	0	
+H	DYE	0	Noun	dye	颜料	染料		1	0	
+H	FORTIFY	0	Noun	fortification	筑城	工事		1	0	
+H	FORTRESS	0	Noun	fortress	要塞	要塞	塞	1	0	
+H	GATE	0	Noun	gate	大门	门楼	门	1	0	
+H	GEAR	0	Noun	gear	齿轮	齿轮		1	0	
+H	GEAR	1	NounPlural	gears	齿轮	齿轮		1	0	
+H	GEAR	2	Adjective	geared	齿轮驱动	机轮		1	0	机轮概括齿轮传动
+H	GLAZE	0	Noun	glaze	釉	釉彩	釉	1	0	
+H	GLAZE	1	NounPlural	glazes	釉	釉彩	釉	1	0	
+H	GLOVE	0	Noun	glove	手套	手套		1	0	
+H	GOLD	0	Noun	gold	黄金	黄金	金	1	0	
+H	GOLD	2	Adjective	golden	金	金辉	金	1	0	金辉取色泽
+H	GORGE_NOUN	0	Noun	gorge	峡谷	深峡	峡	1	0	
+H	HAME	0	Noun	hame	颈轭	颈轭	轭	1	0	
+H	HAMMER	0	Noun	hammer	锤	锤		1	0	
+H	HATCHET	0	Noun	hatchet	斧头	短斧		1	0	
+H	HELM	0	Noun	helm	头盔	头盔	盔	1	0	前有形容词时可用单字
+H	HELM	1	NounPlural	helms	头盔	头盔	盔	1	0	前有形容词时可用单字
+H	INK	0	Noun	ink	墨水	墨汁	墨	1	0	
+H	INK	1	NounPlural	inks	墨水	墨汁	墨	1	0	
+H	IRON	0	Noun	iron	铁	铁		1	0	
+H	KEY	0	Noun	key	钥匙	锁钥	钥	1	0	
+H	KNIFE	0	Noun	knife	小刀	小刀	刀	1	0	
+H	LENS	0	Noun	lens	透镜	透镜		1	1	
+H	LENS	1	NounPlural	lenses	透镜	透镜		1	1	
+H	LETTER	0	Noun	letter	字母	字母		1	1	
+H	METAL	0	Noun	metal	金属	金属		1	0	
+H	MIRROR	0	Noun	mirror	镜子	明镜	镜	1	0	
+H	MIRROR	1	NounPlural	mirrors	镜子	明镜	镜	1	0	
+H	NET	0	Noun	net	网	罗网	网	1	0	
+H	OAR	0	Noun	oar	桨	船桨	桨	1	0	
+H	OAR	1	NounPlural	oars	桨	船桨	桨	1	0	
+H	ORB	0	Noun	orb	球体	圆珠	球	1	1	以圆珠表现球形，未指定材质
+H	ORB	1	NounPlural	orbs	球体	圆珠	球	1	1	以圆珠表现球形，未指定材质
+H	PAGE	0	Noun	page	页	篇页	页	1	1	
+H	PAGE	1	NounPlural	pages	页	篇页	页	1	1	
+H	PAINT	0	Noun	paint	油漆	油彩	漆	1	0	
+H	PAPER	0	Noun	paper	纸	纸张	纸	1	1	
+H	PORTAL	0	Noun	portal	入口	门户		1	0	
+H	PULLEY	0	Noun	pulley	滑轮	滑轮		1	0	
+H	QUAKE	0	Noun	quake	震颤	震颤		1	0	
+H	RACK	0	Noun	rack	架	支架	架	1	0	
+H	RAG	0	Noun	rag	碎布	碎布		1	0	
+H	RAG	1	NounPlural	rags	碎布	碎布		1	0	
+H	RAZOR	0	Noun	razor	剃刀	剃刀		1	0	
+H	RIM	0	Noun	rim	边	边缘	边	1	0	
+H	RING_OBJECT	0	Noun	ring	环	圆环	环	1	0	
+H	ROCK	0	Noun	rock	岩石	岩石	岩	1	0	
+H	ROOM	0	Noun	room	房间	屋室	室	1	0	
+H	ROUGH	0	Noun	roughness	粗糙	粗粝		1	0	
+H	ROUGH	2	Adjective	rough	粗糙	粗砺		1	0	
+H	SABRE	0	Noun	sabre	军刀	军刀		1	0	
+H	SACK	0	Noun	sack	麻布袋	布袋	袋	1	0	
+H	SACK	1	NounPlural	sacks	麻布袋	布袋	袋	1	0	
+H	SALVE	0	Noun	salve	油膏	药膏	膏	1	0	
+H	SEAL_ART	0	Noun	seal	印章	印章	印	1	0	
+H	SHIELD	0	Noun	shield	盾	盾牌	盾	1	0	
+H	SHIP	0	Noun	ship	船	大船	船	1	0	
+H	SILVER	0	Noun	silver	银	白银	银	1	0	
+H	SLING	0	Noun	sling	投石索	投石索		1	0	
+H	SMITH	0	Noun	smith	铁匠	铁匠		1	0	
+H	SPEAR	0	Noun	spear	矛	长矛	矛	1	0	
+H	STAFF	0	Noun	staff	杖	手杖	杖	1	0	
+H	STEEL	0	Noun	steel	钢	精钢	钢	1	0	
+H	SWORD	0	Noun	sword	刀	剑		1	0	
+H	SYRUP	0	Noun	syrup	糖浆	糖浆		1	0	
+H	TOMB	0	Noun	tomb	坟墓	陵墓	墓	1	0	
+H	TOMB	1	NounPlural	tombs	坟墓	陵墓	墓	1	0	
+H	TOME	0	Noun	tome	典籍	典籍	典	1	1	
+H	TOME	1	NounPlural	tomes	典籍	典籍	典	1	1	
+H	TOUR	0	Noun	tour	巡游	巡游		1	0	
+H	TOWER	0	Noun	tower	塔	高塔	塔	1	0	
+H	TREATY	0	Noun	treaty	条约	盟约	约	1	0	
+H	URN	0	Noun	urn	瓮	瓮		1	0	
+H	VOLCANO	0	Noun	volcano	火山	火山		1	0	
+H	WHEEL	0	Noun	wheel	轮	车轮	轮	1	0	
+H	WHEEL	1	NounPlural	wheels	轮	车轮	轮	1	0	
+H	WHIP	0	Noun	whip	鞭子	长鞭	鞭	1	0	
+H	WORK	0	Noun	work	工作	工作		1	0	
+H	WORK	1	NounPlural	works	工作	作品		1	0	
+H	EARTH	0	Noun	earth	大地	大地	地	1	0	
+H	EARTH	2	Adjective	earthen	土质	土筑	土	1	0	取土制义
+H	DIAMOND	0	Noun	diamond	钻石	钻石		1	0	
+H	TIN	2	Adjective	tin	锡制	锡制	锡	1	0	
+H	COPPER	2	Adjective	copper	铜	赤铜	铜	1	0	
+H	BRONZE	2	Adjective	bronze	青铜色	青铜		1	0	
+H	GRANITE	2	Adjective	granite	花岗岩	花岗岩		1	0	
+H	MOUNTAIN	0	Noun	mountain	山	山岳	山	1	0	
+H	BOULDER	0	Noun	boulder	大圆石	巨石		1	0	
+H	CRAFT	0	Noun	craft	技艺	工艺		1	0	
+H	LABOR	0	Noun	labor	劳动	劳作		1	0	
+H	LABOR	2	Adjective	laborious	艰苦	辛劳		1	0	
+H	PICK	0	Noun	pick	鹤嘴锄	矿镐	镐	1	0	
+H	TONGS	0	Noun	tongs	钳子	夹钳	钳	1	0	
+H	TONGS	1	NounPlural	tongs	钳子	夹钳	钳	1	0	
+H	CONSTRUCT	0	Noun	construct	构成物	构造物		1	0	
+H	CONSTRUCT	2	Adjective	constructive	建设性	营造		1	0	借营造意象表现建设性
+H	PADDLE	0	Noun	paddle	桨	短桨		1	0	
+H	MINE	0	Noun	mine	矿	矿井	矿	1	0	
+H	FLAG	0	Noun	flag	旗	旗帜	旗	1	0	
+H	BANNER	0	Noun	banner	旗帜	旌旗	旌	1	0	
+H	STANDARD FLAG	0	Noun	standard	军旗	军旗		1	0	
+H	TRUMPET	0	Noun	trumpet	喇叭	号角	角	1	0	
+H	AVALANCHE	0	Noun	avalanche	雪崩	雪崩		1	0	
+Q	ABBEY	1	NounPlural	abbeys	修道院	修道院		1	1	
+Q	ARMOR	0	Noun	armor	盔甲	甲胄		1	0	
+Q	AXE	1	NounPlural	axes	斧	斧		1	0	
+Q	BOAT	1	NounPlural	boats	船	小舟		1	0	
+Q	BODICE	1	NounPlural	bodices	紧身衣	紧身衣		1	0	
+Q	BOLT	1	NounPlural	bolts	弩矢	弩矢		1	0	
+Q	BOLT	8	VerbGerund	bolting	闩住	落闩		1	0	
+Q	BOOK	1	NounPlural	books	书	群籍		1	1	群指复数，籍指书，避免和馆称复用书字
+Q	BOOT	1	NounPlural	boots	长靴	长靴		1	0	
+Q	BUST_NOUN	1	NounPlural	busts	半身像	半身像		1	0	
+Q	CANYON	1	NounPlural	canyons	峡谷	峡谷		1	0	
+Q	CASTLE	1	NounPlural	castles	城堡	城堡		1	0	
+Q	CAVE	1	NounPlural	caves	洞	岩洞		1	0	
+Q	CHAMBER	1	NounPlural	chambers	房间	内室		1	0	
+Q	CLASP	1	NounPlural	clasps	扣子	环扣		1	0	
+Q	CLASP	8	VerbGerund	clasping	扣紧	扣合		1	0	
+Q	CLOISTER	1	NounPlural	cloisters	修道院	修院		1	0	
+Q	CLOISTER	8	VerbGerund	cloistering	幽闭	幽居		1	0	
+Q	CRYPT	1	NounPlural	crypts	地穴	地穴		1	0	
+Q	CRYSTAL	0	Noun	crystal	水晶	水晶		1	0	
+Q	CRYSTAL	1	NounPlural	crystals	水晶	水晶		1	0	
+Q	CUDGEL	1	NounPlural	cudgels	棍棒	棍棒		1	0	
+Q	DAGGER	1	NounPlural	daggers	匕首	匕首		1	0	
+Q	DOOR	1	NounPlural	doors	门	门扉		1	0	
+Q	DYE	0	Noun	dye	颜料	染料		1	0	
+Q	DYE	1	NounPlural	dyes	颜料	染料		1	0	
+Q	FORTIFY	1	NounPlural	fortifications	筑城	工事		1	0	
+Q	FORTIFY	8	VerbGerund	fortifying	筑防	筑防		1	0	
+Q	FORTRESS	1	NounPlural	fortresses	要塞	要塞		1	0	
+Q	GATE	1	NounPlural	gates	大门	门楼		1	0	
+Q	GEAR	1	NounPlural	gears	齿轮	齿轮		1	0	
+Q	GLAZE	0	Noun	glaze	釉	釉彩		1	0	
+Q	GLAZE	1	NounPlural	glazes	釉	釉彩		1	0	
+Q	GLAZE	8	VerbGerund	glazing	上釉	施釉		1	0	
+Q	GLOVE	1	NounPlural	gloves	手套	手套		1	0	
+Q	GOLD	0	Noun	gold	黄金	黄金		1	0	
+Q	GORGE_NOUN	1	NounPlural	gorges	峡谷	深峡		1	0	
+Q	HAME	1	NounPlural	hames	颈轭	颈轭		1	0	
+Q	HAMMER	1	NounPlural	hammers	锤	锤		1	0	
+Q	HATCHET	1	NounPlural	hatchets	斧头	短斧		1	0	
+Q	HELM	1	NounPlural	helms	头盔	头盔		1	0	
+Q	INK	0	Noun	ink	墨水	墨汁		1	0	
+Q	INK	1	NounPlural	inks	墨水	墨汁		1	0	
+Q	INK	8	VerbGerund	inking	染墨	着墨		1	0	
+Q	IRON	0	Noun	iron	铁	铁		1	0	
+Q	IRON	1	NounPlural	irons	铁	铁		1	0	
+Q	KEY	1	NounPlural	keys	钥匙	锁钥		1	0	
+Q	KNIFE	1	NounPlural	knives	小刀	小刀		1	0	
+Q	LENS	1	NounPlural	lenses	透镜	透镜		1	1	
+Q	LETTER	1	NounPlural	letters	字母	字母		1	1	
+Q	METAL	0	Noun	metal	金属	金属		1	0	
+Q	MIRROR	1	NounPlural	mirrors	镜子	明镜		1	0	
+Q	MIRROR	8	VerbGerund	mirroring	反映	映照		1	0	
+Q	NET	1	NounPlural	nets	网	罗网		1	0	
+Q	OAR	1	NounPlural	oars	桨	船桨		1	0	
+Q	ORB	1	NounPlural	orbs	球体	圆珠		1	1	以圆珠表现球形，未指定材质
+Q	PAGE	1	NounPlural	pages	页	篇页		1	1	
+Q	PAGE	8	VerbGerund	paging	标明	编页		1	1	
+Q	PAINT	0	Noun	paint	油漆	油彩		1	0	
+Q	PAINT	8	VerbGerund	painting	涂绘	彩绘		1	0	
+Q	PAPER	0	Noun	paper	纸	纸张		1	1	
+Q	PAPER	1	NounPlural	papers	纸	纸张		1	1	
+Q	PORTAL	1	NounPlural	portals	入口	门户		1	0	
+Q	PULLEY	1	NounPlural	pulleys	滑轮	滑轮		1	0	
+Q	QUAKE	1	NounPlural	quakes	震颤	震颤		1	0	
+Q	RACK	1	NounPlural	racks	架	支架		1	0	
+Q	RAG	1	NounPlural	rags	碎布	碎布		1	0	
+Q	RAZOR	1	NounPlural	razors	剃刀	剃刀		1	0	
+Q	RIM	1	NounPlural	rims	边	边缘		1	0	
+Q	RING_OBJECT	1	NounPlural	rings	环	圆环		1	0	
+Q	RING_OBJECT	8	VerbGerund	ringing	包围	围合		1	0	
+Q	ROCK	0	Noun	rock	岩石	岩石		1	0	
+Q	ROCK	1	NounPlural	rocks	岩石	岩石		1	0	
+Q	ROOM	1	NounPlural	rooms	房间	屋室		1	0	
+Q	ROUGH	0	Noun	roughness	粗糙	粗粝		1	0	
+Q	SABRE	1	NounPlural	sabres	军刀	军刀		1	0	
+Q	SACK	1	NounPlural	sacks	麻布袋	布袋		1	0	
+Q	SALVE	1	NounPlural	salves	油膏	药膏		1	0	
+Q	SEAL_ART	1	NounPlural	seals	印章	印章		1	0	
+Q	SHIELD	1	NounPlural	shields	盾	盾牌		1	0	
+Q	SHIELD	8	VerbGerund	shielding	保护	守护		1	0	
+Q	SHIP	1	NounPlural	ships	船	大船		1	0	
+Q	SHOOT	8	VerbGerund	shooting	射击	射击		1	0	
+Q	SILVER	0	Noun	silver	银	白银		1	0	
+Q	SLING	1	NounPlural	slings	投石索	投石索		1	0	
+Q	SMITH	1	NounPlural	smiths	铁匠	铁匠		1	0	
+Q	SPEAR	1	NounPlural	spears	矛	长矛		1	0	
+Q	STAFF	1	NounPlural	staves	杖	手杖		1	0	
+Q	STEEL	0	Noun	steel	钢	精钢		1	0	
+Q	SWORD	1	NounPlural	swords	刀	剑		1	0	
+Q	SYRUP	1	NounPlural	syrups	糖浆	糖浆		1	0	
+Q	TOMB	1	NounPlural	tombs	坟墓	陵墓		1	0	
+Q	TOME	1	NounPlural	tomes	典籍	典籍		1	1	
+Q	TOUR	1	NounPlural	tours	巡游	巡游		1	0	
+Q	TOWER	1	NounPlural	towers	塔	高塔		1	0	
+Q	TREATY	1	NounPlural	treaties	条约	盟约		1	0	
+Q	URN	1	NounPlural	urns	瓮	瓮		1	0	
+Q	VOLCANO	1	NounPlural	volcanos	火山	火山		1	0	
+Q	WHEEL	1	NounPlural	wheels	轮	车轮		1	0	
+Q	WHEEL	8	VerbGerund	wheeling	旋转	回旋		1	0	
+Q	WHIP	1	NounPlural	whips	鞭子	长鞭		1	0	
+Q	WHIP	8	VerbGerund	whipping	鞭打	鞭打		1	0	
+Q	WORK	0	Noun	work	工作	工作		1	0	
+Q	WORK	8	VerbGerund	working	工作	做工		1	0	
+Q	EARTH	0	Noun	earth	大地	大地		1	0	
+Q	ARTIFACT	1	NounPlural	artifacts	造物	奇物		1	0	
+Q	DIAMOND	0	Noun	diamond	钻石	钻石		1	0	
+Q	DIAMOND	1	NounPlural	diamonds	钻石	钻石		1	0	
+Q	TIN	0	Noun	tin	锡	锡		1	0	
+Q	COPPER	0	Noun	copper	铜	赤铜		1	0	
+Q	BRONZE	0	Noun	bronze	青铜	青铜		1	0	
+Q	GRANITE	0	Noun	granite	花岗岩	花岗岩		1	0	
+Q	MOUNTAIN	1	NounPlural	mountains	山	群山		1	0	
+Q	BOULDER	1	NounPlural	boulders	大圆石	巨石		1	0	
+Q	CRAFT	0	Noun	craft	技艺	工艺		1	0	
+Q	CRAFT	1	NounPlural	crafts	技艺	工艺		1	0	
+Q	CRAFT	8	VerbGerund	crafting	精制	精制		1	0	
+Q	LABOR	0	Noun	labor	劳动	劳作		1	0	
+Q	LABOR	1	NounPlural	labors	劳动	劳作		1	0	
+Q	LABOR	8	VerbGerund	laboring	劳动	劳作		1	0	
+Q	PICK	1	NounPlural	picks	鹤嘴锄	矿镐		1	0	
+Q	TONGS	0	Noun	tongs	钳子	夹钳		1	0	
+Q	TONGS	1	NounPlural	tongs	钳子	夹钳		1	0	
+Q	CONSTRUCT	1	NounPlural	constructs	构成物	构造物		1	0	
+Q	CONSTRUCT	8	VerbGerund	constructing	构造	建造		1	0	
+Q	PADDLE	1	NounPlural	paddles	桨	短桨		1	0	
+Q	PADDLE	8	VerbGerund	paddling	划桨	划桨		1	0	
+Q	WALL	1	NounPlural	walls	墙	高墙		1	0	
+Q	LANTERN	1	NounPlural	lanterns	灯笼	灯笼		1	0	
+Q	TORCH	1	NounPlural	torches	火把	火炬		1	0	
+Q	MINE	1	NounPlural	mines	矿	矿井		1	0	
+Q	MINE	8	VerbGerund	mining	挖掘	采矿		1	0	
+Q	BELL	1	NounPlural	bells	铃	铃铛		1	0	
+Q	GILD	8	VerbGerund	gilding	镀金	镀金		1	0	
+Q	GUILD	1	NounPlural	guilds	行会	行会		1	0	
+Q	MERCHANT	1	NounPlural	merchants	商人	商贾		1	0	
+Q	TRADE	0	Noun	trade	贸易	商贸		1	0	
+Q	TRADE	1	NounPlural	trades	贸易	商贸		1	0	
+Q	TRADE	8	VerbGerund	trading	交易	交易		1	0	
+Q	GIRDER	1	NounPlural	girders	大梁	横梁		1	0	
+Q	ROAD	1	NounPlural	roads	路	道路		1	0	
+Q	FOUNTAIN	1	NounPlural	fountains	喷泉	喷泉		1	0	
+Q	ROPE	0	Noun	rope	绳	绳索		1	0	
+Q	ROPE	1	NounPlural	ropes	绳	绳索		1	0	
+Q	WIRE	0	Noun	wire	丝	金属丝		1	0	
+Q	WIRE	1	NounPlural	wires	丝	金属丝		1	0	
+Q	LASH	1	NounPlural	lashes	鞭子	皮鞭		1	0	
+Q	LASH	8	VerbGerund	lashing	鞭打	鞭笞		1	0	
+Q	LANCE	1	NounPlural	lances	长矛	骑枪		1	0	
+Q	LANCE	8	VerbGerund	lancing	枪刺	枪刺		1	0	
+Q	LANCER	1	NounPlural	lancers	枪骑兵	枪骑士		1	0	
+Q	WIND CLOCK	8	VerbGerund	winding	上弦	上弦		1	0	
+Q	TOOL	1	NounPlural	tools	工具	工具		1	0	
+Q	GRAVEL	0	Noun	gravel	砂砾	砂砾		1	0	
+Q	CHANNEL	1	NounPlural	channels	渠道	水道		1	0	
+Q	CHANNEL	8	VerbGerund	channeling	引导	引流		1	0	
+Q	FLAG	1	NounPlural	flags	旗	旗帜		1	0	
+Q	BANNER	1	NounPlural	banners	旗帜	旌旗		1	0	
+Q	STANDARD FLAG	1	NounPlural	standards	军旗	军旗		1	0	
+Q	TRUMPET	1	NounPlural	trumpets	喇叭	号角		1	0	
+Q	AVALANCHE	1	NounPlural	avalanches	雪崩	雪崩		1	0	
+Q	PILLAR	1	NounPlural	pillars	柱子	立柱		1	0	
+Q	ARCH NOUN	1	NounPlural	arches	拱门	拱门		1	0	
+Q	RELIC	1	NounPlural	relics	遗物	遗物		1	0	
+Q	CITADEL	1	NounPlural	citadels	堡垒	城垒		1	0	
+Q	CITY	1	NounPlural	cities	城市	城池		1	0	
+Q	TOWN	1	NounPlural	towns	城镇	市镇		1	0	
+Q	MANOR	1	NounPlural	manors	庄园	庄园		1	0	
+Q	MANSION	1	NounPlural	mansions	豪宅	华宅		1	0	
+Q	PALACE	1	NounPlural	palaces	宫	宫阙		1	0	
+Q	FURNACE	1	NounPlural	furnaces	火炉	熔炉		1	0	
+Q	ANVIL	1	NounPlural	anvils	铁砧	铁砧		1	0	
+Q	BRIDGE	1	NounPlural	bridges	桥	桥梁		1	0	
+Q	BRIDGE	8	VerbGerund	bridging	架桥于	架桥		1	0	
+Q	MACHINE	1	NounPlural	machines	机器	机械		1	0	
+Q	OIL	0	Noun	oil	油	油脂		1	0	
+Q	OIL	1	NounPlural	oils	油	油脂		1	0	
+Q	OIL	8	VerbGerund	oiling	涂油于	涂油		1	0	
+Q	ROOF	1	NounPlural	roofs	屋顶	屋顶		1	0	
+Q	CEILING	1	NounPlural	ceilings	天花板	天花板		1	0	
+Q	FLOOR	1	NounPlural	floors	地板	地板		1	0	
+Q	CORRIDOR	1	NounPlural	corridors	走廊	长廊		1	0	
+Q	HALL	1	NounPlural	halls	门厅	厅堂		1	0	
+Q	GALLEY	1	NounPlural	galleys	桨帆船	桨帆船		1	0	
+Q	ARENA	1	NounPlural	arenas	角斗场	角斗场		1	0	
+Q	ARMORY	1	NounPlural	armories	武库	武库		1	0	
+Q	THEATER	0	Noun	theater	戏院	剧场		1	0	
+Q	THEATER	1	NounPlural	theaters	戏院	剧场		1	0	
+Q	VESTIBULE	1	NounPlural	vestibules	前庭	前厅		1	0	
+Q	FENCE	1	NounPlural	fences	围墙	围栏		1	0	
+Q	BARRICADE	1	NounPlural	barricades	路障	街垒		1	0	
+Q	BARRICADE	8	VerbGerund	barricading	设障	设障		1	0	
+Q	BLOCKADE	1	NounPlural	blockades	阻塞	封锁		1	0	
+Q	BLOCKADE	8	VerbGerund	blockading	封锁	封锁		1	0	
+Q	BOARD PLANK	1	NounPlural	boards	木板	木板		1	0	
+Q	PLANK	1	NounPlural	planks	厚木板	厚板		1	0	
+Q	DIKE	1	NounPlural	dikes	堤防	堤堰		1	0	
+Q	PALISADE	1	NounPlural	palisades	木栅	木栅		1	0	
+Q	POST	1	NounPlural	posts	柱	木柱		1	0	
+Q	RAMPART	1	NounPlural	ramparts	垒	城垣		1	0	
+Q	STAKE	1	NounPlural	stakes	桩	木桩		1	0	
+Q	STOCKADE	1	NounPlural	stockades	栅栏	栅寨		1	0	
+Q	VESSEL	1	NounPlural	vessels	船	舟船		1	0	
+Q	COAL	0	Noun	coal	煤	煤		1	0	
+Q	HANDLE OBJECT	1	NounPlural	handles	柄	握柄		1	0	
+Q	GEM	1	NounPlural	gems	宝石	宝石		1	0	
+Q	MECHANISM	1	NounPlural	mechanisms	机理	机关		1	0	
+Q	ATTIC	1	NounPlural	attics	阁楼	阁楼		1	0	
+Q	BASEMENT	1	NounPlural	basements	地下室	地窖		1	0	
+Q	CREATE	0	Noun	creation	创造	创造		1	0	
+Q	CREATE	1	NounPlural	creations	创造	造物		1	0	
+Q	CREATE	8	VerbGerund	creating	创造	创制		1	0	
+Q	BRASS	0	Noun	brass	黄铜	黄铜		1	0	
+Q	COBALT	0	Noun	cobalt	钴	钴		1	0	
+Q	TURQUOISE	0	Noun	turquoise	绿松石	绿松石		1	0	
+Q	FIGURE_OBJECT	1	NounPlural	figures	人像	人像		1	0	
+Q	VAULT PLACE	1	NounPlural	vaults	秘库	秘库		1	0	此处为一般秘库
+Q	TREASURY	1	NounPlural	treasuries	国库	宝库		1	0	此处为一般宝库
+A	MIND	2	Adjective	mindful	留心	专心		0	1	取留意义
+A	WATCHFUL	2	Adjective	watchful	警觉	守望		0	1	取警醒守望义
+A	INSIGHT	2	Adjective	insightful	洞察	洞明		0	1	
+A	SCHOLAR	2	Adjective	scholarly	博学	博学		0	1	
+A	ORACLE	2	Adjective	oracular	神谕	神谕		0	1	保留神谕意象
+A	STRATEGY	2	Adjective	strategic	战略	韬略		0	1	取谋略义
+A	TRUTH	2	Adjective	true	真实	求真		0	1	拟作求真之志
+A	POETRY	2	Adjective	poetic	诗	诗韵		0	1	取诗意
+A	LEARN	2	Adjective	learned	有学问	渊博		0	1	
+A	WISDOM	2	Adjective	wise	明智	明智		0	1	
+A	KNOW	2	Adjective	knowing	博学	博识		0	1	
+H	BRAIN	0	Noun	brain	脑	头脑	脑	0	1	
+H	FOCUS	0	Noun	focus	焦点	焦点		0	1	
+H	MEDITATION	0	Noun	meditation	沉思	静思		0	1	
+H	MIND	0	Noun	mind	思想	心思	心	0	1	
+H	MIND	2	Adjective	mindful	留心	专心		0	1	取留意义
+H	NUMBER	0	Noun	number	数	数目	数	0	1	
+H	PROPHECY	0	Noun	prophecy	预言	预言		0	1	
+H	PROPHET	0	Noun	prophet	预言者	先知		0	1	
+H	WATCHFUL	0	Noun	watchfulness	警觉	警觉		0	1	
+H	GENIUS	0	Noun	genius	天才	才智		0	1	单数取才智，复数取人
+H	INSIGHT	0	Noun	insight	洞察	洞见		0	1	
+H	INSIGHT	2	Adjective	insightful	洞察	洞明		0	1	
+H	LIBRARY	0	Noun	library	图书馆	书馆		0	1	此处为修饰语
+Q	BRAIN	1	NounPlural	brains	脑	头脑		0	1	
+Q	FOCUS	0	Noun	focus	焦点	焦点		0	1	
+Q	FOCUS	8	VerbGerund	focusing	聚焦	凝神		0	1	
+Q	LISTEN	8	VerbGerund	listening	听	倾听		0	1	
+Q	MEDITATION	0	Noun	meditation	沉思	静思		0	1	
+Q	MEDITATION	8	VerbGerund	meditating	冥想	冥想		0	1	
+Q	MIND	1	NounPlural	minds	思想	心智		0	1	
+Q	NUMBER	1	NounPlural	numbers	数	数目		0	1	
+Q	PROPHECY	0	Noun	prophecy	预言	预言		0	1	
+Q	PROPHECY	1	NounPlural	prophecies	预言	预言		0	1	
+Q	PROPHET	1	NounPlural	prophets	预言者	先知		0	1	
+Q	WATCHFUL	0	Noun	watchfulness	警觉	警觉		0	1	
+Q	WONDER_VERB	8	VerbGerund	wondering	惊奇	探奇		0	1	兼取好奇与思索义
+Q	GENIUS	0	Noun	genius	天才	才智		0	1	单数取才智，复数取人
+Q	GENIUS	1	NounPlural	geniuses	天才	奇才		0	1	单数取才智，复数取人
+Q	INSIGHT	0	Noun	insight	洞察	洞见		0	1	
+Q	INSIGHT	1	NounPlural	insights	洞察	洞见		0	1	
+Q	SAVANT	1	NounPlural	savants	学者	硕学		0	1	硕学指博学之士
+Q	PONDER	8	VerbGerund	pondering	沉思	沉思		0	1	
+Q	SCHOLAR	1	NounPlural	scholars	学者	学人		0	1	
+Q	VISIONARY	1	NounPlural	visionaries	先知	先觉者		0	1	
+Q	ORACLE	1	NounPlural	oracles	神谕	神谕		0	1	
+Q	LIBRARY	1	NounPlural	libraries	图书馆	群馆		0	1	此处为修饰语
+Q	PLAN	1	NounPlural	plans	计划	计策		0	1	
+Q	PLAN	8	VerbGerund	planning	计划	谋划		0	1	
+Q	STRATEGY	0	Noun	strategy	战略	方略		0	1	
+Q	STRATEGY	1	NounPlural	strategies	战略	方略		0	1	
+Q	LESSON	1	NounPlural	lessons	课	课业		0	1	
+Q	TEACH	1	NounPlural	teachers	教师	群师		0	1	
+Q	TEACH	8	VerbGerund	teaching	教	授业		0	1	
+Q	TRUTH	0	Noun	truth	真理	真理		0	1	
+Q	TRUTH	1	NounPlural	truths	真理	真理		0	1	
+Q	POEM	1	NounPlural	poems	诗	诗篇		0	1	
+Q	POETRY	0	Noun	poetry	诗	诗歌		0	1	
+Q	POET	1	NounPlural	poets	诗人	诗人		0	1	
+Q	SCRIBE	1	NounPlural	scribes	文书	抄书人		0	1	
+Q	SCRIBE	8	VerbGerund	scribing	抄写	誊抄		0	1	
+Q	MONK	1	NounPlural	monks	修道士	修士		0	1	
+Q	LEARN	0	Noun	learning	学问	问学		0	1	Learning 有名动同形，拟译合流
+Q	LEARN	8	VerbGerund	learning	学习	问学		0	1	Learning 有名动同形，拟译合流
+Q	WISDOM	0	Noun	wisdom	智慧	智慧		0	1	
+Q	KNOW	8	VerbGerund	knowing	知道	致知		0	1	由知道转写为致知
+Q	KNOWLEDGE	0	Noun	knowledge	知识	学识		0	1	
+Q	REASON	0	Noun	reason	理由	缘由		0	1	
+Q	REASON	8	VerbGerund	reasoning	推理	推理		0	1

@@ -35,6 +35,7 @@ static bool capture_native_structure_name(uintptr_t base, uintptr_t building,
     if (!capture_native_history_name(base, native_history_object_field(
             building, {}, profile.name_offset), name)) return false;
     name.tavern_name = profile.type == 8;
+    name.structure_type = profile.type;
     return true;
 }
 
