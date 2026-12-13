@@ -272,7 +272,17 @@ local function register_farm(class)
     end)
 end
 function attach_realms(name,env)
-    if type(env)~='table' or name:sub(1,#prefix)~=prefix then return end
+    if type(env)~='table' then return end
+    if name=='living-realms' then
+        local widgets=env.OVERLAY_WIDGETS
+        if widgets and widgets.world then register_page(widgets.world) end
+        if widgets and widgets.world_helpers then
+            register_page(widgets.world_helpers)
+            register_finder(widgets.world_helpers)
+        end
+        return
+    end
+    if name:sub(1,#prefix)~=prefix then return end
     local key=name:sub(#prefix+1)
     if key=='texts' then register_texts(env)
     elseif key=='layout' then register_layout(env)
@@ -322,7 +332,8 @@ if not state.lookup then
     dfhack.script_environment=state.lookup
 end
 for path,entry in pairs(dfhack.internal.scripts) do
-    local name=path:gsub('\\','/'):match('/(internal/living%-realms/[^/]+)%.lua$')
+    local source=path:gsub('\\','/')
+    local name=source:match('/(internal/living%-realms/[^/]+)%.lua$') or source:match('/(living%-realms)%.lua$')
     if name and entry.env then attach_realms(name,entry.env) end
 end
 

@@ -49,13 +49,18 @@ function recorder(projection)
     local installed = setmetatable({}, {__mode='k'})
     local active
     local next_popup=0
+    local function reserve(left,y,right)
+        if left<right then
+            active[#active+1]={x=left,y=y,left=left,right=right,mode=4,ink=0,source='',target='',colors=''}
+        end
+    end
     local function body(view, dc, original)
         if not active then return original(view,dc) end
         if view.frame_background then
             cover(active,dc)
             local left,right=math.max(dc.x1,dc.clip_x1),math.min(dc.x2,dc.clip_x2)+1
             for y=math.max(dc.y1,dc.clip_y1),math.min(dc.y2,dc.clip_y2) do
-                active[#active+1]={x=left,y=y,left=left,right=right,mode=4,ink=0,source='',target='',colors=''}
+                reserve(left,y,right)
             end
         end
         local rows = {}
@@ -104,7 +109,7 @@ function recorder(projection)
         if not ok then error(err,0) end
 
         local function emit(x,y,source,target,mode,ink)
-            if not target and mode ~= 2 and mode ~= 3 then return false end
+            if not target and mode ~= 2 then return false end
             if source:match('^%s*$') then return false end
             local left, right = math.max(x,dc.clip_x1), math.min(x+#source,dc.clip_x2+1)
             if left >= right then return false end
@@ -172,9 +177,7 @@ function recorder(projection)
             -- Leave an unknown value (in particular a name) in the game's font.
             local cursor=first
             local function retain(stop)
-                if cursor<stop then
-                    emit(cursor,y,source:sub(cursor-run.x+1,stop-run.x),nil,3,run.ink)
-                end
+                reserve(math.max(cursor,dc.clip_x1),y,math.min(stop,dc.clip_x2+1))
             end
             for _,part in ipairs(run.parts) do
                 local pad,word=part.text:match('^(%s*)(.-)%s*$')
@@ -245,7 +248,9 @@ function recorder(projection)
                 end
             end
         end
-        for _,child in ipairs(view.subviews or {}) do install(child) end
+        for _,child in ipairs(view.subviews or {}) do
+            if child~=view.text_area then install(child) end
+        end
     end
     return function(original,view,dc)
         install(view)

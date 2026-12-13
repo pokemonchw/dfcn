@@ -1562,10 +1562,7 @@ static bool native_dfhack_notification_list_owner(NativeDfhackLuaState *state,
 
 #include "native_dfhack_control_panel_capture.inc"
 
-// A v2 script can outlive the core that installed it. Let DFHack update
-// that script outside the painter call, so an already open page can shed
-// its cached translated widgets and resume drawing the English source.
-static void refresh_legacy_realms_script(NativeDfhackLuaState *state, std::string_view text,
+static void refresh_realms_script(NativeDfhackLuaState *state, std::string_view text,
         bool from_package = false) {
     if (!from_package && !contains_cjk_utf8(text)) return;
     static thread_local auto next = std::chrono::steady_clock::time_point{};
@@ -1588,7 +1585,7 @@ static void refresh_legacy_realms_script(NativeDfhackLuaState *state, std::strin
             local path = dfhack.findScript(name)
             local entry = path and dfhack.internal.scripts[path]
             local old = entry and entry.env and entry.env.realm_compat
-            if old and old.display_only ~= 4 and entry:needs_update() then
+            if old and entry:needs_update() then
                 dfhack.timeout(1, 'frames', function() dfhack.reqscript(name) end)
             end
         )lua";
@@ -1644,7 +1641,8 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
             const auto path = native_dfhack_lua_text(painter.source, 32768);
             if (!path) return;
             const auto source = native_dfhack_lua_source_key(*path);
-            if ((!source.ends_with("/scripts_modinstalled/internal/dfcn-living-realms/painter.lua") &&
+            const bool realms_painter = source.ends_with("/scripts_modinstalled/internal/dfcn-living-realms/painter.lua");
+            if ((!realms_painter &&
                  !source.ends_with("/scripts_modinstalled/internal/dfcn-dwarf-whisperer/painter.lua")) ||
                     !native_dfhack_overlay_local(state, painter, "display_list")) return;
             auto data = native_dfhack_overlay_lua_string(state, -1, 1024 * 1024);
@@ -1660,7 +1658,7 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
             else if (data->starts_with("E4") && data->size() == 4)
                 storage.end_realms_popup(word(2));
             else if (storage.realms_draws.size() < 64) {
-                if (!data->starts_with("D4")) refresh_legacy_realms_script(state, {}, true);
+                if (realms_painter) refresh_realms_script(state, {}, true);
                 storage.realms_draws.push_back(std::move(*data));
             }
             return;
@@ -1669,7 +1667,7 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
         // text observers have no ownership of anything painted into it.
         if (inside_popup) return;
         if (paint_bytes && static_cast<unsigned char>(*paint_bytes) >= 128)
-            refresh_legacy_realms_script(state, std::string_view(paint_bytes, paint_length));
+            refresh_realms_script(state, std::string_view(paint_bytes, paint_length));
         if (!stack.getstack(state, 1, &painter) || !stack.getinfo(state, "Slu", &painter) ||
                 painter.nparams != 3 || !painter.isvararg) return;
         const bool profiled_painter = painter.linedefined == 570 &&

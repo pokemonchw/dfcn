@@ -41,6 +41,7 @@ if (const auto *frame = native_dfhack_layer_read_storage(); frame && extensions:
             // Bounded captions can be left aligned, centered in one row,
             // or centered across an illustrated two-row control.
             constexpr unsigned fitted_left = 3, fitted_center = 4, fitted_two_rows = 5;
+            if (mode == fitted_left && target.empty()) continue;
             if (mode > fitted_two_rows || (only_y >= 0 && only_y != y) ||
                 source.empty() || source.size() > 2000 ||
                 left < x || right-x > static_cast<int>(source.size())) continue;

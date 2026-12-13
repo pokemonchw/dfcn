@@ -185,6 +185,9 @@ function new(catalog, vocabulary, report)
             -- Keep decimal prices, percentages and years readable across rows.
             while stop>0 and stop<#glyphs and glyphs[stop]:match('^[%d.,]$')
                     and glyphs[stop+1]:match('^[%d.,%%]$') do stop=stop+1 end
+            while stop>=next_glyph and stop<#glyphs and ('。！？；：，、）》】」'):find(glyphs[stop+1],1,true) do
+                stop=stop+1
+            end
             local projected = {text=table.concat(glyphs,'',next_glyph,stop),
                 colors=table.concat(pens,'',next_glyph,stop), prose=prose}
             if type(lines[i]) == 'table' then api.rows[lines[i]] = projected end
