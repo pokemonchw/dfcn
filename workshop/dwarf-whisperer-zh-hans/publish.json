@@ -6,6 +6,6 @@
   "preview_file": "workshop/dwarf-whisperer-zh-hans/preview.png",
   "tags": ["mod", "translation", "Chinese"],
   "visibility": 0,
-  "changelog": "同步矮人低语者简体中文扩展包，补译工作总览、健康与医疗、小队装备、自定义工作、手动分派及显示设置。适配新版图形标签和居民档案，沿用完整任务名称翻译及居民姓名汉化。自定义小队名原样显示。",
+  "changelog": "“全部小队”页面现在会通过 DFCN 汉化核心翻译游戏自动生成的队名。玩家自定义的小队名、工作组名和方案名保持原样。",
   "required_items": [3851402010, 3811193379]
 }

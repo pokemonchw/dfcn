@@ -3,7 +3,7 @@ Byayoi 同人社区：https://byayoi.org/
 GitHub：https://github.com/pokemonchw/dfcn
 Releases：https://github.com/pokemonchw/dfcn/releases
 
-当前工坊版本：53.17-20261211（2026-12-11）。完整更新日志见本目录 CHANGELOG.txt。
+当前工坊版本：53.17-20261213（2026-12-13）。完整更新日志见本目录 CHANGELOG.txt。
 适用：Windows x64，Dwarf Fortress Steam 53.17 / 53.16 与官网免费版 53.17 / 53.16。
 运行文件位于 DFCN/。Shift+F6 可临时停用或恢复扩展数据；Shift+F5 再次开启时重新读取核心与数据。
 首次订阅后运行 install.bat 自动安装引导；无需在创建世界时启用本工坊项目。
@@ -87,7 +87,7 @@ https://github.com/pokemonchw/dfcn/releases
 Dwarvemon 系列汉化数据包：
 Dwarvemon 2.22 基础汉化：
 https://steamcommunity.com/sharedfiles/filedetails/?id=3815355177
-Dwarvemon Beta 2.22 及随包可选模块汉化：
+Dwarvemon Beta 汉化：
 https://steamcommunity.com/sharedfiles/filedetails/?id=3815791420
 Dwarvemon Entity All 2.22 名称与文明配置简介汉化：
 https://steamcommunity.com/sharedfiles/filedetails/?id=3815791319
@@ -97,6 +97,7 @@ Entity All、Entity Type 的生物和物品译文需配合 Dwarvemon 汉化数�
 四个包分别订阅或安装，宝可梦专用词条保存在各自的独立数据包中。
 工坊订阅后自动识别，无需复制其中的数据到本体目录。
 GitHub Releases 提供公开汉化扩展的独立 ZIP，整个 mod 文件夹解压至游戏 mods 目录即可。
+石材着色（Stone Tint）简体中文扩展：https://steamcommunity.com/sharedfiles/filedetails/?id=3815789902
 万邦生息（Living Realms）简体中文扩展：https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491
 矮人低语者（Dwarf Whisperer）简体中文扩展：https://steamcommunity.com/sharedfiles/filedetails/?id=3853164969
 完整扩展索引：https://github.com/pokemonchw/dfcn/blob/main/workshop/README.local-zh-CN.md
