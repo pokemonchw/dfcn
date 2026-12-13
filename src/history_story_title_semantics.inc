@@ -2,7 +2,7 @@
 // of +d0's narration. Keep each location and actor in its native field rather
 // than asking a generated-name parser to infer boundaries in the whole title.
 if (event.fields.contains("native_story_title") &&
-        (event.native_type == 0 || event.native_type == 44 || event.native_type == 50 ||
+        (event.native_type == 0 || event.native_type == 4 || event.native_type == 44 || event.native_type == 50 ||
          event.native_type == 66 || event.native_type == 80)) {
     auto dated = history_date(event.year, event.seconds);
     if (!dated) return std::nullopt;
@@ -17,6 +17,14 @@ if (event.fields.contains("native_story_title") &&
     };
     std::optional<Pieces> title;
     switch (event.native_type) {
+    case 4: {
+        if (number("link_type") != 8) return std::nullopt;
+        const auto figure = subject(NativeHistoryObjectKind::Figure, number("histfig"));
+        const auto entity = subject(NativeHistoryObjectKind::Entity, number("entity"));
+        if (!figure || !entity) return std::nullopt;
+        title = apply("{a} became an enemy of {p}", {*figure, *entity});
+        break;
+    }
     case 0:
     case 80: {
         const auto attacker = event.native_type == 0

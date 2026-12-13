@@ -30,7 +30,14 @@ static bool capture_native_history_subject_title_fields(const void *event,
         const int32_t id = title.fields.at(name).front();
         if (id >= 0) title.references.emplace_back(kind, id);
     };
-    if (type == 2 || type == 44 || type == 95 || type == 98) {
+    if (type == 4) {
+        // The enemy-link title uses the two principals and link selector.
+        // Appointments, promises and office titles belong to other branches.
+        if (!field("link_type", 0x30) || title.fields.at("link_type").front() != 8 ||
+                !field("entity", 0x28) || !field("histfig", 0x2c)) return false;
+        reference("entity", NativeHistoryObjectKind::Entity);
+        reference("histfig", NativeHistoryObjectKind::Figure);
+    } else if (type == 2 || type == 44 || type == 95 || type == 98) {
         auto fields = snapshot_native_history_event(event, context);
         if (!fields || fields->fields.contains("snapshot.incomplete")) return false;
         title = std::move(*fields);

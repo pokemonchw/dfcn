@@ -258,7 +258,10 @@ static void native_character_begin_frame() {
     g_native_character_layer.renderer = nullptr;
     g_native_character_text.clear();
     g_native_character_sources.clear_draws();
-    if (!native_character_open()) g_native_character_sources.clear();
+    if (!native_character_open()) {
+        g_native_character_sources.clear();
+        clear_overview_selection();
+    }
     if (g_native_character_owner) {
         // Retire character captures from a preceding ordinary-grid producer
         // as well. New sheet draws publish only inside their private scope;

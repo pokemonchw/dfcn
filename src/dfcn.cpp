@@ -2051,6 +2051,20 @@ struct NativeParagraphCapture {
     uint64_t registry_order = 0;
     std::optional<NativeJobItemCaption> job_item_caption{};
 };
+// A performance is selected by the sheet's emotion, then by the incident's
+// tagged payload. The audience can see a species in place of a known HF's
+// name, so retain the displayed performer separately from the story's cast.
+struct NativeOverviewPerformance {
+    uintptr_t sheet = 0, unit = 0;
+    int32_t unit_id = -1, incident_id = -1, type = -1, reference = -1;
+    int32_t performer = -1, visual_figure = -1;
+    bool performing = false, witnessed = false, has_role = false, complete = false;
+    std::string sentence, performer_source, species, title;
+    std::optional<NativeHistoryName> visible_name;
+    std::optional<NativeHistorySubject> venue;
+    std::shared_ptr<const NativeHistoryDocument> story;
+};
+static void clear_overview_selection();
 // Overview has its own addst row loop, separate from multiline widgets.
 // Its draw call binds the cached wrap output to the sheet's complete quote;
 // reading that owner also works when the page does not wrap again.
@@ -2062,6 +2076,7 @@ struct NativeOverviewQuoteDraw {
     int thoughts_bottom = 0;
     std::string source;
     std::vector<std::string> wrapped_lines;
+    std::shared_ptr<const NativeOverviewPerformance> performance;
 };
 static std::mutex g_native_overview_quote_mutex;
 static std::optional<NativeOverviewQuoteDraw> g_native_overview_quote_draw;
@@ -4632,6 +4647,13 @@ private:
     std::unordered_map<std::string, std::string> capture_prefix_translations_;
     std::unordered_map<std::string, std::string> overview_quote_translations_;
     std::unordered_map<std::string, std::string> overview_sentence_translations_;
+    struct OverviewPerformanceTranslation {
+        std::weak_ptr<const NativeOverviewPerformance> performance;
+        uint64_t resources = 0, context = 0;
+        std::string target;
+        std::vector<size_t> origins;
+    };
+    mutable OverviewPerformanceTranslation overview_performance_translation_;
     // RAWs identify drink names; the existing dictionary supplies the Chinese.
     // In particular, English `ale` also occurs in the native Elven vocabulary
     // and must not turn a complete drink name into material + instrument.
@@ -4754,6 +4776,8 @@ private:
         std::string_view source, std::vector<size_t> *origins = nullptr) const;
     std::optional<std::string> translate_overview_quote_uncached(
         std::string_view source, std::vector<size_t> *origins) const;
+    std::optional<std::string> translate_overview_performance(
+        const NativeOverviewQuoteDraw &draw, std::vector<size_t> &origins) const;
     std::optional<NativeOverviewQuoteDraw> current_character_overview_quote() const;
     std::optional<int> character_overview_display_bottom(
         int left, int top, int width, int source_height) const;
@@ -18719,6 +18743,7 @@ static std::optional<AsciiPanelFrame> find_character_overview_frame(
 #include "character_header_capture.inc"
 #include "character_header_layout.inc"
 #include "character_rooms.inc"
+#include "character_overview_performance.inc"
 #include "character_overview_footer.inc"
 #include "character_overview_rows.inc"
 #include "character_inventory.inc"

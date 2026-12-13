@@ -441,6 +441,7 @@ bool Overlay::load_rules() {
     commit(adventure_item_action_rules_, candidate->adventure_item_action_rules_);
     commit(overview_quote_translations_, candidate->overview_quote_translations_);
     commit(overview_sentence_translations_, candidate->overview_sentence_translations_);
+    overview_performance_translation_ = {};
     commit(symbol_image_template_rule_, candidate->symbol_image_template_rule_);
     commit(symbol_action_rules_, candidate->symbol_action_rules_);
     commit(item_description_sentence_rules_, candidate->item_description_sentence_rules_);

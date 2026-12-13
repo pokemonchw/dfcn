@@ -142,6 +142,7 @@ static void capture_native_overview_quote_row(graphicst *graphics,
             if (current == SIZE_MAX || int64_t(top) + int64_t(current) != graphics->screeny)
                 return;
             if (current != visible_rows - 1) return;
+            captured.performance = bind_overview_performance(captured);
             pending = std::move(captured);
         };
         capture();
@@ -165,6 +166,7 @@ static void capture_native_overview_quote_row(graphicst *graphics,
                     previous->right != pending->right || previous->top != pending->top ||
                     previous->bottom != pending->bottom ||
                     previous->thoughts_bottom != pending->thoughts_bottom ||
+                    previous->performance != pending->performance ||
                     previous->source != pending->source ||
                     previous->wrapped_lines != pending->wrapped_lines;
                 // Keep the latest writer address as draw metadata, but a

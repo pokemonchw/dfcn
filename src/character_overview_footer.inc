@@ -461,8 +461,13 @@ void Overlay::append_character_overview_footer(
             }
             continue;
         }
-        if (has_quote) quote.target = translate_overview_quote(quote.source, &quote.origins);
-        if (has_quote && !quote.target) {
+        const bool bound_performance = has_quote && draw && y == draw->top &&
+            draw->performance && quote.source == draw->source;
+        if (bound_performance)
+            quote.target = translate_overview_performance(*draw, quote.origins);
+        else if (has_quote)
+            quote.target = translate_overview_quote(quote.source, &quote.origins);
+        if (has_quote && !bound_performance && !quote.target) {
             const auto captures = captured_native_paragraphs();
             for (auto capture = captures.rbegin(); capture != captures.rend(); ++capture) {
                 auto complete = normalize_utterance(capture->source);

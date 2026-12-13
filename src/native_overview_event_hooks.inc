@@ -22,6 +22,8 @@ static NativeEntryHook g_native_conversation_event_entry;
 static NativeOverviewEventFn g_native_overview_event_original = nullptr;
 static NativeConversationEventFn g_native_conversation_event_original = nullptr;
 
+#include "native_overview_performance.inc"
+
 static bool remember_native_overview_event_source(std::string source,
         int32_t collection_id, std::shared_ptr<const NativeHistoryDocument> document) {
     std::lock_guard<std::mutex> lock(g_native_overview_event_mutex);
@@ -75,8 +77,11 @@ static void capture_native_overview_event(void *unit, void *other,
     callback.call_native([&] {
         g_native_overview_event_original(unit, other, output, circumstance, data, subdata);
     });
-    // Every other circumstance, including the native no-sentence cases, keeps
-    // the exact original call and follows its existing sentence vocabulary.
+    try {
+        remember_overview_selection(reinterpret_cast<uintptr_t>(unit), output, circumstance, data);
+    } catch (...) {
+        // The game already owns its unmodified event sentence.
+    }
     if (circumstance != 233 || data < 0) return;
     try {
         std::string_view native;
@@ -172,6 +177,7 @@ static void uninstall_native_overview_event_hooks() {
     g_native_overview_event_original = nullptr;
     g_native_conversation_event_original = nullptr;
     std::lock_guard<std::mutex> lock(g_native_overview_event_mutex);
+    g_overview_selection = {};
     for (auto &entry : g_native_overview_event_sources) entry = {};
     g_native_overview_event_next = 0;
     ++g_native_overview_event_revision;
