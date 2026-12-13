@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.17-20261213[/h2]\n[list]\n[*]游戏自动生成的图书馆名称现在会按原名的用词和词性翻译，区分“藏书阁”“藏书楼”“书殿”“书库”等九种称呼。玩家自定义的馆名保持原样。\n[*]补全要塞地点列表、区域详情、历史记录和 DFHack 地点列表中的图书馆名称翻译。同一座图书馆在各处使用相同的中文名。\n[*]汉化核心现可为“矮人低语者”的“全部小队”页面翻译游戏自动生成的小队名。玩家自定义的小队名保持原样。\n[/list]\n",
-  "release_tag": "v53.17-20261213",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261213",
+  "changelog": "[h2]DFCN v53.17-20261213.2[/h2]\n[list]\n[*]角色概述中的回忆现在会区分亲自讲故事和听别人讲故事，并准确翻译讲述者、故事标题和讲述地点。\n[*]补全了人物与某个势力为敌时的故事标题翻译，正确显示双方的名称。\n[*]修复了角色概述面板显示讲故事回忆时反复卡顿的问题。\n[/list]\n",
+  "release_tag": "v53.17-20261213.2",
+  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261213.2",
   "github_url": "https://github.com/pokemonchw/dfcn"
 }
