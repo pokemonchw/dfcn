@@ -87,13 +87,13 @@ function recorder(project)
     -- The original fit still supplies every byte used by layout and sorting.
     -- Remember its input only until the next draw so a clipped caption can
     -- be translated with its full spelling.
-    local function observe_fit(draw)
+    local function observe_draw(draw)
         if fit_observed[draw] then return end
         fit_observed[draw] = true
         for i = 1, math.huge do
             local name, fit = debug.getupvalue(draw, i)
             if not name then break end
-            if name == 'fit' and not fit_observed[fit] then
+            if (name == 'fit' or name == 'fit_dots') and not fit_observed[fit] then
                 fit = unwrap(fit, painter_path, 'fit')
                 local function observed(text, width)
                     local source = fit(text, width)
@@ -102,24 +102,54 @@ function recorder(project)
                 end
                 fit_observed[observed] = true
                 debug.setupvalue(draw, i, observed)
-                break
+            elseif name == 'draw_cells' and project.artwork and not fit_observed[fit] then
+                -- The atlas painter is shared by all of Whisperer's views. Use
+                -- its actual tile and viewport, including partially scrolled rows.
+                local draw_cells = unwrap(fit, painter_path, 'draw_cells')
+                local function observed(dc, x, y, file, ...)
+                    local drawn = draw_cells(dc, x, y, file, ...)
+                    if drawn and context and context.caption and project.artwork then
+                        local decorate = project.artwork[file]
+                        if decorate then
+                            decorate(draw_cells, context.caption, dc, x, y, file, ...)
+                        elseif file == 'whisperer_jobs_huge18.png' or file == 'whisperer_skill_ui_nb.png' then
+                            -- These tiles are painted directly over earlier text
+                            -- (hovered portrait and the current sort arrow).
+                            local _, _, _, w, h = ...
+                            local left = math.max(dc.x1 + x, dc.clip_x1)
+                            local right = math.min(dc.x1 + x + w, dc.clip_x2 + 1)
+                            if left < right then
+                                for row = math.max(dc.y1 + y, dc.clip_y1), math.min(dc.y1 + y + h - 1, dc.clip_y2) do
+                                    context.cover(row, left, right)
+                                end
+                            end
+                        end
+                    end
+                    return drawn
+                end
+                fit_observed[observed] = true
+                debug.setupvalue(draw, i, observed)
             end
         end
     end
 
-    local function install(view, kinds)
+    local function install(view, kinds, input)
+        if view.view_id == 'name' and view.text_area then input = view.text_area end
+        local editing = input == view or input == true
         if not installed[view] then
             installed[view] = true
             local class = getmetatable(view)
             local instance_draw = unwrap(rawget(view, 'onRenderBody'), painter_path, 'instance_draw')
-            local kind = kinds[class] or (view.view_id == 'preview' and 'profile-preview')
+            local kind = editing and 'profile-name' or kinds[class]
+                or (view.view_id == 'preview' and 'profile-preview')
             view.onRenderBody = function(self, dc)
                 if not context then return (instance_draw or class.onRenderBody)(self, dc) end
                 local draw = instance_draw or class.onRenderBody
                 local previous_kind, previous_view = context.kind, context.view
-                context.kind, context.view, context.fit = kind, self, nil
+                context.kind, context.view, context.fit = kind or previous_kind, self, nil
                 context.activity_x = nil
-                observe_fit(draw)
+                observe_draw(draw)
+                if kind == 'summary' and self.render_profile then observe_draw(self.render_profile) end
                 local replacement = context.caption and project.body(kind, self)
                 local result = (replacement or draw)(self, dc, context.caption)
                 context.kind, context.view, context.fit = previous_kind, previous_view, nil
@@ -127,7 +157,7 @@ function recorder(project)
                 return result
             end
         end
-        for _, child in ipairs(view.subviews or {}) do install(child, kinds) end
+        for _, child in ipairs(view.subviews or {}) do install(child, kinds, editing or input) end
     end
 
     return function(original, view, dc, kinds, popup_id)
@@ -141,6 +171,7 @@ function recorder(project)
 
         local fields = {}
         local names, people = project.names(view)
+        local wrapped = project.wrapped(view, names, people)
         local function cover(y, left, right)
             local row = fields[y]
             if not row then return end
@@ -172,7 +203,7 @@ function recorder(project)
                 return
             end
             local left, right = math.max(x1, p.clip_x1, x), math.min(x2, p.clip_x2 + 1, x + width)
-            local target = project.text(source, context.kind, names)
+            local target = project.text(source, context.kind, {})
             if target then
                 cover(y, left, right)
                 add_field(x, y, left, right, (' '):rep(width), target, pen,
@@ -185,6 +216,12 @@ function recorder(project)
             context.fit = nil
             if y < y1 or y >= y2 or #source == 0 or #source > 2000 then return end
             left, right = math.max(x1, left, x), math.min(x2, right, x + #source)
+            -- The padded need strings share their last columns with the
+            -- urgency legend that the profile draws first.
+            if p and context.kind == 'summary' and context.view.render_profile
+                    and x - p.x1 == 20 and (y - p.y1 == 6 or y - p.y1 == 7) then
+                right = math.min(right, p.x1 + 43)
+            end
             if left >= right then return end
             cover(y, left, right)
             local full = source
@@ -201,15 +238,29 @@ function recorder(project)
                     right = math.min(right, x + #source)
                 end
             end
+            local kind = context.kind
+            if p and kind == 'squads' and x == p.x1 and y - p.y1 >= 5 and
+                    not context.view.err and #(context.view.data or {}) > 0 then
+                -- This column belongs to the squad itself. Never feed an
+                -- alias, even one identical to a UI label, to the text catalog.
+                local target = project.squad_title(context.view, y - p.y1, full)
+                add_field(x, y, left, right, source, target, pen, fitted_left)
+                return
+            end
             local lead, text = full:match('^(%s*)(.-)%s*$')
             if text == '' then return end
+            if kind == 'profile-name' then return end
             local activity = p and project.activity_field(
                 context.kind, context.view, p.x - p.x1, y - p.y1, column)
                 or context.activity_x == x and context.activity_y == y
-            context.activity_x = context.kind == 'sheet' and text == 'Now:' and x + #source or nil
+            context.activity_x = ((kind == 'sheet' and text == 'Now:') or
+                (kind == 'summary' and text == 'Doing:')) and x + #source or nil
             context.activity_y = y
-            local target
-            if names[text] then
+            local target = wrapped and wrapped[text]
+            if not target and p and kind == 'health' and y - p.y1 == 8 then
+                target = project.care_header(context.view, p.x - p.x1, p.width)
+            end
+            if not target and (names[text] or kind == 'health' or kind == 'squads') then
                 if p then
                     target = project.name_field(context.kind, context.view, p.x - p.x1, y - p.y1, text)
                 elseif y == y1 and text == view.frame_title and view.rec and view.rec.name == text then
@@ -237,7 +288,7 @@ function recorder(project)
         local base_paint = screen.paintString
         local from_painter = false
         local outer = context
-        context = {caption=fitted and caption}
+        context = {caption=fitted and caption, kind=kinds[getmetatable(view)], view=view, cover=cover}
         pp.string = function(p, source, pen, ...)
             if not p.to_map and p.y >= p.clip_y1 and p.y <= p.clip_y2 then
                 record(p.x, p.y, p.clip_x1, p.clip_x2 + 1, source,

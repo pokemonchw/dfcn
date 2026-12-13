@@ -2,5 +2,5 @@
 [NUMERIC_VERSION:2]
 [AUTHOR:DFCN Community]
 [NAME:矮人低语者（Dwarf Whisperer）简体中文扩展包]
-[DESCRIPTION:翻译 Dwarf Whisperer 的工作、军事、社交、居民概况、个人档案和自定义专精界面。居民姓名沿用 DFCN 的人名翻译设置。需要 Dwarf Whisperer、DFHack 和 DFCN 汉化核心。]
+[DESCRIPTION:翻译 Dwarf Whisperer 的工作总览、居民档案、军事与小队装备、健康、社交、自定义工作及显示设置。居民姓名沿用 DFCN 的人名翻译设置，自定义小队名保持原样。需要 Dwarf Whisperer、DFHack 和 DFCN 汉化核心。]
 [STEAM_FILE_ID:3853164969]

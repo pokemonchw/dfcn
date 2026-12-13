@@ -21,7 +21,7 @@ Real Book 汉化包翻译阅读界面、书名、文体和生成的书籍正文�
 
 万邦生息汉化包涵盖世界见闻、贸易情报、要塞声誉、地图助手、商路、账本、订单与运输委托。运行需要 DFHack 和支持独立提示框图层的 DFCN 汉化核心，创建世界时需启用 Living Realms。[包内说明](living-realms-zh-hans/content/README.zh-CN.md)
 
-矮人低语者汉化包涵盖工作、军事、社交、居民概况、个人档案和自定义专精。需安装 DFHack、Dwarf Whisperer 和 DFCN 汉化核心，已有要塞可使用。[包内说明](dwarf-whisperer-zh-hans/content/README.zh-CN.md)
+矮人低语者汉化包涵盖工作总览、居民档案、小队装备、健康与医疗、社交、自定义工作和显示设置。需安装 DFHack、Dwarf Whisperer 和 DFCN 汉化核心，已有要塞可使用。[包内说明](dwarf-whisperer-zh-hans/content/README.zh-CN.md)
 
 石材着色汉化包翻译地面、楼梯、斜坡和土层的着色设置、边缘模式、混色方式及命令提示。原模组需要 DFHack。[包内说明](stone-tint-zh-hans/content/README.zh-CN.md)
 

@@ -61,8 +61,8 @@ static void attach_native_dfhack_whisperer_renderer(NativeDfhackLuaState *state,
     }
 }
 
-static std::optional<std::string> translate_native_dfhack_unit_name(
-        NativeDfhackLuaState *state, const std::string &source) {
+static std::optional<std::string> translate_native_dfhack_name(
+        NativeDfhackLuaState *state, const std::string &source, bool generated_squad) {
     const auto &api = g_native_dfhack_sitemap_lua_api;
     if (source.empty() || !api.get_df_object || !api.language_name_identity)
         return std::nullopt;
@@ -75,6 +75,12 @@ static std::optional<std::string> translate_native_dfhack_unit_name(
     std::array<int32_t, 7> words;
     if (!base || !address || !capture_native_history_name(base, address, identity.name, &words) ||
             !identity.name.has_name) return std::nullopt;
+    if (generated_squad) {
+        // The extension passes squad.name only for rows with an empty alias.
+        const auto original = reconstruct_site_english_name(identity.name);
+        if (!original || *original != source) return std::nullopt;
+        return g_overlay.translate_generated_squad_name(&identity.name, source);
+    }
     identity.native_name = source;
     identity.form = NativeUnitIdentityForm::NameOnly;
     identity.native_name_words_valid = capture_native_unit_identity_name_words(
@@ -135,7 +141,7 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
             api.pushstring(state, "result");
             api.pushstring(state, "1");
             api.rawset(state, 6);
-        } else if ((op == "translate" || op == "activity" || op == "unitname") &&
+        } else if ((op == "translate" || op == "activity" || op == "unitname" || op == "squadname") &&
                 g_overlay.translation_enabled()) {
             api.rawgeti(state, 6, 2);
             const auto source = native_dfhack_overlay_lua_string(state, -1, 4096);
@@ -143,8 +149,8 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
                 if (op == "translate" && *source == "Dwarf Whisperer")
                     attach_native_dfhack_whisperer_renderer(state, 1);
                 if (!extensions::enabled()) return;
-                const auto target = op == "unitname"
-                    ? translate_native_dfhack_unit_name(state, *source)
+                const auto target = (op == "unitname" || op == "squadname")
+                    ? translate_native_dfhack_name(state, *source, op == "squadname")
                     : op == "activity" ? g_overlay.translate_dfhack_activity(*source)
                                        : g_overlay.exact_literal_translation(*source);
                 if (target) {

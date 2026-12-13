@@ -18,7 +18,9 @@ local catalog = require('json').decode_file(folder .. '/dfcn/whisperer.zh-Hans.j
 local project = {}
 local terms = {}
 local name_targets, names_until = {}, 0
-local draw_cells, misc_columns
+local draw_cells, misc_columns, wrap, presets
+local dialog_names, dialog_people
+local profile_labels = {}
 
 local function term(source)
     source = source:match('^%s*(.-)%s*$')
@@ -39,11 +41,13 @@ local function utf(source)
 end
 
 local function list(source, names)
+    if names[source] then return utf(source) end
+    if catalog.words[source] then return catalog.words[source] end
     local items, changed = {}, false
     for item in source:gmatch('[^,]+') do
         item = item:match('^%s*(.-)%s*$')
         local name, count = item:match('^(.-)( %d+)$')
-        local translated = not names[item] and term(name or item)
+        local translated = not names[item] and (catalog.text[name or item] or term(name or item))
         changed = changed or not not translated
         items[#items+1] = translated and (translated .. (count or '')) or utf(item)
     end
@@ -55,34 +59,83 @@ function project.names(view)
     if now >= names_until then
         name_targets, names_until = {}, now + 1000
     end
-    local names, people = {}, {}
+    -- Confirmations only receive formatted lines, so use the model from
+    -- the window painted underneath them in the same screen stack.
+    if view.lines and dialog_names then return dialog_names, dialog_people end
+    local names, people = {}, {[profile_labels]={}}
+    local function remember(key, rec)
+        local other = people[key]
+        if other == nil then
+            people[key] = rec
+        elseif other and other.id ~= rec.id then
+            people[key] = false
+        end
+    end
     local function add(rec)
         names[rec.name] = true
-        local other = people[rec.name]
-        if other == nil then
-            people[rec.name] = rec
-        elseif other and other.id ~= rec.id then
-            people[rec.name] = false
-        end
+        remember(rec.name, rec)
         if rec.unit and rec.unit.custom_profession ~= '' then names[rec.prof] = true end
     end
-    for _, rec in ipairs(view.model and view.model.recs or {}) do add(rec) end
+    local grid = view.subviews and view.subviews.grid
+    local model = view.model or (grid and grid.model)
+    for _, rec in ipairs(model and model.recs or {}) do add(rec) end
     if view.rec then add(view.rec) end
-    for _, rec in ipairs(view.targets or {}) do add(rec) end
-    for _, job in ipairs(view.model and view.model.lists.jobs.jobs or {}) do
+    for _, rec in ipairs(view.targets or {}) do
+        add(rec)
+        remember(rec.name:match('^%S+') or rec.name, rec)
+    end
+    local jobs = model and model.lists and model.lists.jobs
+    for _, job in ipairs(jobs and jobs.jobs or {}) do
         if job.kind == 'wd' and not job.wd.flags.no_modify then names[job.name] = true end
     end
+    -- Keep user-created profiles intact, even when named after a profession.
+    -- A built-in preset has both its original name and its original job list.
+    local roster = view.subviews and view.subviews.table
+    for _, profile in ipairs(view.profiles or (roster and roster.profiles) or {}) do
+        if presets and presets[profile.name] == table.concat(profile.jobs, ',') then
+            people[profile_labels][profile.name] = catalog.profiles[profile.name]
+        end
+    end
+    if roster or view.profiles then dialog_names, dialog_people = names, people end
     return names, people
 end
 
 function project.unit_name(rec)
     if not rec or not rec.unit then return end
-    if name_targets[rec] == nil then
+    local saved = name_targets[rec.id]
+    if not saved or saved.source ~= rec.name then
         local unit = df.unit.find(rec.id)
         local name = unit and dfhack.units.getVisibleName(unit)
-        name_targets[rec] = name and painter.lookup(rec.name, 'unitname', name) or false
+        saved = {source=rec.name, target=name and painter.lookup(rec.name, 'unitname', name)}
+        name_targets[rec.id] = saved
     end
-    return name_targets[rec] or nil
+    return saved.target
+end
+
+-- Source order is one squad title, one supplies row, the members and two
+-- empty lines. Match by row and id, including when two names are identical.
+local function squad_row(view, y)
+    local row = y - 5 + view.ytop
+    for _, squad in ipairs(view.data or {}) do
+        if row == 0 then return squad end
+        if row < #squad.members + 4 then return nil, squad.members[row - 1] end
+        row = row - #squad.members - 4
+    end
+end
+
+function project.squad_title(view, y, source)
+    local row = squad_row(view, y)
+    local squad = row and df.squad.find(row.id)
+    if not squad or squad.alias ~= '' or source ~= row.name then return utf(source) end
+    if dfhack.translation.translateName(squad.name, true) ~= source then return utf(source) end
+    return painter.lookup(source, 'squadname', squad.name) or utf(source)
+end
+
+local care_titles = {'Diagnosis', 'Surgery', 'Bone setting', 'Suturing', 'Wound dressing'}
+function project.care_header(view, x, width)
+    local start, stride = view:layout_cols(width)
+    local title = care_titles[(x - start) // stride + 1]
+    return title and catalog.text[title]
 end
 
 function project.name_field(kind, view, x, y, source)
@@ -92,11 +145,42 @@ function project.name_field(kind, view, x, y, source)
         if row then rec = view:rows()[row].rec end
     elseif kind == 'misc' and x == 3 and y > 0 then
         rec = view:rows()[view.ytop + y]
-    elseif (kind == 'summary' and x == 2 and y == 0)
+    elseif kind == 'health' and view.data then
+        if x == 1 and y >= 9 then
+            rec = view.data.patients[view.ytop + y - 8]
+        elseif x == 2 and y == view.frame_body.height - 9 then
+            for _, p in ipairs(view.data.patients) do
+                if p.id == view.sel then rec = p; break end
+            end
+        end
+    elseif kind == 'squads' and x == 2 and y >= 5 then
+        local _, member = squad_row(view, y)
+        if member then
+            return project.unit_name{id=member.id, unit=member.unit, name=source}
+        end
+    elseif (kind == 'summary' and (x == 2 or x == 13) and y == 0)
             or (kind == 'sheet' and x == 1 and y + view.ytop == 0) then
         rec = view.rec
     end
     if rec and rec.name == source then return project.unit_name(rec) end
+end
+
+-- ConfirmWindow wraps the English text before painting. Recover the original
+-- message so long names and job titles cannot split a translation key.
+function project.wrapped(view, names, people)
+    if not wrap or not view.lines or (not view.on_yes and not view.choices) then return end
+    local pieces = {}
+    for _, line in ipairs(view.lines) do
+        local parts = wrap(line.text, 82)
+        if #parts > 1 then
+            local target = project.text(line.text, 'confirm', names, false, people)
+            if target then
+                pieces[parts[1]] = target
+                for i = 2, #parts do pieces[parts[i]] = ' ' end
+            end
+        end
+    end
+    return pieces
 end
 
 function project.misc_column(view, x)
@@ -122,6 +206,27 @@ function project.activity_field(kind, view, x, y, column)
     end
 end
 
+local function overview_line(text, names)
+    local job, skill, mode = text:match('^(.+)  %-  (.-)  %-  (.+)$')
+    if not job then return end
+    local skilled = skill:match('^(%d+) with the skill$')
+    local reserved = mode:match('^reserved to (%d+)$')
+    local assigned = mode:match('^(%d+) doing it$')
+    if not skilled and skill ~= 'no skill needed' then return end
+    local title = not names[job] and (catalog.text[job] or term(job))
+    return (title or utf(job)) .. ' · ' .. (skilled and skilled .. ' 人掌握技能' or '无需技能')
+        .. ' · ' .. (assigned and assigned .. ' 人在做' or reserved and '仅限 ' .. reserved .. ' 人' or '人人可做')
+end
+
+local function selected_people(source, people)
+    local result = {}
+    for item in source:gmatch('[^,]+') do
+        local name = item:match('^%s*(.-)%s*$')
+        result[#result+1] = project.unit_name(people and people[name]) or utf(name)
+    end
+    return table.concat(result, '、')
+end
+
 function project.text(text, kind, names, activity, people)
     if activity then
         return catalog.words[text] or painter.lookup(text, 'activity') or term(text)
@@ -129,8 +234,35 @@ function project.text(text, kind, names, activity, people)
     if names[text] then return end
     local clean = text:gsub('%s*[\030\031]$', '')
     clean = clean:gsub('%s*\217\217$', '')
-    clean = clean:gsub('\251', '✓'):gsub('\015', '☼')
+    clean = clean:gsub('\251', '✓'):gsub('\015', '☼'):gsub('^\250 ', '· '):gsub('^\254 ', '■ ')
+    if clean == 'Misc' and kind == 'jobs' then return '其他' end
     if catalog.text[clean] then return catalog.text[clean] end
+    if not clean:find('%a') then return end
+    if kind == 'display' and #clean > 26 then
+        local key = clean:sub(1, 26):gsub('%s+$', '')
+        local label, value = catalog.settings[key], clean:sub(27)
+        if label then return label .. '：' .. (catalog.values[value] or utf(value)) end
+    elseif kind == 'overview' then
+        local info = overview_line(clean, names)
+        if info then return info end
+    elseif kind == 'jobs' and clean:sub(1, 2) == '\018 ' then
+        local title = clean:sub(3)
+        if names[title] then return end
+        return '↕ ' .. (catalog.text[title] or term(title) or utf(title))
+    elseif kind == 'health' and clean:find(', ', 1, true) then
+        if not clean:find('^Wounds:') then return list(clean, names) end
+    elseif kind == 'profile-preview' then
+        local selected = clean:match('^Selected: (.+)$')
+        if selected then return '已选：' .. selected_people(selected, people) end
+        if people and people[clean:match('^[^,]+')] ~= nil then return selected_people(clean, people) end
+        local added = clean:match('^%+ (.+)$')
+        if added then return '+ ' .. (list(added, names) or utf(added)) end
+    elseif kind == 'colors' then
+        local color = clean:match('^Selected: (.+)$')
+        if color then return '已选：' .. (catalog.colors[color] or utf(color)) end
+    elseif kind == 'profiles' and catalog.colors[clean] then
+        return catalog.colors[clean]
+    end
 
     if kind == 'sheet' and clean:find(', ', 1, true) then
         local target = list(clean, names)
@@ -146,7 +278,10 @@ function project.text(text, kind, names, activity, people)
                 local role = entry[at + 2]
                 if value == nil then return '' end
                 if role == 'person' then return project.unit_name(people and people[value]) or utf(value) end
-                if role == 'word' and not names[value] then return term(value) or utf(value) end
+                if role == 'profile' then return people and people[profile_labels][value] or utf(value) end
+                if role == 'word' and not names[value] then
+                    return catalog.text[value] or term(value) or utf(value)
+                end
                 if role == 'list' then return list(value, names) or utf(value) end
                 if role == 'count' then
                     local n = value:match('^(%d+) dwarves$')
@@ -158,7 +293,7 @@ function project.text(text, kind, names, activity, people)
     end
 
     if kind == 'misc' or kind == 'sheet' or kind == 'summary' or kind == 'table'
-        or kind == 'jobs' or kind == 'profile-preview' then
+        or kind == 'jobs' or kind == 'profile-preview' or kind == 'overview' or kind == 'banner' then
         return term(clean) or (kind ~= 'jobs' and list(clean, names) or nil)
     end
 end
@@ -203,8 +338,8 @@ local function fallback_tab(view, dc, caption)
 end
 
 function project.body(kind, view)
-    if draw_cells and kind == 'banner' then return banner end
-    if draw_cells and kind == 'tabs' then return tabs end
+    if not project.artwork and draw_cells and kind == 'banner' then return banner end
+    if not project.artwork and draw_cells and kind == 'tabs' then return tabs end
     if type(view.label) == 'string' and view.get_pens and view.on_select then return fallback_tab end
 end
 
@@ -237,28 +372,62 @@ local function original_script(name)
     return reqscript(name)
 end
 
-local function render_helper(class, wanted)
-    if not class then return end
+local function upvalue(fn, wanted)
+    if type(fn) ~= 'function' then return end
     for i = 1, math.huge do
-        local name, value = debug.getupvalue(class.onRenderBody, i)
+        local name, value = debug.getupvalue(fn, i)
         if not name then return end
         if name == wanted then return value end
+    end
+end
+
+-- These screens own a plain widgets.Window. Bind just that instance, after
+-- ZScreen has painted its parent, so other DFHack windows stay untouched.
+local function bind_dialog(screen, kinds, id, kind)
+    if not screen or bound[screen] then return end
+    bound[screen] = true
+    local original = painter.unwrap(screen.render,
+        '/scripts_modinstalled/internal/dfcn-dwarf-whisperer/renderer.lua', 'original')
+    screen.render = function(self, dc)
+        local window = self.subviews[1]
+        if window and not bound[window] then
+            local local_kinds = setmetatable({[getmetatable(window)]=kind}, {__index=kinds})
+            bind(window, local_kinds, id)
+        end
+        return original(self, dc)
     end
 end
 
 local function attach()
     local env = original_script('gui/whisperer')
     if env then
-        draw_cells = render_helper(env.Banner, 'draw_cells')
-        misc_columns = render_helper(env.MiscTable, 'misc_cols')
+        draw_cells = upvalue(env.Banner and env.Banner.onRenderBody, 'draw_cells')
+        misc_columns = upvalue(env.MiscTable and env.MiscTable.onRenderBody, 'misc_cols')
+        wrap = env.WRAP
+        presets = {}
+        for _, profile in ipairs(upvalue(env.load_profiles, 'DEFAULT_PROFILES') or {}) do
+            presets[profile.name] = table.concat(profile.jobs, ',')
+        end
+        if env.HealthPage and env.OverviewGrid then
+            local rows = upvalue(env.JobList.onRenderBody, 'JOB_HEADING_ROWS')
+            project.artwork = sibling('artwork').handlers(rows)
+        else
+            project.artwork = nil
+        end
         local kinds = {}
         for key, kind in pairs{
             Banner='banner', PlateTabs='tabs', JobList='jobs', DwarfTable='table',
             MiscTable='misc', Summary='summary', SheetView='sheet',
+            HealthPage='health', SquadPage='squads', OverviewGrid='overview',
+            ProfileWindow='profiles', ProfileEditWindow='profiles', CustomColorWheel='colors',
         } do
             if env[key] then kinds[env[key]] = kind end
         end
         for key, id in pairs(window_ids) do bind(env[key], kinds, id) end
+        bind_dialog(env.OverviewScreen, kinds, 32773, 'overview')
+        bind_dialog(env.CustomColorScreen, kinds, 32774, 'colors')
+        bind_dialog(env.WhispererDisplay, kinds, 32775, 'display')
+        bind(env.GhostBar, kinds)
     end
     local launcher = original_script('whisperer')
     if launcher then
@@ -269,9 +438,10 @@ end
 attach()
 dfhack.internal.dfcn_whisperer_bind = {unit_name=project.unit_name}
 dfhack.onStateChange['dfcn-dwarf-whisperer'] = function(code)
+    if code == SC_WORLD_UNLOADED then dialog_names, dialog_people = nil, nil end
     if code == SC_WORLD_LOADED then
-        terms = {}
-        name_targets, names_until = {}, 0
+        terms, name_targets = {}, {}
+        names_until = 0
         attach()
     end
 end

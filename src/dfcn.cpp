@@ -4269,6 +4269,8 @@ public:
         std::string_view source) const;
     std::optional<std::string> translate_native_unit_identity(
         const NativeUnitIdentity &identity) const;
+    std::optional<std::string> translate_generated_squad_name(
+        const NativeHistoryName *name, std::string_view english = {}) const;
     std::optional<std::string> translate_native_animation_label(
         std::string_view source) const;
     std::optional<std::string> translate_native_justice_organization_initials(
@@ -4532,8 +4534,6 @@ private:
         bool polity_role = false, bool government_role = false,
         const NativeSiteGovernmentContext *government_context = nullptr) const;
     std::optional<std::string> translate_site_name(const NativeHistoryName &name) const;
-    std::optional<std::string> translate_generated_squad_name(
-        const NativeHistoryName *name, std::string_view english = {}) const;
     std::optional<std::string> translate_site_government_name(const NativeHistoryName &name,
         const NativeSiteGovernmentContext *government_context = nullptr) const;
     std::optional<std::string> translate_english_site_name(
