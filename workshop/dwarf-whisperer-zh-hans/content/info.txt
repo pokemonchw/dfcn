@@ -1,5 +1,5 @@
 [ID:dfcn_dwarf_whisperer_zh_hans]
-[NUMERIC_VERSION:2]
+[NUMERIC_VERSION:3]
 [AUTHOR:DFCN Community]
 [NAME:矮人低语者（Dwarf Whisperer）简体中文扩展包]
 [DESCRIPTION:翻译 Dwarf Whisperer 的工作总览、居民档案、军事与小队装备、健康、社交、自定义工作及显示设置。居民姓名沿用 DFCN 的人名翻译设置。自动生成的小队名显示中文，玩家自定义的小队名保持原样。需要 Dwarf Whisperer、DFHack 和 DFCN 汉化核心。]

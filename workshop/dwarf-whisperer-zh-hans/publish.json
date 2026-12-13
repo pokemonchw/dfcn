@@ -6,6 +6,6 @@
   "preview_file": "workshop/dwarf-whisperer-zh-hans/preview.png",
   "tags": ["mod", "translation", "Chinese"],
   "visibility": 0,
-  "changelog": "“全部小队”页面现在会通过 DFCN 汉化核心翻译游戏自动生成的队名。玩家自定义的小队名、工作组名和方案名保持原样。",
+  "changelog": "修复工作列表较窄时，分派人数、熟练人数和分派范围仍显示英文的问题。将工作组的“所有人都做”改为“所有人都可做”。",
   "required_items": [3851402010, 3811193379]
 }
