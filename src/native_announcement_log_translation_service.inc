@@ -401,6 +401,7 @@ public:
     }
     bool start() {
         std::unique_lock<std::mutex> lock(mutex_);
+        if (g_native_process_exiting.load(std::memory_order_acquire)) return false;
         if (std::any_of(workers_.begin(), workers_.end(),
                 [](const auto &worker) { return worker.joinable(); })) return !stopping_;
         stopping_ = false;
@@ -414,15 +415,22 @@ public:
         }
         return true;
     }
-    void stop() {
+    void request_stop() noexcept {
         {
             std::lock_guard<std::mutex> lock(mutex_);
+            if (stopping_) return;
             stopping_ = true;
             cancel_locked();
         }
         ready_.notify_all();
+    }
+    void stop_workers() {
+        request_stop();
         // Joining holds neither the service mutex nor a translation lock.
         for (auto &worker : workers_) if (worker.joinable()) worker.join();
+    }
+    void stop() {
+        stop_workers();
         Reports retired;
         std::array<std::shared_ptr<const NativeAnnouncementLogTranslator>, maximum_workers> retired_translators;
         {

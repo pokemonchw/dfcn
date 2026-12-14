@@ -440,6 +440,7 @@ static void request_native_process_exit() noexcept {
     // console/plugins. Stop accepting work without joining or freeing any
     // callback-owned arrays, catalogs, fonts, textures or native interposes.
     g_native_identity_translation_jobs.request_stop();
+    g_native_announcement_log_translation_service.request_stop();
     g_render_workers.request_stop();
     try { g_overlay.request_dfhack_translation_stop(); } catch (...) {}
 }
@@ -453,6 +454,9 @@ static bool stop_reloadable_core() {
     // Join without the translation lock and retain catalogs/fonts until every
     // native callback has detached. Retiring captures reject new queued jobs.
     stop_native_identity_translation_jobs();
+    // Process exit skips Overlay::shutdown(). Join the announcement threads
+    // here so their static std::thread objects are safe to destroy.
+    g_native_announcement_log_translation_service.stop_workers();
     g_render_workers.shutdown();
     g_overlay.stop_dfhack_translation_worker();
     // Process exit has no future DFHack suspension context for retiring links.
