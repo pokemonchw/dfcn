@@ -830,6 +830,11 @@ DFHack output: suspendmanager is disabled	suspendmanager 已停用。	l
 DFHack output: suspendmanager is enabled and suspending blocking jobs	suspendmanager 已启用，并会暂停阻塞通行的工作。	l
 DFHack output: suspendmanager is enabled but not suspending blocking jobs	suspendmanager 已启用，但不会暂停阻塞通行的工作。	l
 DFHack output: tailor: ordered {d} items of clothing	tailor：已下单制造 {d} 件衣物。	l
+DFHack output: tailor: {s} has a {s} part tailor cannot supply	tailor：无法为{s1}提供类型为 {s2} 的合适衣物。	l
+DFHack output: tailor: one {s} of size {d} needed to cover {s} ({s})	tailor：{s2}的 {s3} 部位需要一件尺寸为 {d} 的 {s1}。	l
+DFHack output: tailor: {d} shoes of size {d} needed, ordering {d} pairs	tailor：需要 {d1} 只尺寸为 {d2} 的鞋，已下单制作 {d3} 双。	l
+DFHack output: tailor: {d} left and {d} right gloves of size {d} needed, ordering {d} pairs	tailor：尺寸为 {d3} 的手套需要左手 {d1} 只、右手 {d2} 只，已下单制作 {d4} 双。	l
+DFHack output: tailor: no item definition for {s} subtype {d}, skipped	tailor：找不到 {s} 子类型 {d} 的物品定义，已跳过。	l
 DFHack output: ordered {d} items of clothing	已下单制造 {d} 件衣物。	l
 DFHack output: Invalid building type. This is not a pen/pasture or pit/pond.	建筑类型无效，此处不是圈舍/牧场或深坑/池塘。	l
 DFHack output: Could not find a clonable activity zone reference	找不到可复制的活动区引用。	l
@@ -2111,6 +2116,8 @@ DFHack GUI Notification banner: missing {d} nemesis record	缺少 {d} 条人物�
 DFHack GUI Notification banner: missing {d} nemesis records	缺少 {d} 条人物关联记录	l
 DFHack GUI Notification banner: {d} squad needs rescue	{d} 支小队需要救援	l
 DFHack GUI Notification banner: {d} squads need rescue	{d} 支小队需要救援	l
+DFHack GUI Notification banner: stuck invasion blocking arrivals	入侵部队受困，来客无法抵达	l
+DFHack GUI Notification banner: {d} stuck invasions blocking arrivals	{d} 支入侵部队受困，来客无法抵达	l
 DFHack GUI Notification banner: {d} trader is ready to trade	{d} 位交易者已准备好贸易	l
 DFHack GUI Notification banner: {d} traders are ready to trade	{d} 位交易者已准备好贸易	l
 DFHack GUI Notification banner: {d} production mandate near deadline	{d} 项生产命令即将到期	l
@@ -2161,6 +2168,8 @@ DFHack GUI Toolbar hint: Mark for uninterrupted digging through damp or warm til
 
 # internal/caravan/movegoods.lua and common.lua: authored trade-goods captions and options.
 DFHack GUI Trade goods: Move goods to/from depot	搬运货物进出贸易站	l
+DFHack GUI Trade goods: Scanning items...	正在扫描物品…	l
+DFHack GUI Trade goods: Building item list...	正在整理物品列表…	l
 DFHack GUI Trade goods: DFHack move trade goods	DFHack 搬运贸易货物	l
 DFHack GUI Trade goods: Sort by:	排序依据：	l
 DFHack GUI Trade goods: Search:	搜索：	l
@@ -2757,3 +2766,128 @@ DFHack GUI Control tool: autofarm.farm_cover	自动托管农田面板（autofarm
 DFHack help: Adds autofarm controls to the farm plot info sheet.	在农田信息面板中添加自动种植控件。	l
 DFHack help: Covers the crop list of farm plots managed by autofarm.	在自动托管农田的作物列表上显示管理面板。	l
 DFHack output: sort_noop should not be called	不应调用 sort_noop 排序占位函数。	l
+
+# fix/repause
+DFHack output: fix/repause only works in fortress mode	fix/repause 只能在要塞模式下使用。	l
+DFHack output: fix/repause - cleared repause flag	fix/repause 已清除重复暂停标记。	l
+DFHack output: fix/repause is currently enabled	fix/repause 当前已启用。	l
+DFHack output: fix/repause is currently disabled	fix/repause 当前已停用。	l
+
+# dead-noble status and shared diagnostics
+DFHack output: cannot resolve parent civ {d}	找不到要塞所属的文明 {d}。	l
+DFHack output: only available in fortress mode	只能在要塞模式下使用。	l
+DFHack output: unknown command {s}	未知命令 {s}	l
+DFHack output: civ {d} ({s}), site {d}, site-link position_profile_id {d}	文明 {d}（{s}），站点 {d}，站点关联的 position_profile_id 为 {d}	l
+DFHack output: no land-holder assignments found for this site	未找到本站点的领主任职记录。	l
+DFHack output: no land-holder assignment tied to this site	本站点没有关联的领主任职记录。	l
+DFHack output: def {d} {s} land_holder={d} (no assignment)	职位定义 {d} {s}，land_holder={d}（无任职记录）	l
+DFHack output: assignment {d} [THIS SITE]: {s} (def {d}, land_holder {d}, st_id {d}, flags {active})	任职记录 {d}［本站点］：{s}（定义 {d}，领主等级 {d}，st_id {d}，生效）	l
+DFHack output: assignment {d} [THIS SITE]: {s} (def {d}, land_holder {d}, st_id {d}, flags {INACTIVE})	任职记录 {d}［本站点］：{s}（定义 {d}，领主等级 {d}，st_id {d}，未生效）	l
+DFHack output: assignment {d}: {s} (def {d}, land_holder {d}, st_id {d}, flags {active})	任职记录 {d}：{s}（定义 {d}，领主等级 {d}，st_id {d}，生效）	l
+DFHack output: assignment {d}: {s} (def {d}, land_holder {d}, st_id {d}, flags {INACTIVE})	任职记录 {d}：{s}（定义 {d}，领主等级 {d}，st_id {d}，未生效）	l
+DFHack output: holds land at sites: {s}	领地所在站点：{s}	l
+DFHack output: holder {d}: <missing hf>	现任领主 {d}：缺少历史人物记录	l
+DFHack output: last_holder {d}: <missing hf>	前任领主 {d}：缺少历史人物记录	l
+DFHack output: holder {d}: {s} (hf {d}, {s})	现任领主 {d}：{s}（历史人物 {d}，{s}）	l
+DFHack output: last_holder {d}: {s} (hf {d}, {s})	前任领主 {d}：{s}（历史人物 {d}，{s}）	l
+DFHack output: holder {s} (hf {d}, {s})	领主：{s}（历史人物 {d}，{s}）	l
+DFHack output: alive, site {d}, landmass {d}	在世，站点 {d}，陆块 {d}	l
+DFHack output: alive, site {d}	在世，站点 {d}	l
+DFHack output: alive, site?	在世，所在站点不明	l
+DFHack output: DEAD {d}, site {d}, landmass {d}	卒于 {d} 年，站点 {d}，陆块 {d}	l
+DFHack output: DEAD {d}, site {d}	卒于 {d} 年，站点 {d}	l
+DFHack output: DEAD {d}, site?	卒于 {d} 年，所在站点不明	l
+DFHack output: !! holder is on a different landmass; the native succession-traveler army cannot bring them home	！！领主和要塞不在同一片陆地上，原版的继任队伍无法将其接回。	l
+DFHack output: holder has POSITION link to this assignment: {s}	领主是否与此任职记录有 POSITION 关联：{s}	l
+DFHack output: holder site link: {s} -> site {d}	领主的站点关联：{s} → 站点 {d}	l
+DFHack output: caches: evaluate={s} succession={s} appointable={s} elected={s} claimable={s}	候选列表：待评估={s} 继承={s} 任命={s} 选举={s} 认领={s}	l
+DFHack output: entity flags: eval_activity={s} possible_evaluate={s} succession={s} appointable={s} elected={s} nems_check={s}	实体标记：评估职位状态={s} 待评估={s} 继承={s} 任命={s} 选举={s} 核对人物记录={s}	l
+DFHack output: site links with land-holder pointers:	指向领主任职记录的站点关联：	l
+DFHack output: site {d} ({s}) -> assignment {d} [{s}] type {s} <== THIS SITE	站点 {d}（{s}）→ 任职记录 {d} [{s}] 类型 {s} ← 本站点	l
+DFHack output: site {d} ({s}) -> assignment {d} [{s}] type {s}	站点 {d}（{s}）→ 任职记录 {d} [{s}] 类型 {s}	l
+DFHack output: site {d} ({s}) -> assignment {d} [] type {s} <== THIS SITE	站点 {d}（{s}）→ 任职记录 {d} [] 类型 {s} ← 本站点	l
+DFHack output: site {d} ({s}) -> assignment {d} [] type {s}	站点 {d}（{s}）→ 任职记录 {d} [] 类型 {s}	l
+DFHack output: fortress gov RESIDENCE link: site {d}, position_profile_id {d}	要塞政府的驻地关联：站点 {d}，position_profile_id {d}	l
+
+# dead-noble vacate, claim, recall, fetch, settle and install
+DFHack output: assignment {d} ({s}): already vacant, re-queued	任职记录 {d}（{s}）：职位已空缺，已重新加入队列。	l
+DFHack output: assignment {d} ({s}): cleared holder {d}, queued for succession	任职记录 {d}（{s}）：已解除领主 {d} 的职务，等待继承。	l
+DFHack output: nothing to vacate: no dead or absent land-holder assignments	没有需要清理的职位，未发现已故或不在本地的领主。	l
+DFHack output: {d} assignment(s) queued; native succession will run on the next entity tick	已有 {d} 个职位排队等待继承。下次更新实体时，游戏将处理继承事宜。	l
+DFHack output: assignment {d} ({s}): queued for claimant	任职记录 {d}（{s}）：已加入待认领队列。	l
+DFHack output: no vacant land-holder assignments to claim	没有可供认领的空缺领主职位。	l
+DFHack output: queued {d} claim(s); a claimant should be generated and travel to the fort	已有 {d} 个职位等待认领。预计游戏会生成认领者并派其前往要塞。	l
+DFHack output: assignment {d} ({s}): no living holder to recall	任职记录 {d}（{s}）：没有在世的领主可供召回。	l
+DFHack output: assignment {d} ({s}): holder already at this site	任职记录 {d}（{s}）：领主已在本站点。	l
+DFHack output: assignment {d} ({s}): st_id already points here; sweep should act next tick	任职记录 {d}（{s}）：st_id 已指向此处，预计下次更新时会处理。	l
+DFHack output: assignment {d} ({s}): st_id {d} -> {d}; native sweep should create a MOVE_TO_SITE army	任职记录 {d}（{s}）：st_id 由 {d} 改为 {d}，预计游戏会组建一支 MOVE_TO_SITE 队伍。	l
+DFHack output: assignment {d} ({s}): no holder to settle	任职记录 {d}（{s}）：没有可办理就任手续的领主。	l
+DFHack output: assignment {d} ({s}): holder not at this site (site {d})	任职记录 {d}（{s}）：领主不在本站点，当前位于站点 {d}。	l
+DFHack output: assignment {d} ({s}): holder unit not materialized yet	任职记录 {d}（{s}）：领主尚未出现在地图上。	l
+DFHack output: assignment {d} ({s}): holder already settled	任职记录 {d}（{s}）：领主已定居。	l
+DFHack output: assignment {d} ({s}): settled holder hf {d} at site {d} (st_id now {d})	任职记录 {d}（{s}）：领主（历史人物 {d}）已在站点 {d} 定居，st_id 现为 {d}。	l
+DFHack output: cannot find our site {d}	找不到本要塞所在的站点 {d}。	l
+DFHack output: assignment {d} ({s}): no living holder to fetch	任职记录 {d}（{s}）：没有在世的领主可供接回。	l
+DFHack output: assignment {d} ({s}): holder has no whereabouts	任职记录 {d}（{s}）：领主没有行踪记录。	l
+DFHack output: assignment {d} ({s}): holder already traveling (army {d})	任职记录 {d}（{s}）：领主已在途中（队伍 {d}）。	l
+DFHack output: assignment {d} ({s}): no nemesis record	任职记录 {d}（{s}）：缺少人物关联记录。	l
+DFHack output: assignment {d} ({s}): holder on landmass {d}, fort on {d} -- armies cannot cross water; use --force to try anyway or install locally	任职记录 {d}（{s}）：领主位于陆块 {d}，要塞位于陆块 {d}。队伍无法渡海，可用 --force 强制尝试，或用 install 任命本地居民。	l
+DFHack output: assignment {d} ({s}): cannot place army (no smm position)	任职记录 {d}（{s}）：缺少世界地图坐标，无法放置队伍。	l
+DFHack output: assignment {d} ({s}): created army {d} controller {d} goal=MOVE_TO_SITE site {d}, marching from ({d},{d}) to ({d},{d}); holder pre-instated as member	任职记录 {d}（{s}）：已组建队伍 {d}，控制器 {d}，目标为 MOVE_TO_SITE，前往站点 {d}，从 ({d},{d}) 行进至 ({d},{d})。领主已预先加入要塞。	l
+DFHack output: no position {s} on this civ	该文明没有 {s} 职位。	l
+DFHack output: {s} is not a land-holder position	{s} 不是领主职位。	l
+DFHack output: this civ has no land-holder positions	该文明没有领主职位。	l
+DFHack output: cannot find unit {d}	找不到单位 {d}。	l
+DFHack output: no unit selected (use --unit ID)	未选择单位。可用 --unit ID 指定单位。	l
+DFHack output: selected unit has no historical figure/nemesis	所选单位缺少历史人物记录或人物关联记录。	l
+DFHack output: installed {s} as {s} (assignment {d} on civ {d})	已任命{s}为{s}（任职记录 {d}，文明 {d}）。	l
+
+# dead-noble army
+DFHack output: assignment {d} ({s}): no living holder to track	任职记录 {d}（{s}）：没有在世的领主可供追踪。	l
+DFHack output: assignment {d} ({s}): st_id={d} ab_id={d} squad_id={d} army_controller={d}	任职记录 {d}（{s}）：st_id={d} ab_id={d} squad_id={d} army_controller={d}	l
+DFHack output: no nemesis record for this hf	该历史人物缺少人物关联记录。	l
+DFHack output: nemesis {d} (unit_id {d}, group_leader {d}, travel_link {d})	人物关联记录 {d}（单位 {d}，领队 {d}，出行关联 {d}）	l
+DFHack output: ! nemesis.unit -> unit {d} flags1=0x{s} bit31={d}	！人物记录指向单位 {d}，flags1=0x{s}，第 31 位为 {d}	l
+DFHack output: ! nemesis.unit -> unit {d} flags1=0x{s} bit31={d} -- native sweep SKIPS this nemesis	！人物记录指向单位 {d}，flags1=0x{s}，第 31 位为 {d}，游戏会跳过此人物记录。	l
+DFHack output: ! {d} nemesis records point at this hf	！有 {d} 条人物关联记录指向该历史人物。	l
+DFHack output: in civilized_actor sweep: {s}	是否列入 civilized_actor 遍历范围：{s}	l
+DFHack output: whereabouts: state={s} site_id={d} abs_smm=({d},{d})	行踪：状态={s} 站点={d} 世界地图坐标=({d},{d})	l
+DFHack output: whereabouts: <none> -- native sweep skips this hf	缺少行踪记录，游戏会跳过该历史人物。	l
+DFHack output: ! {s} link, link_strength={d} (blocks travel)	！{s} 关联，强度为 {d}（阻碍出行）	l
+DFHack output: POSITION link: entity={d} ({s}) assignment_id={d} strength={d}	任职关联：实体 {d}（{s}），任职记录 {d}，强度 {d}	l
+DFHack output: home-site link: {s} -> site {d}	家乡关联：{s} → 站点 {d}	l
+DFHack output: member of army {d} pos({d},{d}) flags{{s}} controller {s} goal={s} site_id={s}	所属队伍 {d}，位置 ({d},{d})，标记 {s}，控制器 {s}，目标 {s}，站点 {s}	l
+DFHack output: not in any army	未加入任何队伍。	l
+DFHack output: civ CAPITAL site link -> {d} (army destination for civ nobles)	文明首都指向站点 {d}（文明贵族队伍的目的地）	l
+DFHack output: site {d} ({s}, type {s}): min_depth = {d}, raw min_depth={d}	站点 {d}（{s}，类型 {s}）：最小深度 {d}，原始 min_depth={d}	l
+DFHack output: site {d} ({s}, type {s}): min_depth = {d}, raw min_depth={d} -- nonzero BLOCKS native travel	站点 {d}（{s}，类型 {s}）：最小深度 {d}，原始 min_depth={d}。非零值会阻止原版出行。	l
+DFHack output: controller {d} targets our site: goal={s}	控制器 {d} 的目的地为本站点，目标为 {s}。	l
+DFHack output: army_controller goals worldwide:	全世界队伍控制器的目标分布：	l
+DFHack output: civilized_actor nemeses: {d}	civilized_actor 中的人物关联记录数：{d}	l
+
+# dead-noble trace
+DFHack output: cur_season_tick {d} (%120 = {d}, needs 50)	当前季节时刻 {d}（除以 120 余 {d}，需要余 50）	l
+DFHack output: assignment {d}: no living holder	任职记录 {d}：没有在世的领主。	l
+DFHack output: assignment {d} holder {d} nemesis {s}	任职记录 {d}，领主 {d}，人物关联记录 {s}	l
+DFHack output: [{s}] died_year == -1 [={d}]	[{s}] 死亡年份应为 -1（实际为 {d}）	l
+DFHack output: [{s}] group_leader_id == -1	[{s}] 领队编号为 -1	l
+DFHack output: [{s}] unit == NULL or unit.flags1 bit31 clear	[{s}] 单位为空，或 unit.flags1 的第 31 位为零	l
+DFHack output: link: asg_id={d} ent={d} -> asg {s} ({s}) st_id={s} prec={s}	关联：任职编号 {d}，实体 {d} → 任职记录 {s}（{s}），st_id={s}，优先级 {s}	l
+DFHack output: link: asg_id={d} ent={d} -> asg {d} ({s}) st_id={d} prec={s} [last-wins candidate]	关联：任职编号 {d}，实体 {d} → 任职记录 {d}（{s}），st_id={d}，优先级 {s}［最后一条有效关联优先］	l
+DFHack output: !! dest st_id read from LAST link (asg {d} st_id={d}), winner is asg {d}	！！目的地 st_id 取自最后一条关联（任职记录 {d}，st_id={d}），按优先级选中的是任职记录 {d}。	l
+DFHack output: [{s}] POSITION link resolved (asg={s} ent={s} prec={d})	[{s}] 解析任职关联（任职记录 {s}，实体 {s}，优先级 {d}）	l
+DFHack output: [{s}] whereabouts present	[{s}] 存在行踪记录	l
+DFHack output: [{s}] whereabouts.state {d} not in {army_died,army_survived}	[{s}] 行踪状态 {d} 不属于 army_died 或 army_survived	l
+DFHack output: [{s}] abs_smm_x set	[{s}] 已设置 abs_smm_x	l
+DFHack output: [{s}] last def.land_holder {s} <= 0 (unconditional skip)	[{s}] 最后一个职位定义的 land_holder 值 {s} 应不大于 0，否则直接跳过	l
+DFHack output: [dest] st_id path (asg {d} st_id={d}) -> site {s}	[目的地] 按 st_id 查找（任职记录 {d}，st_id={d}）→ 站点 {s}	l
+DFHack output: [dest] capital path -> site {s}	[目的地] 按首都查找 → 站点 {s}	l
+DFHack output: [dest] residence path -> site {s}	[目的地] 按驻地查找 → 站点 {s}	l
+DFHack output: [{s}] winner entity type {s} not in {0,1,5,7} -> skip	[{s}] 选中实体的类型 {s} 不属于 0、1、5、7，跳过	l
+DFHack output: [{s}] destination site resolved	[{s}] 找到目的站点	l
+DFHack output: [{s}] landmass match {s} == {s}	[{s}] 位于同一片陆地（{s} == {s}）	l
+DFHack output: [{s}] min_depth == 0 [={d}]	[{s}] 最小深度应为 0（实际为 {d}）	l
+DFHack output: [{s}] not already home: home {d} != dest {d}	[{s}] 尚未到家：家乡 {d} 与目的地 {d} 不同	l
+DFHack output: [{s}] PRISONER/SLAVE link strength {d}	[{s}] 囚犯或奴隶关联的强度为 {d}	l
+DFHack output: [{s}] IMPRISONER link	[{s}] 存在囚禁者关联	l
+DFHack output: [OK] all gates pass -> native sweep SHOULD create MOVE_TO_SITE	[通过] 所有条件均已满足，预计游戏会组建 MOVE_TO_SITE 队伍。	l

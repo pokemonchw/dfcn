@@ -398,6 +398,22 @@ static bool dfhack_wildlife_creature_form(std::string_view source) {
 }
 
 static bool dfhack_output_identity_capture(const Rule &rule, size_t capture) {
+    // dead-noble prints translated names alongside raw position codes. Only
+    // the final field of a holder row contains a nested status message.
+    if (rule.source.ends_with(" (hf {d}, {s})"))
+        return capture + 1 < rule.template_kinds.size();
+    if (rule.source.starts_with("assignment {d} (") ||
+            rule.source.starts_with("assignment {d} [THIS SITE]") ||
+            rule.source.starts_with("assignment {d}: {s} (def ") ||
+            rule.source.starts_with("site {d} ({s}") ||
+            rule.source.starts_with("civ {d} ({s}), site ") ||
+            rule.source.starts_with("def {d} {s} land_holder=") ||
+            rule.source == "no position {s} on this civ" ||
+            rule.source == "installed {s} as {s} (assignment {d} on civ {d})" ||
+            rule.source == "tailor: {s} has a {s} part tailor cannot supply" ||
+            rule.source == "tailor: one {s} of size {d} needed to cover {s} ({s})" ||
+            rule.source == "tailor: no item definition for {s} subtype {d}, skipped")
+        return true;
     // pref-adjust's displayed values are matinfo tokens, enum values and
     // generated art-form names. Statistics contain a unit's readable name.
     // Building getName can also contain a custom name; these reports alone
@@ -508,6 +524,9 @@ static std::optional<std::string> translate_dfhack_human_capture(
         const DfhackOutputSnapshot &catalog, const Rule &rule, size_t capture,
         std::string_view source, bool console_utf8) {
     if (rule.template_kinds[capture] != 's') return std::nullopt;
+    if (capture == 0 && rule.source.starts_with("[{s}] ") &&
+            (source == "PASS" || source == "FAIL"))
+        return source == "PASS" ? "通过" : "未通过";
     // These scripts print getReadableDescription without df2console, so
     // their owned item fields retain native bytes at either output sink.
     const bool raw_item = (capture == 0 &&
@@ -658,7 +677,8 @@ static std::optional<std::string> translate_dfhack_human_capture(
     else if ((rule.source == "{s} ({s}), Type: {s}" ||
             rule.source == "{s} skill {s} is now legendary for {s}") && capture == 1)
         kind = "skill";
-    else if ((rule.source == "{s} is now a legendary {s}" && capture == 1) ||
+    else if ((rule.source == "installed {s} as {s} (assignment {d} on civ {d})" && capture == 1) ||
+            (rule.source == "{s} is now a legendary {s}" && capture == 1) ||
             (rule.source == "and become a legendary {s}" && capture == 0) ||
             (capture == 1 && (rule.source.starts_with("Establish a Guildhall for ") ||
                 rule.source.starts_with("Establish a Grand Guildhall for ")))) kind = "profession";

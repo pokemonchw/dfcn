@@ -16,22 +16,6 @@ static bool native_dfhack_bind_lua_stack_elf(NativeDfhackLuaOutputApi &api) {
         api.getinfo && api.getlocal;
 }
 
-template<size_t Count>
-static bool native_dfhack_lua_registration_elf(const unsigned char *base,
-        uintptr_t table, const std::array<const char *, Count> &names,
-        const std::array<uintptr_t, Count> &functions) {
-    if (!base || !native_dfhack_lua_memory(base + table, Count * 16)) return false;
-    for (size_t index = 0; index < Count; ++index) {
-        const char *name = nullptr;
-        const void *function = nullptr;
-        std::memcpy(&name, base + table + index * 16, sizeof(name));
-        std::memcpy(&function, base + table + index * 16 + 8, sizeof(function));
-        const auto text = native_dfhack_lua_text(name, 32);
-        if (!text || *text != names[index] || function != base + functions[index]) return false;
-    }
-    return true;
-}
-
 static bool native_dfhack_bind_lua_output(void *entry_pointer) {
     if (g_native_dfhack_lua_output_bound.load(std::memory_order_acquire)) return true;
     NativeDfhackLuaOutputApi api;
@@ -44,19 +28,20 @@ static bool native_dfhack_bind_lua_output(void *entry_pointer) {
     Dl_info image{};
     if (!dladdr(entry_pointer, &image) || !image.dli_fbase || !image.dli_fname) return false;
     const auto *base = static_cast<const unsigned char *>(image.dli_fbase);
-    // Official 53.16-r2 immutable dfhack_funcs registration.
     constexpr std::array<const char *, 5> names{"print", "println", "printerr", "color", "is_interactive"};
-    constexpr std::array<uintptr_t, 5> functions{0x5e0e10,0x5e10a0,0x5e0b20,0x5dd2b0,0x5dd330};
-    constexpr std::array<uintptr_t, 5> current_functions{0x7e73e0,0x7e7670,0x7e70f0,0x7e3a00,0x7e3a80};
-    const bool current = native_dfhack_lua_registration_elf(base, 0x1059b40, names, current_functions);
-    if (!current && !native_dfhack_lua_registration_elf(base, 0xc106a0, names, functions)) return false;
-    const uintptr_t println = current ? 0x7e7670 : 0x5e10a0;
+    constexpr NativeDfhackLuaRegistration<names.size()> registrations[]{
+        {0xc106a0, {0x5e0e10,0x5e10a0,0x5e0b20,0x5dd2b0,0x5dd330}},
+        {0x1059b40, {0x7e73e0,0x7e7670,0x7e70f0,0x7e3a00,0x7e3a80}},
+        {0x105bb20, {0x7e7b70,0x7e7e00,0x7e7880,0x7e4190,0x7e4210}},
+    };
+    const auto *println = native_dfhack_lua_producer(base, names, registrations);
+    if (!println) return false;
     constexpr std::array<unsigned char, 11> prefix{0xf3,0x0f,0x1e,0xfa,0x41,0x56,0x41,0x55,0x41,0x54,0x55};
     NativePatchPages executable;
-    if (!collect_native_patch_pages(executable, reinterpret_cast<uintptr_t>(base + println),
+    if (!collect_native_patch_pages(executable, reinterpret_cast<uintptr_t>(println),
             prefix.size(), native_patch_page_size(), true, "DFHack Lua println producer") ||
-            std::memcmp(base + println, prefix.data(), prefix.size())) return false;
-    api.println = reinterpret_cast<NativeDfhackLuaCFunction>(const_cast<unsigned char *>(base + println));
+            std::memcmp(println, prefix.data(), prefix.size())) return false;
+    api.println = reinterpret_cast<NativeDfhackLuaCFunction>(const_cast<unsigned char *>(println));
     const auto scripts = std::filesystem::absolute(image.dli_fname).parent_path() / "scripts";
     const auto key = [](const std::filesystem::path &path) {
         return native_dfhack_lua_source_key(path.generic_string());

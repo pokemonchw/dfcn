@@ -203,6 +203,16 @@
 
         constexpr std::string_view total = "Total value of items marked for trade:";
         trade_literal(left, footer_y, total, left + static_cast<int>(total.size()));
+        // scan_status shares the total row. Keep the amount, currency and
+        // changing cursor/total in their original pens.
+        const auto footer = std::string_view(dfhack_context_rows[footer_y]).substr(left, right - left);
+        for (std::string_view label : {"Scanning items...", "Building item list..."}) {
+            const auto pos = footer.find(label, total.size());
+            if (pos == std::string_view::npos) continue;
+            const int x = left + static_cast<int>(pos);
+            trade_literal(x, footer_y, label, x + static_cast<int>(label.size()));
+            break;
+        }
         trade_literal(left, footer_y + 2, instructions, right);
         trade_literal(left + 8, footer_y + 4, "Select all/none", left + 25);
         trade_cycle(left + 33, footer_y + 4, "Group items:", left + 49, {"Yes", "No"});

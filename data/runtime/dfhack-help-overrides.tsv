@@ -432,6 +432,7 @@ DFHack GUI Autodump: Off	关闭	l
 DFHack GUI Title: Notification settings	通知设置	l
 DFHack GUI Notification settings: missing_nemesis	人物记录缺失	l
 DFHack GUI Notification settings: stuck_squad	小队受困	l
+DFHack GUI Notification settings: stuck_invasion	入侵部队受困	l
 DFHack GUI Notification settings: auto_train	训练小队设置	l
 DFHack GUI Notification settings: traders_ready	商人准备就绪	l
 DFHack GUI Notification settings: mandates_expiring	生产命令即将到期	l
@@ -452,6 +453,11 @@ DFHack GUI Notification settings: bleeding_adv	血量余量（冒险）	l
 DFHack GUI Notification settings: save-reminder	保存提醒	l
 DFHack GUI Notification settings: Reports missing nemesis records, indicating savegame corruption.	报告缺失的人物关联记录，提示存档可能损坏。	l
 DFHack GUI Notification settings: Notifies when a squad is stuck on the world map.	小队受困于世界地图时发出通知。	l
+DFHack GUI Notification settings: Notifies when an invasion is stuck off the map, blocking migrants and caravans.	入侵部队受困于地图外，导致移民和商队无法抵达时发出通知。	l
+DFHack GUI Title: Stuck invasion blocking arrivals	入侵部队受困，来客无法抵达	l
+DFHack GUI Confirmation prompt: An invasion is stuck: all of its remaining units are trapped off the edge of the map and cannot enter or leave. Since the invasion cannot end, the game keeps deferring migrant waves, caravans, and diplomats, and your fort will stop receiving them.	一支入侵部队的剩余成员全都困在地图边界外，既无法进入，也无法离开。只要这场入侵没有结束，移民、商队和外交官就无法抵达你的要塞。	l
+DFHack GUI Confirmation prompt: Running fix/retrieve-units retrieves units that are stuck off the map so that the invasion can be fought and resolved.	运行 fix/retrieve-units 可将受困的单位带回地图，让你能与入侵者交战，结束这场入侵。	l
+DFHack GUI Confirmation prompt: Would you like to run fix/retrieve-units now?	现在运行 fix/retrieve-units 吗？	l
 DFHack GUI Notification settings: Notifies when there are no squads set up for training	没有设置训练小队时发出通知。	l
 DFHack GUI Notification settings: Notifies when traders are ready to trade at the depot.	商人在贸易站准备好交易时发出通知。	l
 DFHack GUI Notification settings: Notifies when a production mandate is within 1 month of expiring.	生产命令距离期限不足一个月时发出通知。	l

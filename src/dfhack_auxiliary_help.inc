@@ -396,6 +396,18 @@ std::vector<Match> dfhack_auxiliary_matches;
             dfhack_auxiliary_regions.push_back(*frame);
             gui_literal(at, title_y, title, title_end, "Title", true);
             append_gui_prompt(*confirmation, left, right - 1);
+            // gui/notify separates the cause, remedy and question with
+            // blank lines. Each paragraph owns only its original rows.
+            if (title == "Stuck invasion blocking arrivals") {
+                int next = confirmation->rows.back().y + 2;
+                while (next <= footer_y - 2) {
+                    const auto part = gui_prompt("Confirmation prompt", left, next,
+                        right - 1, footer_y - 2);
+                    if (!part) break;
+                    append_gui_prompt(*part, left, right - 1);
+                    next = part->rows.back().y + 2;
+                }
+            }
             gui_literal(action_x, footer_y, action, right - 1, "Confirmation action");
         } else if (viewer) {
             dfhack_auxiliary_regions.push_back(*frame);

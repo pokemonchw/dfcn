@@ -10,6 +10,7 @@ static std::atomic<NativeDfhackFreeSurface> g_native_dfhack_texture_free{nullptr
 static std::atomic_uint g_native_dfhack_texture_callbacks{0};
 static std::mutex g_native_dfhack_texture_mutex;
 static HMODULE g_native_dfhack_texture_unsupported = nullptr;
+static HMODULE g_native_dfhack_deferred_textures = nullptr;
 
 static void native_dfhack_release_surface_references(SDL_Surface *surface) {
     NativeInputCallbackScope callback;
@@ -37,7 +38,14 @@ static bool install_native_dfhack_texture_hook() {
         return flush_native_code_patches(g_native_dfhack_texture_hook.patches, label);
     const auto module = GetModuleHandleW(L"dfhack.dll");
     if (!module) return true;
+    if (module == g_native_dfhack_deferred_textures) return true;
     if (module == g_native_dfhack_texture_unsupported) return false;
+    // With deferred deletion the renderer owns the last release. There is
+    // no synchronous refcount loop for the legacy workaround to replace.
+    if (GetProcAddress(module, "?flushDeleted@Textures@DFHack@@YAXXZ")) {
+        g_native_dfhack_deferred_textures = module;
+        return true;
+    }
     const auto entry = reinterpret_cast<uintptr_t>(GetProcAddress(module,
         "?deleteHandle@Textures@DFHack@@YAX_K@Z"));
     const auto release = reinterpret_cast<uintptr_t>(GetProcAddress(module,

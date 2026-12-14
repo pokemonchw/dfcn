@@ -143,7 +143,7 @@
         // A graphical ConfigureButton may expose only its texture. A complete
         // titleless branded Panel is also a notification owner when one of
         // its rows matches the closed notification grammar. Do not make all
-        // twenty producers depend on recovering the three gear glyphs.
+        // producers depend on recovering the three gear glyphs.
         std::vector<SDL_Rect> notification_frames;
         for (const auto &window : native_dfhack_window_geometry(dfhack_context_rows)) {
             const auto &frame = window.frame;

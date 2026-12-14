@@ -54,6 +54,7 @@ fortress-announcement	After a polite discussion with a local rival, {s} has clai
 fortress-announcement	After a polite discussion with local rivals, {s} has claimed the position of {s}.	与当地的几位竞争者客气地商谈后，{s1}取得了{s2}之位。	$unit,noble-position	PE reference 14644c0; rival count >2; 1464835..1464842; submit 1464a5a
 fortress-announcement	{s}, being the rightful heir, has inherited the position of {s}.	{s1}作为合法继承人，继承了{s2}。	$unit,noble-position	PE reference 1468370; 14771b4..1477267; submit 1477308; 1330260 name, 99a3c0 gendered office, 9bdfb0 or b92900 owner
 fortress-announcement	{s} has been appointed to the position of {s}.	{s1}被任命为{s2}。	$unit,noble-position	PE reference 1468370; submit 1477895; 1330260 name, 99a3c0 gendered office, 9bdfb0 or b92900 owner
+fortress-announcement	{s} has arrived to take the position of {s}.	{s1}已抵达要塞，就任{s2}。	$unit,noble-position	DFHack scripts/dead-noble.lua cmd_settle, showAnnouncement
 fortress-announcement	{s} has been elected to the position of {s}.	{s1}被选举为{s2}。	$unit,noble-position	PE reference 1468370; submit 1477e50; 1330260 name, 99a3c0 gendered office, 9bdfb0 or b92900 owner
 fortress-announcement	{s} has been elected {s}.	{s1}已当选为{s2}。	$unit,noble-position	PE reference e646f0; e6543e..e654f2; submit e65724; 1330c30(unit,false), RAW gendered position.name and optional 9bdfb0 territory
 fortress-announcement	{s} has been elected .	{s1}已当选。	$unit	PE reference e646f0; neutral RAW position.name is appended without nonempty guard; no territory suffix when land_holder<=0 or lookup fails

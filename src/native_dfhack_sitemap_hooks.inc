@@ -1400,8 +1400,9 @@ static std::optional<NativeDfhackChoiceTextOwner> native_dfhack_filtered_list_ow
             owner = NativeDfhackChoiceTextOwner::AnimalAssignment;
             window_title = "Animal and prisoner assignment";
             focus_path = "zone/assign";
-        } else if (key == api.movegoods_source && producer.linedefined == 727 &&
-                producer.lastlinedefined == 729) {
+        } else if (key == api.movegoods_source) {
+            // Incremental scans moved toggle_item. The bound window, focus
+            // path and exact row data.desc below identify the item field.
             owner = NativeDfhackChoiceTextOwner::TradeGoods;
             window_title = "Move goods to/from depot";
             focus_path = "caravan/movegoods";
@@ -1547,10 +1548,10 @@ static bool native_dfhack_notification_list_owner(NativeDfhackLuaState *state,
     const char *bytes = stack.tolstring(state, -1, &length);
     if (!bytes || !length || length > 64) return false;
     const std::string_view id(bytes, length);
-    constexpr std::array<std::string_view, 20> notifications{
+    constexpr std::array<std::string_view, 21> notifications{
         "missing_nemesis", "stuck_squad", "auto_train", "traders_ready",
         "mandates_expiring", "petitions_agreed", "moody_status", "warn_starving",
-        "agitated_count", "invader_count", "hostile_count", "warn_nuisance",
+        "agitated_count", "invader_count", "stuck_invasion", "hostile_count", "warn_nuisance",
         "warn_stranded", "wildlife", "wildlife_adv", "injured", "labor_starvation",
         "suffocation_adv", "bleeding_adv", "save-reminder",
     };
@@ -1886,22 +1887,13 @@ static bool bind_native_dfhack_sitemap_lua(HMODULE module) {
     // registration, not the script-replaceable dfhack.screen Lua table.
     const auto *base = reinterpret_cast<const unsigned char *>(module);
     constexpr std::array<const char *, 3> names{"readMapPortTile", "paintString", "fillRect"};
-    struct Registration {
-        uintptr_t table;
-        std::array<uintptr_t, names.size()> functions;
-    };
-    constexpr Registration registrations[]{
+    constexpr NativeDfhackLuaRegistration<names.size()> registrations[]{
         {0xa61a50, {0x4078b0, 0x407960, 0x407ad0}}, // 53.16-r2
         {0xa62ad0, {0x407b90, 0x407c40, 0x407db0}}, // 53.16-r3
         {0xb96a90, {0x426be0, 0x426c90, 0x426e00}}, // 53.17-r1
+        {0xb99aa0, {0x4271e0, 0x427290, 0x427400}},
     };
-    const unsigned char *paint = nullptr;
-    for (const auto &registration : registrations) {
-        if (!native_dfhack_lua_registration_pe(base, registration.table, names,
-                registration.functions)) continue;
-        paint = base + registration.functions[1];
-        break;
-    }
+    const auto *paint = native_dfhack_lua_producer(base, names, registrations);
     if (!paint) return false;
     std::vector<unsigned char> paint_prefix{
         0x48,0x89,0x5c,0x24,0x10,0x48,0x89,0x6c,

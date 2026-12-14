@@ -161,25 +161,34 @@ private:
         if (!readable(join, 0x39) || std::memcmp(join + 6, join_id, sizeof(join_id)) ||
                 std::memcmp(join + 0x25, join_copy, sizeof(join_copy))) return false;
         if (wakes_reader) {
-            // r3 signals an exit event; 53.17-r1 publishes an atomic exit flag
-            // and writes a focus event to wake ReadConsoleInputA. Both must
-            // reach native shutdown before the reader is joined.
+            // Native shutdown either signals an event or publishes the exit
+            // flag and writes a focus event to wake ReadConsoleInputA.
             constexpr unsigned char signal_event[]{
                 0x48,0x8b,0x43,0x18, 0x48,0x8b,0x48,0x28,
                 0x48,0x85,0xc9, 0x74,0x06, 0xff,0x15};
             constexpr unsigned char exit_flag[]{
                 0x48,0x8b,0x51,0x18, 0xb8,0x01,0,0,0,
                 0x48,0x8b,0xd9, 0x86,0x42,0x28};
+            // The console with a separate active flag saves this in RBX,
+            // then exchanges the reader flag through RCX instead of RDX.
+            constexpr unsigned char guarded_exit_flag[]{
+                0x48,0x8b,0x49,0x18, 0xb8,0x01,0,0,0,
+                0x48,0x89,0x7c,0x24,0x68, 0x86,0x41,0x28};
             constexpr unsigned char focus_event[]{
                 0xb8,0x10,0,0,0, 0x41,0xb8,0x01,0,0,0,
                 0x66,0x89,0x44,0x24,0x28, 0x48,0x8b,0x49,0x18};
             const bool event_wakeup = readable(console_shutdown, 0x39) &&
                 !std::memcmp(console_shutdown + 0x26, signal_event, sizeof(signal_event)) &&
                 calls_kernel(console_shutdown, 0x33, "SetEvent");
-            const bool input_wakeup = readable(console_shutdown, 0x7f) &&
-                !std::memcmp(console_shutdown + 0x19, exit_flag, sizeof(exit_flag)) &&
-                !std::memcmp(console_shutdown + 0x65, focus_event, sizeof(focus_event)) &&
-                calls_kernel(console_shutdown, 0x79, "WriteConsoleInputA");
+            const auto wakes_input = [&](size_t flag_at, const auto &flag, size_t focus_at) {
+                const size_t call_at = focus_at + sizeof(focus_event);
+                return readable(console_shutdown, call_at + 6) &&
+                    !std::memcmp(console_shutdown + flag_at, flag, sizeof(flag)) &&
+                    !std::memcmp(console_shutdown + focus_at, focus_event, sizeof(focus_event)) &&
+                    calls_kernel(console_shutdown, call_at, "WriteConsoleInputA");
+            };
+            const bool input_wakeup = wakes_input(0x19, exit_flag, 0x65) ||
+                wakes_input(0x25, guarded_exit_flag, 0x73);
             if (!event_wakeup && !input_wakeup) return false;
         }
         native_shutdown_wakes_reader_ = wakes_reader;

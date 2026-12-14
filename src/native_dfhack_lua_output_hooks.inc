@@ -527,9 +527,8 @@ static bool native_dfhack_console_nonlocal_command() {
         !(command.flags & DFCN_DFHACK_COMMAND_LOCAL_CONSOLE);
 }
 
-#ifdef _WIN32
 template<size_t Count>
-static bool native_dfhack_lua_registration_pe(const unsigned char *base,
+static bool native_dfhack_lua_registration_matches(const unsigned char *base,
         uintptr_t table, const std::array<const char *, Count> &names,
         const std::array<uintptr_t, Count> &functions) {
     if (!base || !native_dfhack_lua_memory(base + table, Count * 16)) return false;
@@ -544,6 +543,27 @@ static bool native_dfhack_lua_registration_pe(const unsigned char *base,
     return true;
 }
 
+// Both platforms register the same groups of Lua C functions. Select the
+// producer only when every name and function in its group matches.
+template<size_t Count>
+struct NativeDfhackLuaRegistration {
+    uintptr_t table;
+    std::array<uintptr_t, Count> functions;
+};
+
+template<size_t Count, size_t N>
+static const unsigned char *native_dfhack_lua_producer(const unsigned char *base,
+        const std::array<const char *, Count> &names,
+        const NativeDfhackLuaRegistration<Count> (&registrations)[N]) {
+    static_assert(Count >= 2);
+    for (const auto &registration : registrations) {
+        if (native_dfhack_lua_registration_matches(base, registration.table, names,
+                registration.functions)) return base + registration.functions[1];
+    }
+    return nullptr;
+}
+
+#ifdef _WIN32
 static bool native_dfhack_bind_lua_output(HMODULE module) {
     // Published once per core. Console consumers cannot race a later retry
     // rewriting function pointers or the owned source path.
@@ -585,22 +605,13 @@ static bool native_dfhack_bind_lua_output(HMODULE module) {
     // were read from the specified DLL and match LuaTools.cpp's dfhack_funcs.
     const auto *base = reinterpret_cast<const unsigned char *>(module);
     constexpr std::array<const char *, 5> names{"print", "println", "printerr", "color", "is_interactive"};
-    struct Registration {
-        uintptr_t table;
-        std::array<uintptr_t, names.size()> functions;
-    };
-    constexpr Registration registrations[]{
+    constexpr NativeDfhackLuaRegistration<names.size()> registrations[]{
         {0xa5f820, {0x3a91f0, 0x3a9300, 0x3a9430, 0x3a94d0, 0x3a9590}}, // 53.16-r2
         {0xa60890, {0x3a9200, 0x3a9310, 0x3a9440, 0x3a94e0, 0x3a95a0}}, // 53.16-r3
         {0xb94000, {0x3c18b0, 0x3c19c0, 0x3c1af0, 0x3c1b90, 0x3c1c50}}, // 53.17-r1
+        {0xb97010, {0x3c1ec0, 0x3c1fd0, 0x3c2100, 0x3c21a0, 0x3c2260}},
     };
-    const unsigned char *println = nullptr;
-    for (const auto &registration : registrations) {
-        if (!native_dfhack_lua_registration_pe(base, registration.table, names,
-                registration.functions)) continue;
-        println = base + registration.functions[1];
-        break;
-    }
+    const auto *println = native_dfhack_lua_producer(base, names, registrations);
     if (!println) return false;
     std::vector<unsigned char> println_prefix{
         0x48, 0x89, 0x5c, 0x24, 0x10, 0x57, 0x48, 0x83,
