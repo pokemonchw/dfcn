@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.17-20261213.2[/h2]\n[list]\n[*]角色概述中的回忆现在会区分亲自讲故事和听别人讲故事，并准确翻译讲述者、故事标题和讲述地点。\n[*]补全了人物与某个势力为敌时的故事标题翻译，正确显示双方的名称。\n[*]修复了角色概述面板显示讲故事回忆时反复卡顿的问题。\n[/list]\n",
-  "release_tag": "v53.17-20261213.2",
-  "release_url": "https://github.com/pokemonchw/dfcn/releases/tag/v53.17-20261213.2",
-  "github_url": "https://github.com/pokemonchw/dfcn"
+  "changelog": "[h2]DFCN v53.17-20261214[/h2]\n[list]\n[*]修复了退出游戏时公告翻译线程未结束导致的崩溃。汉化核心现在会取消待处理的公告翻译任务，等后台线程结束后再退出。\n[*]修复了万邦生息（Living Realms）中“世界见闻”部分文字空白和世界地图“查找”栏漏译的问题。中文换行时，逗号、句号和右括号等标点会跟随前文，避免出现在行首。\n[*]补齐了 Steam 版和 Classic 版中用于读取要塞模式菜单左右边界的地址映射，解决了扩展绑定这一调用时因缺少映射而无法构建的问题。\n[/list]\n万邦生息的显示修复需要同时更新 DFCN 汉化核心和[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849198491]万邦生息简体中文扩展包[/url]。\n",
+  "release_tag": "v53.17-20261214",
+  "release_url": "https://github.com/byayoi-org/dfcn/releases/tag/v53.17-20261214",
+  "github_url": "https://github.com/byayoi-org/dfcn"
 }

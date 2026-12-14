@@ -11,7 +11,7 @@
   ],
   "visibility": 0,
   "release_tag": "0.4.0-zh-Hans.7",
-  "changelog": "同步 Living Realms 更新：补齐农务助手、水分与光照、土壤与生长、农田警报、聚落灌溉与收成及 DFHack 状态输出的中文，适配新增农田面板。",
+  "changelog": "修复了“世界见闻”部分文字空白和世界地图“查找”栏漏译的问题。调整中文断行，让逗号、句号和右括号等标点跟随前文，避免出现在行首。此项修复需要同步更新 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379]DFCN 汉化核心[/url]。",
   "required_items": [
     3848401900,
     3811193379
