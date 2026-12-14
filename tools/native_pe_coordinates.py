@@ -69,6 +69,7 @@ _SEARCH_ELEMENT = {
 _EXCLUDED = {
     'native_ime_adapter.inc',  # The fixed image coordinates belong to SDL2.dll.
     'native_pe_binding.h',    # Relocation interface and image metadata, not owners.
+    'native_pe_call_aliases.inc',  # Read as paired coordinates below.
     'native_pe_resolver.h',   # Runtime seed/cache parsing uses numeric metadata.
     'native_pe_5317_bindings.inc',  # Reviewed migration pairs, not reference consumers.
     'native_pe_classic_5317_bindings.inc',  # Edition-specific 53.17 migration pairs.
@@ -492,7 +493,8 @@ def _native_call_records(tokens, pairs):
     return sorted(records)
 
 
-def _file_coordinates(name: str, tokens: list[str], required: dict[int, int], elf=False) -> None:
+def _file_coordinates(name: str, tokens: list[str], required: dict[int, int], elf=False,
+                      *, call_aliases=None) -> None:
     pairs = _pairs(tokens)
     constants, byte_arrays = {}, {}
 
@@ -508,6 +510,20 @@ def _file_coordinates(name: str, tokens: list[str], required: dict[int, int], el
         if rva is not None and 0 < rva < 0x10000000 and width and width > 0:
             rva += origin if bias is None else bias
             required[rva] = max(required.get(rva, 0), width)
+
+    def add_call_alias(parts):
+        # Match native_reference_calls: only a complete rel32 pair with no
+        # inline replacement can use edition coordinates. Never rewrite a
+        # bare RVA that could name a different reference instruction.
+        if not call_aliases or (len(parts) > 4 and tokens[slice(*parts[4])] != ['{', '}']):
+            return False
+        pair = tuple(_number(tokens[a:b], constants) for a, b in parts[:2])
+        reference = call_aliases.get(pair)
+        if reference is None:
+            return False
+        add(reference[0], 5)
+        add(reference[1])
+        return True
 
     if name == 'native_adventure_introduction.inc':
         # These UTF-16 spans pass through the local append lambda, so its
@@ -578,7 +594,7 @@ def _file_coordinates(name: str, tokens: list[str], required: dict[int, int], el
     if not elf:
         for begin, end in _native_call_records(tokens, pairs):
             parts = _parts(tokens, pairs, begin, end)
-            if len(parts) < 3:
+            if len(parts) < 3 or add_call_alias(parts):
                 continue
             width = 5
             if len(parts) > 4:
@@ -672,6 +688,8 @@ def _file_coordinates(name: str, tokens: list[str], required: dict[int, int], el
         if len(parts) >= 3 and values[1] is not None:
             wrapper = ''.join(tokens[slice(*parts[2])])
             if 'reinterpret_cast<' in wrapper and ('capture_' in wrapper or 'dfcn_' in wrapper):
+                if add_call_alias(parts):
+                    continue
                 size = _byte_count(tokens, pairs, *parts[4]) if len(parts) > 4 else None
                 add(first, max(5, size or 0))
                 add(values[1])
@@ -741,8 +759,19 @@ def collect_required_coordinates(root: Path) -> dict[int, int]:
     ``root`` is the repository root, not the source directory. No binaries are
     opened, no build commands are executed, and this module writes no files.
     """
-    required: dict[int, int] = {}
-    for path in sorted((Path(root) / 'src').iterdir()):
+    src = Path(root) / 'src'
+    aliases = {}
+    table = _without_comments((src / 'native_pe_call_aliases.inc').read_text(encoding='utf-8'))
+    for row in re.findall(r'\{([^{}]+)\}', table):
+        site, target, reference_site, reference_target = (int(value, 0) for value in row.split(','))
+        aliases[site, target] = reference_site, reference_target
+
+    # Keep the reviewed CALLs available when rebuilding the seed from the
+    # original images, even in a checkout without the external consumer.
+    required: dict[int, int] = {site: 5 for site, _ in aliases.values()}
+    for _, target in aliases.values():
+        required.setdefault(target, 1)
+    for path in sorted(src.iterdir()):
         if path.suffix not in ('.h', '.inc', '.cpp') or path.name in _EXCLUDED:
             continue
         if '_elf' in path.stem or 'build_bindings' in path.stem:
@@ -757,5 +786,5 @@ def collect_required_coordinates(root: Path) -> dict[int, int]:
                     required[rva] = max(required.get(rva, 0), 1)
             continue
         tokens = _select_search_element(path.name, _TOKEN.findall(text))
-        _file_coordinates(path.name, tokens, required)
+        _file_coordinates(path.name, tokens, required, call_aliases=aliases)
     return dict(sorted(required.items()))

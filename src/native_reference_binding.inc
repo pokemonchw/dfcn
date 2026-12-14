@@ -83,6 +83,23 @@ static bool native_reference_bytes(uintptr_t reference_va, std::vector<unsigned 
 }
 
 static bool native_reference_calls(std::vector<NativeCall> &calls, uintptr_t origin) {
+#ifdef _WIN32
+    // Convert reviewed rel32 pairs before the reference image's identity
+    // fast path. Individual RVAs and inline signatures stay reference-only.
+    struct CallAlias { uintptr_t site, target, reference_site, reference_target; };
+    static constexpr CallAlias aliases[] = {
+#include "native_pe_call_aliases.inc"
+    };
+    if (!origin) for (auto &call : calls) {
+        if (!call.inline_original.empty()) continue;
+        for (const auto &alias : aliases) {
+            if (call.va != alias.site || call.target != alias.target) continue;
+            call.va = alias.reference_site;
+            call.target = alias.reference_target;
+            break;
+        }
+    }
+#endif
     if (!native_reference_relocated()) return true;
     uintptr_t native_origin = origin;
 #ifndef _WIN32
