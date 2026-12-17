@@ -49,6 +49,23 @@ function Get-WindowsCatalogHash([string] $root) {
                 }
             }
         }
+        # The expanded UI table stores paired Steam/Classic addresses followed
+        # by a variable number of (reference, length) spans in each block.
+        $source = [IO.File]::ReadAllText((Join-Path $root 'src/native_pe_ui_bindings.inc'))
+        $table = [regex]::Match($source, '(?s)kExpandedUiBindings\[\] = \{(.*?)\};')
+        if (-not $table.Success) { throw 'Missing expanded UI bindings in native_pe_ui_bindings.inc' }
+        $entries = [regex]::Replace($table.Groups[1].Value, '//[^\r\n]*', '')
+        $blockPattern = '\{\s*(0x[\da-fA-F]+),\s*(0x[\da-fA-F]+),\s*\{((?:[^{}]|\{[^{}]*\})*)\}\s*\}'
+        foreach ($block in [regex]::Matches($entries, $blockPattern)) {
+            $spans = [regex]::Matches($block.Groups[3].Value, '\{\s*(0x[\da-fA-F]+),\s*(\d+)\s*\}')
+            $writer.Write([uint32]$block.Groups[1].Value)
+            $writer.Write([uint32]$block.Groups[2].Value)
+            $writer.Write([uint32]$spans.Count)
+            foreach ($span in $spans) {
+                $writer.Write([uint32]$span.Groups[1].Value)
+                $writer.Write([uint32]$span.Groups[2].Value)
+            }
+        }
         $resolver = [IO.File]::ReadAllText((Join-Path $root 'src/native_pe_resolver.h'))
         $types = [regex]::Match($resolver, '(?s)kSupplementalVtableTypes\[\] = \{(.*?)\};')
         if (-not $types.Success) { throw 'Missing supplemental vtable types in native_pe_resolver.h' }
