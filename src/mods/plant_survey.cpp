@@ -62,13 +62,15 @@ Bits flags_at(Address at) {
     return result;
 }
 
-// Public df-structures symbol tables for the four supported Windows images.
+// Primary MSVC tables for grass events, farm plots, seeds and recipe items.
 struct Tables { uint32_t stamp, grass, farm, seed, reagent, product; };
 constexpr Tables profiles[] = {
     {0x6A70A6D9,0x16518c0,0x1653d80,0x16d06e0,0x17374d0,0x17374a0},
     {0x6A70B91C,0x164ca30,0x164f270,0x16cb548,0x1731df8,0x1731dc8},
     {0x6AEA05A1,0x1672558,0x1673de0,0x16eeb10,0x1757838,0x1757808},
-    {0x6AEA11A5,0x166d428,0x166e990,0x16e9968,0x17520f8,0x17520c8}
+    {0x6AEA11A5,0x166d428,0x166e990,0x16e9968,0x17520f8,0x17520c8},
+    {0x6B22816C,0x1677870,0x16790c0,0x16f3da8,0x175cb78,0x175cb48},
+    {0x6B22898E,0x1671610,0x1672e60,0x16edb68,0x1756890,0x1756860}
 };
 struct Position { int16_t x,y,z; };
 struct Count { uint64_t total = 0, surface = 0; };

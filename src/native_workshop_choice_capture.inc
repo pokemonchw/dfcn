@@ -16,14 +16,13 @@ static const NativeWorkshopChoiceSites &native_workshop_choice_sites(uintptr_t b
             std::memcpy(&offset, instruction.data() + 1, sizeof(offset));
             return static_cast<intptr_t>(site) + offset;
         };
+        const auto origin = native_sheet_draw_origin();
         const std::array candidates{
             NativeWorkshopChoiceSites{native_pe_address(base, 0x185443),
                 native_pe_address(base, 0x185597), native_pe_address(base, 0x185690),
                 native_pe_address(base, 0x1853c2)},
-            NativeWorkshopChoiceSites{base + 0x186ae3, base + 0x186c37,
-                base + 0x186d30, base + 0x186a62},
-            NativeWorkshopChoiceSites{base + 0x186a73, base + 0x186bc7,
-                base + 0x186cc0, base + 0x1869f2},
+            origin ? NativeWorkshopChoiceSites{origin + 0x185443, origin + 0x185597,
+                origin + 0x185690, origin + 0x1853c2} : NativeWorkshopChoiceSites{},
         };
         // The three addst sites identify the fields independently of the
         // pre-draw resize, which is only used by shortened titles.

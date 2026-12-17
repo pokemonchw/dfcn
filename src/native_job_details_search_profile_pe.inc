@@ -214,54 +214,69 @@ static bool resolve_native_job_details_search_profile_pe(NativeJobDetailsSearchP
         }}}
     };
     if (native_pe_5317()) {
-        const bool classic_5317 = native_pe_classic_5317();
-        // The new clothing selector builds its complete caption through the
-        // native race-name helper. Its query is RBP-1 and caption is RBP-21.
-        // Each signature ends before its separately bound fold/find call;
-        // the reference catalog keeps the older, longer extents for 53.16.
+        // The selector constructs the race caption at RBP-21 and keeps its
+        // query at RBP-1. Only the RIP operands differ between these images.
+        struct ClothingTargets {
+            uint32_t selector, clear, copy, construct, race_name, find;
+        };
+        static constexpr ClothingTargets audio_layout[] = {
+            {.selector = 0x18c3bd0, .clear = 0x708c0, .copy = 0x70c00,
+             .construct = 0x70cc0, .race_name = 0xabd670, .find = 0xe2820},
+            {.selector = 0x18bdba0, .clear = 0x70850, .copy = 0x70b90,
+             .construct = 0x70c50, .race_name = 0xaba4d0, .find = 0xe27b0},
+        };
+        static constexpr ClothingTargets expanded_layout[] = {
+            {.selector = 0x18c9b00, .clear = 0x70850, .copy = 0x70b90,
+             .construct = 0x70c50, .race_name = 0xac03a0, .find = 0xe27b0},
+            {.selector = 0x18c2ad0, .clear = 0x707d0, .copy = 0x70b10,
+             .construct = 0x70bd0, .race_name = 0xabd1e0, .find = 0xe2730},
+        };
+        const auto &target = (native_pe_expanded_ui() ? expanded_layout : audio_layout)[native_pe_classic()];
+        const auto rel32 = [](std::vector<unsigned char> &bytes, uintptr_t site,
+                              size_t offset, uint32_t address) {
+            const auto displacement = static_cast<uint32_t>(address - site - offset - 4);
+            std::memcpy(bytes.data() + offset, &displacement, sizeof(displacement));
+        };
         for (auto &signature : bindings[0].signatures) {
-            if (signature.offset == 0x8b9daf || signature.offset == 0x8b9e3a ||
-                signature.offset == 0x8b9e99) signature.bytes_are_native = true;
-            if (signature.offset == 0x8b9daf) signature.bytes = {
-                0x48,0x8d,0x0d,0x76,0x06,0xff,0x00,0xe8,0x61,0xd3,0x79,0xff,0x45,0x33,0xe4,0x44,
-                0x89,0x25,0x97,0x06,0xff,0x00,0x44,0x88,0x25,0x94,0x06,0xff,0x00,0x4c,0x39,0x25,
-                0xa1,0x06,0xff,0x00,0x0f,0x84,0xb1,0x00,0x00,0x00,0x48,0x8d,0x15,0x84,0x06,0xff,
-                0x00,0x48,0x8d,0x4d,0xff,0xe8,0x73,0xd6,0x79,0xff,0x90,0x48,0x8d,0x4d,0xff
-            };
-            else if (signature.offset == 0x8b9e3a) signature.bytes = {
-                0x48,0x8d,0x4d,0xdf,0xe8,0xf4,0xd6,0x79,0xff,0x90,0x41,0xb9,0xff,0xff,0xff,0xff,
-                0x41,0xb0,0x01,0x48,0x8d,0x55,0xdf,0x0f,0xb7,0x0b,0xe8,0x8e,0xa0,0x1e,0x00,0x48,
-                0x8d,0x4d,0xdf
-            };
-            else if (signature.offset == 0x8b9e99) signature.bytes = {
-                0x45,0x33,0xc0,0x48,0x8d,0x55,0xff,0x48,0x8d,0x4d,0xdf
-            };
-            // The register/stack layout is shared, but these complete native
-            // signatures carry edition-specific RIP and CALL operands.
-            if (classic_5317 && signature.offset == 0x8b9daf) signature.bytes = {
-                0x48,0x8d,0x0d,0xe6,0xcf,0xfe,0x00,0xe8,0x91,0xfc,0x79,0xff,0x45,0x33,0xe4,0x44,
-                0x89,0x25,0x07,0xd0,0xfe,0x00,0x44,0x88,0x25,0x04,0xd0,0xfe,0x00,0x4c,0x39,0x25,
-                0x11,0xd0,0xfe,0x00,0x0f,0x84,0xb1,0x00,0x00,0x00,0x48,0x8d,0x15,0xf4,0xcf,0xfe,
-                0x00,0x48,0x8d,0x4d,0xff,0xe8,0xa3,0xff,0x79,0xff,0x90,0x48,0x8d,0x4d,0xff
-            };
-            else if (classic_5317 && signature.offset == 0x8b9e3a) signature.bytes = {
-                0x48,0x8d,0x4d,0xdf,0xe8,0x24,0x00,0x7a,0xff,0x90,0x41,0xb9,0xff,0xff,0xff,0xff,
-                0x41,0xb0,0x01,0x48,0x8d,0x55,0xdf,0x0f,0xb7,0x0b,0xe8,0x8e,0x98,0x1e,0x00,0x48,
-                0x8d,0x4d,0xdf
-            };
+            const auto site = native_pe_rva(signature.offset);
+            auto &bytes = signature.bytes;
+            if (signature.offset == 0x8b9daf) {
+                bytes = {
+                    0x48,0x8d,0x0d,0,0,0,0,0xe8,0,0,0,0,0x45,0x33,0xe4,0x44,
+                    0x89,0x25,0,0,0,0,0x44,0x88,0x25,0,0,0,0,0x4c,0x39,0x25,
+                    0,0,0,0,0x0f,0x84,0xb1,0x00,0x00,0x00,0x48,0x8d,0x15,0,0,0,
+                    0,0x48,0x8d,0x4d,0xff,0xe8,0,0,0,0,0x90,0x48,0x8d,0x4d,0xff
+                };
+                rel32(bytes, site, 3, target.selector);
+                rel32(bytes, site, 8, target.clear);
+                rel32(bytes, site, 18, target.selector + 0x30);
+                rel32(bytes, site, 25, target.selector + 0x34);
+                rel32(bytes, site, 32, target.selector + 0x48);
+                rel32(bytes, site, 45, target.selector + 0x38);
+                rel32(bytes, site, 54, target.copy);
+            } else if (signature.offset == 0x8b9e3a) {
+                bytes = {
+                    0x48,0x8d,0x4d,0xdf,0xe8,0,0,0,0,0x90,0x41,0xb9,0xff,0xff,0xff,0xff,
+                    0x41,0xb0,0x01,0x48,0x8d,0x55,0xdf,0x0f,0xb7,0x0b,0xe8,0,0,0,0,0x48,
+                    0x8d,0x4d,0xdf
+                };
+                rel32(bytes, site, 5, target.construct);
+                rel32(bytes, site, 27, target.race_name);
+            } else if (signature.offset == 0x8b9e99) {
+                bytes = {0x45,0x33,0xc0,0x48,0x8d,0x55,0xff,0x48,0x8d,0x4d,0xdf};
+            } else continue;
+            signature.bytes_are_native = true;
         }
         for (auto &call : bindings[0].profile.calls) {
             if (call.va == 0x8b9e94) call.prefix = {0x48,0x8d,0x55,0xff};
             else if (call.va == 0x8b9ec0) {
-                // This exact-digest CALL targets the new NativeString wrapper,
-                // not the C-string helper used by the other selectors.
+                // NativeString::find takes a string object here.
                 call.target = 0;
                 call.wrapper = reinterpret_cast<const void *>(
                     &capture_native_job_details_search_clothing_find_5317);
                 call.prefix.clear();
-                call.inline_original = classic_5317
-                    ? std::vector<unsigned char>{0xe8,0x55,0x1b,0x81,0xff}
-                    : std::vector<unsigned char>{0xe8,0x25,0xf2,0x80,0xff};
+                call.inline_original = {0xe8,0,0,0,0};
+                rel32(call.inline_original, native_pe_rva(call.va), 1, target.find);
             }
         }
     }

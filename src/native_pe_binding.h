@@ -20,6 +20,30 @@ inline bool native_pe_5317() {
     return state.complete && state.ui_settings_tail_shift == 8;
 }
 inline bool native_pe_classic_5317() { return native_pe_edition() == 4; }
+// Each interface set gains one 4x3 squad icon and three 3x3 assignment
+// icons. The active set and both saved sets precede the viewport textures.
+// The next pointer-aligned group also absorbs four bytes of padding.
+namespace native_pe_skins {
+inline constexpr size_t squad = sizeof(int32_t[4][3]);
+inline constexpr size_t set_growth = squad + sizeof(int32_t[3][3][3]);
+inline constexpr size_t viewport_growth = 3 * set_growth;
+inline constexpr size_t aligned_growth =
+    (viewport_growth + alignof(uintptr_t) - 1) & ~(alignof(uintptr_t) - 1);
+}
+inline bool native_pe_expanded_ui() {
+    // Both caches retain the atlas field and its owner. Their relative
+    // position distinguishes the extra squad and display-assignment skins
+    // independently of the media-settings layout and the distribution.
+    static const bool expanded = [] {
+        const auto &state = pe_runtime::state();
+        if (!state.complete || !state.ui_settings_tail_shift) return false;
+        constexpr uint32_t gps = 0x264a3f0, atlas_field = 0x2655e90;
+        const auto base = pe_runtime::resolve(state.ranges, gps);
+        return base && pe_runtime::resolve(state.ranges, atlas_field) ==
+            base + (atlas_field - gps) + native_pe_skins::set_growth;
+    }();
+    return expanded;
+}
 inline size_t native_pe_init_field_offset(size_t reference) {
     const auto &state = pe_runtime::state();
     // Two inserted volume fields split media into a +4 span and a +8

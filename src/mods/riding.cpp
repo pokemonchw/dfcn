@@ -18,12 +18,33 @@
 #include <SDL2/SDL.h>
 
 namespace {
-// DF 53.16 Steam, Windows x64. Coordinates are MSVC game coordinates,
-// independent of the compiler used for this DLL. No game STL construction.
-// actionst dispatch: 14f3c00; cases 116/117/118 at 14f58cb/14f5565/14f56a5.
-// Case 117 allocates unit_move_mountst through DF; case 118 chooses a legal
-// dismount square and queues unit_move_dismountst through the same allocator.
-constexpr uintptr_t action_rva = 0x14f3c00;
+// Windows x64 game coordinates. Keep the renderer, native pathfinder and
+// action dispatcher together since their displacements vary independently.
+struct RidingImage {
+    uint32_t timestamp, size;
+    uint32_t action, draw, reach, adjacent, follow;
+    uint32_t speed, skill, attributes, flight, permissions, destination, path, destroy;
+    uint32_t projection_call, project, counts, count_base, hidden;
+    uint32_t enabler, raw_texture, add_texture, invalidate_texture;
+};
+constexpr RidingImage riding_images[] = {
+    {0x6a70a6d9, 0x2711000,
+     0x14f3c00, 0x13962f0, 0x13a4910, 0x144ca60, 0x138c120,
+     0x1334c10, 0x133baf0, 0x13d5020, 0x7e0610, 0x1348060, 0x13a4710, 0xdaa660, 0x6f7b0,
+     0xea2ecd, 0xaf10e0, 0x2159090, 0x189c228, 0x137bd50,
+     0x2390290, 0x131cf80, 0x131d350, 0x14d710},
+    {0x6b22816c, 0x273b000,
+     0x1511390, 0x13b2890, 0x13c0eb0, 0x146a1f0, 0x13a86c0,
+     0x1351130, 0x1358010, 0x13f1ca0, 0x7fc7a0, 0x1364610, 0x13c0cb0, 0xdc57f0, 0x70d70,
+     0xebe24d, 0xb0dc10, 0x219a500, 0x18c4264, 0x1398300,
+     0x23b90f0, 0x13394a0, 0x1339870, 0x14ee70},
+    {0x6b22898e, 0x2733000,
+     0x150c0c0, 0x13ad5c0, 0x13bbbe0, 0x1464f20, 0x13a33f0,
+     0x134be60, 0x1352d40, 0x13ec9d0, 0x7f9df0, 0x135f340, 0x13bb9e0, 0xdc0520, 0x70cf0,
+     0xeb8f7d, 0xb0aa10, 0x217acd0, 0x18bd22c, 0x1393030,
+     0x23b1fc0, 0x13341d0, 0x13345a0, 0x14edf0},
+};
+RidingImage image{};
 constexpr uint32_t rider_bit = 1u << 9, ridden_bit = 1u << 24;
 constexpr uint32_t tame_bit = 1u << 26;
 constexpr uint32_t unavailable1 = (1u << 1) | (1u << 8) | (1u << 16) |
@@ -569,53 +590,60 @@ bool initialize(const DfcnRidingHost *h,const char *path) noexcept {
         host=*h; storage=std::filesystem::path(reinterpret_cast<const char8_t *>(path));
         supported=false; hooked=false;
         const auto pe=field<uint32_t>(host.image,0x3c);
-        if (!pe || pe>0x1000 || field<uint32_t>(host.image+pe,0)!=0x4550 ||
-                field<uint32_t>(host.image+pe,8)!=0x6a70a6d9 ||
-                field<uint32_t>(host.image+pe,24+56)!=0x02711000) return true;
+        if (!pe || pe>0x1000 || field<uint32_t>(host.image+pe,0)!=0x4550) return true;
+        const auto timestamp=field<uint32_t>(host.image+pe,8);
+        const auto size=field<uint32_t>(host.image+pe,24+56);
+        image={};
+        for (const auto &candidate : riding_images)
+            if (candidate.timestamp==timestamp && candidate.size==size) image=candidate;
+        if (!image.action) return true;
         const std::array<unsigned char,16> prefix{
             0x48,0x89,0x5c,0x24,0x20,0x55,0x56,0x57,0x41,0x54,0x41,0x55,0x41,0x56,0x41,0x57};
         std::array<unsigned char,16> actual{};
-        if (!read(host.image+action_rva,actual) || actual!=prefix) return true;
+        if (!read(host.image+image.action,actual) || actual!=prefix) return true;
         const std::array<unsigned char,16> draw_prefix{
             0x48,0x89,0x5c,0x24,0x18,0x55,0x56,0x57,0x41,0x54,0x41,0x55,0x41,0x56,0x41,0x57};
-        if (!read(host.image+draw_rva,actual) || actual!=draw_prefix) return true;
+        if (!read(host.image+image.draw,actual) || actual!=draw_prefix) return true;
         const std::array<std::pair<uintptr_t,std::array<unsigned char,16>>,9> services{{
-            {0x1334c10,{0x4c,0x89,0x4c,0x24,0x20,0x88,0x54,0x24,0x10,0x53,0x56,0x41,0x56,0x48,0x83,0xec}},
-            {0x133baf0,{0x48,0x89,0x5c,0x24,0x08,0x57,0x48,0x83,0xec,0x50,0x48,0x8b,0xd9,0x0f,0xbf,0xfa}},
-            {0x13d5020,{0x4c,0x8b,0xdc,0x49,0x89,0x5b,0x08,0x57,0x48,0x83,0xec,0x60,0x48,0x8b,0xf9,0x4d}},
-            {reach_rva,{0x40,0x53,0x56,0x41,0x54,0x41,0x56,0x41,0x57,0x48,0x83,0xec,0x40,0xf7,0x81,0x18}},
-            {0x7e0610,{0x40,0x57,0x48,0x83,0xec,0x20,0x83,0xb9,0x80,0x12,0x00,0x00,0x02,0x48,0x8b,0xf9}},
-            {0x1348060,{0x88,0x54,0x24,0x10,0x56,0x41,0x55,0x48,0x81,0xec,0x88,0x00,0x00,0x00,0xf7,0x81}},
-            {0x13a4710,{0x48,0x89,0x74,0x24,0x20,0x41,0x54,0x41,0x56,0x41,0x57,0x48,0x83,0xec,0x40,0x80}},
-            {0xdaa660,{0x66,0x44,0x89,0x4c,0x24,0x20,0x66,0x44,0x89,0x44,0x24,0x18,0x66,0x89,0x54,0x24}},
-            {0x6f7b0,{0x40,0x53,0x48,0x83,0xec,0x20,0x48,0x8b,0xd9,0x48,0x8b,0x09,0x48,0x85,0xc9,0x74}}
+            {image.speed,{0x4c,0x89,0x4c,0x24,0x20,0x88,0x54,0x24,0x10,0x53,0x56,0x41,0x56,0x48,0x83,0xec}},
+            {image.skill,{0x48,0x89,0x5c,0x24,0x08,0x57,0x48,0x83,0xec,0x50,0x48,0x8b,0xd9,0x0f,0xbf,0xfa}},
+            {image.attributes,{0x4c,0x8b,0xdc,0x49,0x89,0x5b,0x08,0x57,0x48,0x83,0xec,0x60,0x48,0x8b,0xf9,0x4d}},
+            {image.reach,{0x40,0x53,0x56,0x41,0x54,0x41,0x56,0x41,0x57,0x48,0x83,0xec,0x40,0xf7,0x81,0x18}},
+            {image.flight,{0x40,0x57,0x48,0x83,0xec,0x20,0x83,0xb9,0x80,0x12,0x00,0x00,0x02,0x48,0x8b,0xf9}},
+            {image.permissions,{0x88,0x54,0x24,0x10,0x56,0x41,0x55,0x48,0x81,0xec,0x88,0x00,0x00,0x00,0xf7,0x81}},
+            {image.destination,{0x48,0x89,0x74,0x24,0x20,0x41,0x54,0x41,0x56,0x41,0x57,0x48,0x83,0xec,0x40,0x80}},
+            {image.path,{0x66,0x44,0x89,0x4c,0x24,0x20,0x66,0x44,0x89,0x44,0x24,0x18,0x66,0x89,0x54,0x24}},
+            {image.destroy,{0x40,0x53,0x48,0x83,0xec,0x20,0x48,0x8b,0xd9,0x48,0x8b,0x09,0x48,0x85,0xc9,0x74}}
         }};
         for (const auto &[rva,bytes] : services)
             if (!read(host.image+rva,actual) || actual!=bytes) return true;
         // The projection call, its saved current-unit argument, and the
         // downstream two-unit cycle branch must match before host attachment.
-        const std::array<unsigned char,16> tile_prefix{
-            0xe8,0x0e,0xe2,0xc4,0xff,0x49,0x63,0x45,0x20,0x49,0x63,0x4d,0x1c,0x44,0x8b,0x0d};
-        if (!read(host.image+0xea2ecd,actual) || actual!=tile_prefix ||
-                field<uint32_t>(host.image+0xea2ea0,0)!=0x98458b48 ||
-                field<uint16_t>(host.image+0xea2efc,0)!=0x4f7e) return true;
-        can_reach=reinterpret_cast<Reach>(host.image+0x13a4910);
-        adjacent=reinterpret_cast<Adjacent>(host.image+0x144ca60);
-        set_following=reinterpret_cast<SetFollowing>(host.image+0x138c120);
-        effective_speed=reinterpret_cast<EffectiveSpeed>(host.image+0x1334c10);
-        practice_skill=reinterpret_cast<PracticeSkill>(host.image+0x133baf0);
-        practice_attributes=reinterpret_cast<PracticeSkill>(host.image+0x13d5020);
-        flight_capability=reinterpret_cast<FlightCapability>(host.image+0x7e0610);
-        path_permissions=reinterpret_cast<PathPermissions>(host.image+0x1348060);
-        destination_allowed=reinterpret_cast<DfcnRidingReach>(host.image+0x13a4710);
-        native_find_path=reinterpret_cast<NativeFindPath>(host.image+0xdaa660);
-        destroy_path_vector=reinterpret_cast<DestroyPathVector>(host.image+0x6f7b0);
+        std::array<unsigned char,16> tile_prefix{
+            0xe8,0,0,0,0,0x49,0x63,0x45,0x20,0x49,0x63,0x4d,0x1c,0x44,0x8b,0x0d};
+        const uint32_t displacement=image.project-(image.projection_call+5);
+        std::memcpy(tile_prefix.data()+1,&displacement,sizeof(displacement));
+        const auto tile=host.image+image.projection_call;
+        if (!read(tile,actual) || actual!=tile_prefix ||
+                field<uint32_t>(tile-0x2d,0)!=0x98458b48 ||
+                field<uint16_t>(tile+0x2f,0)!=0x4f7e) return true;
+        can_reach=reinterpret_cast<Reach>(host.image+image.reach);
+        adjacent=reinterpret_cast<Adjacent>(host.image+image.adjacent);
+        set_following=reinterpret_cast<SetFollowing>(host.image+image.follow);
+        effective_speed=reinterpret_cast<EffectiveSpeed>(host.image+image.speed);
+        practice_skill=reinterpret_cast<PracticeSkill>(host.image+image.skill);
+        practice_attributes=reinterpret_cast<PracticeSkill>(host.image+image.attributes);
+        flight_capability=reinterpret_cast<FlightCapability>(host.image+image.flight);
+        path_permissions=reinterpret_cast<PathPermissions>(host.image+image.permissions);
+        destination_allowed=reinterpret_cast<DfcnRidingReach>(host.image+image.destination);
+        native_find_path=reinterpret_cast<NativeFindPath>(host.image+image.path);
+        destroy_path_vector=reinterpret_cast<DestroyPathVector>(host.image+image.destroy);
         supported=true; return true;
     } catch (...) { return false; }
 }
-uintptr_t action_entry() noexcept { return supported ? host.image+action_rva : 0; }
-uintptr_t draw_entry() noexcept { return supported ? host.image+draw_rva : 0; }
-uintptr_t reach_entry() noexcept { return supported ? host.image+reach_rva : 0; }
+uintptr_t action_entry() noexcept { return supported ? host.image+image.action : 0; }
+uintptr_t draw_entry() noexcept { return supported ? host.image+image.draw : 0; }
+uintptr_t reach_entry() noexcept { return supported ? host.image+image.reach : 0; }
 void hook_state(bool value) noexcept { hooked=value; }
 void shutdown() noexcept {
     render_shutdown();

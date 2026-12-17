@@ -37,13 +37,15 @@ static std::optional<NativeFortressZoneCaption> capture_native_fortress_zone_cap
     using Kind = NativeFortressZoneCaption::Kind;
     // This literal is drawn only by the selected location's Hospital
     // (getType() == 13) branch. The same location that supplied the name
-    // one row above is still at rbp-0x70; this string is at rbp+0x1ad0.
+    // one row above is still at rbp-0x70. The larger placement frame
+    // moved this string from rbp+0x1ad0 to rbp+0x1b00 in both PE editions.
     if (caller == native_reference_address(base, 0x3e9b32)) {
         NativeFortressZoneCaption caption{Kind::LocationDescription, false};
         caption.detail = true;
         uintptr_t location = 0;
         NativeHistoryName name;
-        if (source >= 0x1b40 && native_history_copy(source - 0x1b40, location) &&
+        const uintptr_t location_offset = native_pe_expanded_ui() ? 0x1b70 : 0x1b40;
+        if (source >= location_offset && native_history_copy(source - location_offset, location) &&
                 location && capture_native_history_name(base, native_history_object_member(
                     location, "abstract_building_hospitalst", "name.first_name"), name) && name.has_name)
             caption.location_name = std::make_shared<const NativeHistoryName>(std::move(name));
@@ -103,11 +105,13 @@ static std::optional<NativeFortressZoneCaption> capture_native_fortress_zone_cap
     if (detail_location) {
         // The selected-zone card keeps its original zone at rbp-0x78 and
         // its resolved location at rbp-0x70. Both complete fields use the
-        // same string at rbp+0x1a10 before the shared resize hook shortens it.
+        // same string at rbp+0x1a10 or rbp+0x1a40 before the resize hook.
+        const uintptr_t location_offset = native_pe_expanded_ui() ? 0x1ab0 : 0x1a80;
+        const uintptr_t building_offset = location_offset + sizeof(uintptr_t);
         uintptr_t building = 0, location = 0;
-        if (source < 0x1a88 || !native_history_copy(source - 0x1a88, building) ||
+        if (source < building_offset || !native_history_copy(source - building_offset, building) ||
                 !current_building(building) ||
-                !native_history_copy(source - 0x1a80, location) || !location)
+                !native_history_copy(source - location_offset, location) || !location)
             return std::nullopt;
         int32_t site_id = -1, location_id = -1;
         if (!native_history_copy(building + 0x114, site_id) || site_id < 0 ||

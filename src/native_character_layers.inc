@@ -52,17 +52,29 @@ static bool native_character_inventory_page(const graphicst *graphics) noexcept 
 }
 
 #ifdef _WIN32
+// The header, expulsion dialog, inventory and workshop picker are branches
+// of the same sheet renderer. Its draw offsets are relative to the original
+// Steam renderer, including calls outside the startup address catalog.
+static uintptr_t native_sheet_draw_origin() {
+    static const uintptr_t origin = []() -> uintptr_t {
+        const auto base = native_history_profile_base();
+        if (!base) return 0;
+        if (native_pe_expanded_ui()) return base + (native_pe_classic() ? 0x16e0 : 0x1760);
+        if (native_pe_5317()) return base + (native_pe_classic() ? 0x1630 : 0x16a0);
+        if (native_pe_edition() == 1) return base;
+        if (native_pe_edition() == 2) return base - 0x70;
+        return 0;
+    }();
+    return origin;
+}
+
 static std::optional<NativeUnitInventoryCaption> native_character_inventory_caption(
         const graphicst &gps, uintptr_t source, uintptr_t caller) {
     if (g_native_character_active_sub_tab != 1) return std::nullopt;
-    const auto base = native_history_profile_base();
-    const auto edition = native_pe_edition();
-    if (!base || !edition || caller < base || (edition > 2 && !native_pe_5317()))
-        return std::nullopt;
-    // The Items arm retains the same locals on the two 53.16 and two
-    // 53.17 PEs. Each addst return identifies one field of the live record.
-    const uintptr_t rva = caller - base + (native_pe_classic() ? 0x70 : 0)
-        - (edition > 2 ? 0x16a0 : 0);
+    const auto origin = native_sheet_draw_origin();
+    if (!origin || caller < origin) return std::nullopt;
+    // Each addst return identifies one field of the live record.
+    const uintptr_t rva = caller - origin;
     using Field = NativeUnitInventoryField;
     Field field;
     size_t string_slot, record_slot;

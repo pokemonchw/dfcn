@@ -2942,7 +2942,7 @@ class NativeTooltipPageScope {
     // destructors and could release resources belonging to the renderer.
     struct View {
         alignas(graphicst) std::array<unsigned char, sizeof(graphicst)> bytes;
-        explicit View(const graphicst &source) { std::memcpy(bytes.data(), &source, bytes.size()); }
+        explicit View(const graphicst &source) { native_copy_graphics_header(bytes.data(), source); }
         graphicst *get() { return reinterpret_cast<graphicst *>(bytes.data()); }
     };
 public:

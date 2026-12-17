@@ -1,4 +1,6 @@
 # Local high-priority fixes; data-only edits do not require a rebuild.
+Announcements show oldest first	优先显示较早的公告	w
+
 # Complete audio slider captions keep the mode and percentage in one label.
 UI Volume (Fortress): {d}%	界面音量(要塞):{d}%	wt
 UI Volume (Adventure): {d}%	界面音量(冒险):{d}%	wt

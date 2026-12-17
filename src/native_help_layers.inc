@@ -45,7 +45,7 @@ public:
         if (!enabled || !source || (active_ && source == active_->graphics())) return;
         header_.reset(new (std::nothrow) Header);
         if (!header_) return;
-        std::memcpy(header_->bytes.data(), source, header_->bytes.size());
+        native_copy_graphics_header(header_->bytes.data(), *source);
         if (detach_map) native_ui_detach_map_output(*graphics());
         owner_ = &owner;
         original_ = owner.bind_render_graphics(graphics());
@@ -88,7 +88,7 @@ struct NativeUiLayerGrid {
         dimx = source.dimx; dimy = source.dimy;
         const size_t count = static_cast<size_t>(dimx) * dimy;
         refresh.resize(count);
-        std::memcpy(view.data(), &source, view.size());
+        native_copy_graphics_header(view.data(), source);
         auto &gps = *graphics();
         for (auto &plane : planes) {
             plane.screen.resize(count * 8);

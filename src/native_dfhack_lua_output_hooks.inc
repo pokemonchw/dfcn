@@ -610,6 +610,7 @@ static bool native_dfhack_bind_lua_output(HMODULE module) {
         {0xa60890, {0x3a9200, 0x3a9310, 0x3a9440, 0x3a94e0, 0x3a95a0}}, // 53.16-r3
         {0xb94000, {0x3c18b0, 0x3c19c0, 0x3c1af0, 0x3c1b90, 0x3c1c50}}, // 53.17-r1
         {0xb97010, {0x3c1ec0, 0x3c1fd0, 0x3c2100, 0x3c21a0, 0x3c2260}},
+        {0xb97050, {0x3c3e30, 0x3c3f40, 0x3c4070, 0x3c4110, 0x3c41d0}},
     };
     const auto *println = native_dfhack_lua_producer(base, names, registrations);
     if (!println) return false;

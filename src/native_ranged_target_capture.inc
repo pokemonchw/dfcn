@@ -128,9 +128,13 @@ static void append_native_ranged_target_calls(uintptr_t base, std::vector<Native
         {0x89db90, 0x8bdfc0, 0x8bec70, 0x8bf5a0, 0x8bfc00, 0x1346d40},
         {0x89b1f0, 0x8bb620, 0x8bc2d0, 0x8bcc00, 0x8bd260, 0x1341a90},
     };
+    constexpr NativeRangedTargetOwners updated[]{
+        {0x8a0580, 0x8c09b0, 0x8c1660, 0x8c1f90, 0x8c25f0, 0x134a950},
+        {0x89dbd0, 0x8be000, 0x8becb0, 0x8bf5e0, 0x8bfc40, 0x1345680},
+    };
     const unsigned edition = native_pe_edition();
     if (!edition || edition > std::size(owners) || (edition > 2 && !native_pe_5317())) return;
-    const auto &rva = owners[edition - 1];
+    const auto &rva = native_pe_expanded_ui() ? updated[native_pe_classic()] : owners[edition - 1];
     g_ranged_owners = {base + rva.chooser, base + rva.shoot_unit, base + rva.shoot_tile,
         base + rva.throw_unit, base + rva.throw_tile, base + rva.unit_reference};
     // RCX is the selected option. Replay lea rdx,[rbp-80h] and supply

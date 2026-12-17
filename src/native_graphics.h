@@ -1,6 +1,8 @@
 #pragma once
 #include <cstddef>
 #include <cstdint>
+#include <cstring>
+#include <iterator>
 #include <vector>
 
 namespace dfcn {
@@ -57,13 +59,70 @@ bool native_ui_top_layer_at(const Graphics &gps, std::size_t at) {
         (cell[0] != ' ' || cell[4] != 0 || cell[5] != 0 || cell[6] != 0);
 }
 
+#ifdef _WIN32
+// The live atlas grew beyond the last field of the shared graphics view.
+// Pack its help and embark skins into their original slots in each detached
+// header. Only the executable's own object has the extended tail.
+inline constexpr std::size_t native_graphics_tail_offset = offsetof(graphicst, texpos_help_border);
+// Viewport texture IDs keep their live offsets in detached headers. These
+// are the operand ranges consumed by the tile and map-port renderers.
+inline std::size_t native_graphics_display_field(std::size_t reference) {
+    if (!native_pe_expanded_ui()) return reference;
+    if (reference >= 0x35958 && reference <= 0x3604c)
+        return reference + native_pe_skins::viewport_growth;
+    if ((reference >= 0x360ec && reference <= 0x363dc) ||
+            (reference >= 0x371e8 && reference <= 0x371ec) ||
+            (reference >= 0x3cd18 && reference <= 0x3ce04))
+        return reference + native_pe_skins::aligned_growth;
+    return reference;
+}
+inline const unsigned char *native_graphics_texture_tail(const graphicst &gps) {
+    const auto *bytes = reinterpret_cast<const unsigned char *>(&gps);
+    return bytes + native_graphics_tail_offset +
+        (native_pe_expanded_ui() && &gps == native_graphics_owner() ? native_pe_skins::aligned_growth : 0);
+}
+#endif
+
+inline void native_copy_graphics_header(void *destination, const graphicst &source) {
+#ifdef _WIN32
+    std::memcpy(destination, &source, native_graphics_tail_offset);
+    std::memcpy(static_cast<unsigned char *>(destination) + native_graphics_tail_offset,
+        native_graphics_texture_tail(source), sizeof(graphicst) - native_graphics_tail_offset);
+#else
+    std::memcpy(destination, &source, sizeof(graphicst));
+#endif
+}
+
 // Every supported native ABI must expose the shared UI texture fields.
 // A missing field is a build error instead of silently disabling captures,
 // button recognition or layout on one host.
+#ifdef _WIN32
+template <std::size_t Offset, typename Field>
+const Field &native_texture_field(const graphicst &gps, const Field &field) {
+    if constexpr (Offset >= native_graphics_tail_offset) {
+        return *reinterpret_cast<const Field *>(native_graphics_texture_tail(gps) +
+            (Offset - native_graphics_tail_offset));
+    } else if constexpr (Offset >= offsetof(graphicst, texpos_button_horizontal_option_active)) {
+        // IN_SQUAD adds one 4x3 skin. The three display assignment
+        // states add another three 3x3 skins after the trade controls.
+        constexpr std::size_t shift = Offset >= offsetof(graphicst, texpos_button_building_info)
+            ? native_pe_skins::set_growth : native_pe_skins::squad;
+        if (native_pe_expanded_ui())
+            return *reinterpret_cast<const Field *>(
+                reinterpret_cast<const unsigned char *>(&gps) + Offset + shift);
+    }
+    return field;
+}
+#define DFCN_TEXTURE_FIELD(name, storage) \
+template <typename Graphics> const auto &native_texture_##name(const Graphics &gps) { \
+    return native_texture_field<offsetof(Graphics, texpos_##name)>(gps, gps.texpos_##name); \
+}
+#else
 #define DFCN_TEXTURE_FIELD(name, storage) \
 template <typename Graphics> const auto &native_texture_##name(const Graphics &gps) { \
     return gps.texpos_##name; \
 }
+#endif
 DFCN_TEXTURE_FIELD(border_bottom, std::int32_t[3])
 DFCN_TEXTURE_FIELD(border_bottom_left, std::int32_t[4][3])
 DFCN_TEXTURE_FIELD(border_bottom_right, std::int32_t[4][3])
@@ -123,7 +182,29 @@ DFCN_TEXTURE_FIELD(scrollbar_center_scroller, std::int32_t[2])
 DFCN_TEXTURE_FIELD(scrollbar_center_scroller_hover, std::int32_t[2])
 DFCN_TEXTURE_FIELD(scrollbar_offcenter_scroller, std::int32_t[2][2])
 DFCN_TEXTURE_FIELD(scrollbar_offcenter_scroller_hover, std::int32_t[2][2])
+#ifdef _WIN32
+// Existing callers use the original button identities. Preserve those
+// indices and expose the extra icon at the end for complete atlas walks.
+struct NativeMainButtonSkins {
+    const graphicst &gps;
+    bool has_squad_icon;
+    std::size_t size() const { return std::size(gps.texpos_button_main) + has_squad_icon; }
+    const auto &operator[](std::size_t index) const {
+        constexpr std::size_t squad_icon = 404;
+        if (has_squad_icon && index >= squad_icon)
+            index = index == std::size(gps.texpos_button_main) ? squad_icon : index + 1;
+        using Skin = std::int32_t[4][3];
+        const auto *bytes = reinterpret_cast<const unsigned char *>(&gps);
+        return *reinterpret_cast<const Skin *>(bytes + offsetof(graphicst, texpos_button_main) +
+            index * sizeof(Skin));
+    }
+};
+inline NativeMainButtonSkins native_texture_button_main(const graphicst &gps) {
+    return {gps, native_pe_expanded_ui()};
+}
+#else
 DFCN_TEXTURE_FIELD(button_main, std::int32_t[715][4][3])
+#endif
 DFCN_TEXTURE_FIELD(tab, std::int32_t[5][3])
 DFCN_TEXTURE_FIELD(tab_selected, std::int32_t[5][3])
 DFCN_TEXTURE_FIELD(short_tab, std::int32_t[5][2])

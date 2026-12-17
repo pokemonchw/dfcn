@@ -84,7 +84,7 @@ static void capture_recenter_draw(NativeDrawnTextRow &row) {
             !native_history_copy(panel + 0xc, editing_index) || (editing && editing_index == index))
         return;
     const auto base = native_history_profile_base();
-    const auto slots = base + (native_pe_classic_5317() ? 0x23b5fe0 : 0x23bc0e0);
+    const auto slots = base + native_recenter_layout().slots;
     uintptr_t record = 0;
     if (index < 16) record = slots + 0x38 * index;
     else {
@@ -104,16 +104,14 @@ static bool install_recenter_follow_hooks() {
     if (!native_pe_5317()) return true;
     const uintptr_t base = native_history_profile_base();
     if (!base) return false;
-    const bool classic = native_pe_classic_5317();
-    const uintptr_t unit = classic ? 0x1344290 : 0x1349540;
-    const uintptr_t item = classic ? 0xc79f60 : 0xc7d140;
-    const uintptr_t shift = classic ? 0x70 : 0;
+    const auto &layout = native_recenter_layout();
+    const uintptr_t unit = layout.unit, item = layout.item;
     g_recenter_unit_name = reinterpret_cast<NativeUnitIdentityFormatFn>(base + unit);
     g_recenter_item_name = reinterpret_cast<NativeTradeItemNameFn>(base + item);
     return g_recenter_calls.install(base, {
-        {0x1dfb31 - shift, unit, reinterpret_cast<const void *>(&capture_recenter_unit<false>)},
-        {0x1dfb42 - shift, unit, reinterpret_cast<const void *>(&capture_recenter_unit<true>)},
-        {0x1df977 - shift, item, reinterpret_cast<const void *>(&capture_recenter_item<true>)},
-        {0x1df98e - shift, item, reinterpret_cast<const void *>(&capture_recenter_item<false>)},
+        {layout.renderer + 0xd11, unit, reinterpret_cast<const void *>(&capture_recenter_unit<false>)},
+        {layout.renderer + 0xd22, unit, reinterpret_cast<const void *>(&capture_recenter_unit<true>)},
+        {layout.renderer + 0xb57, item, reinterpret_cast<const void *>(&capture_recenter_item<true>)},
+        {layout.renderer + 0xb6e, item, reinterpret_cast<const void *>(&capture_recenter_item<false>)},
     }, "Recenter follow captions");
 }

@@ -786,7 +786,11 @@ static bool resolve_native_caption_profile(NativeCaptionProfile &profile) {
         {0x3b84db, {0xe8,0x80,0x14,0x72,0x00}, NativeLocationPickerField::DetailUnit},
     };
     for (const auto &site : detail_sites) {
-        profile.location_picker_fields.push_back({native_pe_address(profile.base, site.call + 5), site.field});
+        // The return belongs to this CALL even when the next instruction
+        // has no independent reference in the address table.
+        const auto call = native_pe_address(profile.base, site.call);
+        if (!call) return false;
+        profile.location_picker_fields.push_back({call + site.bytes.size(), site.field});
         profile.signatures.push_back({site.call,
             std::vector<unsigned char>(site.bytes.begin(), site.bytes.end())});
     }

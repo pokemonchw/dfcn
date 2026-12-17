@@ -181,6 +181,10 @@ static bool install_native_creature_name_sort() {
     // Native RVAs from the installed Steam and Classic images. The Creatures
     // object is the receiver of the native tab initializer in each image.
     constexpr NativeCreatureNameSortBinding bindings[] = {
+        {0x3d055e, 0x3e2181, 0x3d0cc0, 0x1449a50, 0x14531a0, 0x1441bf0,
+            0x18ce300, 0x17acd20, 0xc805f0},
+        {0x3cdeee, 0x3dfb11, 0x3ce650, 0x1444780, 0x144ded0, 0x143c920,
+            0x18c72d0, 0x17a64e0, 0xc7d3f0},
         {0x3cf90e, 0x3df761, 0x3d0030, 0x1445590, 0x144ec80, 0x143dee0,
             0x18c83d0, 0x17a7a30, 0xc7d140},
         {0x3cd2ae, 0x3dd101, 0x3cd9d0, 0x14402e0, 0x14499d0, 0x1438c30,
@@ -202,6 +206,9 @@ static bool install_native_creature_name_sort() {
         g_creature_sort_item_name = reinterpret_cast<decltype(g_creature_sort_item_name)>(address(binding.item_name));
         const auto select = reinterpret_cast<const void *>(&native_creature_select_sort);
         const std::vector<NativeCall> keyboard_calls{{binding.keyboard_select_call, binding.select, select}};
+        std::vector<unsigned char> mouse_jump{0xe9, 0, 0, 0, 0};
+        const int32_t delta = static_cast<int32_t>(binding.select - binding.mouse_select_jump - mouse_jump.size());
+        std::memcpy(mouse_jump.data() + 1, &delta, sizeof(delta));
 
         const bool installed = g_creature_roster_destroy.prepare(address(binding.roster_destroy),
                 {0x48,0x89,0x5c,0x24,0x08,0x48,0x89,0x74,0x24,0x10},
@@ -217,7 +224,7 @@ static bool install_native_creature_name_sort() {
             // both inputs latch the language and native initialization can
             // still select its default sort directly.
             g_creature_sort_mouse.prepare(address(binding.mouse_select_jump),
-                {0xe9,0x1d,0x07,0x00,0x00}, select, {{1, 5, base + binding.select}},
+                mouse_jump, select, {{1, 5, base + binding.select}},
                 native_creature_sort_label) &&
             g_creature_roster_destroy.install(native_creature_sort_label) &&
             g_creature_name_less.install(native_creature_sort_label) &&

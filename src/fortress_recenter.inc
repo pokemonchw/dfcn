@@ -1,24 +1,40 @@
-// PE 53.17 has the same renderer on both editions, offset by 0x70.
-// These are the return addresses of its addst calls in the Steam image.
+struct NativeRecenterLayout {
+    uintptr_t renderer, panel, slots, key_writer, unit, item;
+};
+
+static const NativeRecenterLayout &native_recenter_layout() {
+    static constexpr NativeRecenterLayout original[]{
+        {0x1dee20, 0x18c92c8, 0x23bc0e0, 0xc5123f, 0x1349540, 0xc7d140},
+        {0x1dedb0, 0x18c3298, 0x23b5fe0, 0xc4e05f, 0x1344290, 0xc79f60},
+    };
+    static constexpr NativeRecenterLayout updated[]{
+        {0x1def40, 0x18cf200, 0x23c2ac0, 0xc546ef, 0x134d150, 0xc805f0},
+        {0x1deec0, 0x18c81d0, 0x23bb990, 0xc514ef, 0x1347e80, 0xc7d3f0},
+    };
+    return native_pe_expanded_ui() ? updated[native_pe_classic()] : original[native_pe_classic()];
+}
+
+// Offsets of addst returns relative to the recenter renderer entry.
 enum class RecenterDraw : uintptr_t {
-    Other, Overwrite = 0x1df220, Clear = 0x1df2b2, Name = 0x1df61a,
-    Unassigned = 0x1df6ce, Item = 0x1dfa5b, Unit = 0x1dfbfe,
-    Zoom = 0x1dfc8a, Coordinates = 0x1dfeb6, Yes = 0x1dfff1,
-    No = 0x1e00d7, Hotkey = 0x1e0330, Add = 0x1e052a,
+    Other, Overwrite = 0x400, Clear = 0x492, Name = 0x7fa,
+    Unassigned = 0x8ae, Item = 0xc3b, Unit = 0xdde,
+    Zoom = 0xe6a, Coordinates = 0x1096, Yes = 0x11d1,
+    No = 0x12b7, Hotkey = 0x1510, Add = 0x170a,
 };
 
 static RecenterDraw recenter_draw(uintptr_t caller) {
     static const uintptr_t base = native_pe_5317() ? native_history_profile_base() : 0;
-    static const uintptr_t shift = native_pe_classic_5317() ? 0x70 : 0;
-    if (!base || caller < base) return RecenterDraw::Other;
-    const uintptr_t offset = caller - base + shift;
-    if (offset < 0x1df220 || offset > 0x1e052a) return RecenterDraw::Other;
+    static const uintptr_t renderer = base ? base + native_recenter_layout().renderer : 0;
+    if (!renderer || caller < renderer) return RecenterDraw::Other;
+    const uintptr_t offset = caller - renderer;
+    if (offset < uintptr_t(RecenterDraw::Overwrite) || offset > uintptr_t(RecenterDraw::Add))
+        return RecenterDraw::Other;
     return static_cast<RecenterDraw>(offset);
 }
 
 static uintptr_t recenter_panel_state() {
     static const uintptr_t base = native_pe_5317() ? native_history_profile_base() : 0;
-    static const uintptr_t panel = base ? base + (native_pe_classic_5317() ? 0x18c3298 : 0x18c92c8) : 0;
+    static const uintptr_t panel = base ? base + native_recenter_layout().panel : 0;
     return panel;
 }
 
@@ -28,7 +44,7 @@ void Overlay::append_recenter_rows(std::vector<std::string> &rows,
     if (!recenter_panel_state() || !native_history_copy(recenter_panel_state(), open) || !open)
         return;
     const auto base = native_history_profile_base();
-    const auto key_writer = base + (native_pe_classic_5317() ? 0xc4e05f : 0xc5123f);
+    const auto key_writer = base + native_recenter_layout().key_writer;
     for (bool top : {false, true}) {
         const auto draws = captured_native_drawn_text_view(top);
         for (const auto &draw : draws) {

@@ -13,7 +13,8 @@ static std::string native_game_info_version() {
     // into viewscreen_titlest::str_version. It is optional export data.
     const auto base = native_history_profile_base();
     const auto edition = native_pe_edition();
-    const uintptr_t rva = native_pe_5317() ? (native_pe_classic_5317() ? 0x162fb80 : 0x1634b0c)
+    const uintptr_t rva = native_pe_expanded_ui() ? (native_pe_classic() ? 0x1633b38 : 0x1639d80)
+        : native_pe_5317() ? (native_pe_classic_5317() ? 0x162fb80 : 0x1634b0c)
         : edition == 1 ? 0x1618dfc : edition == 2 ? 0x1613c20 : 0;
     std::array<char, 32> literal{};
     if (base && rva && native_history_copy(base + rva, literal)) {

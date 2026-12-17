@@ -223,6 +223,8 @@ This creature is a monster slayer.	此生物担任怪物杀手。
 This creature is a doctor.	此生物担任医生。
 This creature is assigned to a specific workshop.	此生物被分配到指定工坊。
 This creature is assigned to a work detail.	此生物被分配到某项劳动分组。
+This creature is in the squad unknown squad.	此生物隶属于一个未知小队。
+This creature is in the squad {s}.	此生物隶属于{s}。	t
 Toggle whether this creature will be slaughtered at a butcher's shop when the opportunity arises.	切换是否在条件允许时，将此生物送到屠夫工坊宰杀。
 Toggle whether this creature will be gelded at a farmer's workshop when the opportunity arises.	切换是否在条件允许时，将此生物送到农夫工坊阉割。
 This type is not relevant to brewing.	此类型不适用于酿酒。

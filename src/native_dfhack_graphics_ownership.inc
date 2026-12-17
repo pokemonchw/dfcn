@@ -48,7 +48,7 @@ public:
                 auto *owner = native_graphics_owner();
                 if (!owner) { inputs_ = nullptr; return; }
                 native_dfhack_apply_render_schedule(*owner);
-                std::memcpy(inputs_, owner, sizeof(graphicst));
+                native_copy_graphics_header(inputs_, *owner);
                 native_dfhack_publish_display_source(*owner);
             } else if (previous_ && previous_->inputs_) {
                 std::memcpy(inputs_, previous_->inputs_, sizeof(graphicst));

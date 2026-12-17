@@ -1,6 +1,6 @@
-// 53.16 unit reachability (13a4910) rejects different/zero walkable regions
-// before checking burrows, chains and pasture confinement. Its companion
-// 13a4710 performs exactly those remaining restrictions without the region
+// Unit reachability rejects different/zero walkable regions before checking
+// burrows, chains and pasture confinement. The destination service
+// performs exactly those remaining restrictions without the region
 // comparison. Keep that native policy and ask the real 3-D pathfinder whether
 // the flight is possible. Never relabel map regions or set unit flying bits.
 using FlightCapability = bool (*)(void *);
@@ -13,7 +13,6 @@ PathPermissions path_permissions = nullptr;
 DfcnRidingReach destination_allowed = nullptr;
 NativeFindPath native_find_path = nullptr;
 DestroyPathVector destroy_path_vector = nullptr;
-constexpr uintptr_t reach_rva = 0x13a4910;
 constexpr uint32_t path_air = 1u << 11;
 
 // These are zero-initialized MSVC vector headers, not MinGW STL objects.

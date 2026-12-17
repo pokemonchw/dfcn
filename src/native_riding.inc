@@ -207,13 +207,12 @@ static bool install_native_riding_hook() {
     const auto draw_address = g_riding_api->draw_entry();
     const auto reach_address = g_riding_api->reach_entry();
     if (!address || !draw_address || !reach_address) return true; // Unsupported versions stay disabled.
-    // These coordinates are used only after the module accepts the exact
-    // Steam 53.16 image. This one projection call immediately precedes unit
-    // stack selection; calls that count units or draw terrain stay native.
+    // This projection immediately precedes unit stack selection. Resolve
+    // both the renderer and the call in the module's accepted executable.
     const auto base = native_history_profile_base();
-    g_riding_project = reinterpret_cast<NativeRidingProject>(base+0xaf10e0);
-    g_riding_projection_context = base+0x239a620;
-    const std::vector<NativeCall> tile_calls{
+    g_riding_project = reinterpret_cast<NativeRidingProject>(native_pe_address(base, 0xaf10e0));
+    g_riding_projection_context = native_pe_address(base, 0x239a620);
+    std::vector<NativeCall> tile_calls{
         // The original RCX is the constant projection context above. Borrow
         // it for the current unit at [RBP-68]; retain RDX/R8/R9 and stack arg 5.
         {0xea2ecd,0xaf10e0,reinterpret_cast<const void *>(&capture_native_riding_tile),
@@ -222,7 +221,7 @@ static bool install_native_riding_hook() {
     // at 133556d..13355b1. RSI=unit, R8D=capacity, EAX=inventory weight.
     // The surrounding native code retains gait, injuries, attribute practice
     // and the final speed clamp. No inventory or unit flags are rewritten.
-    const std::vector<NativeCall> load_calls{{
+    std::vector<NativeCall> load_calls{{
         0x133556d,0,reinterpret_cast<const void *>(&capture_native_riding_load),
         {0x48,0x89,0xf1,0x44,0x89,0xc2,0x41,0x89,0xc0},
         {0x41,0x3b,0xc0,0x0f,0x8e,0xbc,0x00,0x00,0x00,0x41,0x2b,0xc0,
@@ -234,6 +233,9 @@ static bool install_native_riding_hook() {
         // Zero overload follows the original no-overload branch to 1335632,
         // including skipping its physical-attribute practice lottery.
         {0x85,0xc0,0x0f,0x84,0xb8,0x00,0x00,0x00}}};
+    if (!g_riding_project || !g_riding_projection_context ||
+            !native_reference_calls(tile_calls, 0) || !native_reference_calls(load_calls, 0))
+        return false;
     const std::vector<unsigned char> prefix{
         0x48,0x89,0x5c,0x24,0x20,0x55,0x56,0x57,0x41,0x54,0x41,0x55,0x41,0x56,0x41,0x57};
     const std::vector<unsigned char> draw_prefix{

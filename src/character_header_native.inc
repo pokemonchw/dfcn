@@ -9,14 +9,9 @@
         // These draw return addresses only classify retained caption rows.
         // They are not required by the PE resolver at startup. The narrow
         // branch draws the profession separately from the native name.
-        const auto edition = native_pe_edition();
-        const uintptr_t classic_shift = native_pe_classic() ? 0x70 : 0;
-        const uintptr_t full_identity = native_pe_5317()
-            ? header_base + 0x15d28f - classic_shift
-            : edition == 1 || edition == 2 ? header_base + 0x15bbef - classic_shift : 0;
-        const uintptr_t name_only = native_pe_5317()
-            ? header_base + 0x15d150 - classic_shift
-            : edition == 1 || edition == 2 ? header_base + 0x15bab0 - classic_shift : 0;
+        const auto draw_origin = native_sheet_draw_origin();
+        const uintptr_t full_identity = draw_origin ? draw_origin + 0x15bbef : 0;
+        const uintptr_t name_only = draw_origin ? draw_origin + 0x15bab0 : 0;
         const uintptr_t status_first = native_reference_address(header_base, 0x15c2f2);
         const uintptr_t status_last = native_reference_address(header_base, 0x15d246);
         const uintptr_t pet_prefix = native_reference_address(header_base, 0x15d2db);

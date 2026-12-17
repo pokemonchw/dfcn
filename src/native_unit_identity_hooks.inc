@@ -1512,12 +1512,19 @@ static bool install_native_unit_identity_hooks() {
         {0x1b5ed5, 0x88bd90, 0xcdebdc, 0xcdf1d9}, // Steam 53.17
         {0x1b5e65, 0x8893f0, 0xcdb9fc, 0xcdbff9}, // Classic 53.17
     };
+    static constexpr uintptr_t updated_authors[][4] = {
+        {0x1b6003, 0x88e780, 0xce208c, 0xce2689},
+        {0x1b5f83, 0x88bdd0, 0xcdee8c, 0xcdf489},
+    };
     const unsigned edition = native_pe_edition();
     if (edition >= 1 && edition <= std::size(work_authors) &&
-            (edition <= 2 || native_pe_5317()))
-        for (const auto site : work_authors[edition - 1])
+            (edition <= 2 || native_pe_5317())) {
+        const auto &authors = native_pe_expanded_ui()
+            ? updated_authors[native_pe_classic()] : work_authors[edition - 1];
+        for (const auto site : authors)
             names.push_back({site, native_pe_rva(0xa94030),
                 reinterpret_cast<const void *>(&capture_native_original_name_field<false>)});
+    }
     if (!hooks.names.install(hooks.base, names, "Native unit identity name source")) return false;
     for (auto &entry : hooks.entries)
         if (!entry.install("Native unit identity formatter")) return false;

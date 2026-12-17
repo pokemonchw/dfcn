@@ -1900,6 +1900,7 @@ static bool bind_native_dfhack_sitemap_lua(HMODULE module) {
         {0xa62ad0, {0x407b90, 0x407c40, 0x407db0}}, // 53.16-r3
         {0xb96a90, {0x426be0, 0x426c90, 0x426e00}}, // 53.17-r1
         {0xb99aa0, {0x4271e0, 0x427290, 0x427400}},
+        {0xb99ce0, {0x426d50, 0x426e00, 0x426f70}},
     };
     const auto *paint = native_dfhack_lua_producer(base, names, registrations);
     if (!paint) return false;

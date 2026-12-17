@@ -792,6 +792,8 @@ static uintptr_t bind_native_activity_story(NativeHistoryProfile &profile) {
     // their shared activity producer. Match the original append destination
     // and the paragraph virtual call in the running image.
     constexpr Calls layouts[] = {
+        {0x26fa22, 0x2710ac, 0x2710cf, 0x18ce480},
+        {0x26d3b2, 0x26ea3c, 0x26ea5f, 0x18c7450},
         {0x26f852, 0x270edc, 0x270eff, 0x18c8550},
         {0x26d1f2, 0x26e87c, 0x26e89f, 0x18c2520},
         {0x26b922, 0x26cfac, 0x26cfcf, 0x18a6500},

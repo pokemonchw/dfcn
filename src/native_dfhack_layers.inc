@@ -429,7 +429,7 @@ struct NativeDfhackLayerStorage {
         // pointed-to game cells. UI arrays and command vectors stay private.
         std::array<unsigned char, sizeof(graphicst::texblits)> texblits{};
         std::memcpy(texblits.data(), &graphics->texblits, texblits.size());
-        std::memcpy(graphics.get(), &gps, sizeof(gps));
+        native_copy_graphics_header(graphics.get(), gps);
         std::memcpy(&graphics->texblits, texblits.data(), texblits.size());
         if (begin || resized) {
             uintptr_t first = 0;
@@ -468,7 +468,7 @@ static bool g_native_dfhack_display_source_ready = false;
 
 static void native_dfhack_publish_display_source(const graphicst &graphics) noexcept {
     std::lock_guard<std::mutex> lock(g_native_dfhack_display_source_mutex);
-    std::memcpy(g_native_dfhack_display_source.data(), &graphics, sizeof(graphicst));
+    native_copy_graphics_header(g_native_dfhack_display_source.data(), graphics);
     g_native_dfhack_display_source_ready = true;
 }
 static bool native_dfhack_copy_display_source(graphicst &graphics) noexcept {

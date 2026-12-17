@@ -37,7 +37,16 @@ std::string Overlay::translate_toolbar_tooltip(std::string_view source, bool cat
                 bool complete = true;
                 for (size_t i = 0; i < captures.size(); ++i) {
                     if (rule.template_kinds[i] == 'd') resolved[i] = captures[i];
-                    else if (rule.template_kinds[i] == 's' &&
+                    else if (rule.source == "This creature is in the squad {s}.") {
+                        // The unit-list icon formats squad.name directly, like
+                        // a mission title. Only a unique native name supplies
+                        // its word slots. Never parse a missing name as a noun.
+                        auto name = captures[i];
+                        std::replace(name.begin(), name.end(), '\n', ' ');
+                        if (const auto *identity = native_report_squad_name(name, draw_epoch_))
+                            resolved[i] = translate_generated_squad_name(identity, name);
+                        if (!resolved[i]) resolved[i] = native_text_to_utf8(name);
+                    } else if (rule.template_kinds[i] == 's' &&
                              captures[i].find_first_of(".!?") == std::string::npos)
                         resolved[i] = translate_ui_message_capture(captures[i], false);
                     if (!resolved[i] || resolved[i]->empty()) { complete = false; break; }

@@ -271,6 +271,11 @@ struct NativeFortressAlertHoverSourceCache {
     bool valid = false;
 };
 
+#ifdef _WIN32
+static bool native_history_page_flag(uintptr_t object, size_t pointer_offset,
+        size_t count_offset, size_t bit, bool &value);
+#endif
+
 static std::vector<NativeAnnouncementParagraph> native_fortress_alert_hover_sources(
         uintptr_t base, uintptr_t alert, bool button, uint64_t wrap_generation = 0) {
     const uintptr_t box = button
@@ -305,6 +310,21 @@ static std::vector<NativeAnnouncementParagraph> native_fortress_alert_hover_sour
         (native_fortress_alert_vector(alert + 0x20, unit_ids) &&
          native_fortress_alert_vector(alert + 0x38, categories) &&
          categories.size() == unit_ids.size());
+#ifdef _WIN32
+    if (native_pe_expanded_ui()) {
+        // The ALERT button and individual hover both traverse their report
+        // IDs using d_init.feature.flags[2]. The latter then traverses units
+        // in the same direction, pairing each with its original category.
+        const auto flags = native_history_named_global("d_init", "feature.flags", 16);
+        bool oldest_first = false;
+        if (!flags || !native_history_page_flag(flags, 0, 8, 2, oldest_first)) return {};
+        if (!oldest_first) {
+            std::reverse(ids.begin(), ids.end());
+            std::reverse(unit_ids.begin(), unit_ids.end());
+            std::reverse(categories.begin(), categories.end());
+        }
+    }
+#endif
     const bool cacheable = units_valid && have_world;
     // A cache that predates wrap observation still needs the original full
     // source proof. Never guess that allocation/address reuse means no rebuild.

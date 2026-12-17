@@ -101,15 +101,17 @@ static std::shared_ptr<const NativeTalkTargetCaption> native_talk_target_caption
 
 static void append_native_talk_target_calls(uintptr_t base, std::vector<NativeCall> &calls) {
     struct Owners { uintptr_t renderer, existing, start; };
-    // Same relative call layout on the four reviewed images. The two 53.17
-    // constructors and the picker branch are in adventure-talk-targets.
+    // The picker and both constructors retain their relative call layout.
     constexpr Owners owners[]{
         {0x867e10, 0x6b7080, 0x6b75a0}, {0x865690, 0x6b4aa0, 0x6b4fc0},
         {0x881540, 0x6d0670, 0x6d0b90}, {0x87eba0, 0x6cde70, 0x6ce390}
     };
+    constexpr Owners updated[]{
+        {0x883f30, 0x6d3130, 0x6d3650}, {0x881580, 0x6d0920, 0x6d0e40}
+    };
     const unsigned edition = native_pe_edition();
     if (!edition || edition > std::size(owners) || (edition > 2 && !native_pe_5317())) return;
-    const auto &owner = owners[edition - 1];
+    const auto &owner = native_pe_expanded_ui() ? updated[native_pe_classic()] : owners[edition - 1];
     const auto unit = native_pe_rva(0x1331500), figure = native_pe_rva(0xa946e0);
     g_talk_unit_name = reinterpret_cast<NativeUnitIdentityNameOnlyFn>(base + unit);
     g_talk_figure_name = reinterpret_cast<NativeUnitIdentityEnglishNameFn>(base + figure);

@@ -10,6 +10,7 @@
 #include <cstdint>
 #include <cstring>
 #include <fstream>
+#include <initializer_list>
 #include <map>
 #include <memory>
 #include <set>
@@ -180,7 +181,11 @@ inline Catalog load_catalog(Reader reader, const std::array<unsigned char, 32> &
     return catalog;
 }
 
-enum class ReviewedBuild { Unknown, Steam5317, Classic5317 };
+enum class ReviewedBuild { Unknown, Steam5317, Classic5317, SteamExpandedUI, ClassicExpandedUI };
+
+inline bool reviewed_classic(ReviewedBuild build) {
+    return build == ReviewedBuild::Classic5317 || build == ReviewedBuild::ClassicExpandedUI;
+}
 
 // Editions 1/2 retain the frozen 53.16 seed identities; 3 is a discovered
 // image. Edition 4 preserves the reviewed Classic 53.17 identity in caches
@@ -188,6 +193,10 @@ enum class ReviewedBuild { Unknown, Steam5317, Classic5317 };
 
 inline ReviewedBuild reviewed_build(const Image &image) {
     const auto digest = hex_digest(image.digest);
+    if (digest == "c96dc70f29d7dbeca8956694c94a59cb82606cb651b33ed235b6145fe4141deb")
+        return ReviewedBuild::SteamExpandedUI;
+    if (digest == "4e7c33f6ab8ad2a927b5999ef139945ecb2a2613f7f5e4601e0f6376bea437ca")
+        return ReviewedBuild::ClassicExpandedUI;
     if (digest == "3436f0553d6fa17b25716f8b1f034b52e3d9dc30be7f3ddac67cd0ff731d7b16")
         return ReviewedBuild::Steam5317;
     if (digest == "4f833c9d92136e266e56202987dce40845a41990811413c7766fd526a08a0d8f")
@@ -196,7 +205,7 @@ inline ReviewedBuild reviewed_build(const Image &image) {
 }
 
 inline uint32_t ui_settings_tail_shift(const Image &image) {
-    // Both reviewed 53.17 audio updates grow init's media settings by eight
+    // The reviewed audio layouts grow init's media settings by eight
     // bytes. Independent unchanged callers establish both the real init
     // root and the shifted font/widget fields. Restrict this layout to the
     // exact reviewed images; an arbitrary new version must still be resolved.
@@ -205,6 +214,7 @@ inline uint32_t ui_settings_tail_shift(const Image &image) {
 
 #include "native_pe_5317_bindings.inc"
 #include "native_pe_classic_5317_bindings.inc"
+#include "native_pe_ui_bindings.inc"
 
 // The frozen seed predates the settings widget reader and the expanded
 // history/search type bindings. Resolve their primary vtables by exact MSVC RTTI
@@ -254,8 +264,86 @@ inline void adapt_required(Catalog &catalog, uint32_t settings_shift) {
     }
 }
 
+// The expanded UI moves repeated addst sequences independently, sometimes
+// leaving a unique old window in a *different* row. Use the paired, sparse
+// coordinates for these images. Keep the gaps unbound, even when adjacent
+// resources happen to have the same displacement.
+inline State bind_expanded_ui(const Image &image, const Catalog &catalog, bool classic) {
+    Bindings bindings;
+    for (const auto &block : kExpandedUiBindings) {
+        const auto origin = block.spans.begin()->reference;
+        const auto native = classic ? block.classic : block.steam;
+        for (const auto &[reference, length] : block.spans)
+            bindings.add(reference, length, native + (reference - origin));
+    }
+    for (const auto &entry : catalog.imports) {
+        const auto slot = image.import_slot(entry.library, entry.symbol);
+        if (slot) bindings.add(entry.reference, entry.extent, slot);
+    }
+    for (const auto &[reference, name] : kSupplementalVtableTypes) {
+        const auto candidates = image.find_vtables(name);
+        if (candidates.size() == 1) bindings.add(reference, 1, candidates.front());
+    }
+    // Keep slot identities tied to the complete MSVC type. Several short
+    // methods have identical bodies and no unwind entry of their own.
+    for (const auto &table : catalog.vtables) {
+        const auto candidates = image.find_vtables(table.name);
+        if (candidates.size() != 1) continue;
+        const auto extent = static_cast<uint32_t>(table.slots.size() * sizeof(uint64_t));
+        const auto *slots = image.read(candidates.front(), extent);
+        if (!slots) continue;
+        for (size_t index = 0; index < table.slots.size(); ++index) {
+            if (!table.slots[index]) continue;
+            uint64_t address;
+            std::memcpy(&address, slots + index * sizeof(address), sizeof(address));
+            if (address < image.preferred_base || address - image.preferred_base >= image.size)
+                throw std::runtime_error("Invalid native virtual method address");
+            bindings.add(table.slots[index], 1, static_cast<uint32_t>(address - image.preferred_base));
+        }
+        bindings.add(table.reference, extent, candidates.front());
+    }
+
+    State result;
+    result.edition = classic ? 4u : 3u;
+    result.size = image.size;
+    result.ui_settings_tail_shift = ui_settings_tail_shift(image);
+    result.ranges = bindings.export_ranges();
+
+    // Retain the reference opcode bytes. Substitute only address operands
+    // from the frozen instruction masks and the legends RVA switch table.
+    // The clothing selector owns native signatures, including its find call.
+    std::map<uint32_t, Byte> changes;
+    for (const auto &pattern : catalog.patterns) {
+        if (!(pattern.flags & 1) || (pattern.flags & 16)) continue;
+        const auto stop = pattern.reference + static_cast<uint32_t>(pattern.raw.size());
+        auto it = std::lower_bound(result.ranges.begin(), result.ranges.end(), pattern.reference,
+            [](const Range &range, uint32_t value) { return range.end <= value; });
+        for (; it != result.ranges.end() && it->begin < stop; ++it) {
+            const auto begin = std::max(it->begin, pattern.reference);
+            const auto end = std::min(it->end, stop);
+            const auto *actual = image.read(it->native + (begin - it->begin), end - begin);
+            if (!actual) throw std::runtime_error("Missing native instruction span");
+            for (auto at = begin; at < end; ++at) {
+                const auto offset = at - pattern.reference;
+                if (!pattern.mask[offset] && !(at >= 0xd4379c && at < 0xd437d4)) continue;
+                if (at >= 0x8b9ec0 && at < 0x8b9ec5) continue;
+                const auto original = pattern.raw[offset], value = actual[at - begin];
+                if (original != value) changes.emplace(at, Byte{at, original, value});
+            }
+        }
+    }
+    for (const auto &[address, byte] : changes) {
+        (void)address;
+        result.bytes.push_back(byte);
+    }
+    complete_spans(result, catalog);
+    return result;
+}
+
 inline State scan(const Image &image, const Catalog &catalog) {
     const auto build = reviewed_build(image);
+    if (build == ReviewedBuild::SteamExpandedUI || build == ReviewedBuild::ClassicExpandedUI)
+        return bind_expanded_ui(image, catalog, reviewed_classic(build));
     const auto shift = ui_settings_tail_shift(image);
     std::vector<Range> fields;
     // DFHack/df-structures 94e27cc: volume_ui_fort precedes the old
@@ -311,6 +399,15 @@ inline std::array<unsigned char, 32> catalog_digest(const Reader &seed) {
     evidence.write(reinterpret_cast<const char *>(seed_hash.data()), seed_hash.size());
     write_bindings(evidence, kSteam5317Ranges, kSteam5317Bytes);
     write_bindings(evidence, kClassic5317Ranges, kClassic5317Bytes);
+    for (const auto &block : kExpandedUiBindings) {
+        write_number(evidence, block.steam);
+        write_number(evidence, block.classic);
+        write_number(evidence, static_cast<uint32_t>(block.spans.size()));
+        for (const auto &[reference, length] : block.spans) {
+            write_number(evidence, reference);
+            write_number(evidence, length);
+        }
+    }
     for (const auto &[reference, name] : kSupplementalVtableTypes) {
         write_number(evidence, reference);
         evidence.write(name, std::strlen(name) + 1);
@@ -475,7 +572,7 @@ inline bool load_cache(const std::filesystem::path &path, const Image &image,
         std::array<unsigned char, 32> seed{}, binary{};
         reader.read(seed.data(), seed.size()); reader.read(binary.data(), binary.size());
         if (seed != catalog.digest || binary != image.digest || reader.number() != image.size) return false;
-        state.edition = reviewed_build(image) == ReviewedBuild::Classic5317 ? 4u : 3u;
+        state.edition = reviewed_classic(reviewed_build(image)) ? 4u : 3u;
         state.size = image.size;
         state.ui_settings_tail_shift = reader.count(8);
         if (state.ui_settings_tail_shift != ui_settings_tail_shift(image)) return false;
@@ -561,7 +658,7 @@ inline State prepare() {
             // the refusal for this process; transient file/allocation failures
             // outside discovery remain retryable on the next core reload.
             state = {}; state.size = image.size;
-            state.edition = reviewed_build(image) == ReviewedBuild::Classic5317 ? 4u : 3u;
+            state.edition = reviewed_classic(reviewed_build(image)) ? 4u : 3u;
             state.ui_settings_tail_shift = ui_settings_tail_shift(image);
             complete_spans(state, catalog);
             state.message = "Game address scan refused: " + std::string(error.what()) +

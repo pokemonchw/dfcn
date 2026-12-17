@@ -72,12 +72,14 @@ static std::optional<NativeJusticePlotCaption> native_justice_plot_caption(
         int32_t organization_hf = -1;
         if (!native_history_copy(plot + 0x68, organization_hf) || organization_hf == -1)
             return std::nullopt;
-        // Info is a static object, not a pointer global. Its justice member
-        // starts at +a10; edition binding maps the static object's own RVA.
+        // Info is a static object. Its justice member follows the expanded
+        // work order interface, while the actor and organization vectors
+        // retain their offsets within justice.
 #ifdef _WIN32
         const uintptr_t info = native_reference_address(base, 0x18a61c0);
-        if (!info || info > UINTPTR_MAX - 0xa10 - 0x360) return std::nullopt;
-        const uintptr_t owner = info + 0xa10;
+        const uintptr_t justice_offset = native_pe_expanded_ui() ? 0xa18 : 0xa10;
+        if (!info || info > UINTPTR_MAX - justice_offset - 0x360) return std::nullopt;
+        const uintptr_t owner = info + justice_offset;
         const uintptr_t organizations_address = owner + 0x2e8, actors_address = owner + 0x2d0;
 #else
         const uintptr_t organizations_address = native_history_named_global("gamest",

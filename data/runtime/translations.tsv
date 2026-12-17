@@ -49472,6 +49472,7 @@ There is nothing to catch in the magma pool.	岩浆池中没有可捕捉的东�
 There is nothing to catch in the underworld.	地下世界中没有可捕捉的东西。	hP
 These are the default Dwarf Fortress extinct	这些是《矮人要塞》的默认灭绝	wl
 This artwork appears on an unknown artifact.	这件艺术品位于未知造物上。	hH
+This creature is in the squad unknown squad.	此生物隶属于一个未知小队。	hj
 This engraving appears on a floor somewhere.	这幅雕刻位于某处的地面上。	hH
 This is common knowledge where you are from.	这在你的家乡是常识。	hP
 Unit custom profession: Captain of the Guard	卫队统领	l
@@ -97530,6 +97531,7 @@ This chanter is really quite good!	这位吟唱者真的相当出色！	hPD
 This chanter? Unbelievable talent!	这位吟唱者的天赋，简直让人不敢相信！	hPD
 This creature can be found in {p}.	这种生物可在{p}找到。	ht
 This creature is a monster slayer.	此生物担任怪物杀手。	hj
+This creature is in the squad {s}.	此生物隶属于{s1}。	hjt
 This is my Eleventh year as a {s}.	这是我当{s1}的第11年。	hPtD
 This item is difficult to look at.	这件物品令人难以直视。	h
 This preacher doesn't belong here.	这位传道者不该出现在这里。	hPD
@@ -108070,6 +108072,7 @@ Announce some job cancellations	通报部分任务取消	wi
 Announcement combat unit []: he	他	l
 Announcement combat unit []: it	它	l
 Announcement unit: interrogator	审讯者	l
+Announcements show oldest first	优先显示较早的公告	w
 Are you sure you want to abort?	确定要中止吗？
 Are you sure you want to go on?	确定要继续吗？
 Argue the value of independence	争辩独立自主的价值	hP

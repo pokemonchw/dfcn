@@ -521,7 +521,13 @@ static bool install_native_save_name_hook() {
     // Exact reviewed image identities; these are not generic relocated RVAs.
     if (!native_pe_5317()) return true;
     const uintptr_t base = reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr));
-    const bool classic = native_pe_classic_5317();
+    // Save-menu calls, world I/O and the two C++ stream imports move
+    // independently. Keep each call alongside its own four PE coordinates.
+    const auto rva = [classic = native_pe_classic(), updated = native_pe_expanded_ui()](
+            uintptr_t steam, uintptr_t official, uintptr_t updated_steam, uintptr_t updated_official) {
+        if (updated) return classic ? updated_official : updated_steam;
+        return classic ? official : steam;
+    };
     const auto runtime = GetModuleHandleW(L"msvcp140.dll");
     const auto crt = GetModuleHandleW(L"ucrtbase.dll");
     seek = runtime ? reinterpret_cast<Seek>(GetProcAddress(runtime,
@@ -529,47 +535,47 @@ static bool install_native_save_name_hook() {
     game_fileno = crt ? reinterpret_cast<Fileno>(GetProcAddress(crt, "_fileno")) : nullptr;
     game_os_handle = crt ? reinterpret_cast<OsHandle>(GetProcAddress(crt, "_get_osfhandle")) : nullptr;
     if (!base || !seek || !game_fileno || !game_os_handle) return false;
-    const uintptr_t open_rva = classic ? 0xa65c70 : 0xa68660;
-    const uintptr_t header_rva = classic ? 0x7cdee0 : 0x7d06e0;
-    const uintptr_t write_header_rva = classic ? 0x7ce510 : 0x7d0d10;
-    const uintptr_t copy_rva = classic ? 0x266480 : 0x268ac0;
-    const uintptr_t read_site_rva = classic ? 0x1094210 : 0x10994c0;
-    const uintptr_t write_site_rva = classic ? 0x10932b0 : 0x1098560;
-    const uintptr_t close_rva = classic ? 0xa65c10 : 0xa68600;
-    const uintptr_t close_output_rva = classic ? 0x14c0f0 : 0x14c160;
-    const uintptr_t fixup_rva = classic ? 0x1454180 : 0x1459430;
+    const uintptr_t open_rva = rva(0xa68660, 0xa65c70, 0xa6b2b0, 0xa688b0);
+    const uintptr_t header_rva = rva(0x7d06e0, 0x7cdee0, 0x7d30e0, 0x7d08d0);
+    const uintptr_t write_header_rva = rva(0x7d0d10, 0x7ce510, 0x7d3710, 0x7d0f00);
+    const uintptr_t copy_rva = rva(0x268ac0, 0x266480, 0x268c90, 0x266640);
+    const uintptr_t read_site_rva = rva(0x10994c0, 0x1094210, 0x109c960, 0x1097690);
+    const uintptr_t write_site_rva = rva(0x1098560, 0x10932b0, 0x109ba00, 0x1096730);
+    const uintptr_t close_rva = rva(0xa68600, 0xa65c10, 0xa6b250, 0xa68850);
+    const uintptr_t close_output_rva = rva(0x14c160, 0x14c0f0, 0x14c220, 0x14c1a0);
+    const uintptr_t fixup_rva = rva(0x1459430, 0x1454180, 0x145d950, 0x1458680);
     open = reinterpret_cast<Open>(base + open_rva);
     header = reinterpret_cast<Header>(base + header_rva);
     write_header = reinterpret_cast<WriteHeader>(base + write_header_rva);
     copy = reinterpret_cast<Copy>(base + copy_rva);
-    read = reinterpret_cast<Read>(base + (classic ? 0xa659c0 : 0xa683b0));
+    read = reinterpret_cast<Read>(base + rva(0xa683b0, 0xa659c0, 0xa6b000, 0xa68600));
     read_site = reinterpret_cast<ReadSite>(base + read_site_rva);
     write_site = reinterpret_cast<WriteSite>(base + write_site_rva);
     close = reinterpret_cast<Close>(base + close_rva);
     close_output = reinterpret_cast<CloseOutput>(base + close_output_rva);
     fixup = reinterpret_cast<Fixup>(base + fixup_rva);
-    raw_read_hook.slot = reinterpret_cast<void **>(base + (classic ? 0x15fb568 : 0x16005a8));
+    raw_read_hook.slot = reinterpret_cast<void **>(base + rva(0x16005a8, 0x15fb568, 0x16055b0, 0x15ff570));
     raw_read_hook.replacement = reinterpret_cast<void *>(&observe_read);
-    raw_write_hook.slot = reinterpret_cast<void **>(base + (classic ? 0x15fb560 : 0x16005a0));
+    raw_write_hook.slot = reinterpret_cast<void **>(base + rva(0x16005a0, 0x15fb560, 0x16055a8, 0x15ff568));
     raw_write_hook.replacement = reinterpret_cast<void *>(&observe_write);
     // Observe raw imports, including inlined compressor refills. Patching
     // only ReadBytes would miss those block boundaries.
     if (!raw_read_hook.install("Native save read position") ||
             !raw_write_hook.install("Native save write position")) return false;
     return hook.install(base, {
-        {classic ? 0x265cdfu : 0x26831fu, open_rva, reinterpret_cast<const void *>(&capture_list_open)},
-        {classic ? 0x265dbdu : 0x2683fdu, header_rva, reinterpret_cast<const void *>(&capture_list_header)},
-        {classic ? 0x265df4u : 0x268434u, copy_rva, reinterpret_cast<const void *>(&capture_copy)},
-        {classic ? 0x7d3616u : 0x7d5fb6u, open_rva, reinterpret_cast<const void *>(&capture_world_open)},
-        {classic ? 0x7cbd60u : 0x7ce560u, open_rva, reinterpret_cast<const void *>(&capture_world_open)},
-        {classic ? 0x7d3705u : 0x7d60a5u, header_rva, reinterpret_cast<const void *>(&capture_world_header)},
-        {classic ? 0x7cbde7u : 0x7ce5e7u, write_header_rva, reinterpret_cast<const void *>(&capture_write_header)},
-        {classic ? 0xf1812bu : 0xf1d3dbu, read_site_rva, reinterpret_cast<const void *>(&capture_read_site)},
-        {classic ? 0xf16497u : 0xf1b747u, write_site_rva, reinterpret_cast<const void *>(&capture_write_site)},
-        {classic ? 0x7d43e5u : 0x7d6d85u, close_rva, reinterpret_cast<const void *>(&capture_world_close)},
-        {classic ? 0x7d36f1u : 0x7d6091u, close_rva, reinterpret_cast<const void *>(&capture_world_abort)},
-        {classic ? 0x7d4456u : 0x7d6df6u, fixup_rva, reinterpret_cast<const void *>(&capture_fixup)},
-        {classic ? 0x7cdabau : 0x7d02bau, close_output_rva, reinterpret_cast<const void *>(&capture_output_close)},
+        {rva(0x26831f, 0x265cdf, 0x2684ef, 0x265e9f), open_rva, reinterpret_cast<const void *>(&capture_list_open)},
+        {rva(0x2683fd, 0x265dbd, 0x2685cd, 0x265f7d), header_rva, reinterpret_cast<const void *>(&capture_list_header)},
+        {rva(0x268434, 0x265df4, 0x268604, 0x265fb4), copy_rva, reinterpret_cast<const void *>(&capture_copy)},
+        {rva(0x7d5fb6, 0x7d3616, 0x7d89b6, 0x7d6006), open_rva, reinterpret_cast<const void *>(&capture_world_open)},
+        {rva(0x7ce560, 0x7cbd60, 0x7d0f60, 0x7ce750), open_rva, reinterpret_cast<const void *>(&capture_world_open)},
+        {rva(0x7d60a5, 0x7d3705, 0x7d8aa5, 0x7d60f5), header_rva, reinterpret_cast<const void *>(&capture_world_header)},
+        {rva(0x7ce5e7, 0x7cbde7, 0x7d0fe7, 0x7ce7d7), write_header_rva, reinterpret_cast<const void *>(&capture_write_header)},
+        {rva(0xf1d3db, 0xf1812b, 0xf2087b, 0xf1b5ab), read_site_rva, reinterpret_cast<const void *>(&capture_read_site)},
+        {rva(0xf1b747, 0xf16497, 0xf1ebe7, 0xf19917), write_site_rva, reinterpret_cast<const void *>(&capture_write_site)},
+        {rva(0x7d6d85, 0x7d43e5, 0x7d9785, 0x7d6dd5), close_rva, reinterpret_cast<const void *>(&capture_world_close)},
+        {rva(0x7d6091, 0x7d36f1, 0x7d8a91, 0x7d60e1), close_rva, reinterpret_cast<const void *>(&capture_world_abort)},
+        {rva(0x7d6df6, 0x7d4456, 0x7d97f6, 0x7d6e46), fixup_rva, reinterpret_cast<const void *>(&capture_fixup)},
+        {rva(0x7d02ba, 0x7cdaba, 0x7d2cba, 0x7d04aa), close_output_rva, reinterpret_cast<const void *>(&capture_output_close)},
     }, "Native save-list name slots");
 #else
     return true;

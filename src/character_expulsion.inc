@@ -1,12 +1,8 @@
-// The expulsion arm has identical instructions and frame slots on the four
-// reviewed PEs. Use Steam 53.17 coordinates for draws and inline truncation.
+// The expulsion arm uses Steam 53.17 coordinates for draws and inline
+// truncation, 0x16a0 past the sheet's reference coordinates.
 static uintptr_t character_expulsion_rva(uintptr_t caller) {
-    static const uintptr_t origin = []() -> uintptr_t {
-        const auto edition = native_pe_edition();
-        const auto base = native_history_profile_base();
-        if (!base || !edition || (edition > 2 && !native_pe_5317())) return 0;
-        return base - (native_pe_classic() ? 0x70 : 0) - (edition <= 2 ? 0x16a0 : 0);
-    }();
+    const auto sheet = native_sheet_draw_origin();
+    const auto origin = sheet ? sheet - 0x16a0 : 0;
     if (!origin || caller < origin + 0x15eda6 || caller >= origin + 0x16066e) return 0;
     return caller - origin;
 }

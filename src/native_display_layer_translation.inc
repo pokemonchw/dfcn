@@ -1,15 +1,32 @@
 // The display assignment producer identifies each field by its actual native
-// writer. Counts stay native; only names and the empty-count label are replaced.
+// writer. Counts, item values and assignment icons stay native.
 std::vector<Match> Overlay::find_native_display_matches() const {
     std::vector<Match> result;
     if (!gps_ || !gps_->screen || !g_native_display_layer.ready) return result;
     const std::array draws{captured_native_drawn_text_view(), captured_native_drawn_text_view(true)};
     std::map<int, std::vector<bool>> occupied;
     const bool wood_context = g_native_display_current_type == 5;
+    const auto on_grid = [this](const auto &draw) {
+        return draw.y >= 0 && draw.y < gps_->dimy && draw.x >= 0 && draw.x < gps_->dimx &&
+            !draw.source.empty() && draw.draw_dimx == gps_->dimx && draw.draw_dimy == gps_->dimy &&
+            draw.draw_grid == (draw.top_layer ? gps_->screen_top : gps_->screen);
+    };
+    std::vector<int> item_right;
+#ifdef _WIN32
+    if (native_pe_expanded_ui()) {
+        // The picker shortens names 16 cells before the content edge for the
+        // value and both icons. A long right-aligned value can start earlier.
+        // Both PE editions submit that field 0x8c bytes after the item name.
+        const auto value_caller = g_native_display_item_caller + 0x8c;
+        item_right.assign(gps_->dimy, g_native_display_content_right - 16);
+        for (const auto &plane : draws) for (const auto &draw : plane) {
+            if (draw.native_caller == value_caller && on_grid(draw))
+                item_right[draw.y] = std::min(item_right[draw.y], draw.x);
+        }
+    }
+#endif
     for (const auto &plane : draws) for (const auto &draw : plane) {
-        if (draw.y < 0 || draw.y >= gps_->dimy || draw.x < 0 || draw.x >= gps_->dimx ||
-                draw.source.empty() || draw.draw_dimx != gps_->dimx || draw.draw_dimy != gps_->dimy ||
-                draw.draw_grid != (draw.top_layer ? gps_->screen_top : gps_->screen)) continue;
+        if (!on_grid(draw)) continue;
         const bool category = draw.native_caller == g_native_display_category_caller;
         const bool group = draw.native_caller == g_native_display_group_caller;
         const bool item = draw.native_caller == g_native_display_item_caller ||
@@ -21,7 +38,7 @@ std::vector<Match> Overlay::find_native_display_matches() const {
         int right = g_native_display_content_right;
         if (category) right = g_native_display_category_right - 8;
         else if (empty_count) right = g_native_display_category_right;
-        else if (item) right -= 5; // Native checkbox and its leading gutter.
+        else if (item) right = item_right.empty() ? right - 5 : item_right[draw.y];
         right = std::min(right, gps_->dimx);
         if (draw.draw_clip) {
             if (draw.y < draw.draw_clip->y || draw.y >= draw.draw_clip->y + draw.draw_clip->h)

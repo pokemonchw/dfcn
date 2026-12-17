@@ -499,54 +499,28 @@ static std::vector<NativeAnnouncementLogVisibleRecord> native_announcement_log_p
                 }
             }
             if (!retained) {
-                // PE eb530 lower-bounds report::id and rejects an existing
-                // ID; e54a7 inserts reports through it. The compact producer
-                // 864970 exhausts each report's wrap before advancing that
-                // ordered source vector. Thus row parent IDs are monotonic
-                // and a cold document's boundaries need logarithmic probes,
-                // not one probe for every unseen wrapped line.
-                size_t begin = index, limit = index + 1;
-                if (version.id >= 0) {
-                    const auto id_at = [&](size_t at, int32_t &id) {
-                        uintptr_t other_entry = 0, other_parent = 0;
-                        return entry_at(at, other_entry, other_parent, nullptr) &&
-                            copy_live(other_parent + native_history_layout::f_report_fields[15].native,
-                                &id, sizeof(id));
-                    };
-                    size_t left = 0, right = index;
-                    while (left < right) {
-                        const size_t middle = left + (right - left) / 2;
-                        int32_t id = -1;
-                        if (!id_at(middle, id)) return {};
-                        if (id < version.id) left = middle + 1;
-                        else right = middle;
-                    }
-                    begin = left;
-                    left = index + 1; right = count;
-                    while (left < right) {
-                        const size_t middle = left + (right - left) / 2;
-                        int32_t id = -1;
-                        if (!id_at(middle, id)) return {};
-                        if (id <= version.id) left = middle + 1;
-                        else right = middle;
-                    }
-                    limit = left;
-                } else {
-                    // Missing optional ID metadata cannot remove otherwise
-                    // readable native text. Retain the adjacent-only path.
-                    while (begin > 0) {
-                        uintptr_t previous = 0, previous_parent = 0;
-                        if (!entry_at(begin - 1, previous, previous_parent, nullptr)) return {};
-                        if (previous_parent != parent) break;
-                        --begin;
-                    }
-                    while (limit < count) {
-                        uintptr_t next = 0, next_parent = 0;
-                        if (!entry_at(limit, next, next_parent, nullptr)) return {};
-                        if (next_parent != parent) break;
-                        ++limit;
-                    }
+                // The native wrapper emits one contiguous run per report,
+                // storing the same parent in every row before advancing.
+                // Search on either side of a known member of that run so
+                // neither lookup depends on the display order of report IDs.
+                size_t left = 0, right = index;
+                while (left < right) {
+                    const size_t middle = left + (right - left) / 2;
+                    uintptr_t other_entry = 0, other_parent = 0;
+                    if (!entry_at(middle, other_entry, other_parent, nullptr)) return {};
+                    if (other_parent == parent) right = middle;
+                    else left = middle + 1;
                 }
+                const size_t begin = left;
+                left = index + 1; right = count;
+                while (left < right) {
+                    const size_t middle = left + (right - left) / 2;
+                    uintptr_t other_entry = 0, other_parent = 0;
+                    if (!entry_at(middle, other_entry, other_parent, nullptr)) return {};
+                    if (other_parent == parent) left = middle + 1;
+                    else right = middle;
+                }
+                const size_t limit = left;
                 const auto heated = native_announcement_log_preheated_document(parent, world, version);
                 auto document = heated ? std::make_shared<NativeAnnouncementLogDocument>(*heated)
                     : native_announcement_log_freeze_document(parent, world, version, false);

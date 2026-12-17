@@ -79,8 +79,9 @@ static bool native_dfhack_display_input_profile(uintptr_t base,
         std::vector<NativeDfhackDisplayInputSite> &sites) {
     const uintptr_t graphics = native_pe_address(base, 0x264a3f0);
     if (!graphics) return false;
-    const auto append = [&](uintptr_t address, size_t field, size_t displacement,
+    const auto append = [&](uintptr_t address, size_t reference, size_t displacement,
             const std::vector<unsigned char> &instruction) {
+        const size_t field = native_graphics_display_field(reference);
         if (!address || instruction.size() < 6 || instruction.size() > 10 ||
                 displacement < 2 || displacement + sizeof(int32_t) > instruction.size() ||
                 field >= sizeof(graphicst) ||

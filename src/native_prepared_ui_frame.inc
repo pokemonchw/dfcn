@@ -104,9 +104,20 @@ private:
         }};
 #undef DFCN_PREPARED_HEADER_FIELD
         const auto *current = reinterpret_cast<const unsigned char *>(&source);
-        for (const auto &[offset, size] : fields)
+        for (const auto &[offset, size] : fields) {
+#ifdef _WIN32
+            if (offset + size == sizeof(graphicst)) {
+                if (std::memcmp(header_->data() + offset, current + offset,
+                        native_graphics_tail_offset - offset) ||
+                    std::memcmp(header_->data() + native_graphics_tail_offset,
+                        native_graphics_texture_tail(source),
+                        sizeof(graphicst) - native_graphics_tail_offset)) return false;
+                continue;
+            }
+#endif
             if (size && std::memcmp(header_->data() + offset, current + offset, size) != 0)
                 return false;
+        }
         return true;
     }
     static RendererState renderer_state(SDL_Renderer *renderer) noexcept {
@@ -181,7 +192,7 @@ public:
                 source.dimx > 1000 || source.dimy > 1000 ||
                 static_cast<size_t>(source.dimx) * source.dimy > 262144) return;
         if (!header_) header_ = std::make_unique<Header>();
-        std::memcpy(header_->data(), &source, header_->size());
+        native_copy_graphics_header(header_->data(), source);
         pointer_presence_ = pointer_presence(source);
         renderer_ = renderer;
         render_state_ = renderer_state(renderer);

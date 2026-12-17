@@ -1,8 +1,7 @@
-// Included inside riding.cpp's private namespace. DF 53.16 Windows graphics.
+// Included inside riding.cpp's private namespace. Windows graphics.
 // Capture native creature drawing, including generated equipment layers and
 // the six pieces of large creatures; never substitute unit.texpos alone.
-constexpr uintptr_t draw_rva = 0x13962f0;
-constexpr uintptr_t textures_rva = 0x23905d8;
+uintptr_t texture_store() { return host.image+image.enabler+0x348; }
 constexpr std::array<int,6> creature_planes{12,13,14,20,21,22};
 uint64_t render_frame = 0;
 
@@ -36,16 +35,16 @@ using AddTexture = int32_t (*)(void *,SDL_Surface *);
 using InvalidateTexture = void (*)(void *,int32_t,float,float,float,float,float,float,uint32_t);
 SDL_Surface *raw_texture(int32_t id) {
     if (id <= 0) return nullptr;
-    return reinterpret_cast<RawTexture>(host.image+0x131cf80)(
-        reinterpret_cast<void *>(host.image+textures_rva),id);
+    return reinterpret_cast<RawTexture>(host.image+image.raw_texture)(
+        reinterpret_cast<void *>(texture_store()),id);
 }
 void invalidate_texture(int32_t id) {
     // Same cache variants invalidated by DF's generated unit sprite refresh
     // (71e040): normal, transparent and lower-level transparent rendering.
-    if (!field<uintptr_t>(host.image+0x2390290,0x38)) return;
-    const auto invalidate = reinterpret_cast<InvalidateTexture>(host.image+0x14d710);
+    if (!field<uintptr_t>(host.image+image.enabler,0x38)) return;
+    const auto invalidate = reinterpret_cast<InvalidateTexture>(host.image+image.invalidate_texture);
     for (uint32_t flags : {0u,1u,5u})
-        invalidate(reinterpret_cast<void *>(host.image+0x2390290),id,1,1,1,0,0,0,flags);
+        invalidate(reinterpret_cast<void *>(host.image+image.enabler),id,1,1,1,0,0,0,flags);
 }
 
 // DF owns registered SDL surfaces. Viewport buffers can still refer to them
@@ -70,7 +69,7 @@ bool owns_texture(const RidingTexture &t) {
 void adopt_composites() {
     if (composite_adopted) return;
     Vector v{};
-    if (!vector_at(host.image+textures_rva,v,4000000)) return;
+    if (!vector_at(texture_store(),v,4000000)) return;
     if (!v.begin) { composite_adopted=true; return; }
     for (uintptr_t at=v.begin+8;at<v.end && composite_pool.size()<max_composites;at+=8) {
         const auto surface = field<uintptr_t>(at,0);
@@ -154,8 +153,8 @@ int32_t publish_composite(const RidingPixels &pixels) {
         auto *surface = SDL_CreateRGBSurfaceWithFormat(0,pixels.width,pixels.height,32,SDL_PIXELFORMAT_ABGR8888);
         if (!surface) return 0;
         surface->userdata = reinterpret_cast<void *>(composite_tag);
-        const auto add = reinterpret_cast<AddTexture>(host.image+0x131d350);
-        const int32_t id = add(reinterpret_cast<void *>(host.image+textures_rva),surface);
+        const auto add = reinterpret_cast<AddTexture>(host.image+image.add_texture);
+        const int32_t id = add(reinterpret_cast<void *>(texture_store()),surface);
         t={id,surface,0,0,pixels.width,pixels.height};
     } else {
         invalidate_texture(t.id);
@@ -213,9 +212,9 @@ void prepare_tile(uintptr_t unit, uintptr_t viewport) noexcept {
         // this is separate from both viewport texture strides and map occupancy.
         const auto x=field<int32_t>(viewport,0x1c,-1),y=field<int32_t>(viewport,0x20,-1);
         if (x<0 || x>=768 || y<0 || y>=256) return;
-        const uintptr_t count_at=host.image+0x2159090+(static_cast<size_t>(x)*256+y)*4;
+        const uintptr_t count_at=host.image+image.counts+(static_cast<size_t>(x)*256+y)*4;
         int32_t base=0,count=0;
-        if (!read(host.image+0x189c228,base) || !read(count_at,count) ||
+        if (!read(host.image+image.count_base,base) || !read(count_at,count) ||
                 base<=0 || int64_t(count)-base!=1) return; // Exactly two native occupants.
         Unit u,m;
         if (!mounted_pair_for_draw(unit,u,m)) return;
@@ -223,7 +222,7 @@ void prepare_tile(uintptr_t unit, uintptr_t viewport) noexcept {
         // partner cannot turn a different two-unit stack into a solo rider.
         if ((u.f3|m.f3)&(1u<<10)) return; // Native 0731F0 predicate.
         using Hidden = bool (*)(void *);
-        const auto hidden=reinterpret_cast<Hidden>(host.image+0x137bd50);
+        const auto hidden=reinterpret_cast<Hidden>(host.image+image.hidden);
         if (hidden(reinterpret_cast<void *>(u.ptr)) || hidden(reinterpret_cast<void *>(m.ptr))) return;
         // EA2EF0 computes count-base+1. At >1 it selects a 2000 ms slot and
         // skips the first 200 ms before even calling the unit sprite hook.
