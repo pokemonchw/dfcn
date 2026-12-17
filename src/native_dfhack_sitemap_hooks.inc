@@ -1608,7 +1608,8 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
         const auto &api = g_native_dfhack_sitemap_lua_api;
         const auto &stack = api.stack;
         const int top = stack.gettop(state);
-        if ((top != 5 && top != 6) || stack.type(state, 4) != 4 || api.toboolean(state, 5) ||
+        if (top < 4 || top > 6 || stack.type(state, 4) != 4 ||
+                (top >= 5 && api.toboolean(state, 5)) ||
                 !stack.isinteger(state, 2) || !stack.isinteger(state, 3) ||
                 !stack.checkstack(state, 96)) return;
         struct RestoreStack {
@@ -1621,6 +1622,13 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
         if (!stack.getstack(state, 0, &current) || !stack.getinfo(state, "Sf", &current) ||
                 stack.tocfunction(state, -1) != api.paint_string) return;
         stack.settop(state, top);
+        // Whisperer draws its window frame directly, omitting the map flag.
+        // A missed module scan leaves no extension painter to request a bind.
+        if (top == 4) {
+            if (!inside_popup && g_overlay.translation_enabled() && extensions::enabled())
+                attach_native_dfhack_whisperer_renderer(state, 1, true);
+            return;
+        }
         size_t paint_length = 0;
         const char *paint_bytes = stack.tolstring(state, 4, &paint_length);
         if (top == 6) {

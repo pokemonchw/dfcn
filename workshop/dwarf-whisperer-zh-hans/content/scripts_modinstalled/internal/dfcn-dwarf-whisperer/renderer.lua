@@ -1,6 +1,4 @@
 --@module = true
-local binding = dfhack.internal.dfcn_whisperer_bind
-if type(binding) == 'table' and type(binding.unit_name) == 'function' then return end
 local source = debug.getinfo(1, 'S').source:gsub('^@', ''):gsub('\\', '/')
 local folder = source:match('^(.*)/scripts_modinstalled/')
 if not folder then return end
@@ -351,16 +349,16 @@ local window_ids = {
 }
 
 local function bind(class, kinds, id)
-    if type(class) ~= 'table' or bound[class] then return end
-    bound[class] = true
+    if type(class) ~= 'table' or (bound[class] and bound[class] == class.render) then return end
     local original = painter.unwrap(class.render,
         '/scripts_modinstalled/internal/dfcn-dwarf-whisperer/renderer.lua', 'original')
     original = painter.unwrap(original, '/scripts_modinstalled/dfcn-dwarf-whisperer.lua', 'original')
     class.render = function(view, dc) return render(original, view, dc, kinds, id) end
+    bound[class] = class.render
 end
 
-local function original_script(name)
-    local path = dfhack.findScript(name)
+local function original_script(name, drawing_path)
+    local path = drawing_path or dfhack.findScript(name)
     if not path then return end
     local root = path:gsub('\\', '/'):match('^(.*)/scripts_modinstalled/')
     if not root then return end
@@ -369,6 +367,13 @@ local function original_script(name)
     local info = f:read('*a')
     f:close()
     if not info:find('[ID:dwarf_whisperer]', 1, true) then return end
+    -- A window can still belong to an earlier script environment after
+    -- DFHack changes its search paths. Use the actual producer when known.
+    if drawing_path then
+        local entry = dfhack.internal.scripts[drawing_path]
+        if entry and entry.env then return entry.env end
+        if drawing_path ~= dfhack.findScript(name) then return end
+    end
     return reqscript(name)
 end
 
@@ -384,23 +389,23 @@ end
 -- These screens own a plain widgets.Window. Bind just that instance, after
 -- ZScreen has painted its parent, so other DFHack windows stay untouched.
 local function bind_dialog(screen, kinds, id, kind)
-    if not screen or bound[screen] then return end
-    bound[screen] = true
+    if not screen or (bound[screen] and bound[screen] == screen.render) then return end
     local original = painter.unwrap(screen.render,
         '/scripts_modinstalled/internal/dfcn-dwarf-whisperer/renderer.lua', 'original')
     screen.render = function(self, dc)
         local window = self.subviews[1]
-        if window and not bound[window] then
+        if window and bound[window] ~= window.render then
             local local_kinds = setmetatable({[getmetatable(window)]=kind}, {__index=kinds})
             bind(window, local_kinds, id)
         end
         return original(self, dc)
     end
+    bound[screen] = screen.render
 end
 
-local function attach()
-    local env = original_script('gui/whisperer')
-    if env then
+local function attach(drawing_path)
+    local env = original_script('gui/whisperer', drawing_path)
+    if env and env.Whisperer and env.JobList and env.DwarfTable then
         draw_cells = upvalue(env.Banner and env.Banner.onRenderBody, 'draw_cells')
         misc_columns = upvalue(env.MiscTable and env.MiscTable.onRenderBody, 'misc_cols')
         wrap = env.WRAP
@@ -428,6 +433,9 @@ local function attach()
         bind_dialog(env.CustomColorScreen, kinds, 32774, 'colors')
         bind_dialog(env.WhispererDisplay, kinds, 32775, 'display')
         bind(env.GhostBar, kinds)
+        dfhack.internal.dfcn_whisperer_bind = {
+            unit_name=project.unit_name, attach=attach, render=bound[env.Whisperer],
+        }
     end
     local launcher = original_script('whisperer')
     if launcher then
@@ -435,8 +443,6 @@ local function attach()
     end
 end
 
-attach()
-dfhack.internal.dfcn_whisperer_bind = {unit_name=project.unit_name}
 dfhack.onStateChange['dfcn-dwarf-whisperer'] = function(code)
     if code == SC_WORLD_UNLOADED then dialog_names, dialog_people = nil, nil end
     if code == SC_WORLD_LOADED then
@@ -445,3 +451,4 @@ dfhack.onStateChange['dfcn-dwarf-whisperer'] = function(code)
         attach()
     end
 end
+attach(...)

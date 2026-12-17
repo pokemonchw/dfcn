@@ -18,46 +18,65 @@ static void install_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
 }
 
 static void attach_native_dfhack_whisperer_renderer(NativeDfhackLuaState *state,
-        int caller_depth) {
+        int caller_depth, bool from_window = false) {
     static thread_local auto next = std::chrono::steady_clock::time_point{};
     const auto now = std::chrono::steady_clock::now();
     if (now < next) return;
     const auto &api = g_native_dfhack_sitemap_lua_api;
+    if (!api.loadbuffer || !api.pcall) return;
     const auto &stack = api.stack;
     NativeDfhackLuaDebug caller{};
     if (!stack.getstack(state, caller_depth, &caller) ||
             !stack.getinfo(state, "S", &caller)) return;
     const auto source = native_dfhack_lua_text(caller.source, 32768);
     if (!source || !source->starts_with('@')) return;
-    constexpr std::string_view suffix = "/scripts_modinstalled/internal/dfcn-dwarf-whisperer/painter.lua";
+    const auto suffix = from_window ? "/scripts_modinstalled/gui/whisperer.lua"
+        : "/scripts_modinstalled/internal/dfcn-dwarf-whisperer/painter.lua";
     if (!native_dfhack_lua_source_key(*source).ends_with(suffix)) return;
-    // The Lua source names the package DFHack is actually drawing from.
-    // Store the sibling path with its original case for case-sensitive hosts.
-    std::string renderer(source->substr(1, source->size() - 1 - std::string_view("painter.lua").size()));
-    renderer += "renderer.lua";
+    // Preserve the exact script cache key, including case and separators.
+    std::string path(source->substr(1));
+    if (!from_window) path.replace(path.size() - std::string_view("painter.lua").size(),
+        std::string::npos, "renderer.lua");
     next = now + std::chrono::seconds(3);
     NativeDfhackOverlayLuaStackRestore restore{state, stack.gettop(state)};
     // A window can still own the previous Lua closures. Attach the renderer
     // after the current draw returns, with the window and its model intact.
     static constexpr char attach[] = R"lua(
-        local path = ...
+        local path, drawing_path = ...
         local internal = dfhack.internal
-        local function owns_names()
-            local binding = internal.dfcn_whisperer_bind
-            return type(binding) == 'table' and type(binding.unit_name) == 'function'
+        if internal.dfcn_whisperer_pending then return end
+        if drawing_path then
+            path = dfhack.findScript('internal/dfcn-dwarf-whisperer/renderer')
+            if not path then return end
         end
-        if owns_names() or internal.dfcn_whisperer_pending then return end
+        local function attached()
+            local binding = internal.dfcn_whisperer_bind
+            if type(binding) ~= 'table' or type(binding.unit_name) ~= 'function' then return false end
+            if not drawing_path then return true end
+            local entry = internal.scripts[drawing_path]
+            local window = entry and entry.env and entry.env.Whisperer
+            return window and binding.render and window.render == binding.render
+        end
+        if attached() then return end
         internal.dfcn_whisperer_pending = dfhack.timeout(1, 'frames', function()
             internal.dfcn_whisperer_pending = nil
-            if owns_names() then return end
+            if attached() then return end
+            local binding = internal.dfcn_whisperer_bind
+            if type(binding) == 'table' and type(binding.attach) == 'function' then
+                return binding.attach(drawing_path)
+            end
             local env = setmetatable({}, {__index = dfhack.BASE_G})
             local chunk, err = loadfile(path, 't', env)
-            if chunk then chunk() else dfhack.printerr(err) end
+            if not chunk then dfhack.printerr(err); return end
+            -- Older packages guard initialization with unit_name alone.
+            internal.dfcn_whisperer_bind = nil
+            chunk(drawing_path)
         end)
     )lua";
     if (api.loadbuffer(state, attach, sizeof(attach) - 1, "=dfcn-whisperer-attach", "t") == 0) {
-        api.pushstring(state, renderer.c_str());
-        api.pcall(state, 1, 0, 0, 0, nullptr);
+        api.pushstring(state, from_window ? nullptr : path.c_str());
+        api.pushstring(state, from_window ? path.c_str() : nullptr);
+        api.pcall(state, 2, 0, 0, 0, nullptr);
     }
 }
 
