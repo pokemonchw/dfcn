@@ -10,8 +10,8 @@
     "Chinese"
   ],
   "visibility": 0,
-  "changelog": "[h2]DFCN v53.18-20261218[/h2]\n[list]\n[*]适配了 Windows 版《矮人要塞》53.18（Steam 版和官网免费版），修复了游戏更新后汉化可能无法启动的问题。\n[*]补译了“优先显示较早的公告”选项。切换排序后，公告记录和要塞警报的悬停提示会按所选顺序显示译文。\n[*]生物列表中的小队图标现在会用中文提示所属小队。自动生成的小队名按存档中的构词翻译，玩家自定义的小队名保留原样。\n[*]调整了“指定新展品”列表的排版，避免较长的中文物品名遮住右侧的价值数字和分配状态图标。\n[*]适配了角色资料、活动区、地图定位和中文存档名的显示。在工作详情中选择衣物尺寸时，仍可用中文或拼音搜索种族。\n[*]改进了汉化对 DFHack 界面文字和脚本输出的识别。\n[*]修复了使用“矮人低语者”（Dwarf Whisperer）汉化扩展时，打开窗口或重载脚本后整页可能仍显示英文的问题。\n[/list]\n",
-  "release_tag": "v53.18-20261218",
-  "release_url": "https://github.com/byayoi-org/dfcn/releases/tag/v53.18-20261218",
+  "changelog": "修复已批准的建造申请列表中文字缺失的问题。",
+  "release_tag": "v53.18-20261218.2",
+  "release_url": "https://github.com/byayoi-org/dfcn/releases/tag/v53.18-20261218.2",
   "github_url": "https://github.com/byayoi-org/dfcn"
 }
