@@ -5,6 +5,12 @@
 std::vector<Match> Overlay::find_native_stocks_matches() const {
     std::vector<Match> result;
     if (!gps_ || !gps_->screen || !g_native_stocks_layer.ready) return result;
+    const auto frame = native_dfhack_published_frame();
+    const auto *palette = frame && frame->stocks_palette &&
+            frame->page_revision == native_dfhack_layer_page_revision() &&
+            frame->dimx == gps_->dimx && frame->dimy == gps_->dimy &&
+            extensions::enabled() && !native_dfhack_switch_disabled()
+        ? &*frame->stocks_palette : nullptr;
     const std::array draws{captured_native_drawn_text_view(), captured_native_drawn_text_view(true)};
     std::map<int, std::vector<bool>> occupied;
     const auto settings = native_ui_settings();
@@ -128,6 +134,13 @@ std::vector<Match> Overlay::find_native_stocks_matches() const {
             match.native_item_group_caption = group;
         }
         match.layout_foreground_rgb = draw.foreground_rgb;
+        // Group captions have a typed identity too, but their id is a group index.
+        const auto &identity = draw.trade_item_caption;
+        if (palette && item && identity && identity->typed_identity && identity->id >= 0) {
+            const int grade = (identity->flags & 0x40000u) ? 6 : identity->quality;
+            if (grade >= 0 && grade < static_cast<int>(palette->size()))
+                match.layout_foreground_rgb = (*palette)[grade];
+        }
         match.layout_x = left;
         match.layout_y = draw.y;
         match.layout_length = right - left;

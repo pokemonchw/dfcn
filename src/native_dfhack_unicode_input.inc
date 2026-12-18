@@ -152,6 +152,20 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
                 api.pushstring(state, "1");
                 api.rawset(state, 6);
             }
+        } else if (op == "stockrgb" && g_overlay.translation_enabled() && extensions::enabled()) {
+            // Copy plain RGB values only. Never call Lua from the stocks renderer.
+            std::array<int, 7> palette;
+            if (!api.rawlen || api.rawlen(state, 6) != palette.size() + 1) return;
+            for (size_t i = 0; i < palette.size(); ++i) {
+                api.rawgeti(state, 6, i + 2);
+                if (!stack.isinteger(state, -1)) return;
+                const auto rgb = stack.tointegerx(state, -1, nullptr);
+                stack.settop(state, 6);
+                if (rgb < 0 || rgb > 0xffffff) return;
+                palette[i] = static_cast<int>(rgb);
+            }
+            NativeDfhackLayerWriteScope layer;
+            if (layer.valid()) g_native_dfhack_layer_staging.stocks_palette = palette;
         } else if (op == "fields" && g_overlay.translation_enabled() && extensions::enabled()) {
             api.rawgeti(state, 6, 2);
             const bool owns_names = stack.type(state, -1) == 6;
