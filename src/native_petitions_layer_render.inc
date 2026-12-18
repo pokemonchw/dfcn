@@ -20,27 +20,16 @@ static void native_petitions_frame_cursor(graphicst *graphics, int32_t y, int32_
     callback.call_native([&] { original(graphics, y, x); });
 }
 
-static bool native_petitions_end_iterator(const void *iterator, const void *end) {
+static bool native_petitions_end_iterator(const void *iterator, const void *end,
+        int32_t next_row, int32_t bottom) {
     NativeInputCallbackScope callback;
     TranslationStateScope translation;
     const auto original = g_native_petitions_iterator_equal;
     if (!original) return true;
     const bool exhausted = callback.call_native([&] { return original(iterator, end); });
-    if (g_native_petitions_output) {
-        const auto address = reinterpret_cast<uintptr_t>(iterator);
-        int32_t next_row = 0, bottom = 0;
-        // Both reviewed PE editions keep this iterator at rbp+0x288,
-        // next record's first row at rbp-0x78, and the bottom border at
-        // rbp-0x80. The native loop exits if its third row reaches bottom.
-        // Ending at these two comparisons covers an empty list, rejected
-        // agreements, the last agreement and a full panel before any later
-        // fortress component receives the output binding.
-        const bool full = address >= 0x308 &&
-            native_history_copy(address - 0x300, next_row) &&
-            native_history_copy(address - 0x308, bottom) &&
-            int64_t(next_row) + 2 >= bottom;
-        if (exhausted || full) native_petitions_end_draw();
-    }
+    // The native loop stops when the next record's third row reaches the border.
+    if (g_native_petitions_output && (exhausted || int64_t(next_row) + 2 >= bottom))
+        native_petitions_end_draw();
     return exhausted;
 }
 
@@ -56,13 +45,17 @@ static bool install_native_petitions_layer_hook() {
     if (!base || !cursor || !equal) return false;
     g_native_petitions_cursor = reinterpret_cast<NativePetitionsCursorFn>(cursor);
     g_native_petitions_iterator_equal = reinterpret_cast<NativePetitionsIteratorEqualFn>(equal);
-    // Complete native owner: fortress-rectangle/pe-reference-placement-renderer-owner.asm.
-    // 3f987c is the skin's first actual store; 3f9992 and 3fa389 own all
-    // normal exits before the unrelated interfaces beginning at 3fa39c.
+    // At both iterator comparisons R13D holds the next record's first row
+    // and R14D the bottom border. The iterator's stack slot moves independently.
+    // Pass the live bounds in the two unused Windows x64 argument registers.
+    const std::vector<unsigned char> row_bounds{
+        0x45,0x89,0xe8, // mov r8d,r13d
+        0x45,0x89,0xf1, // mov r9d,r14d
+    };
     std::vector<NativeCall> calls{
         {0x3f987c, 0xbb120, reinterpret_cast<const void *>(&native_petitions_frame_cursor)},
-        {0x3f9992, 0xb9970, reinterpret_cast<const void *>(&native_petitions_end_iterator)},
-        {0x3fa389, 0xb9970, reinterpret_cast<const void *>(&native_petitions_end_iterator)},
+        {0x3f9992, 0xb9970, reinterpret_cast<const void *>(&native_petitions_end_iterator), row_bounds},
+        {0x3fa389, 0xb9970, reinterpret_cast<const void *>(&native_petitions_end_iterator), row_bounds},
     };
     if (!native_reference_calls(calls, 0) ||
             !g_native_petitions_producer_hooks.install(base, calls,
