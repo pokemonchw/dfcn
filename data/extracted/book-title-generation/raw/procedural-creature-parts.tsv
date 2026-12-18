@@ -1,0 +1,479 @@
+pool	context	literal	source
+night_troll_flavor_adjs		night	vanilla_procedural/scripts/generators/creatures.lua:556
+night_troll_flavor_adjs		dark	vanilla_procedural/scripts/generators/creatures.lua:557
+night_troll_flavor_adjs		shadow	vanilla_procedural/scripts/generators/creatures.lua:558
+night_troll_flavor_adjs		midnight	vanilla_procedural/scripts/generators/creatures.lua:559
+night_troll_flavor_adjs		dusk	vanilla_procedural/scripts/generators/creatures.lua:560
+night_troll_flavor_adjs		vile	vanilla_procedural/scripts/generators/creatures.lua:561
+night_troll_flavor_adjs		wicked	vanilla_procedural/scripts/generators/creatures.lua:562
+night_troll_flavor_adjs		twilight	vanilla_procedural/scripts/generators/creatures.lua:563
+night_troll_flavor_adjs		moon	vanilla_procedural/scripts/generators/creatures.lua:564
+night_troll_flavor_adjs		gloom	vanilla_procedural/scripts/generators/creatures.lua:565
+night_troll_flavor_adjs		bleak	vanilla_procedural/scripts/generators/creatures.lua:566
+flavor_adj	night_troll_flavor	muttering	vanilla_procedural/scripts/generators/creatures.lua:572
+flavor_adj	night_troll_flavor	grumbling	vanilla_procedural/scripts/generators/creatures.lua:572
+flavor_adj	night_troll_flavor	whispering	vanilla_procedural/scripts/generators/creatures.lua:572
+flavor_adj	night_troll_flavor	brooding	vanilla_procedural/scripts/generators/creatures.lua:572
+flavor_adj	night_troll_flavor	groaning	vanilla_procedural/scripts/generators/creatures.lua:576
+flavor_adj	night_troll_flavor	moaning	vanilla_procedural/scripts/generators/creatures.lua:576
+flavor_adj	night_troll_flavor	whispering	vanilla_procedural/scripts/generators/creatures.lua:576
+flavor_adj	night_troll_flavor	brooding	vanilla_procedural/scripts/generators/creatures.lua:576
+flavor_adj	night_troll_flavor	screaming	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_flavor	howling	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_flavor	baying	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_flavor	bellowing	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_flavor	shrieking	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_flavor	wailing	vanilla_procedural/scripts/generators/creatures.lua:580
+flavor_adj	night_troll_strength_flavor	bloated	vanilla_procedural/scripts/generators/creatures.lua:594
+flavor_adj	night_troll_agile_flavor	backward	vanilla_procedural/scripts/generators/creatures.lua:604
+flavor_adj	night_troll_agile_flavor	crooked	vanilla_procedural/scripts/generators/creatures.lua:612
+flavor_adj	night_troll_agile_flavor	twisted	vanilla_procedural/scripts/generators/creatures.lua:612
+flavor_adj	night_troll_strength_flavor	lumbering	vanilla_procedural/scripts/generators/creatures.lua:785
+flavor_adj	night_troll_strength_flavor	hulking	vanilla_procedural/scripts/generators/creatures.lua:786
+flavor_adj	night_troll_agile_flavor	narrow	vanilla_procedural/scripts/generators/creatures.lua:789
+flavor_adj	night_troll_agile_flavor	starved	vanilla_procedural/scripts/generators/creatures.lua:790
+flavor_adj	night_troll_agile_flavor	emaciated	vanilla_procedural/scripts/generators/creatures.lua:791
+night_troll_end_phrases		 of the night	vanilla_procedural/scripts/generators/creatures.lua:800
+night_troll_end_phrases		 of evil	vanilla_procedural/scripts/generators/creatures.lua:801
+night_troll_end_phrases		 of twilight	vanilla_procedural/scripts/generators/creatures.lua:802
+night_troll_end_phrases		 of shadow	vanilla_procedural/scripts/generators/creatures.lua:803
+experiment_random_names	deformity_chaos	horror	vanilla_procedural/scripts/generators/creatures.lua:1420
+experiment_random_names	deformity	misfortune	vanilla_procedural/scripts/generators/creatures.lua:1421
+experiment_random_names	chaos	chaos	vanilla_procedural/scripts/generators/creatures.lua:1422
+experiment_random_names	night	night	vanilla_procedural/scripts/generators/creatures.lua:1423
+name_string	GENERAL_BLOB	blob	vanilla_procedural/scripts/generators/creatures/rcp.lua:405
+name_string	GENERAL_QUADRUPED	quadruped	vanilla_procedural/scripts/generators/creatures/rcp.lua:414
+name_string	GENERAL_HUMANOID	humanoid	vanilla_procedural/scripts/generators/creatures/rcp.lua:423
+name_string	INSECT_SILVERFISH	silverfish	vanilla_procedural/scripts/generators/creatures/rcp.lua:432
+name_string	INSECT_MAYFLY	mayfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:441
+name_string	INSECT_DRAGONFLY	dragonfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:451
+name_string	INSECT_DAMSELFLY	damselfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:460
+name_string	INSECT_STONEFLY	stonefly	vanilla_procedural/scripts/generators/creatures/rcp.lua:469
+name_string	INSECT_EARWIG	earwig	vanilla_procedural/scripts/generators/creatures/rcp.lua:478
+name_string	INSECT_GRASSHOPPER	grasshopper	vanilla_procedural/scripts/generators/creatures/rcp.lua:487
+name_string	INSECT_CRICKET	cricket	vanilla_procedural/scripts/generators/creatures/rcp.lua:496
+name_string	INSECT_STICK_INSECT	stick insect	vanilla_procedural/scripts/generators/creatures/rcp.lua:505
+name_string	INSECT_COCKROACH	cockroach	vanilla_procedural/scripts/generators/creatures/rcp.lua:514
+name_string	INSECT_TERMITE	termite	vanilla_procedural/scripts/generators/creatures/rcp.lua:523
+name_string	INSECT_MANTIS	mantis	vanilla_procedural/scripts/generators/creatures/rcp.lua:532
+name_string	INSECT_LOUSE	louse	vanilla_procedural/scripts/generators/creatures/rcp.lua:543
+name_string	INSECT_THRIPS	thrips	vanilla_procedural/scripts/generators/creatures/rcp.lua:551
+name_string	INSECT_APHID	aphid	vanilla_procedural/scripts/generators/creatures/rcp.lua:560
+name_string	INSECT_CICADA	cicada	vanilla_procedural/scripts/generators/creatures/rcp.lua:569
+name_string	INSECT_ASSASSIN_BUG	assassin bug	vanilla_procedural/scripts/generators/creatures/rcp.lua:578
+name_string	INSECT_WASP	wasp	vanilla_procedural/scripts/generators/creatures/rcp.lua:587
+name_string	INSECT_BEE	bee	vanilla_procedural/scripts/generators/creatures/rcp.lua:598
+name_string	INSECT_HORNET	hornet	vanilla_procedural/scripts/generators/creatures/rcp.lua:609
+name_string	INSECT_ANT	ant	vanilla_procedural/scripts/generators/creatures/rcp.lua:620
+name_string	INSECT_TIGER_BEETLE	tiger beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:629
+name_string	INSECT_LADYBUG	ladybug	vanilla_procedural/scripts/generators/creatures/rcp.lua:638
+name_string	INSECT_WEEVIL	weevil	vanilla_procedural/scripts/generators/creatures/rcp.lua:647
+name_string	INSECT_DARKLING_BEETLE	darkling beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:656
+name_string	INSECT_CLICK_BEETLE	click beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:665
+name_string	INSECT_FIREFLY	firefly	vanilla_procedural/scripts/generators/creatures/rcp.lua:674
+name_string	INSECT_SCARAB_BEETLE	scarab beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:684
+name_string	INSECT_STAG_BEETLE	stag beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:693
+name_string	INSECT_DUNG_BEETLE	dung beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:703
+name_string	INSECT_RHINOCEROS_BEETLE	rhinoceros beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:712
+name_string	INSECT_ROVE_BEETLE	rove beetle	vanilla_procedural/scripts/generators/creatures/rcp.lua:722
+name_string	INSECT_SNAKEFLY	snakefly	vanilla_procedural/scripts/generators/creatures/rcp.lua:731
+name_string	INSECT_LACEWING	lacewing	vanilla_procedural/scripts/generators/creatures/rcp.lua:741
+name_string	INSECT_ANTLION	antlion larva	vanilla_procedural/scripts/generators/creatures/rcp.lua:751
+name_string	INSECT_FLY	fly	vanilla_procedural/scripts/generators/creatures/rcp.lua:759
+name_string	INSECT_MOSQUITO	mosquito	vanilla_procedural/scripts/generators/creatures/rcp.lua:768
+name_string	INSECT_FLEA	flea	vanilla_procedural/scripts/generators/creatures/rcp.lua:779
+name_string	INSECT_SCORPIONFLY	scorpionfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:787
+name_string	INSECT_CADDISFLY	caddisfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:797
+name_string	INSECT_BUTTERFLY	butterfly	vanilla_procedural/scripts/generators/creatures/rcp.lua:807
+name_string	INSECT_MOTH	moth	vanilla_procedural/scripts/generators/creatures/rcp.lua:817
+name_string	INSECT_CATERPILLAR	caterpillar	vanilla_procedural/scripts/generators/creatures/rcp.lua:827
+name_string	INSECT_MAGGOT	maggot	vanilla_procedural/scripts/generators/creatures/rcp.lua:835
+name_string	ARACHNID_SPIDER	spider	vanilla_procedural/scripts/generators/creatures/rcp.lua:845
+name_string	ARACHNID_TARANTULA	tarantula	vanilla_procedural/scripts/generators/creatures/rcp.lua:856
+name_string	ARACHNID_SCORPION	scorpion	vanilla_procedural/scripts/generators/creatures/rcp.lua:866
+name_string	ARACHNID_TICK	tick	vanilla_procedural/scripts/generators/creatures/rcp.lua:876
+name_string	ARACHNID_MITE	mite	vanilla_procedural/scripts/generators/creatures/rcp.lua:885
+name_string	CRUSTACEAN_SHRIMP	shrimp	vanilla_procedural/scripts/generators/creatures/rcp.lua:895
+name_string	CRUSTACEAN_LOBSTER	lobster	vanilla_procedural/scripts/generators/creatures/rcp.lua:905
+name_string	CRUSTACEAN_CRAB	crab	vanilla_procedural/scripts/generators/creatures/rcp.lua:915
+name_string	NEMATODE	nematode	vanilla_procedural/scripts/generators/creatures/rcp.lua:926
+name_string	MOLLUSC_SNAIL	snail	vanilla_procedural/scripts/generators/creatures/rcp.lua:935
+name_string	MOLLUSC_SLUG	slug	vanilla_procedural/scripts/generators/creatures/rcp.lua:946
+name_string	EARTHWORM	earthworm	vanilla_procedural/scripts/generators/creatures/rcp.lua:957
+name_string	LEECH	leech	vanilla_procedural/scripts/generators/creatures/rcp.lua:966
+name_string	BRISTLEWORM	bristleworm	vanilla_procedural/scripts/generators/creatures/rcp.lua:976
+name_string	RIBBON_WORM	ribbon worm	vanilla_procedural/scripts/generators/creatures/rcp.lua:986
+name_string	FLAT_WORM	flat worm	vanilla_procedural/scripts/generators/creatures/rcp.lua:995
+name_string	AMPHIBIAN_TOAD	toad	vanilla_procedural/scripts/generators/creatures/rcp.lua:1005
+name_string	AMPHIBIAN_FROG	frog	vanilla_procedural/scripts/generators/creatures/rcp.lua:1016
+name_string	AMPHIBIAN_SALAMANDER	salamander	vanilla_procedural/scripts/generators/creatures/rcp.lua:1028
+name_string	AMPHIBIAN_NEWT	newt	vanilla_procedural/scripts/generators/creatures/rcp.lua:1040
+name_string	CROCODILIAN_ALLIGATOR	alligator	vanilla_procedural/scripts/generators/creatures/rcp.lua:1053
+name_string	CROCODILIAN_CROCODILE	crocodile	vanilla_procedural/scripts/generators/creatures/rcp.lua:1066
+name_string	REPTILE_LIZARD	lizard	vanilla_procedural/scripts/generators/creatures/rcp.lua:1080
+name_string	REPTILE_CHAMELEON	chameleon	vanilla_procedural/scripts/generators/creatures/rcp.lua:1093
+name_string	REPTILE_IGUANA	iguana	vanilla_procedural/scripts/generators/creatures/rcp.lua:1106
+name_string	REPTILE_GECKO	gecko	vanilla_procedural/scripts/generators/creatures/rcp.lua:1119
+name_string	REPTILE_SKINK	skink	vanilla_procedural/scripts/generators/creatures/rcp.lua:1131
+name_string	REPTILE_GILA_MONSTER	gila monster	vanilla_procedural/scripts/generators/creatures/rcp.lua:1144
+name_string	REPTILE_MONITOR	monitor	vanilla_procedural/scripts/generators/creatures/rcp.lua:1158
+name_string	REPTILE_SERPENT	serpent	vanilla_procedural/scripts/generators/creatures/rcp.lua:1171
+name_string	REPTILE_VIPER	viper	vanilla_procedural/scripts/generators/creatures/rcp.lua:1180
+name_string	REPTILE_RATTLESNAKE	rattlesnake	vanilla_procedural/scripts/generators/creatures/rcp.lua:1190
+name_string	REPTILE_COBRA	cobra	vanilla_procedural/scripts/generators/creatures/rcp.lua:1200
+name_string	REPTILE_PYTHON	python	vanilla_procedural/scripts/generators/creatures/rcp.lua:1210
+name_string	REPTILE_ANACONDA	anaconda	vanilla_procedural/scripts/generators/creatures/rcp.lua:1219
+name_string	REPTILE_TURTLE	turtle	vanilla_procedural/scripts/generators/creatures/rcp.lua:1228
+name_string	REPTILE_TORTOISE	tortoise	vanilla_procedural/scripts/generators/creatures/rcp.lua:1239
+name_string	DINOSAUR_PTEROSAUR	pterosaur	vanilla_procedural/scripts/generators/creatures/rcp.lua:1249
+name_string	DINOSAUR_DIMETRODON	dimetrodon	vanilla_procedural/scripts/generators/creatures/rcp.lua:1260
+name_string	DINOSAUR_SAUROPOD	sauropod	vanilla_procedural/scripts/generators/creatures/rcp.lua:1276
+name_string	DINOSAUR_THEROPOD	theropod	vanilla_procedural/scripts/generators/creatures/rcp.lua:1285
+name_string	DINOSAUR_IGUANODONT	iguanodont	vanilla_procedural/scripts/generators/creatures/rcp.lua:1297
+name_string	DINOSAUR_HADROSAURID	hadrosaurid	vanilla_procedural/scripts/generators/creatures/rcp.lua:1309
+name_string	DINOSAUR_STEGOSAURID	stegosaurid	vanilla_procedural/scripts/generators/creatures/rcp.lua:1321
+name_string	DINOSAUR_CERATOPSID	ceratopsid	vanilla_procedural/scripts/generators/creatures/rcp.lua:1335
+name_string	DINOSAUR_ANKYLOSAURID	ankylosaurid	vanilla_procedural/scripts/generators/creatures/rcp.lua:1344
+name_string	BIRD_DUCK	duck	vanilla_procedural/scripts/generators/creatures/rcp.lua:1354
+name_string	BIRD_GOOSE	goose	vanilla_procedural/scripts/generators/creatures/rcp.lua:1365
+name_string	BIRD_SWAN	swan	vanilla_procedural/scripts/generators/creatures/rcp.lua:1376
+name_string	BIRD_TURKEY	turkey	vanilla_procedural/scripts/generators/creatures/rcp.lua:1387
+name_string	BIRD_GROUSE	grouse	vanilla_procedural/scripts/generators/creatures/rcp.lua:1398
+name_string	BIRD_CHICKEN	chicken	vanilla_procedural/scripts/generators/creatures/rcp.lua:1409
+name_string	BIRD_QUAIL	quail	vanilla_procedural/scripts/generators/creatures/rcp.lua:1420
+name_string	BIRD_PHEASANT	pheasant	vanilla_procedural/scripts/generators/creatures/rcp.lua:1431
+name_string	BIRD_GULL	gull	vanilla_procedural/scripts/generators/creatures/rcp.lua:1442
+name_string	BIRD_LOON	loon	vanilla_procedural/scripts/generators/creatures/rcp.lua:1453
+name_string	BIRD_GREBE	grebe	vanilla_procedural/scripts/generators/creatures/rcp.lua:1464
+name_string	BIRD_ALBATROSS	albatross	vanilla_procedural/scripts/generators/creatures/rcp.lua:1475
+name_string	BIRD_PETREL	petrel	vanilla_procedural/scripts/generators/creatures/rcp.lua:1486
+name_string	BIRD_PENGUIN	penguin	vanilla_procedural/scripts/generators/creatures/rcp.lua:1497
+name_string	BIRD_PELICAN	pelican	vanilla_procedural/scripts/generators/creatures/rcp.lua:1508
+name_string	BIRD_STORK	stork	vanilla_procedural/scripts/generators/creatures/rcp.lua:1519
+name_string	BIRD_VULTURE	vulture	vanilla_procedural/scripts/generators/creatures/rcp.lua:1530
+name_string	BIRD_FLAMINGO	flamingo	vanilla_procedural/scripts/generators/creatures/rcp.lua:1541
+name_string	BIRD_FALCON	falcon	vanilla_procedural/scripts/generators/creatures/rcp.lua:1552
+name_string	BIRD_KESTREL	kestrel	vanilla_procedural/scripts/generators/creatures/rcp.lua:1564
+name_string	BIRD_CONDOR	condor	vanilla_procedural/scripts/generators/creatures/rcp.lua:1576
+name_string	BIRD_OSPREY	osprey	vanilla_procedural/scripts/generators/creatures/rcp.lua:1587
+name_string	BIRD_BUZZARD	buzzard	vanilla_procedural/scripts/generators/creatures/rcp.lua:1599
+name_string	BIRD_EAGLE	eagle	vanilla_procedural/scripts/generators/creatures/rcp.lua:1610
+name_string	BIRD_HARRIER	harrier	vanilla_procedural/scripts/generators/creatures/rcp.lua:1622
+name_string	BIRD_HAWK	hawk	vanilla_procedural/scripts/generators/creatures/rcp.lua:1634
+name_string	BIRD_KITE	kite	vanilla_procedural/scripts/generators/creatures/rcp.lua:1646
+name_string	BIRD_CRANE	crane	vanilla_procedural/scripts/generators/creatures/rcp.lua:1658
+name_string	BIRD_DOVE	dove	vanilla_procedural/scripts/generators/creatures/rcp.lua:1669
+name_string	BIRD_PIGEON	pigeon	vanilla_procedural/scripts/generators/creatures/rcp.lua:1680
+name_string	BIRD_PARROT	parrot	vanilla_procedural/scripts/generators/creatures/rcp.lua:1691
+name_string	BIRD_COCKATOO	cockatoo	vanilla_procedural/scripts/generators/creatures/rcp.lua:1702
+name_string	BIRD_CUCKOO	cuckoo	vanilla_procedural/scripts/generators/creatures/rcp.lua:1713
+name_string	BIRD_OWL	owl	vanilla_procedural/scripts/generators/creatures/rcp.lua:1724
+name_string	BIRD_NIGHTJAR	nightjar	vanilla_procedural/scripts/generators/creatures/rcp.lua:1736
+name_string	BIRD_SWIFT	swift	vanilla_procedural/scripts/generators/creatures/rcp.lua:1747
+name_string	BIRD_HUMMINGBIRD	hummingbird	vanilla_procedural/scripts/generators/creatures/rcp.lua:1758
+name_string	BIRD_KINGFISHER	kingfisher	vanilla_procedural/scripts/generators/creatures/rcp.lua:1769
+name_string	BIRD_HORNBILL	hornbill	vanilla_procedural/scripts/generators/creatures/rcp.lua:1780
+name_string	BIRD_QUETZAL	quetzal	vanilla_procedural/scripts/generators/creatures/rcp.lua:1791
+name_string	BIRD_TOUCAN	toucan	vanilla_procedural/scripts/generators/creatures/rcp.lua:1802
+name_string	BIRD_WOODPECKER	woodpecker	vanilla_procedural/scripts/generators/creatures/rcp.lua:1813
+name_string	BIRD_LYREBIRD	lyrebird	vanilla_procedural/scripts/generators/creatures/rcp.lua:1824
+name_string	BIRD_THORNBILL	thornbill	vanilla_procedural/scripts/generators/creatures/rcp.lua:1835
+name_string	BIRD_HONEYEATER	honeyeater	vanilla_procedural/scripts/generators/creatures/rcp.lua:1846
+name_string	BIRD_ORIOLE	oriole	vanilla_procedural/scripts/generators/creatures/rcp.lua:1857
+name_string	BIRD_FANTAIL	fantail	vanilla_procedural/scripts/generators/creatures/rcp.lua:1869
+name_string	BIRD_SHRIKE	shrike	vanilla_procedural/scripts/generators/creatures/rcp.lua:1880
+name_string	BIRD_CROW	crow	vanilla_procedural/scripts/generators/creatures/rcp.lua:1891
+name_string	BIRD_RAVEN	raven	vanilla_procedural/scripts/generators/creatures/rcp.lua:1902
+name_string	BIRD_JAY	jay	vanilla_procedural/scripts/generators/creatures/rcp.lua:1913
+name_string	BIRD_MAGPIE	magpie	vanilla_procedural/scripts/generators/creatures/rcp.lua:1924
+name_string	BIRD_KINGLET	kinglet	vanilla_procedural/scripts/generators/creatures/rcp.lua:1935
+name_string	BIRD_LARK	lark	vanilla_procedural/scripts/generators/creatures/rcp.lua:1946
+name_string	BIRD_SWALLOW	swallow	vanilla_procedural/scripts/generators/creatures/rcp.lua:1957
+name_string	BIRD_MARTIN	martin	vanilla_procedural/scripts/generators/creatures/rcp.lua:1968
+name_string	BIRD_BUSHTIT	bushtit	vanilla_procedural/scripts/generators/creatures/rcp.lua:1979
+name_string	BIRD_WARBLER	warbler	vanilla_procedural/scripts/generators/creatures/rcp.lua:1990
+name_string	BIRD_THRUSH	thrush	vanilla_procedural/scripts/generators/creatures/rcp.lua:2001
+name_string	BIRD_OXPECKER	oxpecker	vanilla_procedural/scripts/generators/creatures/rcp.lua:2012
+name_string	BIRD_STARLING	starling	vanilla_procedural/scripts/generators/creatures/rcp.lua:2023
+name_string	BIRD_MOCKINGBIRD	mockingbird	vanilla_procedural/scripts/generators/creatures/rcp.lua:2034
+name_string	BIRD_WREN	wren	vanilla_procedural/scripts/generators/creatures/rcp.lua:2045
+name_string	BIRD_NUTHATCH	nuthatch	vanilla_procedural/scripts/generators/creatures/rcp.lua:2056
+name_string	BIRD_SPARROW	sparrow	vanilla_procedural/scripts/generators/creatures/rcp.lua:2067
+name_string	BIRD_TANAGER	tanager	vanilla_procedural/scripts/generators/creatures/rcp.lua:2078
+name_string	BIRD_CARDINAL	cardinal	vanilla_procedural/scripts/generators/creatures/rcp.lua:2090
+name_string	BIRD_BUNTING	bunting	vanilla_procedural/scripts/generators/creatures/rcp.lua:2102
+name_string	BIRD_FINCH	finch	vanilla_procedural/scripts/generators/creatures/rcp.lua:2113
+name_string	BIRD_TITMOUSE	titmouse	vanilla_procedural/scripts/generators/creatures/rcp.lua:2124
+name_string	BIRD_CHICKADEE	chickadee	vanilla_procedural/scripts/generators/creatures/rcp.lua:2135
+name_string	BIRD_WAXWING	waxwing	vanilla_procedural/scripts/generators/creatures/rcp.lua:2146
+name_string	BIRD_FLYCATCHER	flycatcher	vanilla_procedural/scripts/generators/creatures/rcp.lua:2157
+name_string	MAMMAL_OPOSSUM	opossum	vanilla_procedural/scripts/generators/creatures/rcp.lua:2169
+name_string	MAMMAL_KOALA	koala	vanilla_procedural/scripts/generators/creatures/rcp.lua:2183
+name_string	MAMMAL_WOMBAT	wombat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2194
+name_string	MAMMAL_KANGAROO	kangaroo	vanilla_procedural/scripts/generators/creatures/rcp.lua:2206
+name_string	MAMMAL_SLOTH	sloth	vanilla_procedural/scripts/generators/creatures/rcp.lua:2219
+name_string	MAMMAL_ANTEATER	anteater	vanilla_procedural/scripts/generators/creatures/rcp.lua:2231
+name_string	MAMMAL_ARMADILLO	armadillo	vanilla_procedural/scripts/generators/creatures/rcp.lua:2245
+name_string	MAMMAL_SQUIRREL	squirrel	vanilla_procedural/scripts/generators/creatures/rcp.lua:2257
+name_string	MAMMAL_MARMOT	marmot	vanilla_procedural/scripts/generators/creatures/rcp.lua:2271
+name_string	MAMMAL_BEAVER	beaver	vanilla_procedural/scripts/generators/creatures/rcp.lua:2284
+name_string	MAMMAL_GOPHER	gopher	vanilla_procedural/scripts/generators/creatures/rcp.lua:2297
+name_string	MAMMAL_RAT	rat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2310
+name_string	MAMMAL_MOUSE	mouse	vanilla_procedural/scripts/generators/creatures/rcp.lua:2324
+name_string	MAMMAL_PORCUPINE	porcupine	vanilla_procedural/scripts/generators/creatures/rcp.lua:2338
+name_string	MAMMAL_CHINCHILLA	chinchilla	vanilla_procedural/scripts/generators/creatures/rcp.lua:2351
+name_string	MAMMAL_CAVY	cavy	vanilla_procedural/scripts/generators/creatures/rcp.lua:2364
+name_string	MAMMAL_CAPYBARA	capybara	vanilla_procedural/scripts/generators/creatures/rcp.lua:2376
+name_string	MAMMAL_RABBIT	rabbit	vanilla_procedural/scripts/generators/creatures/rcp.lua:2388
+name_string	MAMMAL_HARE	hare	vanilla_procedural/scripts/generators/creatures/rcp.lua:2402
+name_string	MAMMAL_LEMUR	lemur	vanilla_procedural/scripts/generators/creatures/rcp.lua:2416
+name_string	MAMMAL_LORIS	loris	vanilla_procedural/scripts/generators/creatures/rcp.lua:2429
+name_string	MAMMAL_MONKEY	monkey	vanilla_procedural/scripts/generators/creatures/rcp.lua:2441
+name_string	MAMMAL_APE	ape	vanilla_procedural/scripts/generators/creatures/rcp.lua:2453
+name_string	MAMMAL_HEDGEHOG	hedgehog	vanilla_procedural/scripts/generators/creatures/rcp.lua:2464
+name_string	MAMMAL_SHREW	shrew	vanilla_procedural/scripts/generators/creatures/rcp.lua:2477
+name_string	MAMMAL_MOLE	mole	vanilla_procedural/scripts/generators/creatures/rcp.lua:2491
+name_string	MAMMAL_FRUIT_BAT	fruit bat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2504
+name_string	MAMMAL_BAT	bat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2515
+name_string	MAMMAL_WOLF	wolf	vanilla_procedural/scripts/generators/creatures/rcp.lua:2526
+name_string	MAMMAL_COYOTE	coyote	vanilla_procedural/scripts/generators/creatures/rcp.lua:2540
+name_string	MAMMAL_FOX	fox	vanilla_procedural/scripts/generators/creatures/rcp.lua:2554
+name_string	MAMMAL_JACKAL	jackal	vanilla_procedural/scripts/generators/creatures/rcp.lua:2568
+name_string	MAMMAL_RACCOON	raccoon	vanilla_procedural/scripts/generators/creatures/rcp.lua:2582
+name_string	MAMMAL_COATI	coati	vanilla_procedural/scripts/generators/creatures/rcp.lua:2596
+name_string	MAMMAL_WEASEL	weasel	vanilla_procedural/scripts/generators/creatures/rcp.lua:2610
+name_string	MAMMAL_OTTER	otter	vanilla_procedural/scripts/generators/creatures/rcp.lua:2624
+name_string	MAMMAL_BADGER	badger	vanilla_procedural/scripts/generators/creatures/rcp.lua:2638
+name_string	MAMMAL_SKUNK	skunk	vanilla_procedural/scripts/generators/creatures/rcp.lua:2655
+name_string	MAMMAL_BEAR	bear	vanilla_procedural/scripts/generators/creatures/rcp.lua:2670
+name_string	MAMMAL_PANDA	panda	vanilla_procedural/scripts/generators/creatures/rcp.lua:2683
+name_string	MAMMAL_CAT	cat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2696
+name_string	MAMMAL_PANTHER	panther	vanilla_procedural/scripts/generators/creatures/rcp.lua:2710
+name_string	MAMMAL_MONGOOSE	mongoose	vanilla_procedural/scripts/generators/creatures/rcp.lua:2724
+name_string	MAMMAL_HYENA	hyena	vanilla_procedural/scripts/generators/creatures/rcp.lua:2738
+name_string	MAMMAL_CIVET	civet	vanilla_procedural/scripts/generators/creatures/rcp.lua:2752
+name_string	MAMMAL_WALRUS	walrus	vanilla_procedural/scripts/generators/creatures/rcp.lua:2766
+name_string	MAMMAL_PANGOLIN	pangolin	vanilla_procedural/scripts/generators/creatures/rcp.lua:2775
+name_string	MAMMAL_ELEPHANT	elephant	vanilla_procedural/scripts/generators/creatures/rcp.lua:2789
+name_string	MAMMAL_MAMMOTH	mammoth	vanilla_procedural/scripts/generators/creatures/rcp.lua:2799
+name_string	MAMMAL_HORSE	horse	vanilla_procedural/scripts/generators/creatures/rcp.lua:2809
+name_string	MAMMAL_DONKEY	donkey	vanilla_procedural/scripts/generators/creatures/rcp.lua:2820
+name_string	MAMMAL_ZEBRA	zebra	vanilla_procedural/scripts/generators/creatures/rcp.lua:2831
+name_string	MAMMAL_TAPIR	tapir	vanilla_procedural/scripts/generators/creatures/rcp.lua:2843
+name_string	MAMMAL_RHINOCEROS	rhinoceros	vanilla_procedural/scripts/generators/creatures/rcp.lua:2855
+name_string	MAMMAL_PIG	pig	vanilla_procedural/scripts/generators/creatures/rcp.lua:2867
+name_string	MAMMAL_WARTHOG	warthog	vanilla_procedural/scripts/generators/creatures/rcp.lua:2877
+name_string	MAMMAL_HIPPOPOTAMUS	hippopotamus	vanilla_procedural/scripts/generators/creatures/rcp.lua:2887
+name_string	MAMMAL_CAMEL	camel	vanilla_procedural/scripts/generators/creatures/rcp.lua:2898
+name_string	MAMMAL_LLAMA	llama	vanilla_procedural/scripts/generators/creatures/rcp.lua:2909
+name_string	MAMMAL_GIRAFFE	giraffe	vanilla_procedural/scripts/generators/creatures/rcp.lua:2920
+name_string	MAMMAL_DEER	deer	vanilla_procedural/scripts/generators/creatures/rcp.lua:2931
+name_string	MAMMAL_ELK	elk	vanilla_procedural/scripts/generators/creatures/rcp.lua:2942
+name_string	MAMMAL_MOOSE	moose	vanilla_procedural/scripts/generators/creatures/rcp.lua:2953
+name_string	MAMMAL_ANTELOPE	antelope	vanilla_procedural/scripts/generators/creatures/rcp.lua:2964
+name_string	MAMMAL_SHEEP	sheep	vanilla_procedural/scripts/generators/creatures/rcp.lua:2975
+name_string	MAMMAL_GOAT	goat	vanilla_procedural/scripts/generators/creatures/rcp.lua:2985
+name_string	MAMMAL_BISON	bison	vanilla_procedural/scripts/generators/creatures/rcp.lua:2995
+name_string	MAMMAL_BUFFALO	buffalo	vanilla_procedural/scripts/generators/creatures/rcp.lua:3005
+name_string	MAMMAL_BULL	bull	vanilla_procedural/scripts/generators/creatures/rcp.lua:3015
+flavor_adj	WINGS	winged	vanilla_procedural/scripts/generators/creatures/shared_info.lua:3845
+flavor_adj	WINGS_FLIGHTLESS	winged	vanilla_procedural/scripts/generators/creatures/shared_info.lua:3850
+flavor_adj	HEAD_HORNS	skinless	vanilla_procedural/scripts/generators/creatures/shared_info.lua:3981
+flavor_adj	NO_EYES	eyeless	vanilla_procedural/scripts/generators/creatures/shared_info.lua:3990
+flavor_adj	NO_EYES	blind	vanilla_procedural/scripts/generators/creatures/shared_info.lua:3990
+flavor_adj	ONE_EYE	one-eyed	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4001
+flavor_adj	THREE_EYES	three-eyed	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4021
+name_mat	ASH	ash	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4318
+name_mat	ASH	shadow	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4319
+name_mat	ASH	soot	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4320
+name_mat	ASH	embers	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4321
+name_mat	ASH	cinders	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4322
+flavor_adj	ASH	gray	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4327
+flavor_adj	ASH	shade	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4328
+name_mat	MUD	mud	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4341
+name_mat	MUD	sludge	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4342
+name_mat	MUD	muck	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4343
+flavor_adj	MUD	brown	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4347
+flavor_adj	MUD	slick	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4348
+flavor_adj	MUD	quagmire	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4349
+name_mat	VOMIT	vomit	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4362
+flavor_adj	VOMIT	green	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4365
+name_mat	SALT_POWDER	salt	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4380
+name_mat	SALT_POWDER	brine	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4381
+flavor_adj	SALT_POWDER	gray	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4385
+flavor_adj	SALT_POWDER	white	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4386
+name_mat	GRIME	filth	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4397
+name_mat	GRIME	grime	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4398
+flavor_adj	GRIME	waste	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4402
+name_mat	SNOW	snow	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4416
+flavor_adj	SNOW	white	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4420
+flavor_adj	SNOW	blizzard	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4421
+flavor_adj	SNOW	slush	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4422
+flavor_adj	SNOW	sleet	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4423
+potential_end_phrase	SNOW	 of tears	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4425
+name_mat	WATER	water	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4436
+name_mat	WATER	rain	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4437
+flavor_adj	WATER	flood	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4441
+flavor_adj	WATER	tear	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4442
+flavor_adj	WATER	of tears	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4443
+name_mat	STEAM	steam	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4455
+flavor_adj	STEAM	boiling	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4460
+name_mat	FLAME	flame	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4475
+name_mat	FLAME	fire	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4476
+flavor_adj	FLAME	red	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4481
+flavor_adj	FLAME	inferno	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4482
+flavor_adj	FLAME	flare	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4483
+flavor_adj	FLAME	flash	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4484
+flavor_adj	FLAME	flaming	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4485
+flavor_adj	FLAME	burning	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4486
+flavor_adj	FLAME	scorching	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4487
+name_mat	AMBER	amber	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4500
+name_mat	CORAL	coral	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4512
+name_mat	GLASS_GREEN	glass	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4524
+name_mat	GLASS_CLEAR	glass	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4536
+name_mat	GLASS_CRYSTAL	glass	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4548
+name_mat	CHARCOAL	coal	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4561
+flavor_adj	CHARCOAL	black	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4564
+name_mat	COKE	coal	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4578
+flavor_adj	COKE	black	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4581
+name_mat	SALT_SOLID	salt	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4594
+name_mat	SALT_SOLID	brine	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4595
+flavor_adj	SALT_SOLID	white	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4598
+name_mat	ICE	ice	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4610
+flavor_adj	ICE	white	vanilla_procedural/scripts/generators/creatures/shared_info.lua:4613
+descriptor.color	AMBER	amber	vanilla_descriptors/objects/descriptor_color_standard.txt:8
+descriptor.color	AMETHYST	amethyst	vanilla_descriptors/objects/descriptor_color_standard.txt:13
+descriptor.color	AQUA	aqua	vanilla_descriptors/objects/descriptor_color_standard.txt:18
+descriptor.color	AQUAMARINE	aquamarine	vanilla_descriptors/objects/descriptor_color_standard.txt:23
+descriptor.color	ASH_GRAY	ash gray	vanilla_descriptors/objects/descriptor_color_standard.txt:28
+descriptor.color	AUBURN	auburn	vanilla_descriptors/objects/descriptor_color_standard.txt:33
+descriptor.color	AZURE	azure	vanilla_descriptors/objects/descriptor_color_standard.txt:38
+descriptor.color	BEIGE	beige	vanilla_descriptors/objects/descriptor_color_standard.txt:43
+descriptor.color	BLACK	black	vanilla_descriptors/objects/descriptor_color_standard.txt:48
+descriptor.color	BLUE	blue	vanilla_descriptors/objects/descriptor_color_standard.txt:53
+descriptor.color	BRASS	brass	vanilla_descriptors/objects/descriptor_color_standard.txt:58
+descriptor.color	BRONZE	bronze	vanilla_descriptors/objects/descriptor_color_standard.txt:63
+descriptor.color	BROWN	brown	vanilla_descriptors/objects/descriptor_color_standard.txt:68
+descriptor.color	BUFF	buff	vanilla_descriptors/objects/descriptor_color_standard.txt:73
+descriptor.color	BURNT_SIENNA	burnt sienna	vanilla_descriptors/objects/descriptor_color_standard.txt:78
+descriptor.color	BURNT_UMBER	burnt umber	vanilla_descriptors/objects/descriptor_color_standard.txt:83
+descriptor.color	CARDINAL	cardinal	vanilla_descriptors/objects/descriptor_color_standard.txt:88
+descriptor.color	CARMINE	carmine	vanilla_descriptors/objects/descriptor_color_standard.txt:93
+descriptor.color	CERULEAN	cerulean	vanilla_descriptors/objects/descriptor_color_standard.txt:98
+descriptor.color	CHARCOAL	charcoal	vanilla_descriptors/objects/descriptor_color_standard.txt:103
+descriptor.color	CHARTREUSE	chartreuse	vanilla_descriptors/objects/descriptor_color_standard.txt:108
+descriptor.color	CHESTNUT	chestnut	vanilla_descriptors/objects/descriptor_color_standard.txt:113
+descriptor.color	CHOCOLATE	chocolate	vanilla_descriptors/objects/descriptor_color_standard.txt:118
+descriptor.color	CINNAMON	cinnamon	vanilla_descriptors/objects/descriptor_color_standard.txt:123
+descriptor.color	CLEAR	clear	vanilla_descriptors/objects/descriptor_color_standard.txt:128
+descriptor.color	COBALT	cobalt	vanilla_descriptors/objects/descriptor_color_standard.txt:133
+descriptor.color	COPPER	copper	vanilla_descriptors/objects/descriptor_color_standard.txt:138
+descriptor.color	CREAM	cream	vanilla_descriptors/objects/descriptor_color_standard.txt:143
+descriptor.color	CRIMSON	crimson	vanilla_descriptors/objects/descriptor_color_standard.txt:148
+descriptor.color	DARK_BLUE	dark blue	vanilla_descriptors/objects/descriptor_color_standard.txt:153
+descriptor.color	DARK_BROWN	dark brown	vanilla_descriptors/objects/descriptor_color_standard.txt:158
+descriptor.color	DARK_CHESTNUT	dark chestnut	vanilla_descriptors/objects/descriptor_color_standard.txt:163
+descriptor.color	DARK_GREEN	dark green	vanilla_descriptors/objects/descriptor_color_standard.txt:168
+descriptor.color	DARK_INDIGO	dark indigo	vanilla_descriptors/objects/descriptor_color_standard.txt:173
+descriptor.color	DARK_OLIVE	dark olive	vanilla_descriptors/objects/descriptor_color_standard.txt:178
+descriptor.color	DARK_PEACH	dark peach	vanilla_descriptors/objects/descriptor_color_standard.txt:183
+descriptor.color	DARK_PINK	dark pink	vanilla_descriptors/objects/descriptor_color_standard.txt:188
+descriptor.color	DARK_SCARLET	dark scarlet	vanilla_descriptors/objects/descriptor_color_standard.txt:193
+descriptor.color	DARK_TAN	dark tan	vanilla_descriptors/objects/descriptor_color_standard.txt:198
+descriptor.color	DARK_VIOLET	dark violet	vanilla_descriptors/objects/descriptor_color_standard.txt:203
+descriptor.color	ECRU	ecru	vanilla_descriptors/objects/descriptor_color_standard.txt:208
+descriptor.color	EGGPLANT	eggplant	vanilla_descriptors/objects/descriptor_color_standard.txt:213
+descriptor.color	EMERALD	emerald	vanilla_descriptors/objects/descriptor_color_standard.txt:217
+descriptor.color	FERN_GREEN	fern green	vanilla_descriptors/objects/descriptor_color_standard.txt:222
+descriptor.color	FLAX	flax	vanilla_descriptors/objects/descriptor_color_standard.txt:227
+descriptor.color	FUCHSIA	fuchsia	vanilla_descriptors/objects/descriptor_color_standard.txt:232
+descriptor.color	GOLD	gold	vanilla_descriptors/objects/descriptor_color_standard.txt:237
+descriptor.color	GOLDEN_YELLOW	golden yellow	vanilla_descriptors/objects/descriptor_color_standard.txt:242
+descriptor.color	GOLDENROD	goldenrod	vanilla_descriptors/objects/descriptor_color_standard.txt:248
+descriptor.color	GRAY	gray	vanilla_descriptors/objects/descriptor_color_standard.txt:253
+descriptor.color	GREEN	green	vanilla_descriptors/objects/descriptor_color_standard.txt:258
+descriptor.color	GREEN-YELLOW	green-yellow	vanilla_descriptors/objects/descriptor_color_standard.txt:263
+descriptor.color	HELIOTROPE	heliotrope	vanilla_descriptors/objects/descriptor_color_standard.txt:269
+descriptor.color	INDIGO	indigo	vanilla_descriptors/objects/descriptor_color_standard.txt:274
+descriptor.color	IVORY	ivory	vanilla_descriptors/objects/descriptor_color_standard.txt:279
+descriptor.color	JADE	jade	vanilla_descriptors/objects/descriptor_color_standard.txt:284
+descriptor.color	LAVENDER	lavender	vanilla_descriptors/objects/descriptor_color_standard.txt:289
+descriptor.color	LAVENDER_BLUSH	lavender blush	vanilla_descriptors/objects/descriptor_color_standard.txt:294
+descriptor.color	LEMON	lemon	vanilla_descriptors/objects/descriptor_color_standard.txt:299
+descriptor.color	LIGHT_BLUE	light blue	vanilla_descriptors/objects/descriptor_color_standard.txt:304
+descriptor.color	LIGHT_BROWN	light brown	vanilla_descriptors/objects/descriptor_color_standard.txt:309
+descriptor.color	LILAC	lilac	vanilla_descriptors/objects/descriptor_color_standard.txt:314
+descriptor.color	LIME	lime	vanilla_descriptors/objects/descriptor_color_standard.txt:319
+descriptor.color	MAHOGANY	mahogany	vanilla_descriptors/objects/descriptor_color_standard.txt:324
+descriptor.color	MAROON	maroon	vanilla_descriptors/objects/descriptor_color_standard.txt:329
+descriptor.color	MAUVE	mauve	vanilla_descriptors/objects/descriptor_color_standard.txt:334
+descriptor.color	MAUVE_TAUPE	mauve taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:339
+descriptor.color	MIDNIGHT_BLUE	midnight blue	vanilla_descriptors/objects/descriptor_color_standard.txt:345
+descriptor.color	MINT_GREEN	mint green	vanilla_descriptors/objects/descriptor_color_standard.txt:350
+descriptor.color	MOSS_GREEN	moss green	vanilla_descriptors/objects/descriptor_color_standard.txt:355
+descriptor.color	OCHRE	ochre	vanilla_descriptors/objects/descriptor_color_standard.txt:360
+descriptor.color	OLIVE	olive	vanilla_descriptors/objects/descriptor_color_standard.txt:365
+descriptor.color	ORANGE	orange	vanilla_descriptors/objects/descriptor_color_standard.txt:370
+descriptor.color	PALE_BLUE	pale blue	vanilla_descriptors/objects/descriptor_color_standard.txt:375
+descriptor.color	PALE_BROWN	pale brown	vanilla_descriptors/objects/descriptor_color_standard.txt:380
+descriptor.color	PALE_CHESTNUT	pale chestnut	vanilla_descriptors/objects/descriptor_color_standard.txt:385
+descriptor.color	PALE_PINK	pale pink	vanilla_descriptors/objects/descriptor_color_standard.txt:390
+descriptor.color	PEACH	peach	vanilla_descriptors/objects/descriptor_color_standard.txt:395
+descriptor.color	PEARL	pearl	vanilla_descriptors/objects/descriptor_color_standard.txt:400
+descriptor.color	PERIWINKLE	periwinkle	vanilla_descriptors/objects/descriptor_color_standard.txt:405
+descriptor.color	PINE_GREEN	pine green	vanilla_descriptors/objects/descriptor_color_standard.txt:410
+descriptor.color	PINK	pink	vanilla_descriptors/objects/descriptor_color_standard.txt:416
+descriptor.color	PLUM	plum	vanilla_descriptors/objects/descriptor_color_standard.txt:421
+descriptor.color	PUCE	puce	vanilla_descriptors/objects/descriptor_color_standard.txt:426
+descriptor.color	PUMPKIN	pumpkin	vanilla_descriptors/objects/descriptor_color_standard.txt:431
+descriptor.color	PURPLE	purple	vanilla_descriptors/objects/descriptor_color_standard.txt:436
+descriptor.color	RAW_UMBER	raw umber	vanilla_descriptors/objects/descriptor_color_standard.txt:441
+descriptor.color	RED	red	vanilla_descriptors/objects/descriptor_color_standard.txt:446
+descriptor.color	RED_PURPLE	red-purple	vanilla_descriptors/objects/descriptor_color_standard.txt:451
+descriptor.color	ROSE	rose	vanilla_descriptors/objects/descriptor_color_standard.txt:457
+descriptor.color	RUSSET	russet	vanilla_descriptors/objects/descriptor_color_standard.txt:462
+descriptor.color	RUST	rust	vanilla_descriptors/objects/descriptor_color_standard.txt:467
+descriptor.color	SAFFRON	saffron	vanilla_descriptors/objects/descriptor_color_standard.txt:472
+descriptor.color	SCARLET	scarlet	vanilla_descriptors/objects/descriptor_color_standard.txt:477
+descriptor.color	SEA_GREEN	sea green	vanilla_descriptors/objects/descriptor_color_standard.txt:482
+descriptor.color	SEPIA	sepia	vanilla_descriptors/objects/descriptor_color_standard.txt:489
+descriptor.color	SILVER	silver	vanilla_descriptors/objects/descriptor_color_standard.txt:494
+descriptor.color	SKY_BLUE	sky blue	vanilla_descriptors/objects/descriptor_color_standard.txt:499
+descriptor.color	SLATE_GRAY	slate gray	vanilla_descriptors/objects/descriptor_color_standard.txt:504
+descriptor.color	SPRING_GREEN	spring green	vanilla_descriptors/objects/descriptor_color_standard.txt:509
+descriptor.color	TAN	tan	vanilla_descriptors/objects/descriptor_color_standard.txt:514
+descriptor.color	TAUPE_DARK	dark taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:519
+descriptor.color	TAUPE_GRAY	taupe gray	vanilla_descriptors/objects/descriptor_color_standard.txt:524
+descriptor.color	TAUPE_MEDIUM	taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:530
+descriptor.color	TAUPE_PURPLE	purple taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:535
+descriptor.color	TAUPE_PALE	pale taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:541
+descriptor.color	TAUPE_ROSE	rose taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:546
+descriptor.color	TAUPE_SANDY	sandy taupe	vanilla_descriptors/objects/descriptor_color_standard.txt:551
+descriptor.color	TEAL	teal	vanilla_descriptors/objects/descriptor_color_standard.txt:556
+descriptor.color	TURQUOISE	turquoise	vanilla_descriptors/objects/descriptor_color_standard.txt:561
+descriptor.color	VERMILION	vermilion	vanilla_descriptors/objects/descriptor_color_standard.txt:566
+descriptor.color	VIOLET	violet	vanilla_descriptors/objects/descriptor_color_standard.txt:571
+descriptor.color	WHITE	white	vanilla_descriptors/objects/descriptor_color_standard.txt:576
+descriptor.color	YELLOW	yellow	vanilla_descriptors/objects/descriptor_color_standard.txt:581
+descriptor.color	YELLOW_GREEN	yellow-green	vanilla_descriptors/objects/descriptor_color_standard.txt:586
+descriptor.color	BLUE-GRAY	blue-gray	vanilla_descriptors/objects/descriptor_color_standard.txt:592
+descriptor.color	APPLE_GREEN	apple green	vanilla_descriptors/objects/descriptor_color_standard.txt:597
+descriptor.color	BRIGHT_GREEN	bright green	vanilla_descriptors/objects/descriptor_color_standard.txt:602
+descriptor.color	LEAF_GREEN	leaf green	vanilla_descriptors/objects/descriptor_color_standard.txt:607
+descriptor.color	ZESTY_GREEN	zesty green	vanilla_descriptors/objects/descriptor_color_standard.txt:612
+descriptor.color	WOODLAND_GREEN	woodland green	vanilla_descriptors/objects/descriptor_color_standard.txt:617
+descriptor.color	GRASS_GREEN	grass green	vanilla_descriptors/objects/descriptor_color_standard.txt:622
+descriptor.color	VIBRANT_GREEN	vibrant green	vanilla_descriptors/objects/descriptor_color_standard.txt:627
+descriptor.color	EUCALYPTUS	eucalyptus	vanilla_descriptors/objects/descriptor_color_standard.txt:632
+descriptor.color	SEA_FOAM	sea foam	vanilla_descriptors/objects/descriptor_color_standard.txt:636
+descriptor.color	GLACIER_BLUE	glacier blue	vanilla_descriptors/objects/descriptor_color_standard.txt:640
+descriptor.color	RIVER_BLUE	river blue	vanilla_descriptors/objects/descriptor_color_standard.txt:645
+descriptor.color	CORNFLOWER	cornflower	vanilla_descriptors/objects/descriptor_color_standard.txt:650
+descriptor.color	DEEP_SEA_BLUE	deep sea blue	vanilla_descriptors/objects/descriptor_color_standard.txt:654
+descriptor.color	DARK_AZURE	dark azure	vanilla_descriptors/objects/descriptor_color_standard.txt:659
+descriptor.color	ULTRAMARINE	ultramarine	vanilla_descriptors/objects/descriptor_color_standard.txt:664
+descriptor.color	SAPPHIRE	sapphire	vanilla_descriptors/objects/descriptor_color_standard.txt:668
+descriptor.color	CROCUS_PURPLE	crocus purple	vanilla_descriptors/objects/descriptor_color_standard.txt:672
+descriptor.color	FOXGLOVE	foxglove	vanilla_descriptors/objects/descriptor_color_standard.txt:676
+descriptor.color	ORCHID_PINK	orchid pink	vanilla_descriptors/objects/descriptor_color_standard.txt:680
+descriptor.color	RASPBERRY_PINK	raspberry pink	vanilla_descriptors/objects/descriptor_color_standard.txt:684

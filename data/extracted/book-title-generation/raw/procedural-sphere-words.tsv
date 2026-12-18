@@ -1,0 +1,261 @@
+sphere	pool	literal	explicit_flags	source
+AGRICULTURE	random_sphere_adjective	agricultural		../init/globals.lua:325
+ANIMALS	random_sphere_adjective	animal		../init/globals.lua:326
+ART	random_sphere_adjective	artistic		../init/globals.lua:327
+BALANCE	random_sphere_adjective	balanced		../init/globals.lua:328
+BEAUTY	random_sphere_adjective	beautiful		../init/globals.lua:329
+BIRTH	random_sphere_adjective	birthing		../init/globals.lua:330
+BLIGHT	random_sphere_adjective	blighted		../init/globals.lua:331
+BOUNDARIES	random_sphere_adjective	delineated		../init/globals.lua:332
+CAVERNS	random_sphere_adjective	cavernous		../init/globals.lua:333
+CHAOS	random_sphere_adjective	chaotic		../init/globals.lua:334
+CHARITY	random_sphere_adjective	charitable		../init/globals.lua:335
+CHILDREN	random_sphere_adjective	child-like		../init/globals.lua:336
+COASTS	random_sphere_adjective	coastal		../init/globals.lua:337
+CONSOLATION	random_sphere_adjective	consoling		../init/globals.lua:338
+COURAGE	random_sphere_adjective	courageous		../init/globals.lua:339
+CRAFTS	random_sphere_adjective	crafted		../init/globals.lua:340
+CREATION	random_sphere_adjective	created		../init/globals.lua:341
+DANCE	random_sphere_adjective	dancing		../init/globals.lua:342
+DARKNESS	random_sphere_adjective	dark		../init/globals.lua:343
+DAWN	random_sphere_adjective	dawning		../init/globals.lua:344
+DAY	random_sphere_adjective	noon-time		../init/globals.lua:345
+DEATH	random_sphere_adjective	dead		../init/globals.lua:346
+DEFORMITY	random_sphere_adjective	deformed		../init/globals.lua:347
+DEPRAVITY	random_sphere_adjective	depraved		../init/globals.lua:348
+DISCIPLINE	random_sphere_adjective	disciplined		../init/globals.lua:349
+DISEASE	random_sphere_adjective	diseased		../init/globals.lua:350
+DREAMS	random_sphere_adjective	dreaming		../init/globals.lua:351
+DUSK	random_sphere_adjective	dusklight		../init/globals.lua:352
+DUTY	random_sphere_adjective	dutiful		../init/globals.lua:353
+EARTH	random_sphere_adjective	earthen		../init/globals.lua:354
+FAMILY	random_sphere_adjective	familial		../init/globals.lua:355
+FAME	random_sphere_adjective	famous		../init/globals.lua:356
+FATE	random_sphere_adjective	fated		../init/globals.lua:357
+FERTILITY	random_sphere_adjective	fertile		../init/globals.lua:358
+FESTIVALS	random_sphere_adjective	festive		../init/globals.lua:359
+FIRE	random_sphere_adjective	fiery		../init/globals.lua:360
+FISH	random_sphere_adjective	fish		../init/globals.lua:361
+FISHING	random_sphere_adjective	fish		../init/globals.lua:362
+FOOD	random_sphere_adjective	baked		../init/globals.lua:363
+FORGIVENESS	random_sphere_adjective	forgiving		../init/globals.lua:364
+FORTRESSES	random_sphere_adjective	protected		../init/globals.lua:365
+FREEDOM	random_sphere_adjective	free		../init/globals.lua:366
+GAMBLING	random_sphere_adjective	gambling		../init/globals.lua:367
+GAMES	random_sphere_adjective	playful		../init/globals.lua:368
+GENEROSITY	random_sphere_adjective	generous		../init/globals.lua:369
+HAPPINESS	random_sphere_adjective	happy		../init/globals.lua:370
+HEALING	random_sphere_adjective	healing		../init/globals.lua:371
+HOSPITALITY	random_sphere_adjective	hospitable		../init/globals.lua:372
+HUNTING	random_sphere_adjective	hunting		../init/globals.lua:373
+INSPIRATION	random_sphere_adjective	inspired		../init/globals.lua:374
+JEALOUSY	random_sphere_adjective	jealous		../init/globals.lua:375
+JEWELS	random_sphere_adjective	jeweled		../init/globals.lua:376
+JUSTICE	random_sphere_adjective	just		../init/globals.lua:377
+LABOR	random_sphere_adjective	laboring		../init/globals.lua:378
+LAKES	random_sphere_adjective	wet		../init/globals.lua:379
+LAWS	random_sphere_adjective	rigid		../init/globals.lua:380
+LIES	random_sphere_adjective	deceitful		../init/globals.lua:381
+LIGHT	random_sphere_adjective	shining		../init/globals.lua:382
+LIGHTNING	random_sphere_adjective	electrical		../init/globals.lua:383
+LONGEVITY	random_sphere_adjective	long-lived		../init/globals.lua:384
+LOVE	random_sphere_adjective	loving		../init/globals.lua:385
+LOYALTY	random_sphere_adjective	loyal		../init/globals.lua:386
+LUCK	random_sphere_adjective	lucky		../init/globals.lua:387
+LUST	random_sphere_adjective	lustful		../init/globals.lua:388
+MARRIAGE	random_sphere_adjective	married		../init/globals.lua:389
+MERCY	random_sphere_adjective	merciful		../init/globals.lua:390
+METALS	random_sphere_adjective	metal		../init/globals.lua:391
+MINERALS	random_sphere_adjective	crystal		../init/globals.lua:392
+MISERY	random_sphere_adjective	miserable		../init/globals.lua:393
+MIST	random_sphere_adjective	misty		../init/globals.lua:394
+MOON	random_sphere_adjective	moonlit		../init/globals.lua:395
+MOUNTAINS	random_sphere_adjective	mountainous		../init/globals.lua:396
+MUCK	random_sphere_adjective	muddy		../init/globals.lua:397
+MURDER	random_sphere_adjective	murderous		../init/globals.lua:398
+MUSIC	random_sphere_adjective	lyrical		../init/globals.lua:399
+NATURE	random_sphere_adjective	natural		../init/globals.lua:400
+NIGHT	random_sphere_adjective	dark		../init/globals.lua:401
+NIGHTMARES	random_sphere_adjective	nightmarish		../init/globals.lua:402
+OATHS	random_sphere_adjective	sworn		../init/globals.lua:403
+OCEANS	random_sphere_adjective	oceanic		../init/globals.lua:404
+ORDER	random_sphere_adjective	ordered		../init/globals.lua:405
+PAINTING	random_sphere_adjective	painted		../init/globals.lua:406
+PEACE	random_sphere_adjective	peaceful		../init/globals.lua:407
+PERSUASION	random_sphere_adjective	persuasive		../init/globals.lua:408
+PLANTS	random_sphere_adjective	leafy		../init/globals.lua:409
+POETRY	random_sphere_adjective	poetic		../init/globals.lua:410
+PREGNANCY	random_sphere_adjective	pregnant		../init/globals.lua:411
+RAIN	random_sphere_adjective	rainy		../init/globals.lua:412
+RAINBOWS	random_sphere_adjective	colorful		../init/globals.lua:413
+REBIRTH	random_sphere_adjective	reborn		../init/globals.lua:414
+REVELRY	random_sphere_adjective	joyous		../init/globals.lua:415
+REVENGE	random_sphere_adjective	vengeful		../init/globals.lua:416
+RIVERS	random_sphere_adjective	flowing		../init/globals.lua:417
+RULERSHIP	random_sphere_adjective	lordly		../init/globals.lua:418
+RUMORS	random_sphere_adjective	whispering		../init/globals.lua:419
+SACRIFICE	random_sphere_adjective	sacrificial		../init/globals.lua:420
+SALT	random_sphere_adjective	salty		../init/globals.lua:421
+SCHOLARSHIP	random_sphere_adjective	scholarly		../init/globals.lua:422
+SEASONS	random_sphere_adjective	seasonal		../init/globals.lua:423
+SILENCE	random_sphere_adjective	silent		../init/globals.lua:424
+SKY	random_sphere_adjective	cloudy		../init/globals.lua:425
+SONG	random_sphere_adjective	singing		../init/globals.lua:426
+SPEECH	random_sphere_adjective	wordy		../init/globals.lua:427
+STARS	random_sphere_adjective	starry		../init/globals.lua:428
+STORMS	random_sphere_adjective	stormy		../init/globals.lua:429
+STRENGTH	random_sphere_adjective	strong		../init/globals.lua:430
+SUICIDE	random_sphere_adjective	hopeless		../init/globals.lua:431
+SUN	random_sphere_adjective	sunny		../init/globals.lua:432
+THEFT	random_sphere_adjective	thieving		../init/globals.lua:433
+THRALLDOM	random_sphere_adjective	enslaved		../init/globals.lua:434
+THUNDER	random_sphere_adjective	thunderous		../init/globals.lua:435
+TORTURE	random_sphere_adjective	wicked		../init/globals.lua:436
+TRADE	random_sphere_adjective	enterprising		../init/globals.lua:437
+TRAVELERS	random_sphere_adjective	traveling		../init/globals.lua:438
+TREACHERY	random_sphere_adjective	treacherous		../init/globals.lua:439
+TREES	random_sphere_adjective	wooden		../init/globals.lua:440
+TRICKERY	random_sphere_adjective	tricky		../init/globals.lua:441
+TRUTH	random_sphere_adjective	true		../init/globals.lua:442
+TWILIGHT	random_sphere_adjective	twilight		../init/globals.lua:443
+VALOR	random_sphere_adjective	valorous		../init/globals.lua:444
+VICTORY	random_sphere_adjective	victorious		../init/globals.lua:445
+VOLCANOS	random_sphere_adjective	volcanic		../init/globals.lua:446
+WAR	random_sphere_adjective	warring		../init/globals.lua:447
+WATER	random_sphere_adjective	watery		../init/globals.lua:448
+WEALTH	random_sphere_adjective	wealthy		../init/globals.lua:449
+WEATHER	random_sphere_adjective	stormy		../init/globals.lua:450
+WIND	random_sphere_adjective	windy		../init/globals.lua:451
+WISDOM	random_sphere_adjective	wise		../init/globals.lua:452
+WRITING	random_sphere_adjective	lettered		../init/globals.lua:453
+YOUTH	random_sphere_adjective	young		../init/globals.lua:454
+AGRICULTURE	random_sphere_nouns	farming		../init/globals.lua:465
+ANIMALS	random_sphere_nouns	animals	OF=true	../init/globals.lua:466
+ART	random_sphere_nouns	art		../init/globals.lua:467
+BALANCE	random_sphere_nouns	balance		../init/globals.lua:468
+BEAUTY	random_sphere_nouns	beauty		../init/globals.lua:469
+BIRTH	random_sphere_nouns	birth		../init/globals.lua:470
+BLIGHT	random_sphere_nouns	blight		../init/globals.lua:471
+BOUNDARIES	random_sphere_nouns	boundaries	OF=true	../init/globals.lua:472
+CAVERNS	random_sphere_nouns	caverns	OF=true	../init/globals.lua:473
+CHAOS	random_sphere_nouns	chaos		../init/globals.lua:474
+CHARITY	random_sphere_nouns	charity		../init/globals.lua:475
+CHILDREN	random_sphere_nouns	children	OF=true	../init/globals.lua:476
+COASTS	random_sphere_nouns	coasts	OF=true	../init/globals.lua:477
+CONSOLATION	random_sphere_nouns	consolation	OF=true	../init/globals.lua:478
+COURAGE	random_sphere_nouns	courage		../init/globals.lua:479
+CRAFTS	random_sphere_nouns	crafts	OF=true	../init/globals.lua:480
+CREATION	random_sphere_nouns	creation		../init/globals.lua:481
+DANCE	random_sphere_nouns	dance		../init/globals.lua:482
+DARKNESS	random_sphere_nouns	darkness		../init/globals.lua:483
+DAWN	random_sphere_nouns	dawn		../init/globals.lua:484
+DAY	random_sphere_nouns	day		../init/globals.lua:485
+DEATH	random_sphere_nouns	death		../init/globals.lua:486
+DEFORMITY	random_sphere_nouns	deformity	OF=true	../init/globals.lua:487
+DEPRAVITY	random_sphere_nouns	depravity	OF=true	../init/globals.lua:488
+DISCIPLINE	random_sphere_nouns	discipline	OF=true	../init/globals.lua:489
+DISEASE	random_sphere_nouns	disease		../init/globals.lua:490
+DREAMS	random_sphere_nouns	dreams	OF=true	../init/globals.lua:491
+DUSK	random_sphere_nouns	dusk		../init/globals.lua:492
+DUTY	random_sphere_nouns	duty		../init/globals.lua:493
+EARTH	random_sphere_nouns	earth		../init/globals.lua:494
+FAMILY	random_sphere_nouns	family		../init/globals.lua:495
+FAME	random_sphere_nouns	fame		../init/globals.lua:496
+FATE	random_sphere_nouns	fate		../init/globals.lua:497
+FERTILITY	random_sphere_nouns	fertility	OF=true	../init/globals.lua:498
+FESTIVALS	random_sphere_nouns	festivals	OF=true	../init/globals.lua:499
+FIRE	random_sphere_nouns	fire		../init/globals.lua:500
+FISH	random_sphere_nouns	fish	OF=true	../init/globals.lua:501
+FISHING	random_sphere_nouns	fishing		../init/globals.lua:502
+FOOD	random_sphere_nouns	food		../init/globals.lua:503
+FORGIVENESS	random_sphere_nouns	forgiveness	OF=true	../init/globals.lua:504
+FORTRESSES	random_sphere_nouns	fortresses	OF=true	../init/globals.lua:505
+FREEDOM	random_sphere_nouns	freedom		../init/globals.lua:506
+GAMBLING	random_sphere_nouns	gambling		../init/globals.lua:507
+GAMES	random_sphere_nouns	games	OF=true	../init/globals.lua:508
+GENEROSITY	random_sphere_nouns	generosity	OF=true	../init/globals.lua:509
+HAPPINESS	random_sphere_nouns	happiness	PRE=true,OF=true	../init/globals.lua:510
+HEALING	random_sphere_nouns	healing		../init/globals.lua:511
+HOSPITALITY	random_sphere_nouns	hospitality	OF=true	../init/globals.lua:512
+HUNTING	random_sphere_nouns	hunting		../init/globals.lua:513
+INSPIRATION	random_sphere_nouns	inspiration	OF=true	../init/globals.lua:514
+JEALOUSY	random_sphere_nouns	jealousy	OF=true	../init/globals.lua:515
+JEWELS	random_sphere_nouns	jewels	OF=true	../init/globals.lua:516
+JUSTICE	random_sphere_nouns	justice		../init/globals.lua:517
+LABOR	random_sphere_nouns	labor		../init/globals.lua:518
+LAKES	random_sphere_nouns	lakes	OF=true	../init/globals.lua:519
+LAWS	random_sphere_nouns	laws	OF=true	../init/globals.lua:520
+LIES	random_sphere_nouns	lies	OF=true	../init/globals.lua:521
+LIGHT	random_sphere_nouns	light		../init/globals.lua:522
+LIGHTNING	random_sphere_nouns	lightning		../init/globals.lua:523
+LONGEVITY	random_sphere_nouns	longevity	OF=true	../init/globals.lua:524
+LOVE	random_sphere_nouns	love		../init/globals.lua:525
+LOYALTY	random_sphere_nouns	loyalty	OF=true	../init/globals.lua:526
+LUCK	random_sphere_nouns	luck		../init/globals.lua:527
+LUST	random_sphere_nouns	lust		../init/globals.lua:528
+MARRIAGE	random_sphere_nouns	marriage		../init/globals.lua:529
+MERCY	random_sphere_nouns	mercy		../init/globals.lua:530
+METALS	random_sphere_nouns	metals	OF=true	../init/globals.lua:531
+MINERALS	random_sphere_nouns	minerals	OF=true	../init/globals.lua:532
+MISERY	random_sphere_nouns	misery		../init/globals.lua:533
+MIST	random_sphere_nouns	mist		../init/globals.lua:534
+MOON	random_sphere_nouns	moon		../init/globals.lua:535
+MOUNTAINS	random_sphere_nouns	mountains	OF=true	../init/globals.lua:536
+MUCK	random_sphere_nouns	muck		../init/globals.lua:537
+MURDER	random_sphere_nouns	murder		../init/globals.lua:538
+MUSIC	random_sphere_nouns	music		../init/globals.lua:539
+NATURE	random_sphere_nouns	nature		../init/globals.lua:540
+NIGHT	random_sphere_nouns	night		../init/globals.lua:541
+NIGHTMARES	random_sphere_nouns	nightmares	OF=true	../init/globals.lua:542
+OATHS	random_sphere_nouns	oaths	OF=true	../init/globals.lua:543
+OCEANS	random_sphere_nouns	oceans	OF=true	../init/globals.lua:544
+ORDER	random_sphere_nouns	order		../init/globals.lua:545
+PAINTING	random_sphere_nouns	painting		../init/globals.lua:546
+PEACE	random_sphere_nouns	peace		../init/globals.lua:547
+PERSUASION	random_sphere_nouns	persuasion	OF=true	../init/globals.lua:548
+PLANTS	random_sphere_nouns	plants	OF=true	../init/globals.lua:549
+POETRY	random_sphere_nouns	poetry		../init/globals.lua:550
+PREGNANCY	random_sphere_nouns	pregnancy		../init/globals.lua:551
+RAIN	random_sphere_nouns	rain		../init/globals.lua:552
+RAINBOWS	random_sphere_nouns	rainbows	OF=true	../init/globals.lua:553
+REBIRTH	random_sphere_nouns	rebirth		../init/globals.lua:554
+REVELRY	random_sphere_nouns	revelry		../init/globals.lua:555
+REVENGE	random_sphere_nouns	revenge		../init/globals.lua:556
+RIVERS	random_sphere_nouns	rivers	OF=true	../init/globals.lua:557
+RULERSHIP	random_sphere_nouns	rulership		../init/globals.lua:558
+RUMORS	random_sphere_nouns	rumors	OF=true	../init/globals.lua:559
+SACRIFICE	random_sphere_nouns	sacrifice		../init/globals.lua:560
+SALT	random_sphere_nouns	salt		../init/globals.lua:561
+SCHOLARSHIP	random_sphere_nouns	scholarship	OF=true	../init/globals.lua:562
+SEASONS	random_sphere_nouns	seasons	OF=true	../init/globals.lua:563
+SILENCE	random_sphere_nouns	silence		../init/globals.lua:564
+SKY	random_sphere_nouns	sky		../init/globals.lua:565
+SONG	random_sphere_nouns	song		../init/globals.lua:566
+SPEECH	random_sphere_nouns	speech		../init/globals.lua:567
+STARS	random_sphere_nouns	stars	OF=true	../init/globals.lua:568
+STORMS	random_sphere_nouns	storms	OF=true	../init/globals.lua:569
+STRENGTH	random_sphere_nouns	strength		../init/globals.lua:570
+SUICIDE	random_sphere_nouns	suicide		../init/globals.lua:571
+SUN	random_sphere_nouns	sun		../init/globals.lua:572
+THEFT	random_sphere_nouns	theft		../init/globals.lua:573
+THRALLDOM	random_sphere_nouns	thralldom	OF=true	../init/globals.lua:574
+THUNDER	random_sphere_nouns	thunder		../init/globals.lua:575
+TORTURE	random_sphere_nouns	torture		../init/globals.lua:576
+TRADE	random_sphere_nouns	trade		../init/globals.lua:577
+TRAVELERS	random_sphere_nouns	travelers	OF=true	../init/globals.lua:578
+TREACHERY	random_sphere_nouns	treachery		../init/globals.lua:579
+TREES	random_sphere_nouns	trees	OF=true	../init/globals.lua:580
+TRICKERY	random_sphere_nouns	trickery		../init/globals.lua:581
+TRUTH	random_sphere_nouns	truth		../init/globals.lua:582
+TWILIGHT	random_sphere_nouns	twilight		../init/globals.lua:583
+VALOR	random_sphere_nouns	valor		../init/globals.lua:584
+VICTORY	random_sphere_nouns	victory		../init/globals.lua:585
+VOLCANOS	random_sphere_nouns	volcanos	OF=true	../init/globals.lua:586
+WAR	random_sphere_nouns	war		../init/globals.lua:587
+WATER	random_sphere_nouns	water		../init/globals.lua:588
+WEALTH	random_sphere_nouns	wealth		../init/globals.lua:589
+WEATHER	random_sphere_nouns	weather		../init/globals.lua:590
+WIND	random_sphere_nouns	wind		../init/globals.lua:591
+WISDOM	random_sphere_nouns	wisdom		../init/globals.lua:592
+WRITING	random_sphere_nouns	writing		../init/globals.lua:593
+YOUTH	random_sphere_nouns	youth		../init/globals.lua:594

@@ -1106,9 +1106,7 @@ void Overlay::append_world_site_phrases(const NativeTextCard &card,
             // Rumored treasures include written works. Resolve the complete
             // title before prose/name ownership can claim its `of` clause or
             // reject its punctuation, using the same grammar as the item list.
-            if (split_generated_name_identity(source) || split_repeated_title_identity(source))
-                target = translate_legends_artifact_identity(source);
-            if (!target) target = translate_legends_book(source);
+            target = translate_legends_catalog_title(source, false);
             if (!target) target = translate_legends_item(source);
         }
         if (!target && site_draw) {

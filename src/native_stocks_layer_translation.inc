@@ -105,6 +105,9 @@ std::vector<Match> Overlay::find_native_stocks_matches() const {
                         !(identity->flags & (0x40000u | 0x08000000u | 0x40u)))
                     if (const auto wood = translate_wood_item_caption(complete, group, true, true))
                         translated = TranslationResult::translated(complete, *wood, "stocks-wood-caption");
+            } else if (!group) {
+                if (auto title = translate_known_book_title(complete))
+                    translated = TranslationResult::translated(complete, *title, "book-title");
             }
             if (translated.usable()) target = translated.target;
             if (!target) target = native_text_to_utf8(complete);

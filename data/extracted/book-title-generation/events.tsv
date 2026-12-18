@@ -1,0 +1,134 @@
+event_id	event_type	rtti	vtable_rva	get_type_rva	branch_rva	field	alias_inventory	delegate_threshold_of_100	possible_sources_in_merge_order
+0	WAR_ATTACKED_SITE	history_event_war_attacked_sitest	0x161a128	0x68450	0xf09345		the Attack | the Invasion	50	historical_figure|site|entity
+1	WAR_DESTROYED_SITE	history_event_war_destroyed_sitest	0x161b2e0	0x68ac0	0xf093cb		Destruction | the Razing	50	site|entity
+2	CREATED_SITE	history_event_created_sitest	0x161c620	0x68b00	0xf09598		the Founders | Construction	50	historical_figure|site|entity
+3	HIST_FIGURE_DIED	history_event_hist_figure_diedst	0x1623f70	0x68ae0	0xf095e1		Death | Loss	50	historical_figure|site|artifact|subregion|feature_layer
+4	ADD_HF_ENTITY_LINK	history_event_add_hf_entity_linkst	0x161d5c8	0x69000	0xf0962a		the Time	100	historical_figure|entity
+5	REMOVE_HF_ENTITY_LINK	history_event_remove_hf_entity_linkst	0x16fe8c8	0x69010	0xf0962a		the Time	100	historical_figure|entity
+6	FIRST_CONTACT	history_event_first_contactst	0x161dac8	0x69150	0xf09750		First Contact	50	historical_figure|site|entity
+7	FIRST_CONTACT_FAILED	history_event_first_contact_failedst	0x161d208	0x68af0	0xf09750		First Contact	50	historical_figure|site|entity
+8	TOPICAGREEMENT_CONCLUDED	history_event_topicagreement_concludedst	0x16f35e8	0x68e20	0xf0985f		the Agreement | the Deal	50	site|entity
+9	TOPICAGREEMENT_REJECTED	history_event_topicagreement_rejectedst	0x1619fb0	0x68c90	0xf0985f		the Agreement | the Deal	50	historical_figure|site|entity
+10	TOPICAGREEMENT_MADE	history_event_topicagreement_madest	0x161b1a0	0x687b0	0xf0985f		the Agreement | the Deal	50	historical_figure|site|entity
+11	WAR_PEACE_ACCEPTED	history_event_war_peace_acceptedst	0x161b420	0x68830	0xf099d6		Peace	50	historical_figure|site|entity
+12	WAR_PEACE_REJECTED	history_event_war_peace_rejectedst	0x161d090	0x68a50	0xf0a8fa		War	50	historical_figure|site|entity
+13	DIPLOMAT_LOST	history_event_diplomat_lostst	0x16f3868	0x68980	0xf099e2		the Diplomat | Tragedy	50	site|entity
+14	AGREEMENTS_VOIDED	history_event_agreements_voidedst	0x16f33f8	0x7cd60	0xf0962a		the Time	100	entity
+15	MERCHANT	history_event_merchantst	0x16fd6f0	0x7b2a0	0xf09a8c		Trade | the Caravan | the Merchants	50	site|entity
+16	ARTIFACT_HIDDEN	history_event_artifact_hiddenst	0x16fe0c8	0x7b830	0xf09aed		Concealment | the Secret	50	historical_figure|site|artifact
+17	ARTIFACT_POSSESSED	history_event_artifact_possessedst	0x16841c8	0x7ba40	0xf09bc8		Jealousy | Greed	50	historical_figure|site|artifact|subregion|entity|feature_layer
+18	ARTIFACT_CREATED	history_event_artifact_createdst	0x160a200	0x7be00	0xf09c11		Creation | Genius	50	historical_figure|site|artifact|entity
+19	ARTIFACT_LOST	history_event_artifact_lostst	0x16fbc90	0x77d10	0xf09d04		Tragedy | Loss	50	site|abstract_building|artifact|subregion|feature_layer
+20	ARTIFACT_FOUND	history_event_artifact_foundst	0x1684fe0	0x687c0	0xf09d6d		the Discovery | the Treasure	50	historical_figure|site|abstract_building|artifact|subregion|feature_layer
+21	ARTIFACT_RECOVERED	history_event_artifact_recoveredst	0x16fc180	0x7c3d0	0xf09d6d		the Discovery | the Treasure	50	historical_figure|site|abstract_building|artifact|subregion|feature_layer
+22	ARTIFACT_DROPPED	history_event_artifact_droppedst	0x16fb330	0x7bd70	0xf0962a		the Time	100	historical_figure|site|artifact
+23	RECLAIM_SITE	history_event_reclaim_sitest	0x161d348	0x7b470	0xf0a292		the Reclamation | the Resettlement	50	site|entity
+24	HF_DESTROYED_SITE	history_event_hf_destroyed_sitest	0x1644c68	0x7c8e0	0xf093cb		Destruction | the Razing	50	historical_figure|site|entity
+25	SITE_DIED	history_event_site_diedst	0x16fdb90	0x7cb90	0xf09d04		Tragedy | Loss	50	site|entity
+26	SITE_RETIRED	history_event_site_retiredst	0x16fd300	0x78c60	0xf0a2db		the Enlightenment	50	site|entity
+27	ENTITY_CREATED	history_event_entity_createdst	0x1684448	0x7dd80	0xf0962a		the Time	100	historical_figure|site|abstract_building|entity
+28	ENTITY_ACTION	history_event_entity_actionst	0x1685120	0x28e860	0xf0962a		the Time	100	site|abstract_building|entity
+29	ENTITY_INCORPORATED	history_event_entity_incorporatedst	0x1684d60	0x28e970	0xf0962a		the Time	100	historical_figure|site|entity
+30	CREATED_BUILDING	history_event_created_buildingst	0x1685620	0x28eb50	0xf0962a		the Time	100	historical_figure|site|abstract_building|entity
+31	REPLACED_BUILDING	history_event_replaced_buildingst	0x16e7d90	0xfea60	0xf0962a		the Time	100	site|abstract_building|entity
+32	ADD_HF_SITE_LINK	history_event_add_hf_site_linkst	0x16fad20	0x28ec40	0xf0962a		the Time	100	historical_figure|site|abstract_building|entity
+33	REMOVE_HF_SITE_LINK	history_event_remove_hf_site_linkst	0x16fabe0	0x5657c0	0xf0962a		the Time	100	historical_figure|site|abstract_building|entity
+34	ADD_HF_HF_LINK	history_event_add_hf_hf_linkst	0x16fc380	0x567400	0xf0962a		the Time	100	historical_figure
+35	REMOVE_HF_HF_LINK	history_event_remove_hf_hf_linkst	0x16fd910	0x28ed90	0xf0962a		the Time	100	historical_figure
+36	ENTITY_RAZED_BUILDING	history_event_entity_razed_buildingst	0x16fdf88	0x564eb0	0xf093cb		Destruction | the Razing	50	site|abstract_building|entity
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT	history_event_masterpiece_created_arch_constructst	0x167d2d8	0x564f30	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+38	MASTERPIECE_CREATED_ITEM	history_event_masterpiece_created_itemst	0x16f3728	0x564f40	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+39	MASTERPIECE_CREATED_DYE_ITEM	history_event_masterpiece_created_dye_itemst	0x16fcd20	0x564f50	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT	history_event_masterpiece_created_item_improvementst	0x16fcbe0	0x565220	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+41	MASTERPIECE_CREATED_FOOD	history_event_masterpiece_created_foodst	0x16faa40	0x5654a0	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+42	MASTERPIECE_CREATED_ENGRAVING	history_event_masterpiece_created_engravingst	0x16fde48	0x5655d0	0xf0a330		Masterpiece | Genius	50	historical_figure|site|entity
+43	MASTERPIECE_LOST	history_event_masterpiece_lostst	0x1677600	0x54d240	0xf09d04		Tragedy | Loss	50	historical_figure|site
+44	CHANGE_HF_STATE	history_event_change_hf_statest	0x16fe438	0x28ee50	0xf0962a		the Time	100	historical_figure|site|subregion|feature_layer
+45	CHANGE_HF_JOB	history_event_change_hf_jobst	0x16fb890	0x566130	0xf0962a		the Time	100	historical_figure|site|subregion|feature_layer
+46	WAR_FIELD_BATTLE	history_event_war_field_battlest	0x1640410	0x290680	0xf0a56f		the Battle | War | the Clash	50	historical_figure|subregion|entity|feature_layer
+47	WAR_PLUNDERED_SITE	history_event_war_plundered_sitest	0x1619e70	0x101ff0	0xf0a5c8		Pillage | Plunder	50	site|entity
+48	WAR_SITE_NEW_LEADER	history_event_war_site_new_leaderst	0x1645f90	0x290b70	0xf0962a		the Time	100	historical_figure|site|entity
+49	WAR_SITE_TRIBUTE_FORCED	history_event_war_site_tribute_forcedst	0x16198c8	0x1021d0	0xf0a611		the Tribute	50	site|entity
+50	WAR_SITE_TAKEN_OVER	history_event_war_site_taken_overst	0x1619610	0x68740	0xf0962a		the Time	100	site|entity
+51	BODY_ABUSED	history_event_body_abusedst	0x161d988	0x104d50	0xf0a655		the Desecration	50	historical_figure|site|subregion|entity|feature_layer
+52	HIST_FIGURE_ABDUCTED	history_event_hist_figure_abductedst	0x16f31d0	0x567180	0xf0a661		the Abduction | the Kidnapping	50	historical_figure|site|subregion|feature_layer
+53	ITEM_STOLEN	history_event_item_stolenst	0x161c760	0x105540	0xf0a6aa		the Theft | the Thief	50	historical_figure|site|abstract_building|artifact|subregion|entity|feature_layer
+54	HF_RAZED_BUILDING	history_event_hf_razed_buildingst	0x16fd440	0x561920	0xf093cb		Destruction | the Razing	50	historical_figure|site|abstract_building
+55	CREATURE_DEVOURED	history_event_creature_devouredst	0x16fec08	0x28d6c0	0xf0a6f3		the Devouring | Hunger	50	historical_figure|site|subregion|entity|feature_layer
+56	HIST_FIGURE_WOUNDED	history_event_hist_figure_woundedst	0x161dd48	0x103050	0xf0a73c		the Wound | the Wounding | the Maiming	50	historical_figure|site|subregion|feature_layer
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT	history_event_hist_figure_simple_battle_eventst	0x1619cc0	0x103450	0xf0a79d		the Duel | the Struggle	50	historical_figure|site|subregion|feature_layer
+58	CREATED_WORLD_CONSTRUCTION	history_event_created_world_constructionst	0x16ea9c0	0x28dc20	0xf0a7e6		the Construction	50	site|entity
+59	HIST_FIGURE_REUNION	history_event_hist_figure_reunionst	0x16fafa0	0xb69320	0xf0a7f2		the Reunion | Joy	50	historical_figure|site|subregion|feature_layer
+60	HIST_FIGURE_REACH_SUMMIT	history_event_hist_figure_reach_summitst	0x16d5648	0x73890	0xf0a83b		the Summit | the Explorer	50	historical_figure|subregion|feature_layer
+61	HIST_FIGURE_TRAVEL	history_event_hist_figure_travelst	0x16e5d70	0x73a60	0xf0a9d3		the Traveler | the Journey	50	historical_figure|site|subregion|feature_layer
+62	HIST_FIGURE_NEW_PET	history_event_hist_figure_new_petst	0x16e8650	0x739e0	0xf0aa1c		the Pet | the Companion	50	historical_figure|site|subregion|feature_layer
+63	ASSUME_IDENTITY	history_event_assume_identityst	0x161d708	0x105c50	0xf0aa65		the Impersonation | Trickery | Deceit	50	historical_figure|entity
+64	CREATE_ENTITY_POSITION	history_event_create_entity_positionst	0x1684588	0x5de2c0	0xf0962a		the Time	100	historical_figure|entity
+65	CHANGE_CREATURE_TYPE	history_event_change_creature_typest	0x163f728	0x291360	0xf0aac6		Change	50	historical_figure
+66	HIST_FIGURE_REVIVED	history_event_hist_figure_revivedst	0x1684308	0x5dd6b0	0xf0aad2		the Resurrection | Rebirth	50	historical_figure|site|subregion|feature_layer
+67	HF_LEARNS_SECRET	history_event_hf_learns_secretst	0x160a340	0x7ed90	0xf0ab1b		the Secret | the Mystery	50	historical_figure|artifact
+68	CHANGE_HF_BODY_STATE	history_event_change_hf_body_statest	0x16eac40	0x910a10	0xf0962a		the Time	100	historical_figure|site|abstract_building|subregion|feature_layer
+69	HF_ACT_ON_BUILDING	history_event_hf_act_on_buildingst	0x16f2c68	0x7faf80	0xf0962a		the Time	100	historical_figure|site|abstract_building
+70	HF_DOES_INTERACTION	history_event_hf_does_interactionst	0x1619a08	0x105d70	0xf0962a		the Time	100	historical_figure|site|subregion|feature_layer
+71	HF_CONFRONTED	history_event_hf_confrontedst	0x16fc740	0x90e820	0xf0ab68		the Confrontation	50	historical_figure|site|subregion|feature_layer
+72	ENTITY_LAW	history_event_entity_lawst	0x16ea880	0x9112b0	0xf0962a		the Time	100	historical_figure|entity
+73	HF_GAINS_SECRET_GOAL	history_event_hf_gains_secret_goalst	0x16fc4c0	0x5610a0	0xf0abbd		the Obsession	50	historical_figure
+74	ARTIFACT_STORED	history_event_artifact_storedst	0x161aca0	0x1053f0	0xf0abc9		Storage	50	historical_figure|site|abstract_building|artifact
+75	AGREEMENT_FORMED	history_event_agreement_formedst	0x1647a38	0x108650	0xf0985f		the Agreement | the Deal	50	historical_figure|site|artifact|entity
+76	SITE_DISPUTE	history_event_site_disputest	0x16ebe30	0x910c10	0xf097fe		the Dispute | Squabbling | Neighbors	50	site|entity
+77	AGREEMENT_CONCLUDED	history_event_agreement_concludedst	0x1668fa8	0x495000	0xf0985f		the Agreement | the Deal	50	historical_figure|site|artifact|entity
+78	INSURRECTION_STARTED	history_event_insurrection_startedst	0x16fdcd0	0x28ded0	0xf0a1b3		the Insurrection | the Revolution | the Revolt | the Rebellion | the Uprising	50	site|entity
+79	INSURRECTION_ENDED	history_event_insurrection_endedst	0x16fcfa0	0xb68e30	0xf0a236	outcome	the Revolution | the Overthrow | the Revolt | the Punishment | the Time	50	site|entity
+80	HF_ATTACKED_SITE	history_event_hf_attacked_sitest	0x16402d0	0x290d10	0xf0938e		the Attack | the Rampage	50	historical_figure|site|entity
+81	PERFORMANCE	history_event_performancest	0x16fc600	0xb6c1c0	0xf09ef4		the Performance	50	site|subregion|entity|feature_layer
+82	COMPETITION	history_event_competitionst	0x16fd5b0	0xb6c240	0xf09faa		the Competition	50	historical_figure|site|subregion|entity|feature_layer
+83	PROCESSION	history_event_processionst	0x16fb1f0	0xb6c720	0xf0a060		the Procession	50	site|subregion|entity|feature_layer
+84	CEREMONY	history_event_ceremonyst	0x16fae60	0x90eed0	0xf0a10f		the Ceremony	50	site|subregion|entity|feature_layer
+85	KNOWLEDGE_DISCOVERED	history_event_knowledge_discoveredst	0x160a000	0x7e550	0xf0ab74		the Discovery | the Knowledge	50	historical_figure
+86	ARTIFACT_TRANSFORMED	history_event_artifact_transformedst	0x16feac8	0x28e0f0	0xf09c5a		Perfection | Transformation	50	historical_figure|site|artifact
+87	ARTIFACT_DESTROYED	history_event_artifact_destroyedst	0x16f3bb8	0xa87690	0xf09d35		Destruction | Tragedy	50	historical_figure|site|artifact|entity
+88	HF_RELATIONSHIP_DENIED	history_event_hf_relationship_deniedst	0x16fce60	0x7fb7f0	0xf0ab5c		the Denial	50	historical_figure|site|subregion|entity|feature_layer
+89	REGIONPOP_INCORPORATED_INTO_ENTITY	history_event_regionpop_incorporated_into_entityst	0x16edeb0	0x9113d0	0xf0a2e7		Nature | the Joining	50	site|subregion|entity|feature_layer
+90	POETIC_FORM_CREATED	history_event_poetic_form_createdst	0x16eab00	0x9114f0	0xf0abd5		the Poetry	50	historical_figure|site|subregion|entity|feature_layer
+91	MUSICAL_FORM_CREATED	history_event_musical_form_createdst	0x16e7be0	0x911750	0xf0abe1		the Music	50	historical_figure|site|subregion|entity|feature_layer
+92	DANCE_FORM_CREATED	history_event_dance_form_createdst	0x16ea740	0x911870	0xf0abed		the Dance	50	historical_figure|site|subregion|entity|feature_layer
+93	WRITTEN_CONTENT_COMPOSED	history_event_written_content_composedst	0x16fb660	0xb6ca10	0xf0abf9		the Composition | the Author	50	historical_figure|site|subregion|entity|feature_layer
+94	CHANGE_HF_MOOD	history_event_change_hf_moodst	0x16f3a00	0xa878e0	0xf0a4f5	mood	Inspiration | Secrets | Possession | the Brooding | Murder | Melancholy | Insanity | Rage | the Time | Loss	50|100	historical_figure|site|subregion|feature_layer
+95	ARTIFACT_CLAIM_FORMED	history_event_artifact_claim_formedst	0x1647b78	0x2aabc0	0xf09b7f		Treasure | the Claim	50	historical_figure|artifact|entity
+96	ARTIFACT_GIVEN	history_event_artifact_givenst	0x1618c10	0x106110	0xf09b36		the Offering | the Gift	50	historical_figure|artifact|entity
+97	HF_ACT_ON_ARTIFACT	history_event_hf_act_on_artifactst	0x161af20	0x102de0	0xf0962a		the Time	100	historical_figure|site|abstract_building|artifact
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	history_event_hf_recruited_unit_type_for_entityst	0x16fd190	0xb69a70	0xf096ef		Initiation	50	historical_figure|site|subregion|entity|feature_layer
+99	HFS_FORMED_REPUTATION_RELATIONSHIP	history_event_hfs_formed_reputation_relationshipst	0x1685760	0x5ddb50	0xf096b2		Meeting | the Bond	50	historical_figure|site|subregion|feature_layer
+100	ARTIFACT_COPIED	history_event_artifact_copiedst	0x16e5eb0	0x68ad0	0xf09ca3		Reproduction | Duplicate | Copy	50	site|abstract_building|artifact|entity
+101	SNEAK_INTO_SITE	history_event_sneak_into_sitest	0x1618d50	0x101410	0xf092fc		the Raid | the Infiltration	50	site|entity
+102	SPOTTED_LEAVING_SITE	history_event_spotted_leaving_sitest	0x161ade0	0x102b80	0xf0b1f5		the Time	50	historical_figure|site|entity
+103	ENTITY_SEARCHED_SITE	history_event_entity_searched_sitest	0x161dc08	0x1018d0	0xf092b3		the Search | the Seekers	50	site|entity
+104	HF_FREED	history_event_hf_freedst	0x161a2a0	0xfd790	0xf09221		Freedom | the Rescue	50	historical_figure|site|entity
+105	HIST_FIGURE_SIMPLE_ACTION	history_event_hist_figure_simple_actionst	0x1618350	0x103a10	0xf0a906	type	the Party | Debauchery | the Purchase | Equipment | Horror | Experiments | Failure | Absence | the Time	50	historical_figure|site|abstract_building|subregion|entity|feature_layer
+106	ENTITY_RAMPAGED_IN_SITE	history_event_entity_rampaged_in_sitest	0x161b060	0x101650	0xf093cb		Destruction | the Razing	50	site|entity
+107	ENTITY_FLED_SITE	history_event_entity_fled_sitest	0x16e7170	0x90ffd0	0xf0926a		the Flight | Terror	50	site|entity
+108	TACTICAL_SITUATION	history_event_tactical_situationst	0x161ab60	0x106550	0xf0a884		the Battle | Tactics	50	historical_figure|site|abstract_building|subregion|feature_layer
+109	SQUAD_VS_SQUAD	history_event_squad_vs_squadst	0x1619750	0x1065e0	0xf0a8c5		the Battle | War	50	historical_figure|site|abstract_building|subregion|feature_layer
+110	SITE_SURRENDERED	history_event_site_surrenderedst	0x1619b48	0x102610	0xf0a649		the Surrender	50	site|entity
+111	ENTITY_EXPELS_HF	history_event_entity_expels_hfst	0x1623dc0	0x14f720	0xf096fb		Expulsion	50	historical_figure|site|entity
+112	TRADE	history_event_tradest	0x16ebcf0	0x910de0	0xf09a8c		Trade | the Caravan | the Merchants	50	historical_figure|site|entity
+113	ADD_ENTITY_SITE_PROFILE_FLAG	history_event_add_entity_site_profile_flagst	0x16e7a30	0x9100e0	0xf0a61d	added_flags	the Holy City | the Time	50|100	site|entity
+114	GAMBLE	history_event_gamblest	0x16fbec0	0xb6aeb0	0xf09a2b		Gambling | the Gamble | Chance	50	historical_figure|site|abstract_building
+115	ADD_HF_ENTITY_HONOR	history_event_add_hf_entity_honorst	0x16849a0	0x5de540	0xf0ac42		the Honor | the Prestige | the Rank	50	historical_figure|entity
+116	ENTITY_DISSOLVED	history_event_entity_dissolvedst	0x16e6ef0	0x911980	0xf0aca3		the Dissolution | the Fall | Ruin | the Failure	50	historical_figure|entity
+117	ENTITY_EQUIPMENT_PURCHASE	history_event_entity_equipment_purchasest	0x16ed5f0	0x911bc0	0xf0ad0e		Quality | the Equipment	50	historical_figure|entity
+118	MODIFIED_BUILDING	history_event_modified_buildingst	0x1684ea0	0x5de550	0xf0ad57		the Building | the Improvements	50	historical_figure|site|abstract_building
+119	BUILDING_PROFILE_ACQUIRED	history_event_building_profile_acquiredst	0x1684860	0x5de6b0	0xf0ada0		the Building | the Purchase	50	historical_figure|site|abstract_building|entity
+120	HF_PREACH	history_event_hf_preachst	0x16e7030	0x911ee0	0xf0addd		the Sermon | Preaching	50	historical_figure|site|entity
+121	ENTITY_PERSECUTED	history_event_entity_persecutedst	0x16e8f10	0x912100	0xf0ae26		Persecution	50	historical_figure|site|entity
+122	ENTITY_BREACH_FEATURE_LAYER	history_event_entity_breach_feature_layerst	0x16f2de0	0xa6f9d0	0xf0af20		the Breach | the Depths	50	site|entity|feature_layer
+123	ENTITY_ALLIANCE_FORMED	history_event_entity_alliance_formedst	0x161d488	0x106f60	0xf0af69		the Alliance | the Treaty	50	historical_figure|entity
+124	HF_RANSOMED	history_event_hf_ransomedst	0x16846c8	0x5de760	0xf0afb2		the Ransom | the Price	50	historical_figure|site|entity
+125	HF_ENSLAVED	history_event_hf_enslavedst	0x1684c20	0x5de7e0	0xf0affb		the Enslavement | Bondage	50	historical_figure|site|entity
+126	SABOTAGE	history_event_sabotagest	0x161d848	0x107330	0xf0b044		Sabotage	50	historical_figure|site|entity
+127	ENTITY_OVERTHROWN	history_event_entity_overthrownst	0x1684ae0	0x5de910	0xf09707		the Coup | the Betrayal	50	historical_figure|site|entity
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	history_event_hfs_formed_intrigue_relationshipst	0x1641eb8	0x290f30	0xf0967e		Meeting | Intrigue	50	historical_figure|site|subregion|entity|feature_layer
+129	FAILED_INTRIGUE_CORRUPTION	history_event_failed_intrigue_corruptionst	0x1685260	0x5dda30	0xf09635		Suspicion | Intrigue	50	historical_figure|site|subregion|entity|feature_layer
+130	HF_CONVICTED	history_event_hf_convictedst	0x165ff40	0x479600	0xf0b116		the Conviction | the Crime | the Punishment	50	historical_figure|entity
+131	FAILED_FRAME_ATTEMPT	history_event_failed_frame_attemptst	0x16854e0	0x5decc0	0xf0b174		the Failure | the Lie	50	historical_figure|entity
+132	HF_INTERROGATED	history_event_hf_interrogatedst	0x16853a0	0x5ded50	0xf0b1ae		the Questioning | the Interrogation	50	historical_figure|entity

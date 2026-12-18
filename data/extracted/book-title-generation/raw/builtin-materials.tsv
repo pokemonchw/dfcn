@@ -1,0 +1,22 @@
+slot	token	solid_name	title_word	field_access	token_ref_va	noun_ref_va	noun_data_va
+0	INORGANIC	rock	Rock	fallback_0	0x140d8372c	0x140d8375e	0x1416f58dc
+1	AMBER	amber	Amber	direct	0x140d83cb7	0x140d83ce9	0x14173af44
+2	CORAL	coral	Coral	direct	0x140d841bf	0x140d841e6	0x14173af74
+3	GLASS_GREEN	green glass	Green Glass	direct	0x140d846f4	0x140d84726	0x14173afb8
+4	GLASS_CLEAR	clear glass	Clear Glass	direct	0x140d84d59	0x140d84d89	0x14173b048
+5	GLASS_CRYSTAL	crystal glass	Crystal Glass	direct	0x140d851f4	0x140d85217	0x14173bb60
+6	WATER	ice	Ice	direct	0x140d8550e	0x140d85531	0x141672f3c
+7	COAL	coal	Coal	direct	0x140d8575c	0x140d85775	0x14173bb90
+8	POTASH	potash	Potash	direct	0x140d85914	0x140d8592d	0x14173bc14
+9	ASH	ash	Ash	direct	0x140d85ac8	0x140d85ae1	0x14173bc10
+10	PEARLASH	pearlash	Pearlash	direct	0x140d85e05	0x140d85e1e	0x14173bc40
+11	LYE	frozen lye	Frozen Lye	direct	0x140d85fbc	0x140d85fdf	0x14173bc70
+12	MUD	mud	Mud	direct	0x140d861ee	0x140d86207	0x141672f38
+13	VOMIT	vomit	Vomit	direct	0x140d863a1	0x140d863ba	0x1416f6e1c
+14	SALT	salt	Salt	direct	0x140d86559	0x140d8657c	0x1416c6ee4
+15	FILTH_B	filth	Filth	direct	0x140d8676a	0x140d86783	0x1416f6e0c
+16	FILTH_Y	frozen filth	Frozen Filth	direct	0x140d8692a	0x140d8694d	0x14173bd60
+17	UNKNOWN_SUBSTANCE	unknown frozen substance	Unknown Frozen Substance	direct	0x140d86b47	0x140d86b6a	0x14173bda8
+18	GRIME	grime	Grime	direct	0x140d86d5f	0x140d86d78	0x14173bdc4
+19	CREATURE_1	unknown frozen creature substance	Unknown Frozen Creature Substance	fallback_19..418	0x140d86f1b	0x140d86f3e	0x14173be18
+419	PLANT_1	unknown frozen plant substance	Unknown Frozen Plant Substance	fallback_419..618	0x140d8711b	0x140d8714d	0x14173bf58

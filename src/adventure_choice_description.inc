@@ -93,6 +93,7 @@
                 ? std::optional(viewport) : std::nullopt;
             int complete_layout_rows = 0;
             int32_t performance_choice_type = -1;
+            int32_t performance_work_id = -1;
             std::shared_ptr<const NativeHistoryDocument> story_event;
             // The performance renderer wraps every complete selected-subject
             // source through 0x858550 and draws its colored rows through
@@ -165,6 +166,7 @@
                     source = document->source;
                     story_event = document->story_event;
                     performance_choice_type = document->performance_choice_type;
+                    performance_work_id = document->performance_work_id;
                     complete_layout_rows = static_cast<int>(document->rows.size());
                     // This fixed preview has no native scrolling offset. Lay
                     // out the complete translation and clip it to its frame.
@@ -207,7 +209,8 @@
             std::string paragraph;
             bool supported_markup = true;
             const auto flush = [&] {
-                auto value = normalize_utterance(paragraph);
+                auto value = paragraphs.empty() && performance_work_id >= 0
+                    ? std::string(trim_view(paragraph)) : normalize_utterance(paragraph);
                 if (!value.empty()) paragraphs.push_back(std::move(value));
                 paragraph.clear();
             };
@@ -268,7 +271,8 @@
                         const bool opens_with_work_title = begin == 0 &&
                             (performance_choice_type == 14 || performance_choice_type == 16 ||
                              performance_choice_type == 19);
-                        translated = translate_written_work_paragraph(complete, opens_with_work_title);
+                        translated = translate_written_work_paragraph(complete, opens_with_work_title,
+                            begin == 0 ? performance_work_id : -1);
                     } else if (complete.find(" poetic ") != std::string::npos)
                         translated = translate_poetic_form_description(complete);
                     else {

@@ -1,0 +1,25 @@
+ordinal_or_rule	age_action	literal	branch_rva	literal_rva
+0	skip	Zeroth	0x54ac74	0x1677484
+1	word	First	0x54ac93	0x1677468
+2	word	Second	0x54acb2	0x1677470
+3	word	Third	0x54acd1	0x1677458
+4	word	Fourth	0x54acf0	0x1677460
+5	word	Fifth	0x54ad0f	0x1677448
+6	word	Sixth	0x54ad2e	0x1677450
+7	word	Seventh	0x54ad4d	0x16774d8
+8	word	Eighth	0x54ad6c	0x16774e0
+9	word	Ninth	0x54ad8b	0x16774c8
+10	word	Tenth	0x54adaa	0x16774d0
+11	word	Eleventh	0x54adc9	0x16774b0
+12	word	Twelfth	0x54ade8	0x16774c0
+13	word	Thirteenth	0x54ae07	0x1677490
+14	word	Fourteenth	0x54ae26	0x16774a0
+15	word	Fifteenth	0x54ae45	0x1677518
+16	word	Sixteenth	0x54ae64	0x1677528
+17	word	Seventeenth	0x54ae83	0x16774f8
+18	word	Eighteenth	0x54aea2	0x1677508
+19	word	Nineteenth	0x54aec1	0x16774e8
+N>=20 & N%10=1 & N%100!=11	digits + suffix	st	0x54afad	0x160c934
+N>=20 & N%10=2 & N%100!=12	digits + suffix	nd	0x54af70	0x160c914
+N>=20 & N%10=3 & N%100!=13	digits + suffix	rd	0x54af36	0x160c918
+N>=20 & otherwise	digits + suffix	th	0x54af20	0x160c964

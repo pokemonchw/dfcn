@@ -1,0 +1,174 @@
+set	line	source	zh	empty_no_art_zh
+I	7	[NAME]	{S}	-
+I	8	A Course on [NAME]	{S}教程	-
+I	9	A Humble Offering to [NAME]	献给{S}的薄礼	-
+I	10	A Meditation on [NAME]	{S}沉思录	-
+I	11	A Record of [NAME]	{S}实录	-
+I	12	A Treatise on [NAME]	{S}论	-
+I	13	A World of [NAME]	{S}的世界	-
+I	14	About [NAME]	关于{S}	-
+I	15	After [NAME]	{S}之后	-
+I	16	Against [NAME]	反对{S}	-
+I	17	An Exploration of [NAME]	{S}探微	-
+I	18	An Introduction to [NAME]	{S}入门	-
+I	19	An Offering to [NAME]	献给{S}的礼物	-
+I	20	At One With [NAME]	与{S}融为一体	-
+I	21	Before [NAME]	{S}之前	-
+I	22	Better [NO_ART_NAME]	更好的{S}	更好的
+I	23	Beyond [NAME]	超越{S}	-
+I	24	Book of [NAME]	{S}之书	-
+I	25	Captivated by [NAME]	为{S}着迷	-
+I	26	Choose [NAME]	选择{S}	-
+I	27	Classic [NO_ART_NAME]	经典{S}	经典
+I	28	Commentary on [NAME]	{S}评注	-
+I	29	Common Sense [NO_ART_NAME]	{S}常识	常识
+I	30	Concerning [NAME]	谈{S}	-
+I	31	Discourse on [NAME]	论{S}	-
+I	32	Discovering [NAME]	发现{S}	-
+I	33	Doubts About [NAME]	对{S}的疑问	-
+I	34	Dreams of [NAME]	{S}之梦	-
+I	35	Elements of [NAME]	{S}要素	-
+I	36	Errors In [NAME]	{S}中的谬误	-
+I	37	Exploring [NAME]	探索{S}	-
+I	38	Explorations of [NAME]	{S}探索录	-
+I	39	Factual [NO_ART_NAME]	{S}实录	实录
+I	40	For the Love of [NAME]	出于对{S}的爱	-
+I	41	Foundations of [NAME]	{S}基础	-
+I	42	Give Me [NAME]	给我{S}	-
+I	43	Great [NO_ART_NAME]	伟大的{S}	伟大
+I	44	In Pursuit of [NAME]	追寻{S}	-
+I	45	Inquiries on [NAME]	{S}探究	-
+I	46	Interpretations of [NAME]	{S}解读	-
+I	47	Introduction to [NAME]	{S}导论	-
+I	48	It All Begins With [NAME]	一切始于{S}	-
+I	49	It Is [NAME]	这就是{S}	-
+I	50	Journey to [NAME]	{S}之旅	-
+I	51	Life With [NAME]	与{S}相伴的生活	-
+I	52	Master of [NAME]	{S}之主	-
+I	53	Mastering [NAME]	精通{S}	-
+I	54	Meditations on [NAME]	{S}沉思录	-
+I	55	Misconceptions About [NAME]	关于{S}的误解	-
+I	56	More [NO_ART_NAME]	更多{S}	更多
+I	57	Musings on [NAME]	{S}随想	-
+I	58	My Thoughts on [NAME]	我对{S}的思考	-
+I	59	Mysteries of [NAME]	{S}之谜	-
+I	60	Never Underestimate [NAME]	切勿低估{S}	-
+I	61	New [NO_ART_NAME]	新的{S}	新
+I	62	Of [NAME]	论{S}	-
+I	63	On [NAME]	论{S}	-
+I	64	Pathways to [NAME]	通往{S}之路	-
+I	65	Principles of [NAME]	{S}原理	-
+I	66	Question [NAME]	质疑{S}	-
+I	67	Questions About [NAME]	关于{S}的问题	-
+I	68	Records of [NAME]	{S}纪事	-
+I	69	Reflections on [NAME]	{S}反思录	-
+I	70	Secret [NO_ART_NAME]	秘密的{S}	秘密
+I	71	Start Your Day With [NAME]	以{S}开启一天	-
+I	72	Strange [NO_ART_NAME]	奇异的{S}	奇异
+I	73	The Art of [NAME]	{S}的艺术	-
+I	74	The Book of [NAME]	{S}之书	-
+I	75	The Future of [NAME]	{S}的未来	-
+I	76	The Great [NO_ART_NAME]	伟大的{S}	伟大
+I	77	The Hidden Meaning of [NAME]	{S}的隐义	-
+I	78	The History of [NAME]	{S}的历史	-
+I	79	The Interpretation of [NAME]	{S}解读	-
+I	80	The Journey into [NAME]	深入{S}之旅	-
+I	81	The Knowledge of [NAME]	{S}知识	-
+I	82	The Meaning of [NAME]	{S}的意义	-
+I	83	The Mysteries of [NAME]	{S}的奥秘	-
+I	84	The Mystery of [NAME]	{S}之谜	-
+I	85	The Nuanced [NO_ART_NAME]	细说{S}	微妙之处
+I	86	The Possibilities of [NAME]	{S}的可能性	-
+I	87	The Pursuit of [NAME]	追寻{S}	-
+I	88	The Secret of [NAME]	{S}的秘密	-
+I	89	The Student's [NO_ART_NAME]	学徒的{S}	学徒的
+I	90	The Study of [NAME]	{S}研究	-
+I	91	The True [NO_ART_NAME]	真正的{S}	真实
+I	92	The Truth About [NAME]	{S}的真相	-
+I	93	The Unabridged [NO_ART_NAME]	{S}全本	全本
+I	94	The Way With [NAME]	{S}之道	-
+I	95	The Wizard's Guide to [NAME]	巫师的{S}指南	-
+I	96	The World of [NAME]	{S}的世界	-
+I	97	The World Without [NAME]	没有{S}的世界	-
+I	98	Thoughts on [NAME]	{S}感想	-
+I	99	Time Spent With [NAME]	与{S}共度的时光	-
+I	100	Traditional [NO_ART_NAME]	传统{S}	传统
+I	101	Treatise on [NAME]	{S}论	-
+I	102	True [NO_ART_NAME]	真正的{S}	真实
+I	103	Uncanny [NO_ART_NAME]	离奇的{S}	离奇
+I	104	Uncovering [NAME]	揭开{S}的面纱	-
+I	105	Understanding [NAME]	理解{S}	-
+I	106	Unknown [NO_ART_NAME]	未知的{S}	未知
+I	107	Unusual [NO_ART_NAME]	非凡的{S}	非凡
+I	108	Useful [NO_ART_NAME]	实用{S}	实用
+I	109	Victory By [NAME]	凭借{S}获胜	-
+I	110	[NAME] After The End	终结之后的{S}	-
+I	111	[NAME] and Beyond	{S}及更远之处	-
+I	112	[NAME] and More	{S}及其他	-
+I	113	[NAME] and Other Topics	{S}与其他话题	-
+I	114	[NAME] and Other Travesties	{S}与其他荒诞之事	-
+I	115	[NAME] and The Coming Troubles	{S}与将至的麻烦	-
+I	116	[NAME] and The Universe	{S}与宇宙	-
+I	117	[NAME] Came Full Circle	{S}回归原点	-
+I	118	[NAME] Explained	{S}详解	-
+I	119	[NAME] Exposed	{S}揭秘	-
+I	120	[NAME] For Everyone	人人可学的{S}	-
+I	121	[NAME] For Students	学徒的{S}	-
+I	122	[NAME] For The Beginning Practitioner	{S}初学者指南	-
+I	123	[NAME] In Practice	{S}实践	-
+I	124	[NAME] In The Modern Era	现代的{S}	-
+I	125	[NAME] In The Time of My Ancestors	我祖先时代的{S}	-
+I	126	[NAME] In Theory	{S}理论	-
+I	127	[NAME] In [ANY_AGE]	{E}的{S}	-
+I	128	[NAME] Interpreted	{S}解读	-
+I	129	[NAME] Might Help	{S}或许有用	-
+I	130	[NAME] Questioned	质疑{S}	-
+I	131	[NAME] The Easy Way	轻松学会{S}	-
+I	132	[NAME] Uncovered	{S}揭秘	-
+I	133	[NAME] Understood	理解{S}	-
+I	134	[NAME] When It Counts	关键时刻的{S}	-
+I	135	[NAME] Within Reason	理性范围内的{S}	-
+I	136	[NAME] Without Limits	无界的{S}	-
+I	137	[NAME], Abridged	{S}节本	-
+I	138	[NAME], My Life	{S}，我的一生	-
+I	139	[NAME], My Love	{S}，我的挚爱	-
+I	140	[NAME]: A Brief History	{S}简史	-
+I	141	[NAME]: A Brief Introduction	{S}简介	-
+I	142	[NAME]: A New Approach	{S}：新方法	-
+I	143	[NAME]: A Quandary	{S}：困境	-
+I	144	[NAME]: Before and After	{S}：前后对比	-
+I	145	[NAME]: Common Practice	{S}：常用做法	-
+I	146	[NAME]: Fact or Fiction?	{S}：事实还是虚构？	-
+I	147	[NAME]: Further Musings	{S}：更多随想	-
+I	148	[NAME]: My Only Mistake	{S}：我唯一的错误	-
+I	149	[NAME]: Natural or Supernatural?	{S}：自然还是超自然？	-
+I	150	[NAME]: Principles and Practice	{S}：原理与实践	-
+I	151	[NAME]: Problems And Solutions	{S}：问题与解答	-
+I	152	[NAME]: The Definitive Guide	{S}：权威指南	-
+I	153	[NAME]: The Truth	{S}：真相	-
+I	154	Can [NAME] Save The World?	{S}能拯救世界吗？	-
+I	155	Could It Be [NAME]?	难道是{S}？	-
+I	156	Did [NAME] Falter?	{S}曾动摇吗？	-
+I	157	Do We Understand [NAME]?	我们理解{S}吗？	-
+I	158	Do You Know [NAME]?	你了解{S}吗？	-
+I	159	First [NAME], Then The World!	先有{S}，再有世界！	-
+I	160	The [NO_ART_NAME] Book	{S}之书	书
+I	161	To [NAME] and Glory!	为了{S}与荣耀！	-
+A	7	[NAME]	{S}	-
+A	8	[PHRASE]	{Q}	-
+A	9	[ADJ] [NO_ART_NAME]	{M}{S}	{A}
+A	10	The [ADJ] [NO_ART_NAME]	{M}{S}	{A}
+A	11	[NAME] [ADJ]	{M}{S}	-
+A	12	[NAME] and the [NOUN]	{S}与{N}	-
+A	13	[NAME] and the [ADJ] [NOUN]	{S}与{M}{N}	-
+A	14	The [NOUN] and [NAME]	{N}与{S}	-
+A	15	The [ADJ] [NOUN] and [NAME]	{M}{N}与{S}	-
+A	16	[NAME]: [PHRASE]	{S}：{Q}	-
+A	17	It Must Have Been [NAME]	一定是{S}	-
+A	18	My Friend [NAME]	我的朋友{S}	-
+A	19	The Birth of [NAME]	{S}的诞生	-
+A	20	The Sun Sets on [NAME]	夕阳照在{S}上	-
+A	21	We See [NAME]	我们看见{S}	-
+A	22	[NAME] Ever Onward	{S}，永远向前	-
+A	23	[NAME] and Nothing More	{S}，仅此而已	-
+A	24	And [ANY_PRONOUN] Sang '[NAME]!'	而{P}唱道：“{S}！”	-

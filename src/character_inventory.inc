@@ -9,6 +9,9 @@ std::optional<std::string> Overlay::translate_inventory_item_name(
     // omits it for named objects. It belongs to the surrounding grammar.
     for (std::string_view article : {"the ", "an ", "a "}) {
         if (!source.starts_with(article)) continue;
+        // A stored work may include the article as part of its own title.
+        if (possible_item_title(source))
+            if (auto title = translate_known_book_title(source)) return title;
         source = trim_view(source.substr(article.size()));
         break;
     }

@@ -1,0 +1,88 @@
+value_type_id	value_type	level	draw_n	draw_index	NAME	NO_ART_NAME	subject_project_zh	weight_of_2pow32	selection	group_entry_rva	draw_call_rva	level_cmp_rva	name_load_rva	name_rva_or_immediate
+0	LAW	any	4	0	Rules	Rules	法则	1073741826	choice	0xf00d26	0xf00d26		0xf00da9	0x1760d7c
+0	LAW	any	4	1	Customs	Customs	习俗	1073741824	choice	0xf00d26	0xf00d26		0xf00d94	0x1760d88
+0	LAW	any	4	2	Law	Law	法律	1073741824	choice	0xf00d26	0xf00d26		0xf00d7f	0x1608ad4
+0	LAW	any	4	3	Lawlessness	Lawlessness	无法无天	1073741822	choice	0xf00d26	0xf00d26		0xf00d6a	0x1760d60
+1	LOYALTY	any	3	0	Loyalty	Loyalty	忠诚	1431655768	choice	0xf00dbe	0xf00dbe		0xf00e2a	0x1608af8
+1	LOYALTY	any	3	1	Betrayal	Betrayal	背叛	1431655766	choice	0xf00dbe	0xf00dbe		0xf00e15	0x1760d70
+1	LOYALTY	any	3	2	Fidelity	Fidelity	忠贞	1431655762	choice	0xf00dbe	0xf00dbe		0xf00e00	0x1760d50
+2	FAMILY	any	2	0	Family	Family	家庭	2147483650	choice	0xf00e3f	0xf00e3f		0xf00f34	0x1608aec
+2	FAMILY	any	2	1	Kin	Kin	亲族	2147483646	choice	0xf00e3f	0xf00e3f		0xf00ea0	0x1760d5c
+3	FRIENDSHIP	any	2	0	Friendship	Friendship	友情	2147483650	choice	0xf00fa3	0xf00fa3		0xf01015	0x1608b08
+3	FRIENDSHIP	any	2	1	Friends	Friends	朋友	2147483646	choice	0xf00fa3	0xf00fa3		0xf00fdb	0x1760dd8
+4	POWER	any	3	0	Power	Power	权力	1431655768	choice	0xf01088	0xf01088		0xf0110b	0x1608b00
+4	POWER	any	3	1	Might	Might	力量	1431655766	choice	0xf01088	0xf01088		0xf010f6	0x1760de0
+4	POWER	< -10	3	2	Tyranny	Tyranny	暴政	1431655762	choice	0xf01088	0xf01088	0xf010ce	0xf010d4	0x1760dc8
+4	POWER	>= -10	3	2	Mastery	Mastery	精通	1431655762	choice	0xf01088	0xf01088	0xf010ce	0xf010e5	0x1760dd0
+5	TRUTH	any	5	0	the Truth	Truth	真理	858993462	choice	0xf01120	0xf01120		0xf011c0	0x1760db0
+5	TRUTH	any	5	1	Truth	Truth	真理	858993460	choice	0xf01120	0xf01120		0xf011ab	0x1608b20
+5	TRUTH	any	5	2	Honesty	Honesty	诚实	858993460	choice	0xf01120	0xf01120		0xf01196	0x1760dc0
+5	TRUTH	any	5	3	Lies	Lies	谎言	858993460	choice	0xf01120	0xf01120		0xf01181	0x1760d9c
+5	TRUTH	any	5	4	the Lie	Lie	谎言	858993454	choice	0xf01120	0xf01120		0xf0116c	0x1760da8
+6	CUNNING	any	3	0	Cunning	Cunning	计谋	1431655768	choice	0xf011d5	0xf011d5		0xf01258	0x1608b18
+6	CUNNING	any	3	1	Strategems	Strategems	谋略	1431655766	choice	0xf011d5	0xf011d5		0xf01243	0x1760e20
+6	CUNNING	< -10	3	2	Schemes	Schemes	计谋	1431655762	choice	0xf011d5	0xf011d5	0xf0121b	0xf01221	0x1760e30
+6	CUNNING	>= -10	3	2	Plans	Plans	计划	1431655762	choice	0xf011d5	0xf011d5	0xf0121b	0xf01232	0x1760e0c
+7	ELOQUENCE	any	3	0	Eloquence	Eloquence	口才	1431655768	choice	0xf0126d	0xf0126d		0xf012d9	0x1608b38
+7	ELOQUENCE	any	3	1	Words	Words	词	1431655766	choice	0xf0126d	0xf0126d		0xf012c4	0x1760e14
+7	ELOQUENCE	any	3	2	the Word	Word	词	1431655762	choice	0xf0126d	0xf0126d		0xf012af	0x1760e00
+8	FAIRNESS	any	2	0	Fairness	Fairness	公平	2147483650	choice	0xf012ee	0xf012ee		0xf013e0	imm64
+8	FAIRNESS	any	2	1	Equality	Equality	平等	2147483646	choice	0xf012ee	0xf012ee		0xf01349	imm64
+9	DECORUM	any	3	0	Decorum	Decorum	礼仪	1431655768	choice	0xf01434	0xf01434		0xf014a0	0x1608b58
+9	DECORUM	any	3	1	Manners	Manners	礼貌	1431655766	choice	0xf01434	0xf01434		0xf0148b	0x1760de8
+9	DECORUM	any	3	2	Politeness	Politeness	礼貌	1431655762	choice	0xf01434	0xf01434		0xf01476	0x1760df0
+10	TRADITION	any	2	0	Tradition	Tradition	传统	2147483650	choice	0xf014b5	0xf014b5		0xf015aa	0x1608b48
+10	TRADITION	any	2	1	Ritual	Ritual	仪式	2147483646	choice	0xf014b5	0xf014b5		0xf01516	0x1760e90
+11	ARTWORK	any	4	0	Art	Art	艺术	1073741826	choice	0xf01615	0xf01615		0xf01698	0x1737714
+11	ARTWORK	any	4	1	Artwork	Artwork	艺术作品	1073741824	choice	0xf01615	0xf01615		0xf01683	0x1608b70
+11	ARTWORK	any	4	2	Creation	Creation	创造	1073741824	choice	0xf01615	0xf01615		0xf0166e	0x1760e98
+11	ARTWORK	any	4	3	Creativity	Creativity	创造力	1073741822	choice	0xf01615	0xf01615		0xf01659	0x1686150
+12	COOPERATION	any	2	0	Cooperation	Cooperation	合作	2147483650	choice	0xf016ad	0xf016ad		0xf017a1	0x1608b60
+12	COOPERATION	any	2	1	Union	Union	联盟	2147483646	choice	0xf016ad	0xf016ad		0xf0170e	0x1760e74
+13	INDEPENDENCE	any	2	0	Independence	Independence	独立	2147483650	choice	0xf0181e	0xf0181e		0xf01890	0x1608b88
+13	INDEPENDENCE	any	2	1	the Individual	Individual	个人	2147483646	choice	0xf0181e	0xf0181e		0xf01856	0x1760e80
+14	STOICISM	any	2	0	Emotions	Emotions	情绪	2147483650	choice	0xf01901	0xf01901		0xf0194e	0x1760e58
+14	STOICISM	any	2	1	Complaints	Complaints	抱怨	2147483646	choice	0xf01901	0xf01901		0xf01939	0x1760e68
+15	INTROSPECTION	any	2	0	Introspection	Introspection	自省	2147483650	choice	0xf01963	0xf01963		0xf019b0	0x1608ba8
+15	INTROSPECTION	any	2	1	Self-Examination	Self-Examination	自我省察	2147483646	choice	0xf01963	0xf01963		0xf0199b	0x1760e38
+16	SELF_CONTROL	any	2	0	Willpower	Willpower	意志力	2147483650	choice	0xf019c5	0xf019c5		0xf01a12	0x1686140
+16	SELF_CONTROL	any	2	1	Self-Control	Self-Control	自制	2147483646	choice	0xf019c5	0xf019c5		0xf019fd	0x1608b98
+17	TRANQUILITY	any	2	0	Quiet	Quiet	宁静	2147483650	choice	0xf01a27	0xf01a27		0xf01a74	0x1760e4c
+17	TRANQUILITY	any	2	1	Tranquility	Tranquility	宁静	2147483646	choice	0xf01a27	0xf01a27		0xf01a5f	0x1608bc0
+18	HARMONY	any	2	0	Harmony	Harmony	和谐	2147483650	choice	0xf01a89	0xf01a89		0xf01ad6	0x1608bb8
+18	HARMONY	any	2	1	Union	Union	联盟	2147483646	choice	0xf01a89	0xf01a89		0xf01ac1	0x1760e74
+19	MERRIMENT	any	4	0	Merriment	Merriment	欢乐	1073741826	choice	0xf01aeb	0xf01aeb		0xf01b6e	0x1608be0
+19	MERRIMENT	any	4	1	Gaiety	Gaiety	欢乐	1073741824	choice	0xf01aeb	0xf01aeb		0xf01b59	0x16e13b4
+19	MERRIMENT	any	4	2	Joy	Joy	喜悦	1073741824	choice	0xf01aeb	0xf01aeb		0xf01b44	0x1760ef8
+19	MERRIMENT	any	4	3	the Festival	Festival	节庆	1073741822	choice	0xf01aeb	0xf01aeb		0xf01b2f	0x1760f00
+20	CRAFTSMANSHIP	any	2	0	Crafts	Crafts	工艺	2147483650	choice	0xf01b83	0xf01b83		0xf01bd0	0x164da50
+20	CRAFTSMANSHIP	any	2	1	Quality	Quality	品质	2147483646	choice	0xf01b83	0xf01b83		0xf01bbb	0x1760ee8
+21	MARTIAL_PROWESS	any	3	0	Martial Prowess	Martial Prowess	武艺	1431655768	choice	0xf01be5	0xf01be5		0xf01c51	0x1608bf8
+21	MARTIAL_PROWESS	any	3	1	Battle	Battle	战斗	1431655766	choice	0xf01be5	0xf01be5		0xf01c3c	0x1760ef0
+21	MARTIAL_PROWESS	any	3	2	Combat	Combat	战斗	1431655762	choice	0xf01be5	0xf01be5		0xf01c27	0x1617ff8
+22	SKILL	any	4	0	Skill	Skill	技艺	1073741826	choice	0xf01c66	0xf01c66		0xf01ce9	0x1608bec
+22	SKILL	any	4	1	Training	Training	训练	1073741824	choice	0xf01c66	0xf01c66		0xf01cd4	0x1651160
+22	SKILL	any	4	2	Practice	Practice	实践	1073741824	choice	0xf01c66	0xf01c66		0xf01cbf	0x1760ec8
+22	SKILL	any	4	3	Study	Study	学习	1073741822	choice	0xf01c66	0xf01c66		0xf01caa	0x16f6580
+23	HARD_WORK	any	2	0	Hard Work	Hard Work	勤劳	2147483650	choice	0xf01cfe	0xf01cfe		0xf01d4b	0x1608c18
+23	HARD_WORK	any	2	1	Toil	Toil	劳作	2147483646	choice	0xf01cfe	0xf01cfe		0xf01d36	0x1639cfc
+24	SACRIFICE	any	2	0	Sacrifice	Sacrifice	牺牲	2147483650	choice	0xf01d60	0xf01d60		0xf01dad	0x1608c08
+24	SACRIFICE	any	2	1	Altruism	Altruism	利他主义	2147483646	choice	0xf01d60	0xf01d60		0xf01d98	0x1760ed8
+25	COMPETITION	any	2	0	Competition	Competition	竞争	2147483650	choice	0xf01dc2	0xf01dc2		0xf01e0f	0x1608c38
+25	COMPETITION	any	2	1	the Competitor	Competitor	竞争者	2147483646	choice	0xf01dc2	0xf01dc2		0xf01dfa	0x1760ea8
+26	PERSEVERANCE	any	2	0	Perseverance	Perseverance	毅力	2147483650	choice	0xf01e24	0xf01e24		0xf01e71	0x1608c28
+26	PERSEVERANCE	any	2	1	Stubborness	Stubborness	固执	2147483646	choice	0xf01e24	0xf01e24		0xf01e5c	0x1760eb8
+27	LEISURE_TIME	any	2	0	Leisure	Leisure	闲暇	2147483650	choice	0xf01e86	0xf01e86		0xf01ed3	0x1761c50
+27	LEISURE_TIME	any	2	1	Rest	Rest	休息	2147483646	choice	0xf01e86	0xf01e86		0xf01ebe	0x16c6328
+28	COMMERCE	any	4	0	Trade	Trade	贸易	1073741826	choice	0xf01ee8	0xf01ee8		0xf01f6b	0x1617f30
+28	COMMERCE	any	4	1	Commerce	Commerce	商业	1073741824	choice	0xf01ee8	0xf01ee8		0xf01f56	0x1608c48
+28	COMMERCE	any	4	2	Caravans	Caravans	商队	1073741824	choice	0xf01ee8	0xf01ee8		0xf01f41	0x1761c58
+28	COMMERCE	any	4	3	the Economy	Economy	经济	1073741822	choice	0xf01ee8	0xf01ee8		0xf01f2c	0x1761c40
+29	ROMANCE	any	2	0	Romance	Romance	浪漫	2147483650	choice	0xf01f80	0xf01f80		0xf02034	0x1608c70
+29	ROMANCE	any	2	1	Love	Love	爱	2147483646	choice	0xf01f80	0xf01f80		0xf01fdb	imm32
+30	NATURE	any	2	0	Nature	Nature	自然	2147483650	choice	0xf02049	0xf02049		0xf0213a	0x1608c68
+30	NATURE	any	2	1	the Wilds	Wilds	荒野	2147483646	choice	0xf02049	0xf02049		0xf020aa	0x170a090
+31	PEACE	any	2	0	Peace	Peace	和平	2147483650	choice	0xf021a9	0xf021a9		0xf0229e	0x1608c84
+31	PEACE	any	2	1	War	War	战争	2147483646	choice	0xf021a9	0xf021a9		0xf0220a	0x162486c
+32	KNOWLEDGE	any	2	0	Knowledge	Knowledge	知识	2147483650	choice	0xf0230c	0xf0230c		0xf023fd	0x1608c78
+32	KNOWLEDGE	any	2	1	Ignorance	Ignorance	无知	2147483646	choice	0xf0230c	0xf0230c		0xf0236d	0x1761c28

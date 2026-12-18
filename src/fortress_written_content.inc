@@ -130,7 +130,7 @@ void Overlay::append_fortress_written_content_rows(
                 title.front() == '"' && title.back() == '"';
             if (quoted && complete_quotes) title = title.substr(1, title.size() - 2);
             const auto target = quoted && !complete_quotes ? std::nullopt
-                : memoize_identity_translation('B', title, [&] {
+                : memoize_identity_translation('b', title, [&] {
                     return translate_written_item_caption(title, true);
                 });
             const bool unknown = !target || target->empty();
@@ -209,7 +209,11 @@ void Overlay::append_fortress_written_content_rows(
         };
         for (int y = fortress_items_tabs_y + 2; y < bottom; ++y) {
             for (const auto &seed : split_text_fields(background_rows[y])) {
-                if (seed.start < panel.x || seed.end > panel_right || seed.text.front() != '"') continue;
+                if (seed.start < panel.x || seed.end > panel_right || seed.text.empty()) continue;
+                const bool quoted = seed.text.front() == '"';
+                // A single upper title can remain visible at the bottom of
+                // the scroll area. Elsewhere let the paired row claim both.
+                if (!quoted && y + 2 < bottom) continue;
                 int right = panel_right;
                 // Stocks recenter/view controls are three-column widgets;
                 // their centre proves the left cap which bounds BOTH titles.
@@ -225,7 +229,13 @@ void Overlay::append_fortress_written_content_rows(
                     if (action_found) break;
                 }
                 const auto quote = logical_field(seed.start, y, right);
-                if (!quote || quote->y != y || quote->source.front() != '"') continue;
+                if (!quote || quote->y != y) continue;
+                if (!quoted) {
+                    if (action_found && quote->y + quote->height >= bottom &&
+                            translate_known_book_title(complete_source(*quote, right)))
+                        claim(*quote, right, false);
+                    continue;
+                }
                 std::optional<BookField> title;
                 for (int x : {seed.start - 1, seed.start}) {
                     auto candidate = logical_field(x, y - 1, right);
@@ -234,8 +244,9 @@ void Overlay::append_fortress_written_content_rows(
                     title = std::move(candidate);
                     break;
                 }
-                if (!title) continue;
-                claim(*title, right, false);
+                // The upper row can already be scrolled out of view. The
+                // selected tab and quote delimiters still prove the lower field.
+                if (title) claim(*title, right, false);
                 claim(*quote, right, true);
             }
         }

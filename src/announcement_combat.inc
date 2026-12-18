@@ -226,7 +226,7 @@ static std::shared_ptr<AnnouncementLiteralSource> announcement_literal_source(
 }
 
 std::optional<std::string> Overlay::translate_announcement_combat(
-        std::string_view raw_source, std::string_view initial_scope) const {
+        std::string_view raw_source, std::string_view initial_scope, int32_t opening_work_id) const {
     TranslationWorkScope budget;
     // A complete native constructor has already proved this unit boundary.
     // Keep the same unit policy as a field inside its sentence; the ordinary
@@ -305,7 +305,7 @@ std::optional<std::string> Overlay::translate_announcement_combat(
     const auto value = [&](std::string &key, const auto &input) {
         key.append(reinterpret_cast<const char *>(&input), sizeof(input));
     };
-    value(domain, owner); value(domain, resources);
+    value(domain, owner); value(domain, resources); value(domain, opening_work_id);
     std::string chart_key = domain;
     value(chart_key, raw_source.size()); chart_key.append(raw_source);
     std::string active_key = "announcement-combat\x1f";
@@ -347,7 +347,8 @@ std::optional<std::string> Overlay::translate_announcement_combat(
     // exits. Keep the set module-owned so ordinary hot reload can release it.
     auto &active_calls = reloadable_thread_state<
         std::unordered_set<std::string>, struct CombatActiveCallsTag>();
-    const std::string call_key = std::string(initial_scope) + '\x1f' + std::string(raw_source);
+    const std::string call_key = std::to_string(opening_work_id) + '\x1f' +
+        std::string(initial_scope) + '\x1f' + std::string(raw_source);
     if (!active_calls.insert(call_key).second) {
         ++active_translation_work->cycle_revision;
         return std::nullopt;
@@ -629,7 +630,9 @@ std::optional<std::string> Overlay::translate_announcement_combat(
                 ? std::move(result) : std::nullopt);
         }
         if (scope == "$art-form" || scope == "$memorial-form" || scope == "$work-title") {
-            auto result = translate_creative_title(input);
+            auto result = scope == "$work-title"
+                ? translate_legends_book(input, 0, begin == 0 ? opening_work_id : -1)
+                : translate_creative_title(input);
             return finish(translation_complete_with_native_nicknames(result, input)
                 ? std::move(result) : std::nullopt);
         }
@@ -1235,6 +1238,7 @@ std::optional<std::string> Overlay::translate_announcement_combat(
             // let an untyped name fallback claim a non-event reference.
             auto result = translate_legends_event(input, 0, false);
             if (!result) result = translate_legends_term(input);
+            if (!result) result = translate_known_book_title(input);
             if (!result) result = translate_legends_artifact_identity(input);
             if (!result) result = translate_legends_participant(input, std::nullopt, 0);
             return finish(std::move(result));
@@ -1269,7 +1273,8 @@ std::optional<std::string> Overlay::translate_announcement_combat(
                 ? std::move(result) : std::nullopt);
         }
         if (scope == "$book") {
-            auto result = translate_legends_artifact_identity(input);
+            auto result = translate_known_book_title(input);
+            if (!result) result = translate_legends_artifact_identity(input);
             if (!result) result = translate_legends_book(input);
             return finish(std::move(result));
         }

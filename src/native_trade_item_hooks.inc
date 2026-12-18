@@ -51,8 +51,9 @@ static void capture_native_trade_item_name(void *item, NativeString *output,
         // subtype has no typed reconstruction. In particular, adventure
         // barter must retain complete gem/artwork names before shortening.
         try {
-            populate_native_trade_item_fields(reinterpret_cast<uintptr_t>(item),
-                pending.caption);
+            const auto object = reinterpret_cast<uintptr_t>(item);
+            if (populate_native_trade_item_fields(object, pending.caption) && !generic)
+                capture_native_item_book_title(object, pending.caption);
         } catch (...) { pending.caption.semantic_name = false; }
         native_trade_item_pending() = std::move(pending);
     } catch (...) {

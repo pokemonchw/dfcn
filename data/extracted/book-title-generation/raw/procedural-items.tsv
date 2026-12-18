@@ -1,0 +1,64 @@
+generator	singular	plural	adjective_pool	fixed_adjective	name_source	adjective_source	outer_pool	outer_pool_source
+armor.pants.gen.greaves	greaves	greaves	armor.pants		vanilla_procedural/scripts/generators/entities.lua:212	vanilla_procedural/scripts/generators/entities.lua:213	armor.pants	vanilla_procedural/scripts/generators/entities.lua:1197
+clothing.pants.gen.skirt	skirt	skirts			vanilla_procedural/scripts/generators/entities.lua:231		clothing.pants	vanilla_procedural/scripts/generators/entities.lua:1209
+armor.armor.gen.breastplate	breastplate	breastplates			vanilla_procedural/scripts/generators/entities.lua:244		armor.armor	vanilla_procedural/scripts/generators/entities.lua:1221
+clothing.armor.gen.coat	coat	coats			vanilla_procedural/scripts/generators/entities.lua:261		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.shirt	shirt	shirts			vanilla_procedural/scripts/generators/entities.lua:276		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.cloak	cloak	cloaks			vanilla_procedural/scripts/generators/entities.lua:291		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.tunic	tunic	tunics			vanilla_procedural/scripts/generators/entities.lua:306		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.toga	toga	togas			vanilla_procedural/scripts/generators/entities.lua:321		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.cape	cape	capes			vanilla_procedural/scripts/generators/entities.lua:336		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.vest	vest	vests			vanilla_procedural/scripts/generators/entities.lua:351		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.dress	dress	dresses			vanilla_procedural/scripts/generators/entities.lua:366		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+clothing.armor.gen.robe	robe	robes			vanilla_procedural/scripts/generators/entities.lua:381		clothing.armor	vanilla_procedural/scripts/generators/entities.lua:1233
+armor.helm.gen.helm	helm	helms			vanilla_procedural/scripts/generators/entities.lua:396		armor.helm	vanilla_procedural/scripts/generators/entities.lua:1245
+armor.helm.gen.cap	cap	caps			vanilla_procedural/scripts/generators/entities.lua:415		armor.helm	vanilla_procedural/scripts/generators/entities.lua:1245
+clothing.helm.gen.hood	hood	hoods			vanilla_procedural/scripts/generators/entities.lua:432		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+clothing.helm.gen.turban	turban	turbans			vanilla_procedural/scripts/generators/entities.lua:445		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+clothing.helm.gen.mask	mask	masks			vanilla_procedural/scripts/generators/entities.lua:458		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+clothing.helm.gen.veil_head	head veil	head veils			vanilla_procedural/scripts/generators/entities.lua:476		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+clothing.helm.gen.veil_face	face veil	face veils			vanilla_procedural/scripts/generators/entities.lua:489		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+clothing.helm.gen.headscarf	headscarf	headscarves			vanilla_procedural/scripts/generators/entities.lua:502		clothing.helm	vanilla_procedural/scripts/generators/entities.lua:1257
+armor.gloves.gen.gauntlet	gauntlet	gauntlets			vanilla_procedural/scripts/generators/entities.lua:515		armor.gloves	vanilla_procedural/scripts/generators/entities.lua:1269
+clothing.gloves.gen.glove	glove	gloves			vanilla_procedural/scripts/generators/entities.lua:532		clothing.gloves	vanilla_procedural/scripts/generators/entities.lua:1281
+clothing.gloves.gen.mitten	mitten	mittens			vanilla_procedural/scripts/generators/entities.lua:545		clothing.gloves	vanilla_procedural/scripts/generators/entities.lua:1281
+armor.shoes.gen.boots_high	high boot	high boots			vanilla_procedural/scripts/generators/entities.lua:558		armor.shoes	vanilla_procedural/scripts/generators/entities.lua:1293
+armor.shoes.gen.boots_low	low boot	low boots			vanilla_procedural/scripts/generators/entities.lua:574		armor.shoes	vanilla_procedural/scripts/generators/entities.lua:1293
+clothing.shoes.gen.shoes	shoe	shoes			vanilla_procedural/scripts/generators/entities.lua:589		clothing.shoes	vanilla_procedural/scripts/generators/entities.lua:1305
+clothing.shoes.gen.sandals	sandal	sandals			vanilla_procedural/scripts/generators/entities.lua:602		clothing.shoes	vanilla_procedural/scripts/generators/entities.lua:1305
+clothing.shoes.gen.chausses	chausse	chausses			vanilla_procedural/scripts/generators/entities.lua:615		clothing.shoes	vanilla_procedural/scripts/generators/entities.lua:1305
+clothing.shoes.gen.socks	sock	socks			vanilla_procedural/scripts/generators/entities.lua:629		clothing.shoes	vanilla_procedural/scripts/generators/entities.lua:1305
+weapon.SWORD.gen.sword	sword	swords	weapon.SWORD		vanilla_procedural/scripts/generators/entities.lua:662	vanilla_procedural/scripts/generators/entities.lua:643		
+weapon.SWORD.gen.blade	blade	blades	weapon.SWORD		vanilla_procedural/scripts/generators/entities.lua:664	vanilla_procedural/scripts/generators/entities.lua:643		
+weapon.PIKE.gen.pike	pike	pikes	weapon.PIKE		vanilla_procedural/scripts/generators/entities.lua:668	vanilla_procedural/scripts/generators/entities.lua:669		
+weapon.WHIP.gen.whip	whip	whips	weapon.WHIP		vanilla_procedural/scripts/generators/entities.lua:701	vanilla_procedural/scripts/generators/entities.lua:687		
+weapon.WHIP.gen.lash	lash	lashes	weapon.WHIP		vanilla_procedural/scripts/generators/entities.lua:703	vanilla_procedural/scripts/generators/entities.lua:687		
+weapon.WHIP.gen.scourge	scourge	scourges	weapon.WHIP		vanilla_procedural/scripts/generators/entities.lua:707	vanilla_procedural/scripts/generators/entities.lua:708		
+ammo.ARROW.thin	arrow	arrows		thin	vanilla_procedural/scripts/generators/entities.lua:725	vanilla_procedural/scripts/generators/entities.lua:726		
+ammo.ARROW.jagged	arrow	arrows		jagged	vanilla_procedural/scripts/generators/entities.lua:737	vanilla_procedural/scripts/generators/entities.lua:738		
+ammo.ARROW.wide_headed	arrow	arrows		wide-headed	vanilla_procedural/scripts/generators/entities.lua:749	vanilla_procedural/scripts/generators/entities.lua:750		
+ammo.ARROW.cone_headed	arrow	arrows		cone-headed	vanilla_procedural/scripts/generators/entities.lua:761	vanilla_procedural/scripts/generators/entities.lua:762		
+weapon.BOW.gen.bow	bow	bows	weapon.BOW		vanilla_procedural/scripts/generators/entities.lua:773	vanilla_procedural/scripts/generators/entities.lua:774		
+ammo.BOLT.short	bolt	bolts		short	vanilla_procedural/scripts/generators/entities.lua:802	vanilla_procedural/scripts/generators/entities.lua:803		
+ammo.BOLT.long	bolt	bolts		long	vanilla_procedural/scripts/generators/entities.lua:814	vanilla_procedural/scripts/generators/entities.lua:815		
+ammo.BOLT.jagged	bolt	bolts		jagged	vanilla_procedural/scripts/generators/entities.lua:826	vanilla_procedural/scripts/generators/entities.lua:827		
+ammo.BOLT.thin	bolt	bolts		thin	vanilla_procedural/scripts/generators/entities.lua:838	vanilla_procedural/scripts/generators/entities.lua:839		
+weapon.CROSSBOW.gen.crossbow	crossbow	crossbows			vanilla_procedural/scripts/generators/entities.lua:850			
+ammo.BLOWDART.narrow	blowdart	blowdarts		narrow	vanilla_procedural/scripts/generators/entities.lua:876	vanilla_procedural/scripts/generators/entities.lua:877		
+ammo.BLOWDART.thick	blowdart	blowdarts		thick	vanilla_procedural/scripts/generators/entities.lua:888	vanilla_procedural/scripts/generators/entities.lua:889		
+ammo.BLOWDART.tapered	blowdart	blowdarts		narrow	vanilla_procedural/scripts/generators/entities.lua:900	vanilla_procedural/scripts/generators/entities.lua:901		
+ammo.BLOWDART.double	blowdart	blowdarts		double-tipped	vanilla_procedural/scripts/generators/entities.lua:912	vanilla_procedural/scripts/generators/entities.lua:913		
+weapon.BLOWGUN.gen.blowgun	blowgun	blowguns	weapon.BOW		vanilla_procedural/scripts/generators/entities.lua:924	vanilla_procedural/scripts/generators/entities.lua:925		
+weapon.AXE.gen.battle	battle axe	battle axes	weapon.AXE		vanilla_procedural/scripts/generators/entities.lua:953	vanilla_procedural/scripts/generators/entities.lua:965		
+weapon.AXE.gen.halberd	halberd	halberds	weapon.AXE		vanilla_procedural/scripts/generators/entities.lua:972	vanilla_procedural/scripts/generators/entities.lua:984		
+weapon.AXE.gen.great	great axe	great axes	weapon.AXE		vanilla_procedural/scripts/generators/entities.lua:991	vanilla_procedural/scripts/generators/entities.lua:1003		
+weapon.DAGGER.gen.dagger	dagger	daggers	weapon.DAGGER		vanilla_procedural/scripts/generators/entities.lua:1010	vanilla_procedural/scripts/generators/entities.lua:1022		
+weapon.DAGGER.gen.knife	knife	knives	weapon.DAGGER		vanilla_procedural/scripts/generators/entities.lua:1029	vanilla_procedural/scripts/generators/entities.lua:1039		
+weapon.DAGGER.gen.nail	nail	nails	weapon.DAGGER		vanilla_procedural/scripts/generators/entities.lua:1046	vanilla_procedural/scripts/generators/entities.lua:1054		
+weapon.DAGGER.gen.spike	spike	spikes	weapon.DAGGER		vanilla_procedural/scripts/generators/entities.lua:1061	vanilla_procedural/scripts/generators/entities.lua:1069		
+weapon.DAGGER.gen.prong	prong	prongs	weapon.DAGGER		vanilla_procedural/scripts/generators/entities.lua:1076	vanilla_procedural/scripts/generators/entities.lua:1084		
+weapon.MACE.gen.mace	mace	maces	weapon.MACE		vanilla_procedural/scripts/generators/entities.lua:1091	vanilla_procedural/scripts/generators/entities.lua:1099		
+weapon.HAMMER.gen.war_hammer	war hammer	war hammers	weapon.HAMMER		vanilla_procedural/scripts/generators/entities.lua:1106	vanilla_procedural/scripts/generators/entities.lua:1114		
+weapon.HAMMER.gen.maul	maul	mauls	weapon.HAMMER		vanilla_procedural/scripts/generators/entities.lua:1121	vanilla_procedural/scripts/generators/entities.lua:1129		
+weapon.SPEAR.gen.spear	spear	spears	weapon.SPEAR		vanilla_procedural/scripts/generators/entities.lua:1136	vanilla_procedural/scripts/generators/entities.lua:1146		
+shield.gen.shield	shield	shields	shield		vanilla_procedural/scripts/generators/entities.lua:1153	vanilla_procedural/scripts/generators/entities.lua:1158		

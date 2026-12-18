@@ -48,7 +48,9 @@ static void capture_recenter_item(void *item, NativeString *output, bool generic
         remember_recenter_follow(output, follow);
         NativeTradeItemCaption caption;
         caption.source = follow->name;
-        populate_native_trade_item_fields(reinterpret_cast<uintptr_t>(item), caption);
+        const auto object = reinterpret_cast<uintptr_t>(item);
+        if (populate_native_trade_item_fields(object, caption) && !generic)
+            capture_native_item_book_title(object, caption);
         follow->item = std::move(caption);
     } catch (...) {}
 }

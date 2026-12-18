@@ -14,6 +14,7 @@
 #include "native_history_collections.inc"
 #include "native_history_interactions.inc"
 #include "native_history_forms.inc"
+#include "native_book_title_context.inc"
 #include "native_history_art_images.inc"
 #include "native_history_intrigue.inc"
 #include "native_history_diplomacy.inc"

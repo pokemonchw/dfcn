@@ -279,6 +279,14 @@ std::optional<std::vector<LegendsTextPiece>> Overlay::translate_history_event(
         const SiteReferenceSource *site_source = nullptr;
         const bool unnamed_figure = kind == NativeHistoryObjectKind::Figure &&
             !found->name.has_name && found->label_key.empty() && !found->species.empty();
+        const bool artifact_title = kind == NativeHistoryObjectKind::Artifact &&
+            found->name.has_name && !found->name.first_name.empty() &&
+            (found->name.nickname.empty() || found->name.nickname_mode == 1);
+        // An artifact record can outlive its backing item. In that case
+        // only an actual written work establishes that first_name is a
+        // title. An artifact ID is never a written_content ID.
+        if (artifact_title && found->native_type < 0)
+            name = translate_known_book_title(found->name.first_name);
         if (unnamed_figure) {
             // b92f10 uses the typed creature label itself when the historical
             // figure has no language name. Do not render an empty name or
@@ -291,13 +299,11 @@ std::optional<std::vector<LegendsTextPiece>> Overlay::translate_history_event(
             if (description == event.texts.end()) return std::nullopt;
             name = translate_item_description_term(description->second);
             if (!name) name = preserve_field(description->second, "artifact-description");
-        } else if (kind == NativeHistoryObjectKind::Artifact && found->native_type == 1 &&
-                found->name.has_name && !found->name.first_name.empty() &&
-                (found->name.nickname.empty() || found->name.nickname_mode == 1)) {
+        } else if (artifact_title && (found->native_type == 1 || name)) {
             // Book/scroll titles occupy language_name.first_name, while
             // ordinary artifacts use its WORD slots. Preserve any separate
             // nickname/WORD components through the same native name renderer.
-            name = translate_creative_title(found->name.first_name);
+            if (!name) name = translate_legends_book(found->name.first_name);
             if (!name) name = preserve_field(found->name.first_name, "artifact-title");
             NativeHistoryName remaining = found->name;
             remaining.first_name.clear();
@@ -344,7 +350,10 @@ std::optional<std::vector<LegendsTextPiece>> Overlay::translate_history_event(
             // An existing written work may have no title. Missing works
             // already use label_key above; a blank title is not a failed name.
             name = translate_legends_term("Untitled");
-        } else if (!found->raw_title.empty()) name = translate_creative_title(found->raw_title);
+        } else if (kind == NativeHistoryObjectKind::WrittenContent) {
+            name = translate_legends_book(found->raw_title, 0, id);
+            if (!name) name = preserve_field(found->raw_title, "work-title");
+        }
         else if (kind == NativeHistoryObjectKind::Poem || kind == NativeHistoryObjectKind::Music ||
                 kind == NativeHistoryObjectKind::Dance) {
             if (const auto english = reconstruct_site_english_name(found->name))

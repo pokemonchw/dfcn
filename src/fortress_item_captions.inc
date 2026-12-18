@@ -17,7 +17,8 @@ std::optional<std::string> Overlay::translate_dfhack_named_artifact(std::string_
 TranslationResult Overlay::translate_dfhack_display_item(std::string_view source,
         const NativeDfhackDisplayItem *item) const {
     if (item && item->book_title) {
-        if (const auto title = translate_written_item_caption(source, true, true))
+        if (const auto title = translate_written_item_caption(
+                source, true, true, item->work_id, item->expected_title))
             return TranslationResult::translated(source, *title, "book-title");
         return preserved_item_field(source, "book-title");
     }
@@ -63,17 +64,75 @@ TranslationResult Overlay::translate_dfhack_display_item(std::string_view source
     return result;
 }
 
+// The item adds the outer book marks. A cited work inside the title gets
+// single marks, while a player's quoted nickname keeps its own punctuation.
+static std::string marked_written_item_title(std::string_view title, std::string_view source) {
+    if (title.find("《") == std::string_view::npos) return "《" + std::string(title) + "》";
+    const auto original = source.find('`') != std::string_view::npos
+        ? native_text_to_utf8(source) : std::string{};
+    std::string result = "《";
+    while (!title.empty()) {
+        size_t span = 0;
+        if (!original.empty() && title.starts_with("“")) {
+            // Match the whole authored body, including any internal quotes.
+            constexpr size_t quote = std::string_view("“").size();
+            for (size_t end = title.find("”", quote); end != std::string_view::npos;
+                    end = title.find("”", end + quote)) {
+                if (original.find("`" + std::string(title.substr(quote, end - quote)) + "'")
+                        != std::string::npos) span = end + quote;
+            }
+        }
+        if (span) result.append(title.substr(0, span));
+        else if (title.starts_with("《") || title.starts_with("》")) {
+            result += title.starts_with("《") ? "〈" : "〉";
+            span = std::string_view("《").size();
+        } else {
+            result += title.front();
+            span = 1;
+        }
+        title.remove_prefix(span);
+    }
+    return result + "》";
+}
+
+static bool written_item_title_matches(std::string_view value, std::string_view expected_title) {
+    if (expected_title.empty() || value.size() != expected_title.size()) return false;
+    if (value == expected_title) return true;
+    std::string displayed(expected_title);
+    capitalize_native_initial(displayed);
+    if (displayed == value) return true;
+    displayed = expected_title;
+    capitalize_native_history_original_name(displayed);
+    return displayed == value;
+}
+
 // A written item can be named by its work alone. Share the same title grammar
 // between inventory/Stocks captions and activities, preserving item wrappers.
 std::optional<std::string> Overlay::translate_written_item_caption(
-        std::string_view source, bool book_context, bool title_marks) const {
+        std::string_view source, bool book_context, bool title_marks, int32_t work_id,
+        std::string_view expected_title) const {
     if (!config_.compositional_rules) return std::nullopt;
+    const auto format = [&](std::string_view original, const std::optional<std::string> &title)
+            -> std::optional<std::string> {
+        if (!translation_complete_with_native_nicknames(title, original)) return std::nullopt;
+        return title_marks ? marked_written_item_title(*title, original) : *title;
+    };
     const auto written = [&](auto &&self, std::string_view value,
                              unsigned depth, bool book_context)
             -> std::optional<std::string> {
-        value = trim_view(value);
-        if (value.empty() || value.ends_with("...") || depth >= 8)
-            return std::nullopt;
+        // NO_ART_NAME may legitimately be empty, leaving a trailing space.
+        // Keep exact bytes for a native title before trimming UI padding.
+        if (depth >= 8) return std::nullopt;
+        if (expected_title.empty() && book_context && !value.empty() && value != trim_view(value))
+            if (auto full = format(value, translate_legends_book(value, 0, work_id))) return full;
+        // Resolve the carrier binding only when this exact portion of the
+        // caption has reached the title, with all outer wrappers removed.
+        if (!expected_title.empty()) {
+            if (written_item_title_matches(value, expected_title))
+                return format(expected_title, translate_legends_book(expected_title, 0, work_id));
+            if (value.size() <= expected_title.size()) return std::nullopt;
+        } else value = trim_view(value);
+        if (value.empty() || value.ends_with("...")) return std::nullopt;
         if (const auto suffix = item_number_suffix(value); !suffix.empty()) {
             const auto title = self(self, value.substr(0,
                 value.size() - suffix.size()), depth + 1, book_context);
@@ -86,17 +145,40 @@ std::optional<std::string> Overlay::translate_written_item_caption(
             return title ? std::optional<std::string>(designation.prefix +
                 *title + designation.suffix) : std::nullopt;
         }
+        // The long book formatter appends the physical binding in parentheses.
+        // Parse only the final, typed noun. Other parentheses can be title text.
+        const auto paren = value.rfind(" (");
+        if (value.ends_with(')') && paren != std::string_view::npos && paren > 0) {
+            const auto binding = value.substr(paren + 2, value.size() - paren - 3);
+            const auto folded = lower(std::string(binding));
+            if (folded == "codex" || folded == "codices" || folded.ends_with("-bound codex") ||
+                    folded.ends_with("-bound codices")) {
+                std::vector<size_t> origins;
+                auto physical = RULESETS.translate_with_origins(native_text_to_utf8(binding),
+                    "::items::book::description", origins);
+                if (!physical) physical = translate_item_description_term(binding);
+                if (!physical) physical = translate_legends_written_item(binding);
+                if (!translation_complete_with_native_nicknames(physical, binding))
+                    return std::nullopt;
+                if (const auto title = self(self, value.substr(0, paren), depth + 1, true))
+                    return *title + "（" + *physical + "）";
+                return std::nullopt;
+            }
+        }
         // The copy annotation establishes a written work even when its title
         // is just a generated name. Its wording stays in the shared item TSV.
-        for (int index : item_description_term_rules_) {
-            const Rule &rule = rules_[static_cast<size_t>(index)];
-            if (rule.source != "{s} (copy)") continue;
-            if (auto title = translate_complete_item_description_rule(rule, value,
-                    [&](char kind, std::string_view part) {
-                        return kind == 's' && part.size() < value.size()
-                            ? self(self, part, depth + 1, true) : std::nullopt;
-                    })) return title;
+        if (paren != std::string_view::npos && value.ends_with(')')) {
+            for (int index : item_description_term_rules_) {
+                const Rule &rule = rules_[static_cast<size_t>(index)];
+                if (rule.source != "{s} (copy)") continue;
+                if (auto title = translate_complete_item_description_rule(rule, value,
+                        [&](char kind, std::string_view part) {
+                            return kind == 's' && part.size() < value.size()
+                                ? self(self, part, depth + 1, true) : std::nullopt;
+                        })) return title;
+            }
         }
+        if (!expected_title.empty()) return std::nullopt;
         // Read/copy supplies the book type. An ordinary item field instead
         // needs a complete book-title production before accepting a name.
         if (!book_context) {
@@ -111,6 +193,14 @@ std::optional<std::string> Overlay::translate_written_item_caption(
                 if (translation_complete_with_native_nicknames(item, value))
                     return std::nullopt;
             }
+            // A verified work can be a single noun or an adjective followed
+            // by a name. Neither needs an extra book-specific literal.
+            if (possible_item_title(value)) {
+                if (auto title = translate_known_book_title(value)) {
+                    if (*title == native_text_to_utf8(value)) return title;
+                    return format(value, title);
+                }
+            }
             // Both native BOOK_ART and BOOK_INSTRUCTION can select [NAME]
             // alone. Their complete subject/phrase aliases carry the source
             // meaning even without a title wrapper or copy annotation.
@@ -122,29 +212,17 @@ std::optional<std::string> Overlay::translate_written_item_caption(
                     break;
                 }
             }
-            if (!book_context) {
-                for (int index : legends_book_rules_) {
-                    const auto title = translate_legends_nested(
-                        rules_[static_cast<size_t>(index)], value, depth);
-                    if (translation_complete_with_native_nicknames(title, value)) {
-                        // A broad title like "Great {b}" also matches the complete
-                        // equipment type "great axes". Leave such captions to the
-                        // item grammar unless the caller or copy mark proved a book.
-                        if (RULESETS.translate_equipment_type(native_text_to_utf8(subject), false))
-                            return std::nullopt;
-                        book_context = true;
-                        break;
-                    }
-                }
+            if (!book_context && has_book_title_frame(value)) {
+                if (RULESETS.translate_equipment_type(native_text_to_utf8(subject), false))
+                    return std::nullopt;
+                book_context = true;
             }
             if (!book_context) return std::nullopt;
         }
         // The production above only establishes that this is a written work.
         // Resolve its wording through the same subject and title priorities
         // as reading windows and authored-work descriptions.
-        const auto title = translate_legends_book(value);
-        if (!translation_complete_with_native_nicknames(title, value)) return std::nullopt;
-        return title_marks ? "《" + *title + "》" : *title;
+        return format(value, translate_legends_book(value, 0, work_id));
     };
     return written(written, source, 0, book_context);
 }
@@ -790,7 +868,7 @@ void Overlay::append_fortress_item_captions(std::vector<std::string> &rows,
                 std::vector<int>(complete.size(), foreground), target_colors, true);
             result = target ? TranslationResult::translated(complete, *target, "item-display-status")
                 : preserved_item_field(complete, "item-display-status");
-        } else if (native_item && !native_item->material_id.empty()) {
+        } else if (native_item && (native_item->book_title || !native_item->material_id.empty())) {
             result = translate_native_trade_item_caption_display(*native_item);
         } else result = translate_fortress_item_caption_display(complete, bounded_button, building_material);
         const bool translated = result.usable() && !result.has_untranslated();

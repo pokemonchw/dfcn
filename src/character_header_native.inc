@@ -183,11 +183,7 @@
                             // a semantic title here. Keep other artifact names and
                             // nicknames under the original identity policy.
                             auto title = legends_translation_work([&]() -> std::optional<std::string> {
-                                for (int index : legends_book_rules_)
-                                    if (auto candidate = translate_legends_nested(
-                                            rules_[static_cast<size_t>(index)], name_source, 0))
-                                        return candidate;
-                                return std::nullopt;
+                                return translate_written_item_caption(name_source);
                             });
                             if (title && translation_complete_with_native_nicknames(title, name_source))
                                 name_target = std::move(title);

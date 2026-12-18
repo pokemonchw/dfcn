@@ -173,6 +173,9 @@ std::optional<std::string> Overlay::translate_symbol_element(
             auto target = fill_template(rule, captures, nullptr, nullptr, &resolved);
             if (complete(target)) return target;
         }
+        // A generated work may start with its own article and contain
+        // conjunctions or punctuation. Keep that complete stored spelling.
+        if (auto title = translate_known_book_title(value); complete(title)) return title;
         bool article_noun = false;
         for (std::string_view article : {"a ", "an ", "the ", "A ", "An ", "The "}) {
             if (!value.starts_with(article)) continue;
@@ -271,13 +274,8 @@ std::optional<std::string> Overlay::translate_symbol_element(
         }
         // A named book artifact may contain commas or lower-case connectors.
         // Only a complete reviewed book production may bypass noun/list syntax.
-        for (int index : legends_book_rules_) {
-            const Rule &rule = rules_[static_cast<size_t>(index)];
-            size_t end = 0;
-            std::vector<std::string> captures;
-            if (match_template(rule, value, 0, &end, &captures) && end == value.size())
-                if (auto target = translate_legends_book(value); complete(target)) return target;
-        }
+        if (has_book_title_frame(value))
+            if (auto target = translate_legends_book(value); complete(target)) return target;
         // Do not let a token-by-token item/name resolver swallow list syntax.
         // Complete title parsing still allows conjunctions inside artifact names.
         // A role candidate gives a figure's name WITHOUT the prose species

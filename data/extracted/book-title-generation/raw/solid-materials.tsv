@@ -1,0 +1,1067 @@
+owner_type	owner	material	template	field	selector	solid_name	title_word	source
+INORGANIC	IRON		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	iron	Iron	vanilla_materials/objects/inorganic_metal.txt:10
+INORGANIC	GOLD		METAL_TEMPLATE	STATE_NAME	SOLID	gold	Gold	vanilla_materials/objects/inorganic_metal.txt:50
+INORGANIC	SILVER		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	silver	Silver	vanilla_materials/objects/inorganic_metal.txt:91
+INORGANIC	COPPER		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	copper	Copper	vanilla_materials/objects/inorganic_metal.txt:131
+INORGANIC	NICKEL		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	nickel	Nickel	vanilla_materials/objects/inorganic_metal.txt:171
+INORGANIC	ZINC		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	zinc	Zinc	vanilla_materials/objects/inorganic_metal.txt:210
+INORGANIC	BRONZE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bronze	Bronze	vanilla_materials/objects/inorganic_metal.txt:249
+INORGANIC	BRASS		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	brass	Brass	vanilla_materials/objects/inorganic_metal.txt:289
+INORGANIC	STEEL		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	steel	Steel	vanilla_materials/objects/inorganic_metal.txt:328
+INORGANIC	PIG_IRON		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pig iron	Pig Iron	vanilla_materials/objects/inorganic_metal.txt:368
+INORGANIC	PLATINUM		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	platinum	Platinum	vanilla_materials/objects/inorganic_metal.txt:403
+INORGANIC	ELECTRUM		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	electrum	Electrum	vanilla_materials/objects/inorganic_metal.txt:442
+INORGANIC	TIN		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	tin	Tin	vanilla_materials/objects/inorganic_metal.txt:484
+INORGANIC	PEWTER_FINE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	fine pewter	Fine Pewter	vanilla_materials/objects/inorganic_metal.txt:523
+INORGANIC	PEWTER_TRIFLE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	trifle pewter	Trifle Pewter	vanilla_materials/objects/inorganic_metal.txt:562
+INORGANIC	PEWTER_LAY		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	lay pewter	Lay Pewter	vanilla_materials/objects/inorganic_metal.txt:601
+INORGANIC	LEAD		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	lead	Lead	vanilla_materials/objects/inorganic_metal.txt:640
+INORGANIC	ALUMINUM		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	aluminum	Aluminum	vanilla_materials/objects/inorganic_metal.txt:679
+INORGANIC	NICKEL_SILVER		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	nickel silver	Nickel Silver	vanilla_materials/objects/inorganic_metal.txt:719
+INORGANIC	BILLON		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	billon	Billon	vanilla_materials/objects/inorganic_metal.txt:759
+INORGANIC	STERLING_SILVER		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sterling silver	Sterling Silver	vanilla_materials/objects/inorganic_metal.txt:800
+INORGANIC	BLACK_BRONZE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	black bronze	Black Bronze	vanilla_materials/objects/inorganic_metal.txt:844
+INORGANIC	ROSE_GOLD		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rose gold	Rose Gold	vanilla_materials/objects/inorganic_metal.txt:885
+INORGANIC	BISMUTH		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bismuth	Bismuth	vanilla_materials/objects/inorganic_metal.txt:925
+INORGANIC	BISMUTH_BRONZE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bismuth bronze	Bismuth Bronze	vanilla_materials/objects/inorganic_metal.txt:961
+INORGANIC	ADAMANTINE		METAL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	adamantine	Adamantine	vanilla_materials/objects/inorganic_metal.txt:1001
+INORGANIC	PLASTER		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	gypsum plaster	Gypsum Plaster	vanilla_materials/objects/inorganic_other.txt:7
+INORGANIC	CERAMIC_EARTHENWARE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	earthenware	Earthenware	vanilla_materials/objects/inorganic_other.txt:18
+INORGANIC	CERAMIC_STONEWARE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	stoneware	Stoneware	vanilla_materials/objects/inorganic_other.txt:32
+INORGANIC	CERAMIC_PORCELAIN		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	porcelain	Porcelain	vanilla_materials/objects/inorganic_other.txt:44
+INORGANIC	ASH_GLAZE		STONE_TEMPLATE	STATE_NAME	ALL	ash glaze	Ash Glaze	vanilla_materials/objects/inorganic_other.txt:56
+INORGANIC	ASH_GLAZE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	ash glaze	Ash Glaze	vanilla_materials/objects/inorganic_other.txt:57
+INORGANIC	TIN_GLAZE		STONE_TEMPLATE	STATE_NAME	ALL	tin glaze	Tin Glaze	vanilla_materials/objects/inorganic_other.txt:67
+INORGANIC	TIN_GLAZE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	tin glaze	Tin Glaze	vanilla_materials/objects/inorganic_other.txt:68
+INORGANIC	QUICKLIME		STONE_TEMPLATE	STATE_NAME	ALL	quicklime	Quicklime	vanilla_materials/objects/inorganic_other.txt:78
+INORGANIC	QUICKLIME		STONE_TEMPLATE	STATE_NAME_ADJ	ALL	quicklime	Quicklime	vanilla_materials/objects/inorganic_other.txt:79
+INORGANIC	MILK_OF_LIME			STATE_NAME	ALL	milk of lime	Milk Of Lime	vanilla_materials/objects/inorganic_other.txt:87
+INORGANIC	MILK_OF_LIME			STATE_NAME_ADJ	ALL	milk of lime	Milk Of Lime	vanilla_materials/objects/inorganic_other.txt:88
+INORGANIC	ONYX		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	onyx	Onyx	vanilla_materials/objects/inorganic_stone_gem.txt:34
+INORGANIC	MORION		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	morion	Morion	vanilla_materials/objects/inorganic_stone_gem.txt:41
+INORGANIC	SCHORL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	schorl	Schorl	vanilla_materials/objects/inorganic_stone_gem.txt:48
+INORGANIC	LACE AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	lace agate	Lace Agate	vanilla_materials/objects/inorganic_stone_gem.txt:57
+INORGANIC	BLUE JADE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	blue jade	Blue Jade	vanilla_materials/objects/inorganic_stone_gem.txt:64
+INORGANIC	LAPIS LAZULI		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	lapis lazuli	Lapis Lazuli	vanilla_materials/objects/inorganic_stone_gem.txt:71
+INORGANIC	PRASE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	prase	Prase	vanilla_materials/objects/inorganic_stone_gem.txt:79
+INORGANIC	PRASE OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	prase opal	Prase Opal	vanilla_materials/objects/inorganic_stone_gem.txt:86
+INORGANIC	BLOODSTONE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	bloodstone	Bloodstone	vanilla_materials/objects/inorganic_stone_gem.txt:93
+INORGANIC	MOSS AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	moss agate	Moss Agate	vanilla_materials/objects/inorganic_stone_gem.txt:100
+INORGANIC	MOSS OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	moss opal	Moss Opal	vanilla_materials/objects/inorganic_stone_gem.txt:107
+INORGANIC	VARISCITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	variscite	Variscite	vanilla_materials/objects/inorganic_stone_gem.txt:114
+INORGANIC	CHRYSOPRASE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	chrysoprase	Chrysoprase	vanilla_materials/objects/inorganic_stone_gem.txt:121
+INORGANIC	CHRYSOCOLLA		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	chrysocolla	Chrysocolla	vanilla_materials/objects/inorganic_stone_gem.txt:128
+INORGANIC	SARD		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	sard	Sard	vanilla_materials/objects/inorganic_stone_gem.txt:135
+INORGANIC	CARNELIAN		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	carnelian	Carnelian	vanilla_materials/objects/inorganic_stone_gem.txt:142
+INORGANIC	BANDED AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	banded agate	Banded Agate	vanilla_materials/objects/inorganic_stone_gem.txt:149
+INORGANIC	SARDONYX		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	sardonyx	Sardonyx	vanilla_materials/objects/inorganic_stone_gem.txt:156
+INORGANIC	CHERRY OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	cherry opal	Cherry Opal	vanilla_materials/objects/inorganic_stone_gem.txt:163
+INORGANIC	LAVENDER JADE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	lavender jade	Lavender Jade	vanilla_materials/objects/inorganic_stone_gem.txt:170
+INORGANIC	PINK JADE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pink jade	Pink Jade	vanilla_materials/objects/inorganic_stone_gem.txt:177
+INORGANIC	TUBE AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	tube agate	Tube Agate	vanilla_materials/objects/inorganic_stone_gem.txt:184
+INORGANIC	FIRE AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	fire agate	Fire Agate	vanilla_materials/objects/inorganic_stone_gem.txt:191
+INORGANIC	PLUME AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	plume agate	Plume Agate	vanilla_materials/objects/inorganic_stone_gem.txt:198
+INORGANIC	BROWN JASPER		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	brown jasper	Brown Jasper	vanilla_materials/objects/inorganic_stone_gem.txt:205
+INORGANIC	PICTURE JASPER		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	picture jasper	Picture Jasper	vanilla_materials/objects/inorganic_stone_gem.txt:212
+INORGANIC	SMOKY QUARTZ		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	smoky quartz	Smoky Quartz	vanilla_materials/objects/inorganic_stone_gem.txt:219
+INORGANIC	WAX OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	wax opal	Wax Opal	vanilla_materials/objects/inorganic_stone_gem.txt:226
+INORGANIC	WOOD OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	wood opal	Wood Opal	vanilla_materials/objects/inorganic_stone_gem.txt:233
+INORGANIC	AMBER OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	amber opal	Amber Opal	vanilla_materials/objects/inorganic_stone_gem.txt:240
+INORGANIC	GOLD OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	gold opal	Gold Opal	vanilla_materials/objects/inorganic_stone_gem.txt:247
+INORGANIC	CITRINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	citrine	Citrine	vanilla_materials/objects/inorganic_stone_gem.txt:254
+INORGANIC	YELLOW JASPER		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	yellow jasper	Yellow Jasper	vanilla_materials/objects/inorganic_stone_gem.txt:261
+INORGANIC	TIGEREYE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	tigereye	Tigereye	vanilla_materials/objects/inorganic_stone_gem.txt:268
+INORGANIC	TIGER IRON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	tiger iron	Tiger Iron	vanilla_materials/objects/inorganic_stone_gem.txt:275
+INORGANIC	SUNSTONE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	sunstone	Sunstone	vanilla_materials/objects/inorganic_stone_gem.txt:282
+INORGANIC	RESIN OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	resin opal	Resin Opal	vanilla_materials/objects/inorganic_stone_gem.txt:290
+INORGANIC	PYRITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pyrite	Pyrite	vanilla_materials/objects/inorganic_stone_gem.txt:297
+INORGANIC	CLEAR TOURMALINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	clear tourmaline	Clear Tourmaline	vanilla_materials/objects/inorganic_stone_gem.txt:304
+INORGANIC	GRAY CHALCEDONY		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	gray chalcedony	Gray Chalcedony	vanilla_materials/objects/inorganic_stone_gem.txt:314
+INORGANIC	DENDRITIC AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	dendritic agate	Dendritic Agate	vanilla_materials/objects/inorganic_stone_gem.txt:322
+INORGANIC	SHELL OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	shell opal	Shell Opal	vanilla_materials/objects/inorganic_stone_gem.txt:330
+INORGANIC	BONE OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	bone opal	Bone Opal	vanilla_materials/objects/inorganic_stone_gem.txt:338
+INORGANIC	WHITE CHALCEDONY		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	white chalcedony	White Chalcedony	vanilla_materials/objects/inorganic_stone_gem.txt:346
+INORGANIC	FORTIFICATION AGATE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	fortification agate	Fortification Agate	vanilla_materials/objects/inorganic_stone_gem.txt:353
+INORGANIC	MILK QUARTZ		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	milk quartz	Milk Quartz	vanilla_materials/objects/inorganic_stone_gem.txt:360
+INORGANIC	MOONSTONE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	moonstone	Moonstone	vanilla_materials/objects/inorganic_stone_gem.txt:367
+INORGANIC	WHITE JADE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	white jade	White Jade	vanilla_materials/objects/inorganic_stone_gem.txt:374
+INORGANIC	JASPER OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	jasper opal	Jasper Opal	vanilla_materials/objects/inorganic_stone_gem.txt:381
+INORGANIC	PINEAPPLE OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pineapple opal	Pineapple Opal	vanilla_materials/objects/inorganic_stone_gem.txt:388
+INORGANIC	ONYX OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	onyx opal	Onyx Opal	vanilla_materials/objects/inorganic_stone_gem.txt:395
+INORGANIC	MILK OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	milk opal	Milk Opal	vanilla_materials/objects/inorganic_stone_gem.txt:402
+INORGANIC	PIPE OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pipe opal	Pipe Opal	vanilla_materials/objects/inorganic_stone_gem.txt:409
+INORGANIC	AVENTURINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	aventurine	Aventurine	vanilla_materials/objects/inorganic_stone_gem.txt:416
+INORGANIC	TURQUOISE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	turquoise	Turquoise	vanilla_materials/objects/inorganic_stone_gem.txt:423
+INORGANIC	QUARTZ_ROSE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	rose quartz	Rose Quartz	vanilla_materials/objects/inorganic_stone_gem.txt:432
+INORGANIC	CRYSTAL_ROCK		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	rock crystal	Rock Crystal	vanilla_materials/objects/inorganic_stone_gem.txt:439
+INORGANIC	BLACK ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	black zircon	Black Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:448
+INORGANIC	BLACK PYROPE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	black pyrope	Black Pyrope	vanilla_materials/objects/inorganic_stone_gem.txt:456
+INORGANIC	MELANITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	melanite	Melanite	vanilla_materials/objects/inorganic_stone_gem.txt:465
+INORGANIC	INDIGO TOURMALINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	indigo tourmaline	Indigo Tourmaline	vanilla_materials/objects/inorganic_stone_gem.txt:472
+INORGANIC	BLUE GARNET		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	blue garnet	Blue Garnet	vanilla_materials/objects/inorganic_stone_gem.txt:481
+INORGANIC	TSAVORITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	tsavorite	Tsavorite	vanilla_materials/objects/inorganic_stone_gem.txt:490
+INORGANIC	GREEN TOURMALINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	green tourmaline	Green Tourmaline	vanilla_materials/objects/inorganic_stone_gem.txt:497
+INORGANIC	DEMANTOID		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	demantoid	Demantoid	vanilla_materials/objects/inorganic_stone_gem.txt:506
+INORGANIC	GREEN ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	green zircon	Green Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:514
+INORGANIC	GREEN JADE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	green jade	Green Jade	vanilla_materials/objects/inorganic_stone_gem.txt:522
+INORGANIC	HELIODOR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	heliodor	Heliodor	vanilla_materials/objects/inorganic_stone_gem.txt:529
+INORGANIC	PERIDOT		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	peridot	Peridot	vanilla_materials/objects/inorganic_stone_gem.txt:538
+INORGANIC	RED ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red zircon	Red Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:545
+INORGANIC	RED TOURMALINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red tourmaline	Red Tourmaline	vanilla_materials/objects/inorganic_stone_gem.txt:553
+INORGANIC	RED PYROPE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red pyrope	Red Pyrope	vanilla_materials/objects/inorganic_stone_gem.txt:562
+INORGANIC	ALMANDINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	almandine	Almandine	vanilla_materials/objects/inorganic_stone_gem.txt:570
+INORGANIC	RED GROSSULAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red grossular	Red Grossular	vanilla_materials/objects/inorganic_stone_gem.txt:579
+INORGANIC	PINK TOURMALINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pink tourmaline	Pink Tourmaline	vanilla_materials/objects/inorganic_stone_gem.txt:586
+INORGANIC	RED BERYL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red beryl	Red Beryl	vanilla_materials/objects/inorganic_stone_gem.txt:595
+INORGANIC	FIRE OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	fire opal	Fire Opal	vanilla_materials/objects/inorganic_stone_gem.txt:604
+INORGANIC	RHODOLITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	rhodolite	Rhodolite	vanilla_materials/objects/inorganic_stone_gem.txt:611
+INORGANIC	SPINEL_PURPLE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	purple spinel	Purple Spinel	vanilla_materials/objects/inorganic_stone_gem.txt:619
+INORGANIC	ALEXANDRITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	alexandrite	Alexandrite	vanilla_materials/objects/inorganic_stone_gem.txt:628
+INORGANIC	TANZANITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	tanzanite	Tanzanite	vanilla_materials/objects/inorganic_stone_gem.txt:639
+INORGANIC	MORGANITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	morganite	Morganite	vanilla_materials/objects/inorganic_stone_gem.txt:647
+INORGANIC	VIOLET SPESSARTINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	violet spessartine	Violet Spessartine	vanilla_materials/objects/inorganic_stone_gem.txt:656
+INORGANIC	PINK GARNET		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pink garnet	Pink Garnet	vanilla_materials/objects/inorganic_stone_gem.txt:664
+INORGANIC	KUNZITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	kunzite	Kunzite	vanilla_materials/objects/inorganic_stone_gem.txt:673
+INORGANIC	CINNAMON GROSSULAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	cinnamon grossular	Cinnamon Grossular	vanilla_materials/objects/inorganic_stone_gem.txt:680
+INORGANIC	HONEY YELLOW BERYL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	honey yellow beryl	Honey Yellow Beryl	vanilla_materials/objects/inorganic_stone_gem.txt:687
+INORGANIC	JELLY OPAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	jelly opal	Jelly Opal	vanilla_materials/objects/inorganic_stone_gem.txt:696
+INORGANIC	BROWN ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	brown zircon	Brown Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:703
+INORGANIC	YELLOW ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	yellow zircon	Yellow Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:711
+INORGANIC	GOLDEN BERYL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	golden beryl	Golden Beryl	vanilla_materials/objects/inorganic_stone_gem.txt:719
+INORGANIC	YELLOW SPESSARTINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	yellow spessartine	Yellow Spessartine	vanilla_materials/objects/inorganic_stone_gem.txt:728
+INORGANIC	TOPAZ		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	topaz	Topaz	vanilla_materials/objects/inorganic_stone_gem.txt:736
+INORGANIC	TOPAZOLITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	topazolite	Topazolite	vanilla_materials/objects/inorganic_stone_gem.txt:744
+INORGANIC	YELLOW GROSSULAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	yellow grossular	Yellow Grossular	vanilla_materials/objects/inorganic_stone_gem.txt:751
+INORGANIC	RUBICELLE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	rubicelle	Rubicelle	vanilla_materials/objects/inorganic_stone_gem.txt:758
+INORGANIC	CLEAR GARNET		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	clear garnet	Clear Garnet	vanilla_materials/objects/inorganic_stone_gem.txt:767
+INORGANIC	GOSHENITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	goshenite	Goshenite	vanilla_materials/objects/inorganic_stone_gem.txt:776
+INORGANIC	CAT'S EYE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	cat's eye	Cat's Eye	vanilla_materials/objects/inorganic_stone_gem.txt:785
+INORGANIC	CLEAR ZIRCON		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	clear zircon	Clear Zircon	vanilla_materials/objects/inorganic_stone_gem.txt:794
+INORGANIC	AMETHYST		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	amethyst	Amethyst	vanilla_materials/objects/inorganic_stone_gem.txt:802
+INORGANIC	AQUAMARINE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	aquamarine	Aquamarine	vanilla_materials/objects/inorganic_stone_gem.txt:809
+INORGANIC	SPINEL_RED		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red spinel	Red Spinel	vanilla_materials/objects/inorganic_stone_gem.txt:818
+INORGANIC	CHRYSOBERYL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	chrysoberyl	Chrysoberyl	vanilla_materials/objects/inorganic_stone_gem.txt:827
+INORGANIC	OPAL_PFIRE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	precious fire opal	Precious Fire Opal	vanilla_materials/objects/inorganic_stone_gem.txt:836
+INORGANIC	OPAL_REDFLASH		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red flash opal	Red Flash Opal	vanilla_materials/objects/inorganic_stone_gem.txt:843
+INORGANIC	OPAL_BLACK		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	black opal	Black Opal	vanilla_materials/objects/inorganic_stone_gem.txt:850
+INORGANIC	OPAL_WHITE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	white opal	White Opal	vanilla_materials/objects/inorganic_stone_gem.txt:857
+INORGANIC	OPAL_CRYSTAL		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	crystal opal	Crystal Opal	vanilla_materials/objects/inorganic_stone_gem.txt:864
+INORGANIC	OPAL_CLARO		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	claro opal	Claro Opal	vanilla_materials/objects/inorganic_stone_gem.txt:871
+INORGANIC	OPAL_LEVIN		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	levin opal	Levin Opal	vanilla_materials/objects/inorganic_stone_gem.txt:878
+INORGANIC	OPAL_HARLEQUIN		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	harlequin opal	Harlequin Opal	vanilla_materials/objects/inorganic_stone_gem.txt:885
+INORGANIC	OPAL_PINFIRE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	pinfire opal	Pinfire Opal	vanilla_materials/objects/inorganic_stone_gem.txt:892
+INORGANIC	OPAL_BANDFIRE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	bandfire opal	Bandfire Opal	vanilla_materials/objects/inorganic_stone_gem.txt:899
+INORGANIC	DIAMOND_LY		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	light yellow diamond	Light Yellow Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:906
+INORGANIC	DIAMOND_FY		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	faint yellow diamond	Faint Yellow Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:919
+INORGANIC	EMERALD		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	emerald	Emerald	vanilla_materials/objects/inorganic_stone_gem.txt:930
+INORGANIC	RUBY		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	ruby	Ruby	vanilla_materials/objects/inorganic_stone_gem.txt:939
+INORGANIC	SAPPHIRE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	sapphire	Sapphire	vanilla_materials/objects/inorganic_stone_gem.txt:946
+INORGANIC	DIAMOND_CLEAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	clear diamond	Clear Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:955
+INORGANIC	DIAMOND_RED		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	red diamond	Red Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:966
+INORGANIC	DIAMOND_GREEN		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	green diamond	Green Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:977
+INORGANIC	DIAMOND_BLUE		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	blue diamond	Blue Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:988
+INORGANIC	DIAMOND_YELLOW		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	yellow diamond	Yellow Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:999
+INORGANIC	DIAMOND_BLACK		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	black diamond	Black Diamond	vanilla_materials/objects/inorganic_stone_gem.txt:1010
+INORGANIC	SAPPHIRE_STAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	star sapphire	Star Sapphire	vanilla_materials/objects/inorganic_stone_gem.txt:1021
+INORGANIC	RUBY_STAR		STONE_TEMPLATE	IS_GEM	OVERWRITE_SOLID	star ruby	Star Ruby	vanilla_materials/objects/inorganic_stone_gem.txt:1028
+INORGANIC	SANDSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sandstone	Sandstone	vanilla_materials/objects/inorganic_stone_layer.txt:17
+INORGANIC	SILTSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	siltstone	Siltstone	vanilla_materials/objects/inorganic_stone_layer.txt:26
+INORGANIC	MUDSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	mudstone	Mudstone	vanilla_materials/objects/inorganic_stone_layer.txt:34
+INORGANIC	SHALE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	shale	Shale	vanilla_materials/objects/inorganic_stone_layer.txt:42
+INORGANIC	CLAYSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	claystone	Claystone	vanilla_materials/objects/inorganic_stone_layer.txt:50
+INORGANIC	ROCK_SALT		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rock salt	Rock Salt	vanilla_materials/objects/inorganic_stone_layer.txt:58
+INORGANIC	LIMESTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	limestone	Limestone	vanilla_materials/objects/inorganic_stone_layer.txt:68
+INORGANIC	CONGLOMERATE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	conglomerate	Conglomerate	vanilla_materials/objects/inorganic_stone_layer.txt:80
+INORGANIC	DOLOMITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	dolomite	Dolomite	vanilla_materials/objects/inorganic_stone_layer.txt:88
+INORGANIC	CHERT		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chert	Chert	vanilla_materials/objects/inorganic_stone_layer.txt:100
+INORGANIC	CHALK		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chalk	Chalk	vanilla_materials/objects/inorganic_stone_layer.txt:109
+INORGANIC	GRANITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	granite	Granite	vanilla_materials/objects/inorganic_stone_layer.txt:121
+INORGANIC	DIORITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	diorite	Diorite	vanilla_materials/objects/inorganic_stone_layer.txt:130
+INORGANIC	GABBRO		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	gabbro	Gabbro	vanilla_materials/objects/inorganic_stone_layer.txt:139
+INORGANIC	RHYOLITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rhyolite	Rhyolite	vanilla_materials/objects/inorganic_stone_layer.txt:148
+INORGANIC	BASALT		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	basalt	Basalt	vanilla_materials/objects/inorganic_stone_layer.txt:157
+INORGANIC	ANDESITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	andesite	Andesite	vanilla_materials/objects/inorganic_stone_layer.txt:166
+INORGANIC	DACITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	dacite	Dacite	vanilla_materials/objects/inorganic_stone_layer.txt:175
+INORGANIC	OBSIDIAN		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	obsidian	Obsidian	vanilla_materials/objects/inorganic_stone_layer.txt:204
+INORGANIC	QUARTZITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	quartzite	Quartzite	vanilla_materials/objects/inorganic_stone_layer.txt:215
+INORGANIC	SLATE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	slate	Slate	vanilla_materials/objects/inorganic_stone_layer.txt:225
+INORGANIC	PHYLLITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	phyllite	Phyllite	vanilla_materials/objects/inorganic_stone_layer.txt:233
+INORGANIC	SCHIST		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	schist	Schist	vanilla_materials/objects/inorganic_stone_layer.txt:242
+INORGANIC	GNEISS		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	gneiss	Gneiss	vanilla_materials/objects/inorganic_stone_layer.txt:250
+INORGANIC	MARBLE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	marble	Marble	vanilla_materials/objects/inorganic_stone_layer.txt:259
+INORGANIC	HEMATITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hematite	Hematite	vanilla_materials/objects/inorganic_stone_mineral.txt:11
+INORGANIC	LIMONITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	limonite	Limonite	vanilla_materials/objects/inorganic_stone_mineral.txt:26
+INORGANIC	GARNIERITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	garnierite	Garnierite	vanilla_materials/objects/inorganic_stone_mineral.txt:37
+INORGANIC	NATIVE_GOLD			STATE_NAME	SOLID	native gold	Native Gold	vanilla_materials/objects/inorganic_stone_mineral.txt:52
+INORGANIC	NATIVE_SILVER			STATE_NAME_ADJ	ALL_SOLID	native silver	Native Silver	vanilla_materials/objects/inorganic_stone_mineral.txt:96
+INORGANIC	NATIVE_COPPER			STATE_NAME_ADJ	ALL_SOLID	native copper	Native Copper	vanilla_materials/objects/inorganic_stone_mineral.txt:138
+INORGANIC	MALACHITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	malachite	Malachite	vanilla_materials/objects/inorganic_stone_mineral.txt:176
+INORGANIC	GALENA		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	galena	Galena	vanilla_materials/objects/inorganic_stone_mineral.txt:189
+INORGANIC	SPHALERITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sphalerite	Sphalerite	vanilla_materials/objects/inorganic_stone_mineral.txt:206
+INORGANIC	CASSITERITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cassiterite	Cassiterite	vanilla_materials/objects/inorganic_stone_mineral.txt:219
+INORGANIC	COAL_BITUMINOUS		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bituminous coal	Bituminous Coal	vanilla_materials/objects/inorganic_stone_mineral.txt:233
+INORGANIC	LIGNITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	lignite	Lignite	vanilla_materials/objects/inorganic_stone_mineral.txt:247
+INORGANIC	NATIVE_PLATINUM			STATE_NAME_ADJ	ALL_SOLID	native platinum	Native Platinum	vanilla_materials/objects/inorganic_stone_mineral.txt:265
+INORGANIC	CINNABAR		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cinnabar	Cinnabar	vanilla_materials/objects/inorganic_stone_mineral.txt:304
+INORGANIC	COBALTITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cobaltite	Cobaltite	vanilla_materials/objects/inorganic_stone_mineral.txt:316
+INORGANIC	TETRAHEDRITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	tetrahedrite	Tetrahedrite	vanilla_materials/objects/inorganic_stone_mineral.txt:326
+INORGANIC	HORN_SILVER		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	horn silver	Horn Silver	vanilla_materials/objects/inorganic_stone_mineral.txt:339
+INORGANIC	GYPSUM		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	gypsum	Gypsum	vanilla_materials/objects/inorganic_stone_mineral.txt:352
+INORGANIC	TALC		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	talc	Talc	vanilla_materials/objects/inorganic_stone_mineral.txt:362
+INORGANIC	JET		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	jet	Jet	vanilla_materials/objects/inorganic_stone_mineral.txt:371
+INORGANIC	PUDDINGSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	puddingstone	Puddingstone	vanilla_materials/objects/inorganic_stone_mineral.txt:379
+INORGANIC	PETRIFIED_WOOD		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	petrified wood	Petrified Wood	vanilla_materials/objects/inorganic_stone_mineral.txt:387
+INORGANIC	GRAPHITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	graphite	Graphite	vanilla_materials/objects/inorganic_stone_mineral.txt:397
+INORGANIC	BRIMSTONE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	brimstone	Brimstone	vanilla_materials/objects/inorganic_stone_mineral.txt:414
+INORGANIC	KIMBERLITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	kimberlite	Kimberlite	vanilla_materials/objects/inorganic_stone_mineral.txt:426
+INORGANIC	BISMUTHINITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bismuthinite	Bismuthinite	vanilla_materials/objects/inorganic_stone_mineral.txt:435
+INORGANIC	REALGAR		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	realgar	Realgar	vanilla_materials/objects/inorganic_stone_mineral.txt:448
+INORGANIC	ORPIMENT		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	orpiment	Orpiment	vanilla_materials/objects/inorganic_stone_mineral.txt:459
+INORGANIC	STIBNITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	stibnite	Stibnite	vanilla_materials/objects/inorganic_stone_mineral.txt:470
+INORGANIC	MARCASITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	marcasite	Marcasite	vanilla_materials/objects/inorganic_stone_mineral.txt:480
+INORGANIC	SYLVITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sylvite	Sylvite	vanilla_materials/objects/inorganic_stone_mineral.txt:490
+INORGANIC	CRYOLITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cryolite	Cryolite	vanilla_materials/objects/inorganic_stone_mineral.txt:500
+INORGANIC	PERICLASE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	periclase	Periclase	vanilla_materials/objects/inorganic_stone_mineral.txt:509
+INORGANIC	ILMENITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	ilmenite	Ilmenite	vanilla_materials/objects/inorganic_stone_mineral.txt:520
+INORGANIC	RUTILE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rutile	Rutile	vanilla_materials/objects/inorganic_stone_mineral.txt:530
+INORGANIC	MAGNETITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	magnetite	Magnetite	vanilla_materials/objects/inorganic_stone_mineral.txt:540
+INORGANIC	CHROMITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chromite	Chromite	vanilla_materials/objects/inorganic_stone_mineral.txt:557
+INORGANIC	PYROLUSITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pyrolusite	Pyrolusite	vanilla_materials/objects/inorganic_stone_mineral.txt:568
+INORGANIC	PITCHBLENDE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pitchblende	Pitchblende	vanilla_materials/objects/inorganic_stone_mineral.txt:578
+INORGANIC	BAUXITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bauxite	Bauxite	vanilla_materials/objects/inorganic_stone_mineral.txt:590
+INORGANIC	NATIVE_ALUMINUM			STATE_NAME_ADJ	ALL_SOLID	native aluminum	Native Aluminum	vanilla_materials/objects/inorganic_stone_mineral.txt:603
+INORGANIC	BORAX		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	borax	Borax	vanilla_materials/objects/inorganic_stone_mineral.txt:641
+INORGANIC	OLIVINE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	olivine	Olivine	vanilla_materials/objects/inorganic_stone_mineral.txt:652
+INORGANIC	HORNBLENDE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hornblende	Hornblende	vanilla_materials/objects/inorganic_stone_mineral.txt:661
+INORGANIC	KAOLINITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	kaolinite	Kaolinite	vanilla_materials/objects/inorganic_stone_mineral.txt:671
+INORGANIC	SERPENTINE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	serpentine	Serpentine	vanilla_materials/objects/inorganic_stone_mineral.txt:681
+INORGANIC	ORTHOCLASE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	orthoclase	Orthoclase	vanilla_materials/objects/inorganic_stone_mineral.txt:691
+INORGANIC	MICROCLINE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	microcline	Microcline	vanilla_materials/objects/inorganic_stone_mineral.txt:702
+INORGANIC	MICA		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	mica	Mica	vanilla_materials/objects/inorganic_stone_mineral.txt:711
+INORGANIC	CALCITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	calcite	Calcite	vanilla_materials/objects/inorganic_stone_mineral.txt:722
+INORGANIC	SALTPETER		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	saltpeter	Saltpeter	vanilla_materials/objects/inorganic_stone_mineral.txt:736
+INORGANIC	ALABASTER		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	alabaster	Alabaster	vanilla_materials/objects/inorganic_stone_mineral.txt:746
+INORGANIC	SELENITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	selenite	Selenite	vanilla_materials/objects/inorganic_stone_mineral.txt:756
+INORGANIC	SATINSPAR		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	satinspar	Satinspar	vanilla_materials/objects/inorganic_stone_mineral.txt:766
+INORGANIC	ANHYDRITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	anhydrite	Anhydrite	vanilla_materials/objects/inorganic_stone_mineral.txt:777
+INORGANIC	ALUNITE		STONE_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	alunite	Alunite	vanilla_materials/objects/inorganic_stone_mineral.txt:792
+INORGANIC	RAW_ADAMANTINE			STATE_NAME_ADJ	ALL_SOLID	raw adamantine	Raw Adamantine	vanilla_materials/objects/inorganic_stone_mineral.txt:804
+INORGANIC	SLADE			STATE_NAME_ADJ	ALL_SOLID	slade	Slade	vanilla_materials/objects/inorganic_stone_mineral.txt:841
+INORGANIC	CLAY		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	clay	Clay	vanilla_materials/objects/inorganic_stone_soil.txt:21
+INORGANIC	SILTY_CLAY		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	silty clay	Silty Clay	vanilla_materials/objects/inorganic_stone_soil.txt:29
+INORGANIC	SANDY_CLAY		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sandy clay	Sandy Clay	vanilla_materials/objects/inorganic_stone_soil.txt:37
+INORGANIC	CLAY_LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	clay loam	Clay Loam	vanilla_materials/objects/inorganic_stone_soil.txt:45
+INORGANIC	SANDY_CLAY_LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sandy clay loam	Sandy Clay Loam	vanilla_materials/objects/inorganic_stone_soil.txt:53
+INORGANIC	SILTY_CLAY_LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	silty clay loam	Silty Clay Loam	vanilla_materials/objects/inorganic_stone_soil.txt:60
+INORGANIC	LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	loam	Loam	vanilla_materials/objects/inorganic_stone_soil.txt:67
+INORGANIC	SANDY_LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sandy loam	Sandy Loam	vanilla_materials/objects/inorganic_stone_soil.txt:74
+INORGANIC	SILT_LOAM		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	silt loam	Silt Loam	vanilla_materials/objects/inorganic_stone_soil.txt:81
+INORGANIC	LOAMY_SAND		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	loamy sand	Loamy Sand	vanilla_materials/objects/inorganic_stone_soil.txt:88
+INORGANIC	SILT		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	silt	Silt	vanilla_materials/objects/inorganic_stone_soil.txt:95
+INORGANIC	SAND_TAN		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sand	Sand	vanilla_materials/objects/inorganic_stone_soil.txt:102
+INORGANIC	SAND_YELLOW		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	yellow sand	Yellow Sand	vanilla_materials/objects/inorganic_stone_soil.txt:109
+INORGANIC	SAND_WHITE		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	white sand	White Sand	vanilla_materials/objects/inorganic_stone_soil.txt:116
+INORGANIC	SAND_BLACK		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	black sand	Black Sand	vanilla_materials/objects/inorganic_stone_soil.txt:123
+INORGANIC	SAND_RED		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	red sand	Red Sand	vanilla_materials/objects/inorganic_stone_soil.txt:130
+INORGANIC	PEAT		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	peat	Peat	vanilla_materials/objects/inorganic_stone_soil.txt:137
+INORGANIC	PELAGIC_CLAY		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pelagic clay	Pelagic Clay	vanilla_materials/objects/inorganic_stone_soil.txt:144
+INORGANIC	CALCAREOUS_OOZE		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	calcareous ooze	Calcareous Ooze	vanilla_materials/objects/inorganic_stone_soil.txt:155
+INORGANIC	SILICEOUS_OOZE		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	siliceous ooze	Siliceous Ooze	vanilla_materials/objects/inorganic_stone_soil.txt:162
+INORGANIC	FIRE_CLAY		SOIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	fire clay	Fire Clay	vanilla_materials/objects/inorganic_stone_soil.txt:169
+MATERIAL_TEMPLATE	STONE_TEMPLATE			STATE_NAME	ALL_SOLID	stone	Stone	vanilla_materials/objects/material_template_default.txt:8
+MATERIAL_TEMPLATE	METAL_TEMPLATE			STATE_NAME	ALL_SOLID	metal	Metal	vanilla_materials/objects/material_template_default.txt:65
+MATERIAL_TEMPLATE	WOOD_TEMPLATE			STATE_NAME	ALL_SOLID	wood	Wood	vanilla_materials/objects/material_template_default.txt:109
+MATERIAL_TEMPLATE	SKIN_TEMPLATE			STATE_NAME	ALL_SOLID	skin	Skin	vanilla_materials/objects/material_template_default.txt:160
+MATERIAL_TEMPLATE	FAT_TEMPLATE			STATE_NAME	ALL_SOLID	fat	Fat	vanilla_materials/objects/material_template_default.txt:209
+MATERIAL_TEMPLATE	MUSCLE_TEMPLATE			STATE_NAME	ALL_SOLID	muscle	Muscle	vanilla_materials/objects/material_template_default.txt:260
+MATERIAL_TEMPLATE	SINEW_TEMPLATE			STATE_NAME	ALL_SOLID	sinew	Sinew	vanilla_materials/objects/material_template_default.txt:313
+MATERIAL_TEMPLATE	BONE_TEMPLATE			STATE_NAME	SOLID	bone	Bone	vanilla_materials/objects/material_template_default.txt:358
+MATERIAL_TEMPLATE	CARTILAGE_TEMPLATE			STATE_NAME	ALL_SOLID	cartilage	Cartilage	vanilla_materials/objects/material_template_default.txt:407
+MATERIAL_TEMPLATE	HAIR_TEMPLATE			STATE_NAME	ALL_SOLID	hair	Hair	vanilla_materials/objects/material_template_default.txt:452
+MATERIAL_TEMPLATE	FEATHER_TEMPLATE			STATE_NAME	ALL_SOLID	feather	Feather	vanilla_materials/objects/material_template_default.txt:498
+MATERIAL_TEMPLATE	SCALE_TEMPLATE			STATE_NAME	ALL_SOLID	scale	Scale	vanilla_materials/objects/material_template_default.txt:543
+MATERIAL_TEMPLATE	NAIL_TEMPLATE			STATE_NAME	ALL_SOLID	nail	Nail	vanilla_materials/objects/material_template_default.txt:588
+MATERIAL_TEMPLATE	TOOTH_TEMPLATE			STATE_NAME	ALL_SOLID	tooth	Tooth	vanilla_materials/objects/material_template_default.txt:633
+MATERIAL_TEMPLATE	EYE_TEMPLATE			STATE_NAME	ALL_SOLID	eye tissue	Eye Tissue	vanilla_materials/objects/material_template_default.txt:679
+MATERIAL_TEMPLATE	NERVE_TEMPLATE			STATE_NAME	ALL_SOLID	nervous tissue	Nervous Tissue	vanilla_materials/objects/material_template_default.txt:730
+MATERIAL_TEMPLATE	BRAIN_TEMPLATE			STATE_NAME	ALL_SOLID	brain	Brain	vanilla_materials/objects/material_template_default.txt:776
+MATERIAL_TEMPLATE	LUNG_TEMPLATE			STATE_NAME	ALL_SOLID	lung tissue	Lung Tissue	vanilla_materials/objects/material_template_default.txt:828
+MATERIAL_TEMPLATE	HEART_TEMPLATE			STATE_NAME	ALL_SOLID	heart tissue	Heart Tissue	vanilla_materials/objects/material_template_default.txt:880
+MATERIAL_TEMPLATE	LIVER_TEMPLATE			STATE_NAME	ALL_SOLID	liver tissue	Liver Tissue	vanilla_materials/objects/material_template_default.txt:932
+MATERIAL_TEMPLATE	GUT_TEMPLATE			STATE_NAME	ALL_SOLID	gut	Gut	vanilla_materials/objects/material_template_default.txt:984
+MATERIAL_TEMPLATE	STOMACH_TEMPLATE			STATE_NAME	ALL_SOLID	stomach tissue	Stomach Tissue	vanilla_materials/objects/material_template_default.txt:1036
+MATERIAL_TEMPLATE	GIZZARD_TEMPLATE			STATE_NAME	ALL_SOLID	gizzard tissue	Gizzard Tissue	vanilla_materials/objects/material_template_default.txt:1088
+MATERIAL_TEMPLATE	PANCREAS_TEMPLATE			STATE_NAME	ALL_SOLID	pancreatic tissue	Pancreatic Tissue	vanilla_materials/objects/material_template_default.txt:1140
+MATERIAL_TEMPLATE	SPLEEN_TEMPLATE			STATE_NAME	ALL_SOLID	spleen tissue	Spleen Tissue	vanilla_materials/objects/material_template_default.txt:1192
+MATERIAL_TEMPLATE	KIDNEY_TEMPLATE			STATE_NAME	ALL_SOLID	kidney tissue	Kidney Tissue	vanilla_materials/objects/material_template_default.txt:1244
+MATERIAL_TEMPLATE	LEATHER_TEMPLATE			STATE_NAME	ALL_SOLID	leather	Leather	vanilla_materials/objects/material_template_default.txt:1296
+MATERIAL_TEMPLATE	PARCHMENT_TEMPLATE			STATE_NAME	ALL_SOLID	parchment	Parchment	vanilla_materials/objects/material_template_default.txt:1342
+MATERIAL_TEMPLATE	HORN_TEMPLATE			STATE_NAME	ALL_SOLID	horn	Horn	vanilla_materials/objects/material_template_default.txt:1387
+MATERIAL_TEMPLATE	HOOF_TEMPLATE			STATE_NAME	ALL_SOLID	hoof	Hoof	vanilla_materials/objects/material_template_default.txt:1433
+MATERIAL_TEMPLATE	PEARL_TEMPLATE			STATE_NAME	ALL_SOLID	pearl	Pearl	vanilla_materials/objects/material_template_default.txt:1480
+MATERIAL_TEMPLATE	SILK_TEMPLATE			STATE_NAME	ALL_SOLID	silk	Silk	vanilla_materials/objects/material_template_default.txt:1525
+MATERIAL_TEMPLATE	BLOOD_TEMPLATE			STATE_NAME	ALL_SOLID	frozen blood	Frozen Blood	vanilla_materials/objects/material_template_default.txt:1570
+MATERIAL_TEMPLATE	ICHOR_TEMPLATE			STATE_NAME	ALL_SOLID	frozen ichor	Frozen Ichor	vanilla_materials/objects/material_template_default.txt:1616
+MATERIAL_TEMPLATE	GOO_TEMPLATE			STATE_NAME	ALL_SOLID	frozen goo	Frozen Goo	vanilla_materials/objects/material_template_default.txt:1662
+MATERIAL_TEMPLATE	SLIME_TEMPLATE			STATE_NAME	ALL_SOLID	frozen slime	Frozen Slime	vanilla_materials/objects/material_template_default.txt:1708
+MATERIAL_TEMPLATE	PUS_TEMPLATE			STATE_NAME	ALL_SOLID	frozen pus	Frozen Pus	vanilla_materials/objects/material_template_default.txt:1753
+MATERIAL_TEMPLATE	SHELL_TEMPLATE			STATE_NAME	ALL_SOLID	shell	Shell	vanilla_materials/objects/material_template_default.txt:1799
+MATERIAL_TEMPLATE	SOAP_TEMPLATE			STATE_NAME	ALL_SOLID	soap	Soap	vanilla_materials/objects/material_template_default.txt:1846
+MATERIAL_TEMPLATE	TALLOW_TEMPLATE			STATE_NAME	ALL_SOLID	tallow	Tallow	vanilla_materials/objects/material_template_default.txt:1892
+MATERIAL_TEMPLATE	CHITIN_TEMPLATE			STATE_NAME	ALL_SOLID	chitin	Chitin	vanilla_materials/objects/material_template_default.txt:1942
+MATERIAL_TEMPLATE	MILK_TEMPLATE			STATE_NAME	ALL_SOLID	frozen milk	Frozen Milk	vanilla_materials/objects/material_template_default.txt:1987
+MATERIAL_TEMPLATE	CREATURE_CHEESE_TEMPLATE			STATE_NAME	ALL_SOLID	cheese	Cheese	vanilla_materials/objects/material_template_default.txt:2038
+MATERIAL_TEMPLATE	STRUCTURAL_PLANT_TEMPLATE			STATE_NAME	ALL_SOLID	plant	Plant	vanilla_materials/objects/material_template_default.txt:2088
+MATERIAL_TEMPLATE	SEED_TEMPLATE			STATE_NAME	ALL_SOLID	seed	Seed	vanilla_materials/objects/material_template_default.txt:2133
+MATERIAL_TEMPLATE	LEAF_TEMPLATE			STATE_NAME	ALL_SOLID	leaf	Leaf	vanilla_materials/objects/material_template_default.txt:2178
+MATERIAL_TEMPLATE	FRUIT_TEMPLATE			STATE_NAME	ALL_SOLID	fruit	Fruit	vanilla_materials/objects/material_template_default.txt:2222
+MATERIAL_TEMPLATE	BUD_TEMPLATE			STATE_NAME	ALL_SOLID	bud	Bud	vanilla_materials/objects/material_template_default.txt:2266
+MATERIAL_TEMPLATE	MUSHROOM_TEMPLATE			STATE_NAME	ALL_SOLID	mushroom	Mushroom	vanilla_materials/objects/material_template_default.txt:2310
+MATERIAL_TEMPLATE	FLOWER_TEMPLATE			STATE_NAME	ALL_SOLID	flower	Flower	vanilla_materials/objects/material_template_default.txt:2354
+MATERIAL_TEMPLATE	THREAD_PLANT_TEMPLATE			STATE_NAME	ALL_SOLID	fiber	Fiber	vanilla_materials/objects/material_template_default.txt:2398
+MATERIAL_TEMPLATE	PLANT_ALCOHOL_TEMPLATE			STATE_NAME	ALL_SOLID	frozen alcohol	Frozen Alcohol	vanilla_materials/objects/material_template_default.txt:2443
+MATERIAL_TEMPLATE	PLANT_POWDER_TEMPLATE			STATE_NAME	ALL_SOLID	plant powder	Plant Powder	vanilla_materials/objects/material_template_default.txt:2502
+MATERIAL_TEMPLATE	PLANT_EXTRACT_TEMPLATE			STATE_NAME	ALL_SOLID	frozen extract	Frozen Extract	vanilla_materials/objects/material_template_default.txt:2546
+MATERIAL_TEMPLATE	CREATURE_EXTRACT_TEMPLATE			STATE_NAME	ALL_SOLID	frozen extract	Frozen Extract	vanilla_materials/objects/material_template_default.txt:2591
+MATERIAL_TEMPLATE	SOIL_TEMPLATE			STATE_NAME	ALL_SOLID	soil	Soil	vanilla_materials/objects/material_template_default.txt:2653
+MATERIAL_TEMPLATE	EGGSHELL_TEMPLATE			STATE_NAME	SOLID	eggshell	Eggshell	vanilla_materials/objects/material_template_default.txt:2696
+MATERIAL_TEMPLATE	EGG_WHITE_TEMPLATE			STATE_NAME	ALL_SOLID	frozen egg white	Frozen Egg White	vanilla_materials/objects/material_template_default.txt:2743
+MATERIAL_TEMPLATE	EGG_YOLK_TEMPLATE			STATE_NAME	ALL_SOLID	frozen egg yolk	Frozen Egg Yolk	vanilla_materials/objects/material_template_default.txt:2790
+MATERIAL_TEMPLATE	PLANT_OIL_TEMPLATE			STATE_NAME	ALL_SOLID	frozen vegetable oil	Frozen Vegetable Oil	vanilla_materials/objects/material_template_default.txt:2837
+MATERIAL_TEMPLATE	PLANT_SOAP_TEMPLATE			STATE_NAME	ALL_SOLID	soap	Soap	vanilla_materials/objects/material_template_default.txt:2882
+MATERIAL_TEMPLATE	WAX_TEMPLATE			STATE_NAME	ALL_SOLID	wax	Wax	vanilla_materials/objects/material_template_default.txt:2927
+MATERIAL_TEMPLATE	CREATURE_ALCOHOL_TEMPLATE			STATE_NAME	ALL_SOLID	frozen alcohol	Frozen Alcohol	vanilla_materials/objects/material_template_default.txt:2973
+MATERIAL_TEMPLATE	LEATHERY_EGGSHELL_TEMPLATE			STATE_NAME	SOLID	eggshell	Eggshell	vanilla_materials/objects/material_template_default.txt:3032
+MATERIAL_TEMPLATE	INK_TEMPLATE			STATE_NAME	ALL_SOLID	frozen ink	Frozen Ink	vanilla_materials/objects/material_template_default.txt:3079
+MATERIAL_TEMPLATE	SPONGE_TEMPLATE			STATE_NAME	ALL_SOLID	sponge	Sponge	vanilla_materials/objects/material_template_default.txt:3123
+MATERIAL_TEMPLATE	TEARS_TEMPLATE			STATE_NAME	ALL_SOLID	frozen tears	Frozen Tears	vanilla_materials/objects/material_template_default.txt:3167
+MATERIAL_TEMPLATE	SPIT_TEMPLATE			STATE_NAME	ALL_SOLID	frozen spit	Frozen Spit	vanilla_materials/objects/material_template_default.txt:3212
+MATERIAL_TEMPLATE	SWEAT_TEMPLATE			STATE_NAME	ALL_SOLID	frozen sweat	Frozen Sweat	vanilla_materials/objects/material_template_default.txt:3257
+PLANT	SINGLE-GRAIN_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen single-grain wheat beer	Frozen Single-grain Wheat Beer	vanilla_plants/objects/plant_crops.txt:14
+PLANT	SINGLE-GRAIN_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:22
+PLANT	SINGLE-GRAIN_WHEAT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	single-grain wheat flour	Single-grain Wheat Flour	vanilla_plants/objects/plant_crops.txt:25
+PLANT	SINGLE-GRAIN_WHEAT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:31
+PLANT	TWO-GRAIN_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen two-grain wheat beer	Frozen Two-grain Wheat Beer	vanilla_plants/objects/plant_crops.txt:60
+PLANT	TWO-GRAIN_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:68
+PLANT	TWO-GRAIN_WHEAT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	two-grain wheat flour	Two-grain Wheat Flour	vanilla_plants/objects/plant_crops.txt:71
+PLANT	TWO-GRAIN_WHEAT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:77
+PLANT	SOFT_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen soft wheat beer	Frozen Soft Wheat Beer	vanilla_plants/objects/plant_crops.txt:106
+PLANT	SOFT_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:114
+PLANT	SOFT_WHEAT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	soft wheat flour	Soft Wheat Flour	vanilla_plants/objects/plant_crops.txt:117
+PLANT	SOFT_WHEAT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:123
+PLANT	HARD_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen hard wheat beer	Frozen Hard Wheat Beer	vanilla_plants/objects/plant_crops.txt:152
+PLANT	HARD_WHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:160
+PLANT	HARD_WHEAT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hard wheat flour	Hard Wheat Flour	vanilla_plants/objects/plant_crops.txt:163
+PLANT	HARD_WHEAT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:169
+PLANT	SPELT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen spelt beer	Frozen Spelt Beer	vanilla_plants/objects/plant_crops.txt:198
+PLANT	SPELT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:206
+PLANT	SPELT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	spelt flour	Spelt Flour	vanilla_plants/objects/plant_crops.txt:209
+PLANT	SPELT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:215
+PLANT	BARLEY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen barley wine	Frozen Barley Wine	vanilla_plants/objects/plant_crops.txt:244
+PLANT	BARLEY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:252
+PLANT	BARLEY	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	barley flour	Barley Flour	vanilla_plants/objects/plant_crops.txt:255
+PLANT	BARLEY	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:261
+PLANT	BUCKWHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen buckwheat beer	Frozen Buckwheat Beer	vanilla_plants/objects/plant_crops.txt:290
+PLANT	BUCKWHEAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:298
+PLANT	BUCKWHEAT	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	buckwheat flour	Buckwheat Flour	vanilla_plants/objects/plant_crops.txt:301
+PLANT	BUCKWHEAT	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:307
+PLANT	OATS	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	oat flour	Oat Flour	vanilla_plants/objects/plant_crops.txt:344
+PLANT	OATS	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:350
+PLANT	RYE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen rye beer	Frozen Rye Beer	vanilla_plants/objects/plant_crops.txt:417
+PLANT	RYE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:425
+PLANT	RYE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rye flour	Rye Flour	vanilla_plants/objects/plant_crops.txt:428
+PLANT	RYE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:434
+PLANT	SORGHUM	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen sorghum beer	Frozen Sorghum Beer	vanilla_plants/objects/plant_crops.txt:463
+PLANT	SORGHUM	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:471
+PLANT	SORGHUM	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sorghum flour	Sorghum Flour	vanilla_plants/objects/plant_crops.txt:474
+PLANT	SORGHUM	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:480
+PLANT	SORGHUM	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sorghum leaf dye	Sorghum Leaf Dye	vanilla_plants/objects/plant_crops.txt:511
+PLANT	SORGHUM	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:516
+PLANT	RICE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen rice beer	Frozen Rice Beer	vanilla_plants/objects/plant_crops.txt:527
+PLANT	RICE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:535
+PLANT	RICE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rice flour	Rice Flour	vanilla_plants/objects/plant_crops.txt:538
+PLANT	RICE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:544
+PLANT	RICE	HUSK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rice husk dye	Rice Husk Dye	vanilla_plants/objects/plant_crops.txt:564
+PLANT	RICE	HUSK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:569
+PLANT	MAIZE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen maize beer	Frozen Maize Beer	vanilla_plants/objects/plant_crops.txt:580
+PLANT	MAIZE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:588
+PLANT	MAIZE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	maize flour	Maize Flour	vanilla_plants/objects/plant_crops.txt:591
+PLANT	MAIZE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:597
+PLANT	QUINOA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen quinoa beer	Frozen Quinoa Beer	vanilla_plants/objects/plant_crops.txt:628
+PLANT	QUINOA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:636
+PLANT	QUINOA	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	quinoa flour	Quinoa Flour	vanilla_plants/objects/plant_crops.txt:639
+PLANT	QUINOA	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:645
+PLANT	KANIWA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen kaniwa beer	Frozen Kaniwa Beer	vanilla_plants/objects/plant_crops.txt:683
+PLANT	KANIWA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:691
+PLANT	KANIWA	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	kaniwa flour	Kaniwa Flour	vanilla_plants/objects/plant_crops.txt:694
+PLANT	KANIWA	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:700
+PLANT	PENDANT_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen pendant amaranth beer	Frozen Pendant Amaranth Beer	vanilla_plants/objects/plant_crops.txt:784
+PLANT	PENDANT_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:792
+PLANT	PENDANT_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pendant amaranth flour	Pendant Amaranth Flour	vanilla_plants/objects/plant_crops.txt:795
+PLANT	PENDANT_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:801
+PLANT	BLOOD_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen blood amaranth beer	Frozen Blood Amaranth Beer	vanilla_plants/objects/plant_crops.txt:841
+PLANT	BLOOD_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:849
+PLANT	BLOOD_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	blood amaranth flour	Blood Amaranth Flour	vanilla_plants/objects/plant_crops.txt:852
+PLANT	BLOOD_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:858
+PLANT	PURPLE_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen purple amaranth beer	Frozen Purple Amaranth Beer	vanilla_plants/objects/plant_crops.txt:901
+PLANT	PURPLE_AMARANTH	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:909
+PLANT	PURPLE_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	purple amaranth flour	Purple Amaranth Flour	vanilla_plants/objects/plant_crops.txt:912
+PLANT	PURPLE_AMARANTH	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:918
+PLANT	RED_SPINACH	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	red spinach leaf dye	Red Spinach Leaf Dye	vanilla_plants/objects/plant_crops.txt:990
+PLANT	RED_SPINACH	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:995
+PLANT	PEARL_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen pearl millet beer	Frozen Pearl Millet Beer	vanilla_plants/objects/plant_crops.txt:1045
+PLANT	PEARL_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1053
+PLANT	PEARL_MILLET	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pearl millet flour	Pearl Millet Flour	vanilla_plants/objects/plant_crops.txt:1056
+PLANT	PEARL_MILLET	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1062
+PLANT	WHITE_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen white millet beer	Frozen White Millet Beer	vanilla_plants/objects/plant_crops.txt:1091
+PLANT	WHITE_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1099
+PLANT	WHITE_MILLET	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	white millet flour	White Millet Flour	vanilla_plants/objects/plant_crops.txt:1102
+PLANT	WHITE_MILLET	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1108
+PLANT	FINGER_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen finger millet beer	Frozen Finger Millet Beer	vanilla_plants/objects/plant_crops.txt:1137
+PLANT	FINGER_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1145
+PLANT	FINGER_MILLET	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	finger millet flour	Finger Millet Flour	vanilla_plants/objects/plant_crops.txt:1148
+PLANT	FINGER_MILLET	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1154
+PLANT	FOXTAIL_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen foxtail millet beer	Frozen Foxtail Millet Beer	vanilla_plants/objects/plant_crops.txt:1183
+PLANT	FOXTAIL_MILLET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1191
+PLANT	FOXTAIL_MILLET	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	foxtail millet flour	Foxtail Millet Flour	vanilla_plants/objects/plant_crops.txt:1194
+PLANT	FOXTAIL_MILLET	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1200
+PLANT	FONIO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen fonio beer	Frozen Fonio Beer	vanilla_plants/objects/plant_crops.txt:1229
+PLANT	FONIO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1237
+PLANT	FONIO	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	fonio flour	Fonio Flour	vanilla_plants/objects/plant_crops.txt:1240
+PLANT	FONIO	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1246
+PLANT	TEFF	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen teff beer	Frozen Teff Beer	vanilla_plants/objects/plant_crops.txt:1275
+PLANT	TEFF	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1283
+PLANT	TEFF	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	teff flour	Teff Flour	vanilla_plants/objects/plant_crops.txt:1286
+PLANT	TEFF	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1292
+PLANT	FLAX	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen linseed oil	Frozen Linseed Oil	vanilla_plants/objects/plant_crops.txt:1321
+PLANT	FLAX	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1324
+PLANT	FLAX	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	linseed oil soap	Linseed Oil Soap	vanilla_plants/objects/plant_crops.txt:1328
+PLANT	FLAX	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1331
+PLANT	FLAX	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	flax flour	Flax Flour	vanilla_plants/objects/plant_crops.txt:1334
+PLANT	FLAX	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1340
+PLANT	FLAX	SEED	SEED_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	flax seed	Flax Seed	vanilla_plants/objects/plant_crops.txt:1350
+PLANT	FLAX	SEED	SEED_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1358
+PLANT	FLAX	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	linen	Linen	vanilla_plants/objects/plant_crops.txt:1366
+PLANT	FLAX	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1369
+PLANT	JUTE	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	jute	Jute	vanilla_plants/objects/plant_crops.txt:1407
+PLANT	JUTE	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1410
+PLANT	HEMP	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen hempseed oil	Frozen Hempseed Oil	vanilla_plants/objects/plant_crops.txt:1436
+PLANT	HEMP	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1439
+PLANT	HEMP	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hempseed oil soap	Hempseed Oil Soap	vanilla_plants/objects/plant_crops.txt:1443
+PLANT	HEMP	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1446
+PLANT	HEMP	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hemp flour	Hemp Flour	vanilla_plants/objects/plant_crops.txt:1449
+PLANT	HEMP	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1455
+PLANT	HEMP	SEED	SEED_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hemp seed	Hemp Seed	vanilla_plants/objects/plant_crops.txt:1462
+PLANT	HEMP	SEED	SEED_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1470
+PLANT	HEMP	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	hemp	Hemp	vanilla_plants/objects/plant_crops.txt:1478
+PLANT	HEMP	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1481
+PLANT	COTTON	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen cottonseed oil	Frozen Cottonseed Oil	vanilla_plants/objects/plant_crops.txt:1502
+PLANT	COTTON	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1505
+PLANT	COTTON	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cottonseed oil soap	Cottonseed Oil Soap	vanilla_plants/objects/plant_crops.txt:1509
+PLANT	COTTON	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1512
+PLANT	COTTON	SEED	SEED_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cotton seed	Cotton Seed	vanilla_plants/objects/plant_crops.txt:1521
+PLANT	COTTON	SEED	SEED_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1529
+PLANT	COTTON	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	cotton	Cotton	vanilla_plants/objects/plant_crops.txt:1537
+PLANT	COTTON	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1540
+PLANT	RAMIE	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	ramie	Ramie	vanilla_plants/objects/plant_crops.txt:1575
+PLANT	RAMIE	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1578
+PLANT	KENAF	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen kenaf seed oil	Frozen Kenaf Seed Oil	vanilla_plants/objects/plant_crops.txt:1599
+PLANT	KENAF	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1602
+PLANT	KENAF	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	kenaf seed oil soap	Kenaf Seed Oil Soap	vanilla_plants/objects/plant_crops.txt:1606
+PLANT	KENAF	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1609
+PLANT	KENAF	SEED	SEED_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	kenaf seed	Kenaf Seed	vanilla_plants/objects/plant_crops.txt:1618
+PLANT	KENAF	SEED	SEED_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1626
+PLANT	KENAF	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	kenaf	Kenaf	vanilla_plants/objects/plant_crops.txt:1634
+PLANT	KENAF	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1637
+PLANT	PAPYRUS_SEDGE	STRUCTURAL	STRUCTURAL_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	papyrus	Papyrus	vanilla_plants/objects/plant_crops.txt:1657
+PLANT	PAPYRUS_SEDGE	STRUCTURAL	STRUCTURAL_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_crops.txt:1659
+PLANT	ARTICHOKE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen artichoke wine	Frozen Artichoke Wine	vanilla_plants/objects/plant_garden.txt:13
+PLANT	ARTICHOKE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:21
+PLANT	BEET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen beetroot wine	Frozen Beetroot Wine	vanilla_plants/objects/plant_garden.txt:248
+PLANT	BEET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:256
+PLANT	CABBAGE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cabbage leaf dye	Cabbage Leaf Dye	vanilla_plants/objects/plant_garden.txt:365
+PLANT	CABBAGE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:370
+PLANT	WILD_CARROT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen carrot wine	Frozen Carrot Wine	vanilla_plants/objects/plant_garden.txt:445
+PLANT	WILD_CARROT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:453
+PLANT	WILD_CARROT	ROOT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	carrot dye	Carrot Dye	vanilla_plants/objects/plant_garden.txt:482
+PLANT	WILD_CARROT	ROOT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:487
+PLANT	CASSAVA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen cassava beer	Frozen Cassava Beer	vanilla_plants/objects/plant_garden.txt:504
+PLANT	CASSAVA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:512
+PLANT	EGGPLANT	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	eggplant dye	Eggplant Dye	vanilla_plants/objects/plant_garden.txt:789
+PLANT	EGGPLANT	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:794
+PLANT	ONION	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	onion skin dye	Onion Skin Dye	vanilla_plants/objects/plant_garden.txt:1173
+PLANT	ONION	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1178
+PLANT	PARSNIP	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen parsnip wine	Frozen Parsnip Wine	vanilla_plants/objects/plant_garden.txt:1194
+PLANT	PARSNIP	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1202
+PLANT	PEANUT	SHELL_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	peanut shell dye	Peanut Shell Dye	vanilla_plants/objects/plant_garden.txt:1317
+PLANT	PEANUT	SHELL_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1322
+PLANT	POTATO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen potato wine	Frozen Potato Wine	vanilla_plants/objects/plant_garden.txt:1384
+PLANT	POTATO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1392
+PLANT	POTATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	potato skin dye	Potato Skin Dye	vanilla_plants/objects/plant_garden.txt:1418
+PLANT	POTATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1423
+PLANT	RADISH	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen radish wine	Frozen Radish Wine	vanilla_plants/objects/plant_garden.txt:1439
+PLANT	RADISH	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1447
+PLANT	RADISH	ROOT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	radish dye	Radish Dye	vanilla_plants/objects/plant_garden.txt:1473
+PLANT	RADISH	ROOT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1478
+PLANT	RHUBARB	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rhubarb leaf dye	Rhubarb Leaf Dye	vanilla_plants/objects/plant_garden.txt:1558
+PLANT	RHUBARB	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1563
+PLANT	SPINACH	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	spinach leaf dye	Spinach Leaf Dye	vanilla_plants/objects/plant_garden.txt:1642
+PLANT	SPINACH	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1647
+PLANT	SWEET_POTATO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen sweet potato wine	Frozen Sweet Potato Wine	vanilla_plants/objects/plant_garden.txt:1709
+PLANT	SWEET_POTATO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1717
+PLANT	SWEET_POTATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sweet potato skin dye	Sweet Potato Skin Dye	vanilla_plants/objects/plant_garden.txt:1743
+PLANT	SWEET_POTATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1748
+PLANT	TOMATO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen tomato wine	Frozen Tomato Wine	vanilla_plants/objects/plant_garden.txt:1791
+PLANT	TOMATO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1799
+PLANT	TOMATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	tomato skin dye	Tomato Skin Dye	vanilla_plants/objects/plant_garden.txt:1845
+PLANT	TOMATO	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1850
+PLANT	TOMATILLO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen tomatillo wine	Frozen Tomatillo Wine	vanilla_plants/objects/plant_garden.txt:1860
+PLANT	TOMATILLO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1868
+PLANT	TURNIP	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen turnip wine	Frozen Turnip Wine	vanilla_plants/objects/plant_garden.txt:1928
+PLANT	TURNIP	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1936
+PLANT	TURNIP	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	turnip skin dye	Turnip Skin Dye	vanilla_plants/objects/plant_garden.txt:1962
+PLANT	TURNIP	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:1967
+PLANT	WATERMELON	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	watermelon dye	Watermelon Dye	vanilla_plants/objects/plant_garden.txt:2056
+PLANT	WATERMELON	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2061
+PLANT	PASSION_FRUIT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen passion fruit wine	Frozen Passion Fruit Wine	vanilla_plants/objects/plant_garden.txt:2255
+PLANT	PASSION_FRUIT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2263
+PLANT	GRAPE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen wine	Frozen Wine	vanilla_plants/objects/plant_garden.txt:2314
+PLANT	GRAPE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2322
+PLANT	GRAPE	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	grape dye	Grape Dye	vanilla_plants/objects/plant_garden.txt:2364
+PLANT	GRAPE	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2369
+PLANT	CRANBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen cranberry wine	Frozen Cranberry Wine	vanilla_plants/objects/plant_garden.txt:2380
+PLANT	CRANBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2388
+PLANT	CRANBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cranberry dye	Cranberry Dye	vanilla_plants/objects/plant_garden.txt:2430
+PLANT	CRANBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2435
+PLANT	BILBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen bilberry wine	Frozen Bilberry Wine	vanilla_plants/objects/plant_garden.txt:2446
+PLANT	BILBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2454
+PLANT	BILBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bilberry dye	Bilberry Dye	vanilla_plants/objects/plant_garden.txt:2496
+PLANT	BILBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2501
+PLANT	BLUEBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen blueberry wine	Frozen Blueberry Wine	vanilla_plants/objects/plant_garden.txt:2512
+PLANT	BLUEBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2520
+PLANT	BLUEBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	blueberry dye	Blueberry Dye	vanilla_plants/objects/plant_garden.txt:2562
+PLANT	BLUEBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2567
+PLANT	BLACKBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen blackberry wine	Frozen Blackberry Wine	vanilla_plants/objects/plant_garden.txt:2578
+PLANT	BLACKBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2586
+PLANT	BLACKBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	blackberry dye	Blackberry Dye	vanilla_plants/objects/plant_garden.txt:2628
+PLANT	BLACKBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2633
+PLANT	RASPBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen raspberry wine	Frozen Raspberry Wine	vanilla_plants/objects/plant_garden.txt:2644
+PLANT	RASPBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2652
+PLANT	RASPBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	raspberry dye	Raspberry Dye	vanilla_plants/objects/plant_garden.txt:2694
+PLANT	RASPBERRY	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2699
+PLANT	PINEAPPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen pineapple wine	Frozen Pineapple Wine	vanilla_plants/objects/plant_garden.txt:2710
+PLANT	PINEAPPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2718
+PLANT	PINEAPPLE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pineapple leaf dye	Pineapple Leaf Dye	vanilla_plants/objects/plant_garden.txt:2764
+PLANT	PINEAPPLE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_garden.txt:2769
+PLANT	BANANA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen banana beer	Frozen Banana Beer	vanilla_plants/objects/plant_new_trees.txt:66
+PLANT	BANANA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:74
+PLANT	BANANA	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	banana leaf dye	Banana Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:135
+PLANT	BANANA	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:140
+PLANT	BANANA	PEEL_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	banana peel dye	Banana Peel Dye	vanilla_plants/objects/plant_new_trees.txt:142
+PLANT	BANANA	PEEL_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:147
+PLANT	CARAMBOLA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	carambola wood	Carambola Wood	vanilla_plants/objects/plant_new_trees.txt:154
+PLANT	CARAMBOLA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:156
+PLANT	CARAMBOLA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen carambola wine	Frozen Carambola Wine	vanilla_plants/objects/plant_new_trees.txt:160
+PLANT	CARAMBOLA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:168
+PLANT	CASHEW	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	cashew wood	Cashew Wood	vanilla_plants/objects/plant_new_trees.txt:235
+PLANT	CASHEW	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:237
+PLANT	COFFEE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	coffee wood	Coffee Wood	vanilla_plants/objects/plant_new_trees.txt:304
+PLANT	COFFEE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:306
+PLANT	COFFEE	BEAN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	coffee bean dye	Coffee Bean Dye	vanilla_plants/objects/plant_new_trees.txt:367
+PLANT	COFFEE	BEAN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:372
+PLANT	DURIAN	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	durian wood	Durian Wood	vanilla_plants/objects/plant_new_trees.txt:379
+PLANT	DURIAN	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:381
+PLANT	DURIAN	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen durian wine	Frozen Durian Wine	vanilla_plants/objects/plant_new_trees.txt:385
+PLANT	DURIAN	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:393
+PLANT	GUAVA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	guava wood	Guava Wood	vanilla_plants/objects/plant_new_trees.txt:461
+PLANT	GUAVA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:463
+PLANT	GUAVA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen guava wine	Frozen Guava Wine	vanilla_plants/objects/plant_new_trees.txt:467
+PLANT	GUAVA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:475
+PLANT	GUAVA	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	guava bark dye	Guava Bark Dye	vanilla_plants/objects/plant_new_trees.txt:538
+PLANT	GUAVA	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:543
+PLANT	GUAVA	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	guava leaf dye	Guava Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:545
+PLANT	GUAVA	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:550
+PLANT	PAPAYA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	papaya wood	Papaya Wood	vanilla_plants/objects/plant_new_trees.txt:557
+PLANT	PAPAYA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:559
+PLANT	PAPAYA	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen papaya wine	Frozen Papaya Wine	vanilla_plants/objects/plant_new_trees.txt:563
+PLANT	PAPAYA	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:571
+PLANT	PARADISE_NUT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	paradise nut wood	Paradise Nut Wood	vanilla_plants/objects/plant_new_trees.txt:637
+PLANT	PARADISE_NUT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:639
+PLANT	RAMBUTAN	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	rambutan wood	Rambutan Wood	vanilla_plants/objects/plant_new_trees.txt:705
+PLANT	RAMBUTAN	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:707
+PLANT	RAMBUTAN	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen rambutan wine	Frozen Rambutan Wine	vanilla_plants/objects/plant_new_trees.txt:711
+PLANT	RAMBUTAN	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:719
+PLANT	TEA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	tea wood	Tea Wood	vanilla_plants/objects/plant_new_trees.txt:787
+PLANT	TEA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:789
+PLANT	TEA	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	tea leaf dye	Tea Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:848
+PLANT	TEA	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:853
+PLANT	AVOCADO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	avocado wood	Avocado Wood	vanilla_plants/objects/plant_new_trees.txt:860
+PLANT	AVOCADO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:862
+PLANT	AVOCADO	SKIN_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	avocado skin dye	Avocado Skin Dye	vanilla_plants/objects/plant_new_trees.txt:923
+PLANT	AVOCADO	SKIN_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:928
+PLANT	LIME	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	lime wood	Lime Wood	vanilla_plants/objects/plant_new_trees.txt:935
+PLANT	LIME	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:937
+PLANT	POMELO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	pomelo wood	Pomelo Wood	vanilla_plants/objects/plant_new_trees.txt:1003
+PLANT	POMELO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1005
+PLANT	CITRON	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	citron wood	Citron Wood	vanilla_plants/objects/plant_new_trees.txt:1071
+PLANT	CITRON	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1073
+PLANT	ORANGE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	orange wood	Orange Wood	vanilla_plants/objects/plant_new_trees.txt:1139
+PLANT	ORANGE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1141
+PLANT	BITTER_ORANGE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	bitter orange wood	Bitter Orange Wood	vanilla_plants/objects/plant_new_trees.txt:1207
+PLANT	BITTER_ORANGE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1209
+PLANT	FINGER_LIME	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	finger lime wood	Finger Lime Wood	vanilla_plants/objects/plant_new_trees.txt:1275
+PLANT	FINGER_LIME	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1277
+PLANT	ROUND_LIME	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	round lime wood	Round Lime Wood	vanilla_plants/objects/plant_new_trees.txt:1343
+PLANT	ROUND_LIME	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1345
+PLANT	DESERT_LIME	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	desert lime wood	Desert Lime Wood	vanilla_plants/objects/plant_new_trees.txt:1411
+PLANT	DESERT_LIME	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1413
+PLANT	KUMQUAT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	kumquat wood	Kumquat Wood	vanilla_plants/objects/plant_new_trees.txt:1479
+PLANT	KUMQUAT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1481
+PLANT	CUSTARD-APPLE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	custard-apple wood	Custard-apple Wood	vanilla_plants/objects/plant_new_trees.txt:1547
+PLANT	CUSTARD-APPLE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1549
+PLANT	CUSTARD-APPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen custard-apple cider	Frozen Custard-apple Cider	vanilla_plants/objects/plant_new_trees.txt:1553
+PLANT	CUSTARD-APPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1561
+PLANT	DATE_PALM	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	date palm wood	Date Palm Wood	vanilla_plants/objects/plant_new_trees.txt:1630
+PLANT	DATE_PALM	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1632
+PLANT	DATE_PALM	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen date wine	Frozen Date Wine	vanilla_plants/objects/plant_new_trees.txt:1636
+PLANT	DATE_PALM	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1644
+PLANT	LYCHEE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	lychee wood	Lychee Wood	vanilla_plants/objects/plant_new_trees.txt:1716
+PLANT	LYCHEE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1718
+PLANT	LYCHEE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen lychee wine	Frozen Lychee Wine	vanilla_plants/objects/plant_new_trees.txt:1722
+PLANT	LYCHEE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1730
+PLANT	MACADAMIA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	macadamia wood	Macadamia Wood	vanilla_plants/objects/plant_new_trees.txt:1797
+PLANT	MACADAMIA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1799
+PLANT	OLIVE	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen olive oil	Frozen Olive Oil	vanilla_plants/objects/plant_new_trees.txt:1861
+PLANT	OLIVE	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1864
+PLANT	OLIVE	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	olive oil soap	Olive Oil Soap	vanilla_plants/objects/plant_new_trees.txt:1868
+PLANT	OLIVE	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1871
+PLANT	OLIVE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	olive wood	Olive Wood	vanilla_plants/objects/plant_new_trees.txt:1874
+PLANT	OLIVE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1876
+PLANT	OLIVE	FRUIT	FRUIT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	olive fruit	Olive Fruit	vanilla_plants/objects/plant_new_trees.txt:1893
+PLANT	OLIVE	FRUIT	FRUIT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1895
+PLANT	OLIVE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	olive bark dye	Olive Bark Dye	vanilla_plants/objects/plant_new_trees.txt:1943
+PLANT	OLIVE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1948
+PLANT	OLIVE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	olive leaf dye	Olive Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:1950
+PLANT	OLIVE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1955
+PLANT	POMEGRANATE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	pomegranate wood	Pomegranate Wood	vanilla_plants/objects/plant_new_trees.txt:1962
+PLANT	POMEGRANATE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1964
+PLANT	POMEGRANATE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen pomegranate wine	Frozen Pomegranate Wine	vanilla_plants/objects/plant_new_trees.txt:1968
+PLANT	POMEGRANATE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:1976
+PLANT	POMEGRANATE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pomegranate leaf dye	Pomegranate Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2044
+PLANT	POMEGRANATE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2049
+PLANT	POMEGRANATE	RIND_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pomegranate rind dye	Pomegranate Rind Dye	vanilla_plants/objects/plant_new_trees.txt:2051
+PLANT	POMEGRANATE	RIND_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2056
+PLANT	POMEGRANATE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pomegranate bark dye	Pomegranate Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2058
+PLANT	POMEGRANATE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2063
+PLANT	ALMOND	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	almond wood	Almond Wood	vanilla_plants/objects/plant_new_trees.txt:2070
+PLANT	ALMOND	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2072
+PLANT	ALMOND	SHELL_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	almond shell dye	Almond Shell Dye	vanilla_plants/objects/plant_new_trees.txt:2135
+PLANT	ALMOND	SHELL_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2140
+PLANT	APPLE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	apple wood	Apple Wood	vanilla_plants/objects/plant_new_trees.txt:2147
+PLANT	APPLE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2149
+PLANT	APPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen apple cider	Frozen Apple Cider	vanilla_plants/objects/plant_new_trees.txt:2153
+PLANT	APPLE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2161
+PLANT	APPLE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	apple bark dye	Apple Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2229
+PLANT	APPLE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2234
+PLANT	APPLE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	apple leaf dye	Apple Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2236
+PLANT	APPLE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2241
+PLANT	APRICOT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	apricot wood	Apricot Wood	vanilla_plants/objects/plant_new_trees.txt:2248
+PLANT	APRICOT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2250
+PLANT	APRICOT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen apricot wine	Frozen Apricot Wine	vanilla_plants/objects/plant_new_trees.txt:2254
+PLANT	APRICOT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2262
+PLANT	APRICOT	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	apricot bark dye	Apricot Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2329
+PLANT	APRICOT	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2334
+PLANT	BAYBERRY	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	bayberry wood	Bayberry Wood	vanilla_plants/objects/plant_new_trees.txt:2341
+PLANT	BAYBERRY	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2343
+PLANT	BAYBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen bayberry wine	Frozen Bayberry Wine	vanilla_plants/objects/plant_new_trees.txt:2347
+PLANT	BAYBERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2355
+PLANT	BAYBERRY	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bayberry leaf dye	Bayberry Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2424
+PLANT	BAYBERRY	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2429
+PLANT	BAYBERRY	BERRY_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bayberry dye	Bayberry Dye	vanilla_plants/objects/plant_new_trees.txt:2431
+PLANT	BAYBERRY	BERRY_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2436
+PLANT	CHERRY	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	cherry wood	Cherry Wood	vanilla_plants/objects/plant_new_trees.txt:2443
+PLANT	CHERRY	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2445
+PLANT	CHERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen cherry wine	Frozen Cherry Wine	vanilla_plants/objects/plant_new_trees.txt:2449
+PLANT	CHERRY	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2457
+PLANT	CHERRY	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cherry bark dye	Cherry Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2527
+PLANT	CHERRY	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2532
+PLANT	CHERRY	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	cherry leaf dye	Cherry Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2534
+PLANT	CHERRY	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2539
+PLANT	GINKGO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	ginkgo wood	Ginkgo Wood	vanilla_plants/objects/plant_new_trees.txt:2546
+PLANT	GINKGO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2548
+PLANT	GINKGO	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	ginkgo leaf dye	Ginkgo Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2605
+PLANT	GINKGO	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2610
+PLANT	HAZEL	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	hazel wood	Hazel Wood	vanilla_plants/objects/plant_new_trees.txt:2617
+PLANT	HAZEL	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2619
+PLANT	HAZEL	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hazel bark dye	Hazel Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2679
+PLANT	HAZEL	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2684
+PLANT	HAZEL	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	hazel leaf dye	Hazel Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2686
+PLANT	HAZEL	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2691
+PLANT	PEACH	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	peach wood	Peach Wood	vanilla_plants/objects/plant_new_trees.txt:2698
+PLANT	PEACH	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2700
+PLANT	PEACH	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen peach cider	Frozen Peach Cider	vanilla_plants/objects/plant_new_trees.txt:2704
+PLANT	PEACH	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2712
+PLANT	PEACH	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	peach bark dye	Peach Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2779
+PLANT	PEACH	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2784
+PLANT	PEAR	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	pear wood	Pear Wood	vanilla_plants/objects/plant_new_trees.txt:2791
+PLANT	PEAR	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2793
+PLANT	PEAR	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen perry	Frozen Perry	vanilla_plants/objects/plant_new_trees.txt:2797
+PLANT	PEAR	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2805
+PLANT	PEAR	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pear bark dye	Pear Bark Dye	vanilla_plants/objects/plant_new_trees.txt:2873
+PLANT	PEAR	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2878
+PLANT	PEAR	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pear leaf dye	Pear Leaf Dye	vanilla_plants/objects/plant_new_trees.txt:2880
+PLANT	PEAR	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2885
+PLANT	PECAN	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	pecan wood	Pecan Wood	vanilla_plants/objects/plant_new_trees.txt:2892
+PLANT	PECAN	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2894
+PLANT	PERSIMMON	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	persimmon wood	Persimmon Wood	vanilla_plants/objects/plant_new_trees.txt:2958
+PLANT	PERSIMMON	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2960
+PLANT	PERSIMMON	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen persimmon wine	Frozen Persimmon Wine	vanilla_plants/objects/plant_new_trees.txt:2964
+PLANT	PERSIMMON	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:2972
+PLANT	PERSIMMON	FRUIT_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	persimmon dye	Persimmon Dye	vanilla_plants/objects/plant_new_trees.txt:3039
+PLANT	PERSIMMON	FRUIT_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3044
+PLANT	PLUM	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	plum wood	Plum Wood	vanilla_plants/objects/plant_new_trees.txt:3051
+PLANT	PLUM	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3053
+PLANT	PLUM	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen plum wine	Frozen Plum Wine	vanilla_plants/objects/plant_new_trees.txt:3057
+PLANT	PLUM	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3065
+PLANT	PLUM	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	plum bark dye	Plum Bark Dye	vanilla_plants/objects/plant_new_trees.txt:3132
+PLANT	PLUM	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3137
+PLANT	SAND_PEAR	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	sand pear wood	Sand Pear Wood	vanilla_plants/objects/plant_new_trees.txt:3144
+PLANT	SAND_PEAR	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3146
+PLANT	SAND_PEAR	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen sand pear cider	Frozen Sand Pear Cider	vanilla_plants/objects/plant_new_trees.txt:3150
+PLANT	SAND_PEAR	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3158
+PLANT	WALNUT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	walnut wood	Walnut Wood	vanilla_plants/objects/plant_new_trees.txt:3230
+PLANT	WALNUT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_new_trees.txt:3232
+PLANT	MUSHROOM_HELMET_PLUMP	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen dwarven wine	Frozen Dwarven Wine	vanilla_plants/objects/plant_standard.txt:34
+PLANT	MUSHROOM_HELMET_PLUMP	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:43
+PLANT	GRASS_TAIL_PIG	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen dwarven ale	Frozen Dwarven Ale	vanilla_plants/objects/plant_standard.txt:76
+PLANT	GRASS_TAIL_PIG	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:84
+PLANT	GRASS_TAIL_PIG	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	pig tail	Pig Tail	vanilla_plants/objects/plant_standard.txt:95
+PLANT	GRASS_TAIL_PIG	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:98
+PLANT	GRASS_WHEAT_CAVE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen dwarven beer	Frozen Dwarven Beer	vanilla_plants/objects/plant_standard.txt:123
+PLANT	GRASS_WHEAT_CAVE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:131
+PLANT	GRASS_WHEAT_CAVE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	dwarven wheat flour	Dwarven Wheat Flour	vanilla_plants/objects/plant_standard.txt:134
+PLANT	GRASS_WHEAT_CAVE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:140
+PLANT	POD_SWEET	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen dwarven rum	Frozen Dwarven Rum	vanilla_plants/objects/plant_standard.txt:170
+PLANT	POD_SWEET	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:178
+PLANT	POD_SWEET	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	dwarven sugar	Dwarven Sugar	vanilla_plants/objects/plant_standard.txt:181
+PLANT	POD_SWEET	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:188
+PLANT	POD_SWEET	EXTRACT	PLANT_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen dwarven syrup	Frozen Dwarven Syrup	vanilla_plants/objects/plant_standard.txt:191
+PLANT	POD_SWEET	EXTRACT	PLANT_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:199
+PLANT	BUSH_QUARRY	OIL	PLANT_OIL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen rock nut oil	Frozen Rock Nut Oil	vanilla_plants/objects/plant_standard.txt:229
+PLANT	BUSH_QUARRY	OIL	PLANT_OIL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:232
+PLANT	BUSH_QUARRY	SOAP	PLANT_SOAP_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rock nut soap	Rock Nut Soap	vanilla_plants/objects/plant_standard.txt:236
+PLANT	BUSH_QUARRY	SOAP	PLANT_SOAP_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:239
+PLANT	BUSH_QUARRY	SEED	SEED_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	rock nut	Rock Nut	vanilla_plants/objects/plant_standard.txt:246
+PLANT	BUSH_QUARRY	SEED	SEED_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:254
+PLANT	ROOT_MUCK	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen swamp whiskey	Frozen Swamp Whiskey	vanilla_plants/objects/plant_standard.txt:288
+PLANT	ROOT_MUCK	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:296
+PLANT	TUBER_BLOATED	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen tuber beer	Frozen Tuber Beer	vanilla_plants/objects/plant_standard.txt:319
+PLANT	TUBER_BLOATED	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:327
+PLANT	BULB_KOBOLD	EXTRACT	PLANT_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen gnomeblight	Frozen Gnomeblight	vanilla_plants/objects/plant_standard.txt:345
+PLANT	BULB_KOBOLD	EXTRACT	PLANT_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:352
+PLANT	BERRIES_PRICKLE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen prickle berry wine	Frozen Prickle Berry Wine	vanilla_plants/objects/plant_standard.txt:381
+PLANT	BERRIES_PRICKLE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:389
+PLANT	BERRIES_STRAW	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen strawberry wine	Frozen Strawberry Wine	vanilla_plants/objects/plant_standard.txt:420
+PLANT	BERRIES_STRAW	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:428
+PLANT	GRASS_LONGLAND	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen Longland beer	Frozen Longland Beer	vanilla_plants/objects/plant_standard.txt:460
+PLANT	GRASS_LONGLAND	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:468
+PLANT	GRASS_LONGLAND	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	Longland flour	Longland Flour	vanilla_plants/objects/plant_standard.txt:471
+PLANT	GRASS_LONGLAND	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:477
+PLANT	HERB_VALLEY	EXTRACT	PLANT_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen golden salve	Frozen Golden Salve	vanilla_plants/objects/plant_standard.txt:499
+PLANT	HERB_VALLEY	EXTRACT	PLANT_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:505
+PLANT	WEED_RAT	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen sewer brew	Frozen Sewer Brew	vanilla_plants/objects/plant_standard.txt:526
+PLANT	WEED_RAT	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:534
+PLANT	BERRIES_FISHER	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen fisher berry wine	Frozen Fisher Berry Wine	vanilla_plants/objects/plant_standard.txt:559
+PLANT	BERRIES_FISHER	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:567
+PLANT	REED_ROPE	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen river spirits	Frozen River Spirits	vanilla_plants/objects/plant_standard.txt:588
+PLANT	REED_ROPE	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:596
+PLANT	REED_ROPE	THREAD	THREAD_PLANT_TEMPLATE	STATE_NAME_ADJ	SOLID	rope reed	Rope Reed	vanilla_plants/objects/plant_standard.txt:604
+PLANT	REED_ROPE	THREAD	THREAD_PLANT_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:607
+PLANT	MUSHROOM_CUP_DIMPLE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	dimple dye	Dimple Dye	vanilla_plants/objects/plant_standard.txt:626
+PLANT	MUSHROOM_CUP_DIMPLE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:631
+PLANT	WEED_BLADE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	emerald dye	Emerald Dye	vanilla_plants/objects/plant_standard.txt:659
+PLANT	WEED_BLADE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:664
+PLANT	ROOT_HIDE	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	redroot dye	Redroot Dye	vanilla_plants/objects/plant_standard.txt:684
+PLANT	ROOT_HIDE	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:689
+PLANT	SLIVER_BARB	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen gutter cruor	Frozen Gutter Cruor	vanilla_plants/objects/plant_standard.txt:710
+PLANT	SLIVER_BARB	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:718
+PLANT	SLIVER_BARB	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	sliver dye	Sliver Dye	vanilla_plants/objects/plant_standard.txt:721
+PLANT	SLIVER_BARB	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:726
+PLANT	BERRY_SUN	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen sunshine	Frozen Sunshine	vanilla_plants/objects/plant_standard.txt:751
+PLANT	BERRY_SUN	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:759
+PLANT	VINE_WHIP	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen whip wine	Frozen Whip Wine	vanilla_plants/objects/plant_standard.txt:780
+PLANT	VINE_WHIP	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:788
+PLANT	VINE_WHIP	MILL	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	whip vine flour	Whip Vine Flour	vanilla_plants/objects/plant_standard.txt:791
+PLANT	VINE_WHIP	MILL	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:797
+PLANT	MANGROVE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	mangrove	Mangrove	vanilla_plants/objects/plant_standard.txt:815
+PLANT	MANGROVE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:817
+PLANT	MANGROVE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	mangrove bark dye	Mangrove Bark Dye	vanilla_plants/objects/plant_standard.txt:888
+PLANT	MANGROVE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:893
+PLANT	MANGROVE	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	mangrove leaf dye	Mangrove Leaf Dye	vanilla_plants/objects/plant_standard.txt:895
+PLANT	MANGROVE	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:900
+PLANT	SAGUARO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	saguaro rib wood	Saguaro Rib Wood	vanilla_plants/objects/plant_standard.txt:908
+PLANT	SAGUARO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:910
+PLANT	PINE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	pine	Pine	vanilla_plants/objects/plant_standard.txt:965
+PLANT	PINE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:967
+PLANT	PINE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	pine bark dye	Pine Bark Dye	vanilla_plants/objects/plant_standard.txt:1020
+PLANT	PINE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1025
+PLANT	CEDAR	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	cedar	Cedar	vanilla_plants/objects/plant_standard.txt:1032
+PLANT	CEDAR	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1034
+PLANT	OAK	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	oak	Oak	vanilla_plants/objects/plant_standard.txt:1088
+PLANT	OAK	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1090
+PLANT	OAK	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	oak bark dye	Oak Bark Dye	vanilla_plants/objects/plant_standard.txt:1155
+PLANT	OAK	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1160
+PLANT	MAHOGANY	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	mahogany	Mahogany	vanilla_plants/objects/plant_standard.txt:1167
+PLANT	MAHOGANY	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1169
+PLANT	MAHOGANY	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	mahogany bark dye	Mahogany Bark Dye	vanilla_plants/objects/plant_standard.txt:1223
+PLANT	MAHOGANY	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1228
+PLANT	ACACIA	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	acacia	Acacia	vanilla_plants/objects/plant_standard.txt:1235
+PLANT	ACACIA	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1237
+PLANT	ACACIA	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	acacia bark dye	Acacia Bark Dye	vanilla_plants/objects/plant_standard.txt:1298
+PLANT	ACACIA	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1303
+PLANT	KAPOK	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	kapok	Kapok	vanilla_plants/objects/plant_standard.txt:1310
+PLANT	KAPOK	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1312
+PLANT	MAPLE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	maple	Maple	vanilla_plants/objects/plant_standard.txt:1372
+PLANT	MAPLE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1374
+PLANT	MAPLE	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	maple bark dye	Maple Bark Dye	vanilla_plants/objects/plant_standard.txt:1434
+PLANT	MAPLE	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1439
+PLANT	WILLOW	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	willow	Willow	vanilla_plants/objects/plant_standard.txt:1446
+PLANT	WILLOW	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1448
+PLANT	WILLOW	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	willow bark dye	Willow Bark Dye	vanilla_plants/objects/plant_standard.txt:1518
+PLANT	WILLOW	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1523
+PLANT	WILLOW	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	willow leaf dye	Willow Leaf Dye	vanilla_plants/objects/plant_standard.txt:1525
+PLANT	WILLOW	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1530
+PLANT	TOWER_CAP	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	tower-cap	Tower-cap	vanilla_plants/objects/plant_standard.txt:1538
+PLANT	TOWER_CAP	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1540
+PLANT	BLACK_CAP	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	black-cap	Black-cap	vanilla_plants/objects/plant_standard.txt:1568
+PLANT	BLACK_CAP	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1570
+PLANT	NETHER_CAP	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	nether-cap	Nether-cap	vanilla_plants/objects/plant_standard.txt:1598
+PLANT	NETHER_CAP	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1600
+PLANT	GOBLIN_CAP	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	goblin-cap	Goblin-cap	vanilla_plants/objects/plant_standard.txt:1629
+PLANT	GOBLIN_CAP	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1631
+PLANT	FUNGIWOOD	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	fungiwood	Fungiwood	vanilla_plants/objects/plant_standard.txt:1659
+PLANT	FUNGIWOOD	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1661
+PLANT	TUNNEL_TUBE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	tunnel tube	Tunnel Tube	vanilla_plants/objects/plant_standard.txt:1690
+PLANT	TUNNEL_TUBE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1692
+PLANT	SPORE_TREE	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	spore tree	Spore Tree	vanilla_plants/objects/plant_standard.txt:1720
+PLANT	SPORE_TREE	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1722
+PLANT	BLOOD_THORN	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	blood thorn	Blood Thorn	vanilla_plants/objects/plant_standard.txt:1752
+PLANT	BLOOD_THORN	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1754
+PLANT	GLUMPRONG	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	glumprong	Glumprong	vanilla_plants/objects/plant_standard.txt:1787
+PLANT	GLUMPRONG	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1790
+PLANT	FEATHER	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	feather wood	Feather Wood	vanilla_plants/objects/plant_standard.txt:1816
+PLANT	FEATHER	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1819
+PLANT	HIGHWOOD	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	highwood	Highwood	vanilla_plants/objects/plant_standard.txt:1872
+PLANT	HIGHWOOD	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1874
+PLANT	LARCH	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	larch	Larch	vanilla_plants/objects/plant_standard.txt:1919
+PLANT	LARCH	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1921
+PLANT	LARCH	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	larch bark dye	Larch Bark Dye	vanilla_plants/objects/plant_standard.txt:1973
+PLANT	LARCH	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1978
+PLANT	CHESTNUT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	chestnut	Chestnut	vanilla_plants/objects/plant_standard.txt:1985
+PLANT	CHESTNUT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:1987
+PLANT	CHESTNUT	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chestnut bark dye	Chestnut Bark Dye	vanilla_plants/objects/plant_standard.txt:2062
+PLANT	CHESTNUT	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2067
+PLANT	CHESTNUT	LEAF_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chestnut leaf dye	Chestnut Leaf Dye	vanilla_plants/objects/plant_standard.txt:2069
+PLANT	CHESTNUT	LEAF_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2074
+PLANT	CHESTNUT	HULL_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	chestnut hull dye	Chestnut Hull Dye	vanilla_plants/objects/plant_standard.txt:2076
+PLANT	CHESTNUT	HULL_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2081
+PLANT	ALDER	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	alder	Alder	vanilla_plants/objects/plant_standard.txt:2089
+PLANT	ALDER	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2091
+PLANT	ALDER	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	alder bark dye	Alder Bark Dye	vanilla_plants/objects/plant_standard.txt:2150
+PLANT	ALDER	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2155
+PLANT	ALDER	CONE_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	alder cone dye	Alder Cone Dye	vanilla_plants/objects/plant_standard.txt:2157
+PLANT	ALDER	CONE_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2162
+PLANT	BIRCH	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	birch	Birch	vanilla_plants/objects/plant_standard.txt:2170
+PLANT	BIRCH	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2172
+PLANT	BIRCH	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	birch bark dye	Birch Bark Dye	vanilla_plants/objects/plant_standard.txt:2226
+PLANT	BIRCH	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2231
+PLANT	ASH	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	ash	Ash	vanilla_plants/objects/plant_standard.txt:2238
+PLANT	ASH	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2240
+PLANT	ASH	BARK_DYE	PLANT_POWDER_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	ash bark dye	Ash Bark Dye	vanilla_plants/objects/plant_standard.txt:2298
+PLANT	ASH	BARK_DYE	PLANT_POWDER_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2303
+PLANT	CANDLENUT	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	candlenut	Candlenut	vanilla_plants/objects/plant_standard.txt:2310
+PLANT	CANDLENUT	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2312
+PLANT	MANGO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	mango wood	Mango Wood	vanilla_plants/objects/plant_standard.txt:2376
+PLANT	MANGO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2378
+PLANT	MANGO	DRINK	PLANT_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen mango wine	Frozen Mango Wine	vanilla_plants/objects/plant_standard.txt:2399
+PLANT	MANGO	DRINK	PLANT_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2407
+PLANT	RUBBER	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	rubber wood	Rubber Wood	vanilla_plants/objects/plant_standard.txt:2459
+PLANT	RUBBER	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2461
+PLANT	CACAO	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	cacao wood	Cacao Wood	vanilla_plants/objects/plant_standard.txt:2500
+PLANT	CACAO	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2502
+PLANT	PALM	WOOD	WOOD_TEMPLATE	STATE_NAME	ALL_SOLID	coconut palm	Coconut Palm	vanilla_plants/objects/plant_standard.txt:2565
+PLANT	PALM	WOOD	WOOD_TEMPLATE	PREFIX	NONE			vanilla_plants/objects/plant_standard.txt:2567
+CREATURE	BARK_SCORPION	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen bark scorpion venom	Frozen Bark Scorpion Venom	vanilla_creatures/objects/creature_bug_slug_new.txt:361
+CREATURE	BARK_SCORPION	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_bug_slug_new.txt:367
+CREATURE	SPIDER_BROWN_RECLUSE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen brown recluse spider venom	Frozen Brown Recluse Spider Venom	vanilla_creatures/objects/creature_bug_slug_new.txt:1433
+CREATURE	SPIDER_BROWN_RECLUSE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_bug_slug_new.txt:1439
+CREATURE	GILA_MONSTER	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen gila monster venom	Frozen Gila Monster Venom	vanilla_creatures/objects/creature_desert_new.txt:341
+CREATURE	GILA_MONSTER	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_desert_new.txt:347
+CREATURE	DONKEY	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen donkey's milk	Frozen Donkey's Milk	vanilla_creatures/objects/creature_domestic.txt:447
+CREATURE	DONKEY	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:453
+CREATURE	DONKEY	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	donkey cheese	Donkey Cheese	vanilla_creatures/objects/creature_domestic.txt:456
+CREATURE	DONKEY	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:464
+CREATURE	HORSE	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen horse's milk	Frozen Horse's Milk	vanilla_creatures/objects/creature_domestic.txt:565
+CREATURE	HORSE	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:571
+CREATURE	HORSE	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	horse cheese	Horse Cheese	vanilla_creatures/objects/creature_domestic.txt:574
+CREATURE	HORSE	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:582
+CREATURE	COW	PARCHMENT		STATE_NAME	ALL_SOLID	vellum	Vellum	vanilla_creatures/objects/creature_domestic.txt:622
+CREATURE	COW	PARCHMENT		PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:624
+CREATURE	COW	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen cow's milk	Frozen Cow's Milk	vanilla_creatures/objects/creature_domestic.txt:692
+CREATURE	COW	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:698
+CREATURE	COW	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	cow cheese	Cow Cheese	vanilla_creatures/objects/creature_domestic.txt:701
+CREATURE	COW	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:709
+CREATURE	SHEEP	HAIR		STATE_NAME	ALL_SOLID	wool	Wool	vanilla_creatures/objects/creature_domestic.txt:750
+CREATURE	SHEEP	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen sheep's milk	Frozen Sheep's Milk	vanilla_creatures/objects/creature_domestic.txt:831
+CREATURE	SHEEP	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:837
+CREATURE	SHEEP	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	sheep cheese	Sheep Cheese	vanilla_creatures/objects/creature_domestic.txt:840
+CREATURE	SHEEP	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:848
+CREATURE	PIG	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen pig's milk	Frozen Pig's Milk	vanilla_creatures/objects/creature_domestic.txt:951
+CREATURE	PIG	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:957
+CREATURE	PIG	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	pig cheese	Pig Cheese	vanilla_creatures/objects/creature_domestic.txt:960
+CREATURE	PIG	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:968
+CREATURE	GOAT	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen goat's milk	Frozen Goat's Milk	vanilla_creatures/objects/creature_domestic.txt:1078
+CREATURE	GOAT	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1084
+CREATURE	GOAT	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	goat cheese	Goat Cheese	vanilla_creatures/objects/creature_domestic.txt:1087
+CREATURE	GOAT	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1095
+CREATURE	WATER_BUFFALO	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen water buffalo's milk	Frozen Water Buffalo's Milk	vanilla_creatures/objects/creature_domestic.txt:1496
+CREATURE	WATER_BUFFALO	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1502
+CREATURE	WATER_BUFFALO	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	water buffalo cheese	Water Buffalo Cheese	vanilla_creatures/objects/creature_domestic.txt:1505
+CREATURE	WATER_BUFFALO	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1513
+CREATURE	REINDEER	HORN	HORN_TEMPLATE	STATE_NAME	ALL_SOLID	antler	Antler	vanilla_creatures/objects/creature_domestic.txt:1551
+CREATURE	REINDEER	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen reindeer's milk	Frozen Reindeer's Milk	vanilla_creatures/objects/creature_domestic.txt:1627
+CREATURE	REINDEER	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1633
+CREATURE	REINDEER	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	reindeer cheese	Reindeer Cheese	vanilla_creatures/objects/creature_domestic.txt:1636
+CREATURE	REINDEER	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1644
+CREATURE	YAK	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen yak's milk	Frozen Yak's Milk	vanilla_creatures/objects/creature_domestic.txt:1846
+CREATURE	YAK	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1852
+CREATURE	YAK	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	yak cheese	Yak Cheese	vanilla_creatures/objects/creature_domestic.txt:1855
+CREATURE	YAK	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1863
+CREATURE	LLAMA	HAIR		STATE_NAME	ALL_SOLID	wool	Wool	vanilla_creatures/objects/creature_domestic.txt:1899
+CREATURE	LLAMA	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen llama's milk	Frozen Llama's Milk	vanilla_creatures/objects/creature_domestic.txt:1970
+CREATURE	LLAMA	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1976
+CREATURE	LLAMA	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	llama cheese	Llama Cheese	vanilla_creatures/objects/creature_domestic.txt:1979
+CREATURE	LLAMA	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:1987
+CREATURE	ALPACA	HAIR		STATE_NAME	ALL_SOLID	wool	Wool	vanilla_creatures/objects/creature_domestic.txt:2029
+CREATURE	ALPACA	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen alpaca's milk	Frozen Alpaca's Milk	vanilla_creatures/objects/creature_domestic.txt:2098
+CREATURE	ALPACA	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:2104
+CREATURE	ALPACA	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	alpaca cheese	Alpaca Cheese	vanilla_creatures/objects/creature_domestic.txt:2107
+CREATURE	ALPACA	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_domestic.txt:2115
+CREATURE	HONEY_BEE	WAX	WAX_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	honey bee wax	Honey Bee Wax	vanilla_creatures/objects/creature_insects.txt:742
+CREATURE	HONEY_BEE	WAX	WAX_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:748
+CREATURE	HONEY_BEE	ROYAL_JELLY	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen honey bee royal jelly	Frozen Honey Bee Royal Jelly	vanilla_creatures/objects/creature_insects.txt:752
+CREATURE	HONEY_BEE	ROYAL_JELLY	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:757
+CREATURE	HONEY_BEE	HONEY	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen honey bee honey	Frozen Honey Bee Honey	vanilla_creatures/objects/creature_insects.txt:762
+CREATURE	HONEY_BEE	HONEY	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:767
+CREATURE	HONEY_BEE	MEAD	CREATURE_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen mead	Frozen Mead	vanilla_creatures/objects/creature_insects.txt:773
+CREATURE	HONEY_BEE	MEAD	CREATURE_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:777
+CREATURE	HONEY_BEE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen honey bee venom	Frozen Honey Bee Venom	vanilla_creatures/objects/creature_insects.txt:779
+CREATURE	HONEY_BEE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:785
+CREATURE	BUMBLEBEE	WAX	WAX_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	bumblebee wax	Bumblebee Wax	vanilla_creatures/objects/creature_insects.txt:863
+CREATURE	BUMBLEBEE	WAX	WAX_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:869
+CREATURE	BUMBLEBEE	ROYAL_JELLY	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen bumblebee royal jelly	Frozen Bumblebee Royal Jelly	vanilla_creatures/objects/creature_insects.txt:872
+CREATURE	BUMBLEBEE	ROYAL_JELLY	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:877
+CREATURE	BUMBLEBEE	HONEY	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen bumblebee honey	Frozen Bumblebee Honey	vanilla_creatures/objects/creature_insects.txt:882
+CREATURE	BUMBLEBEE	HONEY	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:887
+CREATURE	BUMBLEBEE	MEAD	CREATURE_ALCOHOL_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen bumblebee mead	Frozen Bumblebee Mead	vanilla_creatures/objects/creature_insects.txt:893
+CREATURE	BUMBLEBEE	MEAD	CREATURE_ALCOHOL_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:897
+CREATURE	BUMBLEBEE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen bumblebee venom	Frozen Bumblebee Venom	vanilla_creatures/objects/creature_insects.txt:899
+CREATURE	BUMBLEBEE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_insects.txt:905
+CREATURE	WALRUS	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_large_ocean.txt:25
+CREATURE	NARWHAL	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_large_ocean.txt:2877
+CREATURE	HIPPO	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_large_riverlake.txt:29
+CREATURE	PLATYPUS	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen platypus venom	Frozen Platypus Venom	vanilla_creatures/objects/creature_large_riverlake.txt:551
+CREATURE	PLATYPUS	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_large_riverlake.txt:557
+CREATURE	DEER	HORN	HORN_TEMPLATE	STATE_NAME	ALL_SOLID	antler	Antler	vanilla_creatures/objects/creature_large_temperate.txt:385
+CREATURE	MOOSE	HORN	HORN_TEMPLATE	STATE_NAME	ALL_SOLID	antler	Antler	vanilla_creatures/objects/creature_large_temperate.txt:2334
+CREATURE	ELEPHANT	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_large_tropical.txt:39
+CREATURE	WARTHOG	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_large_tropical.txt:197
+CREATURE	CAMEL_1_HUMP	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen one-humped camel's milk	Frozen One-humped Camel's Milk	vanilla_creatures/objects/creature_large_tropical.txt:2666
+CREATURE	CAMEL_1_HUMP	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_large_tropical.txt:2672
+CREATURE	CAMEL_1_HUMP	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	one-humped camel cheese	One-humped Camel Cheese	vanilla_creatures/objects/creature_large_tropical.txt:2675
+CREATURE	CAMEL_1_HUMP	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_large_tropical.txt:2683
+CREATURE	CAMEL_2_HUMP	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen two-humped camel's milk	Frozen Two-humped Camel's Milk	vanilla_creatures/objects/creature_large_tropical.txt:2857
+CREATURE	CAMEL_2_HUMP	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_large_tropical.txt:2863
+CREATURE	CAMEL_2_HUMP	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	two-humped camel cheese	Two-humped Camel Cheese	vanilla_creatures/objects/creature_large_tropical.txt:2866
+CREATURE	CAMEL_2_HUMP	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_large_tropical.txt:2874
+CREATURE	ELK	HORN	HORN_TEMPLATE	STATE_NAME	ALL_SOLID	antler	Antler	vanilla_creatures/objects/creature_large_tundra.txt:195
+CREATURE	CRUNDLE	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_next_underground.txt:533
+CREATURE	FLESH_BALL	MUSCLE	MUSCLE_TEMPLATE	STATE_NAME	ALL_SOLID	flesh	Flesh	vanilla_creatures/objects/creature_next_underground.txt:721
+CREATURE	ELK_BIRD	HORN	HORN_TEMPLATE	STATE_NAME	ALL_SOLID	antler	Antler	vanilla_creatures/objects/creature_next_underground.txt:776
+CREATURE	HELMET_SNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen helmet snake venom	Frozen Helmet Snake Venom	vanilla_creatures/objects/creature_next_underground.txt:908
+CREATURE	HELMET_SNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_next_underground.txt:914
+CREATURE	BLOOD_MAN	BLOOD	BLOOD_TEMPLATE	STATE_NAME	ALL_SOLID	frozen corrupted blood	Frozen Corrupted Blood	vanilla_creatures/objects/creature_next_underground.txt:1346
+CREATURE	BLOOD_MAN	BLOOD	BLOOD_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_next_underground.txt:1352
+CREATURE	GORLAK	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_next_underground.txt:2205
+CREATURE	CAVE_FLOATER	POD_JUICE	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen cave floater juice	Frozen Cave Floater Juice	vanilla_creatures/objects/creature_next_underground.txt:2342
+CREATURE	CAVE_FLOATER	POD_JUICE	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_next_underground.txt:2350
+CREATURE	PLUMP_HELMET_MAN	PH_TISSUE	STRUCTURAL_PLANT_TEMPLATE	STATE_NAME	ALL_SOLID	plump helmet man tissue	Plump Helmet Man Tissue	vanilla_creatures/objects/creature_next_underground.txt:2435
+CREATURE	PLUMP_HELMET_MAN	PH_TISSUE	STRUCTURAL_PLANT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_next_underground.txt:2441
+CREATURE	CAVE_BLOB	FLUID	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen cave blob fluid	Frozen Cave Blob Fluid	vanilla_creatures/objects/creature_next_underground.txt:2524
+CREATURE	CAVE_BLOB	FLUID	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen cave blob fluid	Frozen Cave Blob Fluid	vanilla_creatures/objects/creature_next_underground.txt:2525
+CREATURE	CAVE_BLOB	FLUID	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_next_underground.txt:2531
+CREATURE	OCTOPUS	INK	INK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen octopus ink	Frozen Octopus Ink	vanilla_creatures/objects/creature_ocean_new.txt:53
+CREATURE	OCTOPUS	INK	INK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_ocean_new.txt:59
+CREATURE	CUTTLEFISH	INK	INK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen cuttlefish ink	Frozen Cuttlefish Ink	vanilla_creatures/objects/creature_ocean_new.txt:461
+CREATURE	CUTTLEFISH	INK	INK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_ocean_new.txt:467
+CREATURE	MOGHOPPER	MOG_JUICE	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen mog juice	Frozen Mog Juice	vanilla_creatures/objects/creature_other.txt:118
+CREATURE	MOGHOPPER	MOG_JUICE	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_other.txt:125
+CREATURE	WAMBLER_FLUFFY	HAIR	HAIR_TEMPLATE	STATE_NAME	ALL_SOLID	fluff	Fluff	vanilla_creatures/objects/creature_other.txt:259
+CREATURE	WAMBLER_FLUFFY	FAT	FAT_TEMPLATE	STATE_NAME	ALL_SOLID	pudge	Pudge	vanilla_creatures/objects/creature_other.txt:272
+CREATURE	SPIDER_PHANTOM	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen phantom spider venom	Frozen Phantom Spider Venom	vanilla_creatures/objects/creature_other.txt:468
+CREATURE	SPIDER_PHANTOM	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_other.txt:474
+CREATURE	HEDGEHOG	SPINE	NAIL_TEMPLATE	STATE_NAME	ALL_SOLID	spine	Spine	vanilla_creatures/objects/creature_small_mammal_new.txt:171
+CREATURE	SQUID	INK	INK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen squid ink	Frozen Squid Ink	vanilla_creatures/objects/creature_small_ocean.txt:1469
+CREATURE	SQUID	INK	INK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_small_ocean.txt:1475
+CREATURE	TROLL	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_standard.txt:1744
+CREATURE	TROLL	HAIR		STATE_NAME	ALL_SOLID	fur	Fur	vanilla_creatures/objects/creature_standard.txt:1747
+CREATURE	SPIDER_CAVE_GIANT	POISON	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen giant cave spider venom	Frozen Giant Cave Spider Venom	vanilla_creatures/objects/creature_subterranean.txt:1067
+CREATURE	SPIDER_CAVE_GIANT	POISON	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1073
+CREATURE	SPIDER_CAVE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen cave spider venom	Frozen Cave Spider Venom	vanilla_creatures/objects/creature_subterranean.txt:1139
+CREATURE	SPIDER_CAVE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1145
+CREATURE	SNAKE_FIRE	VENOM	FLAME_TEMPLATE	STATE_NAME	ALL	liquid fire	Liquid Fire	vanilla_creatures/objects/creature_subterranean.txt:1364
+CREATURE	SNAKE_FIRE	VENOM	FLAME_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1366
+CREATURE	MAGGOT_PURRING	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen dwarven milk	Frozen Dwarven Milk	vanilla_creatures/objects/creature_subterranean.txt:1644
+CREATURE	MAGGOT_PURRING	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1650
+CREATURE	MAGGOT_PURRING	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	dwarven cheese	Dwarven Cheese	vanilla_creatures/objects/creature_subterranean.txt:1654
+CREATURE	MAGGOT_PURRING	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1662
+CREATURE	ELEMENTMAN_IRON	GAS	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen iron man gas	Frozen Iron Man Gas	vanilla_creatures/objects/creature_subterranean.txt:1848
+CREATURE	ELEMENTMAN_IRON	GAS	CREATURE_EXTRACT_TEMPLATE	STATE_NAME_ADJ	ALL_SOLID	frozen iron man gas	Frozen Iron Man Gas	vanilla_creatures/objects/creature_subterranean.txt:1849
+CREATURE	ELEMENTMAN_IRON	GAS	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:1857
+CREATURE	SERPENT_MAN	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen serpent man venom	Frozen Serpent Man Venom	vanilla_creatures/objects/creature_subterranean.txt:2473
+CREATURE	SERPENT_MAN	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_subterranean.txt:2479
+CREATURE	WILD_BOAR	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures/objects/creature_temperate_new.txt:36
+CREATURE	KANGAROO	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen kangaroo's milk	Frozen Kangaroo's Milk	vanilla_creatures/objects/creature_temperate_new.txt:429
+CREATURE	KANGAROO	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_temperate_new.txt:435
+CREATURE	KANGAROO	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	kangaroo cheese	Kangaroo Cheese	vanilla_creatures/objects/creature_temperate_new.txt:438
+CREATURE	KANGAROO	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_temperate_new.txt:446
+CREATURE	ADDER	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen adder venom	Frozen Adder Venom	vanilla_creatures/objects/creature_temperate_new.txt:739
+CREATURE	ADDER	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_temperate_new.txt:745
+CREATURE	ECHIDNA	SPINE	NAIL_TEMPLATE	STATE_NAME	ALL_SOLID	spine	Spine	vanilla_creatures/objects/creature_temperate_new.txt:912
+CREATURE	PORCUPINE	SPINE	NAIL_TEMPLATE	STATE_NAME	ALL_SOLID	spine	Spine	vanilla_creatures/objects/creature_temperate_new.txt:1073
+CREATURE	RATTLESNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen rattlesnake venom	Frozen Rattlesnake Venom	vanilla_creatures/objects/creature_temperate_new.txt:2139
+CREATURE	RATTLESNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_temperate_new.txt:2145
+CREATURE	COPPERHEAD_SNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen copperhead snake venom	Frozen Copperhead Snake Venom	vanilla_creatures/objects/creature_temperate_new.txt:2482
+CREATURE	COPPERHEAD_SNAKE	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_temperate_new.txt:2488
+CREATURE	KING_COBRA	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen king cobra venom	Frozen King Cobra Venom	vanilla_creatures/objects/creature_tropical_new.txt:651
+CREATURE	KING_COBRA	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_tropical_new.txt:657
+CREATURE	BLACK_MAMBA	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen black mamba venom	Frozen Black Mamba Venom	vanilla_creatures/objects/creature_tropical_new.txt:1764
+CREATURE	BLACK_MAMBA	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_tropical_new.txt:1770
+CREATURE	BUSHMASTER	VENOM	CREATURE_EXTRACT_TEMPLATE	STATE_NAME	ALL_SOLID	frozen bushmaster venom	Frozen Bushmaster Venom	vanilla_creatures/objects/creature_tropical_new.txt:2262
+CREATURE	BUSHMASTER	VENOM	CREATURE_EXTRACT_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_tropical_new.txt:2268
+CREATURE	TAPIR	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen tapir's milk	Frozen Tapir's Milk	vanilla_creatures/objects/creature_tropical_new.txt:2632
+CREATURE	TAPIR	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_tropical_new.txt:2638
+CREATURE	TAPIR	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	tapir cheese	Tapir Cheese	vanilla_creatures/objects/creature_tropical_new.txt:2641
+CREATURE	TAPIR	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures/objects/creature_tropical_new.txt:2649
+CREATURE	CAMBRIAN_HALLUCIGENIA	SPINE	CHITIN_TEMPLATE	STATE_NAME	ALL_SOLID	spine	Spine	vanilla_creatures_extinct/objects/creature_cambrian.txt:39
+CREATURE	CAMBRIAN_WIWAXIA	SPINE	CHITIN_TEMPLATE	STATE_NAME	ALL_SOLID	spine	Spine	vanilla_creatures_extinct/objects/creature_cambrian.txt:504
+CREATURE	CENOZOIC_DEINOTHERIUM	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures_extinct/objects/creature_cenozoic.txt:34
+CREATURE	CENOZOIC_MAMMOTH_PYGMY	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures_extinct/objects/creature_cenozoic.txt:285
+CREATURE	CENOZOIC_RHINOCEROS_WOOLLY	HAIR		STATE_NAME	ALL_SOLID	wool	Wool	vanilla_creatures_extinct/objects/creature_cenozoic.txt:774
+CREATURE	CENOZOIC_MIOHIPPUS	MILK	MILK_TEMPLATE	STATE_NAME	ALL_SOLID	frozen miohippus's milk	Frozen Miohippus's Milk	vanilla_creatures_extinct/objects/creature_cenozoic.txt:963
+CREATURE	CENOZOIC_MIOHIPPUS	MILK	MILK_TEMPLATE	PREFIX	NONE			vanilla_creatures_extinct/objects/creature_cenozoic.txt:969
+CREATURE	CENOZOIC_MIOHIPPUS	CHEESE	CREATURE_CHEESE_TEMPLATE	STATE_NAME	SOLID	miohippus cheese	Miohippus Cheese	vanilla_creatures_extinct/objects/creature_cenozoic.txt:972
+CREATURE	CENOZOIC_MIOHIPPUS	CHEESE	CREATURE_CHEESE_TEMPLATE	PREFIX	NONE			vanilla_creatures_extinct/objects/creature_cenozoic.txt:980
+CREATURE	CENOZOIC_MAMMOTH_WOOLLY	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures_extinct/objects/creature_cenozoic.txt:1169
+CREATURE	CENOZOIC_MAMMOTH_WOOLLY	HAIR		STATE_NAME	ALL_SOLID	wool	Wool	vanilla_creatures_extinct/objects/creature_cenozoic.txt:1172
+CREATURE	CENOZOIC_PLATYBELODON	IVORY	TOOTH_TEMPLATE	STATE_NAME	ALL_SOLID	ivory	Ivory	vanilla_creatures_extinct/objects/creature_cenozoic.txt:2154

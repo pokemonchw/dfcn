@@ -1,0 +1,4113 @@
+token	word_id	number	raw	inserted	project_zh	source_line	choice_given_word_nominal
+NOUN	ABBEY	singular	abbey	Abbey	修道院	6	1/2
+NOUN	ABBEY	plural	abbeys	Abbeys	修道院	6	1/2
+ADJ	ACE		ace	Ace	一流	20	1
+NOUN	ACE	singular	ace	Ace	王牌	14	1/2
+NOUN	ACE	plural	aces	Aces	王牌	14	1/2
+NOUN	ACT	singular	act	Act	行动	26	1/2
+NOUN	ACT	plural	acts	Acts	行动	26	1/2
+NOUN	AGE	singular	age	Age	年龄	41	1/2
+NOUN	AGE	plural	ages	Ages	年龄	41	1/2
+ADJ	AGELESS		ageless	Ageless	不老	54	1
+NOUN	ALE	singular	ale	Ale	艾尔啤酒	58	1/2
+NOUN	ALE	plural	ales	Ales	艾尔啤酒	58	1/2
+ADJ	ANCIENT		ancient	Ancient	古老	74	1
+NOUN	ANCIENT	singular	ancient	Ancient	古人	69	1/2
+NOUN	ANCIENT	plural	ancients	Ancients	古人	69	1/2
+ADJ	ANGEL		angelic	Angelic	天使	85	1
+NOUN	ANGEL	singular	angel	Angel	天使	79	1/2
+NOUN	ANGEL	plural	angels	Angels	天使	79	1/2
+ADJ	ANGER		angry	Angry	愤怒	96	1
+NOUN	ANGER	singular	anger	Anger	愤怒	89	1/2
+NOUN	ANGER	plural	angers	Angers	愤怒	89	1/2
+NOUN	ANIMAL	singular	animal	Animal	动物	102	1/2
+NOUN	ANIMAL	plural	animals	Animals	动物	102	1/2
+NOUN	APE	singular	ape	Ape	无尾猿	108	1/2
+NOUN	APE	plural	apes	Apes	无尾猿	108	1/2
+NOUN	APPLE	singular	apple	Apple	苹果	118	1/2
+NOUN	APPLE	plural	apples	Apples	苹果	118	1/2
+NOUN	ARM	singular	arm	Arm	手臂	133	1/2
+NOUN	ARM	plural	arms	Arms	手臂	133	1/2
+ADJ	ARMOR		armored	Armored	装甲	146	1
+NOUN	ARMOR	singular	armor	Armor	盔甲	139	1/2
+NOUN	ARMOR	plural	armors	Armors	盔甲	139	1/2
+NOUN	ARROW	singular	arrow	Arrow	箭	151	1/2
+NOUN	ARROW	plural	arrows	Arrows	箭	151	1/2
+ADJ	ARTIFICE		artificial	Artificial	人工	164	1
+NOUN	ARTIFICE	singular	artifice	Artifice	技艺	159	1/2
+NOUN	ARTIFICE	plural	artifices	Artifices	技艺	159	1/2
+ADJ	ASH		ashen	Ashen	灰烬	176	1
+NOUN	ASH	singular	ash	Ash	灰烬	168	1/2
+NOUN	ASH	plural	ashes	Ashes	灰烬	168	1/2
+NOUN	AUNT	singular	aunt	Aunt	阿姨	182	1/2
+NOUN	AUNT	plural	aunts	Aunts	阿姨	182	1/2
+NOUN	AURA	singular	aura	Aura	气场	191	1/2
+NOUN	AURA	plural	auras	Auras	气场	191	1/2
+ADJ	AUTUMN		autumnal	Autumnal	秋	206	1
+NOUN	AUTUMN	singular	autumn	Autumn	秋天	200	1/2
+NOUN	AUTUMN	plural	autumns	Autumns	秋天	200	1/2
+ADJ	AWE-INSPIRING		awe-inspiring	Awe-inspiring	撼人	211	1
+NOUN	AXE	singular	axe	Axe	斧	215	1/2
+NOUN	AXE	plural	axes	Axes	斧	215	1/2
+NOUN	BACK	singular	back	Back	背部	224	1/2
+NOUN	BACK	plural	backs	Backs	背部	224	1/2
+ADJ	BAD		bad	Bad	坏	229	1
+ADJ	BALD		bald	Bald	秃头	240	1
+NOUN	BALD	singular	baldness	Baldness	光秃	235	1/2
+NOUN	BALD	plural	baldnesses	Baldnesses	光秃	235	1/2
+NOUN	BAKE	singular	baker	Baker	面包师	247	1/2
+NOUN	BAKE	plural	bakers	Bakers	面包师	247	1/2
+NOUN	BALL	singular	ball	Ball	球	260	1/2
+NOUN	BALL	plural	balls	Balls	球	260	1/2
+NOUN	BANE	singular	bane	Bane	祸根	270	1/2
+NOUN	BANE	plural	banes	Banes	祸根	270	1/2
+NOUN	BAR	singular	bar	Bar	条	279	1/2
+NOUN	BAR	plural	bars	Bars	条	279	1/2
+NOUN	BARB	singular	barb	Barb	倒钩	289	1/2
+NOUN	BARB	plural	barbs	Barbs	倒钩	289	1/2
+NOUN	BATH	singular	bath	Bath	沐浴	299	1/2
+NOUN	BATH	plural	baths	Baths	沐浴	299	1/2
+NOUN	BATTLE	singular	battle	Battle	战斗	312	1/2
+NOUN	BATTLE	plural	battles	Battles	战斗	312	1/2
+NOUN	BEAK	singular	beak	Beak	鸟嘴	323	1/2
+NOUN	BEAK	plural	beaks	Beaks	鸟嘴	323	1/2
+NOUN	BEAST	singular	beast	Beast	野兽	332	1/2
+NOUN	BEAST	plural	beasts	Beasts	野兽	332	1/2
+NOUN	BEAR	singular	bear	Bear	熊	341	1/2
+NOUN	BEAR	plural	bears	Bears	熊	341	1/2
+NOUN	BEE	singular	bee	Bee	蜜蜂	354	1/2
+NOUN	BEE	plural	bees	Bees	蜜蜂	354	1/2
+NOUN	BEER	singular	beer	Beer	啤酒	366	1/2
+NOUN	BEER	plural	beers	Beers	啤酒	366	1/2
+NOUN	BEETLE	singular	beetle	Beetle	甲虫	379	1/2
+NOUN	BEETLE	plural	beetles	Beetles	甲虫	379	1/2
+NOUN	BEGUILER	singular	beguiler	Beguiler	欺骗者	389	1/2
+NOUN	BEGUILER	plural	beguilers	Beguilers	欺骗者	389	1/2
+NOUN	BELCH	singular	belch	Belch	打嗝	399	1/2
+NOUN	BELCH	plural	belches	Belches	打嗝	399	1/2
+NOUN	BERRY	singular	berry	Berry	浆果	409	1/2
+NOUN	BERRY	plural	berries	Berries	浆果	409	1/2
+ADJ	BIG		big	Big	大	420	1
+NOUN	BILE	singular	bile	Bile	胆汁	425	1/2
+NOUN	BILE	plural	biles	Biles	胆汁	425	1/2
+NOUN	BIN	singular	bin	Bin	容器	436	1/2
+NOUN	BIN	plural	bins	Bins	容器	436	1/2
+NOUN	BIRD	singular	bird	Bird	鸟	448	1/2
+NOUN	BIRD	plural	birds	Birds	鸟	448	1/2
+ADJ	BLACK		black	Black	黑色	461	1
+NOUN	BLACK	singular	blackness	Blackness	黑	460	1/2
+NOUN	BLACK	plural	blacknesses	Blacknesses	黑	460	1/2
+NOUN	BLADE	singular	blade	Blade	刀刃	468	1/2
+NOUN	BLADE	plural	blades	Blades	刀刃	468	1/2
+NOUN	BLAZE	singular	blaze	Blaze	火焰	478	1/2
+NOUN	BLAZE	plural	blazes	Blazes	火焰	478	1/2
+ADJ	BLIND		blind	Blind	盲目	492	1
+NOUN	BLIND	singular	blindness	Blindness	盲目	491	1/2
+NOUN	BLIND	plural	blindnesses	Blindnesses	盲目	491	1/2
+NOUN	BLISTER	singular	blister	Blister	水疱	501	1/2
+NOUN	BLISTER	plural	blisters	Blisters	水疱	501	1/2
+ADJ	BLOAT		bloated	Bloated	膨胀	517	1
+NOUN	BLOAT	singular	bloat	Bloat	肿胀	511	1/2
+NOUN	BLOAT	plural	bloats	Bloats	肿胀	511	1/2
+NOUN	BLOOD	singular	blood	Blood	血	522	1/2
+NOUN	BLOOD	plural	bloods	Bloods	血	522	1/2
+ADJ	BLOODY		bloody	Bloody	血腥	532	1
+NOUN	BLOODY	singular	bloodiness	Bloodiness	残忍	531	1/2
+NOUN	BLOODY	plural	bloodinesses	Bloodinesses	残忍	531	1/2
+NOUN	BLOSSOM	singular	blossom	Blossom	花	537	1/2
+NOUN	BLOSSOM	plural	blossoms	Blossoms	花	537	1/2
+ADJ	BLUE		blue	Blue	蓝色	549	1
+NOUN	BLUE	singular	blueness	Blueness	蓝	548	1/2
+NOUN	BLUE	plural	bluenesses	Bluenesses	蓝	548	1/2
+NOUN	BOAR	singular	boar	Boar	公猪	556	1/2
+NOUN	BOAR	plural	boars	Boars	公猪	556	1/2
+NOUN	BOAT	singular	boat	Boat	船	565	1/2
+NOUN	BOAT	plural	boats	Boats	船	565	1/2
+NOUN	BODICE	singular	bodice	Bodice	紧身衣	577	1/2
+NOUN	BODICE	plural	bodices	Bodices	紧身衣	577	1/2
+NOUN	BOG	singular	bog	Bog	沼泽	586	1/2
+NOUN	BOG	plural	bogs	Bogs	沼泽	586	1/2
+NOUN	BOIL	singular	boil	Boil	疖	595	1/2
+NOUN	BOIL	plural	boils	Boils	疖	595	1/2
+ADJ	BOLD		bold	Bold	勇猛	610	1
+NOUN	BOLD	singular	boldness	Boldness	勇猛	609	1/2
+NOUN	BOLD	plural	boldnesses	Boldnesses	勇猛	609	1/2
+NOUN	BOLT	singular	bolt	Bolt	弩矢	617	1/2
+NOUN	BOLT	plural	bolts	Bolts	弩矢	617	1/2
+NOUN	BONE	singular	bone	Bone	骨头	631	1/2
+NOUN	BONE	plural	bones	Bones	骨头	631	1/2
+NOUN	BOOK	singular	book	Book	书	644	1/2
+NOUN	BOOK	plural	books	Books	书	644	1/2
+NOUN	BOOT	singular	boot	Boot	长靴	654	1/2
+NOUN	BOOT	plural	boots	Boots	长靴	654	1/2
+NOUN	BOW	singular	bow	Bow	弓	668	1/2
+NOUN	BOW	plural	bows	Bows	弓	668	1/2
+NOUN	BRAIN	singular	brain	Brain	脑	683	1/2
+NOUN	BRAIN	plural	brains	Brains	脑	683	1/2
+NOUN	BREACH	singular	breach	Breach	裂口	693	1/2
+NOUN	BREACH	plural	breaches	Breaches	裂口	693	1/2
+NOUN	BREECHES	singular	breeches	Breeches	马裤	704	1/2
+NOUN	BREECHES	plural	breeches	Breeches	马裤	704	1/2
+NOUN	BREAD	singular	bread	Bread	面包	713	1/2
+NOUN	BREAD	plural	breads	Breads	面包	713	1/2
+NOUN	BREAK	singular	breaker	Breaker	破坏者	722	1/2
+NOUN	BREAK	plural	breakers	Breakers	破坏者	722	1/2
+NOUN	BREAKFAST	singular	breakfast	Breakfast	早餐	730	1/2
+NOUN	BREAKFAST	plural	breakfasts	Breakfasts	早餐	730	1/2
+NOUN	BREATH	singular	breath	Breath	呼吸	741	1/2
+NOUN	BREATH	plural	breaths	Breaths	呼吸	741	1/2
+NOUN	BREED	singular	breed	Breed	种类	750	1/2
+NOUN	BREED	plural	breeds	Breeds	种类	750	1/2
+NOUN	BREW	singular	brew	Brew	酿造酒	759	1/2
+NOUN	BREW	plural	brews	Brews	酿造酒	759	1/2
+NOUN	BRIDE	singular	bride	Bride	新娘	766	1/2
+NOUN	BRIDE	plural	brides	Brides	新娘	766	1/2
+ADJ	BRIDLE		bridled	Bridled	戴辔	782	1
+NOUN	BRIDLE	singular	bridle	Bridle	马勒	775	1/2
+NOUN	BRIDLE	plural	bridles	Bridles	马勒	775	1/2
+ADJ	BRIGHT		bright	Bright	明亮	795	1
+NOUN	BRIGHT	singular	brightness	Brightness	光亮	788	1/2
+NOUN	BRIGHT	plural	brightnesses	Brightnesses	光亮	788	1/2
+NOUN	BRISTLE	singular	bristle	Bristle	刚毛	801	1/2
+NOUN	BRISTLE	plural	bristles	Bristles	刚毛	801	1/2
+ADJ	BRILLIANT		brilliant	Brilliant	璀璨	818	1
+NOUN	BRILLIANT	singular	brilliance	Brilliance	光辉	813	1/2
+NOUN	BRILLIANT	plural	brilliances	Brilliances	光辉	813	1/2
+NOUN	BRIM	singular	brim	Brim	边缘	822	1/2
+NOUN	BRIM	plural	brims	Brims	边缘	822	1/2
+NOUN	BROTHER	singular	brother	Brother	兄弟	836	1/2
+NOUN	BROTHER	plural	brothers	Brothers	兄弟	836	1/2
+NOUN	BRUNCH	singular	brunch	Brunch	早午餐	844	1/2
+NOUN	BRUNCH	plural	brunches	Brunches	早午餐	844	1/2
+NOUN	BUCK	singular	buck	Buck	公鹿	855	1/2
+NOUN	BUCK	plural	bucks	Bucks	公鹿	855	1/2
+NOUN	BUCKLE	singular	buckle	Buckle	皮带扣	864	1/2
+NOUN	BUCKLE	plural	buckles	Buckles	皮带扣	864	1/2
+NOUN	BUNCH	singular	bunch	Bunch	串	876	1/2
+NOUN	BUNCH	plural	bunches	Bunches	串	876	1/2
+NOUN	BURDEN	singular	burden	Burden	负担	887	1/2
+NOUN	BURDEN	plural	burdens	Burdens	负担	887	1/2
+NOUN	BURN	singular	burn	Burn	烧伤	898	1/2
+NOUN	BURN	plural	burns	Burns	烧伤	898	1/2
+NOUN	BURY	singular	burial	Burial	埋葬	910	1/2
+NOUN	BURY	plural	burials	Burials	埋葬	910	1/2
+NOUN	BUSH	singular	bush	Bush	矮树丛	921	1/2
+NOUN	BUSH	plural	bushes	Bushes	矮树丛	921	1/2
+NOUN	BUSHEL	singular	bushel	Bushel	斗	931	1/2
+NOUN	BUSHEL	plural	bushels	Bushels	斗	931	1/2
+NOUN	BUST_NOUN	singular	bust	Bust	半身像	941	1/2
+NOUN	BUST_NOUN	plural	busts	Busts	半身像	941	1/2
+NOUN	BUST_VERB	singular	buster	Buster	破坏者	950	1/2
+NOUN	BUST_VERB	plural	busters	Busters	破坏者	950	1/2
+NOUN	BUSINESS	singular	business	Business	生意	961	1/2
+NOUN	BUSINESS	plural	businesses	Businesses	生意	961	1/2
+ADJ	BUSY		busy	Busy	忙碌	975	1
+NOUN	BUSY	singular	business	Business	繁忙	969	1/2
+NOUN	BUSY	plural	business	Business	繁忙	969	1/2
+NOUN	BUTCHER	singular	butcher	Butcher	屠夫	982	1/2
+NOUN	BUTCHER	plural	butchers	Butchers	屠夫	982	1/2
+ADJ	BUTTER		buttery	Buttery	奶油	1001	1
+NOUN	BUTTER	singular	butter	Butter	奶油	991	1/2
+NOUN	BUTTER	plural	butters	Butters	奶油	991	1/2
+NOUN	BUTTERFLY	singular	butterfly	Butterfly	蝴蝶	1008	1/2
+NOUN	BUTTERFLY	plural	butterflies	Butterflies	蝴蝶	1008	1/2
+NOUN	BUTTON	singular	button	Button	钮扣	1014	1/2
+NOUN	BUTTON	plural	buttons	Buttons	钮扣	1014	1/2
+NOUN	BUZZARD	singular	buzzard	Buzzard	秃鹫	1028	1/2
+NOUN	BUZZARD	plural	buzzards	Buzzards	秃鹫	1028	1/2
+NOUN	CAD	singular	cad	Cad	恶棍	1041	1/2
+NOUN	CAD	plural	cads	Cads	恶棍	1041	1/2
+NOUN	CAGE	singular	cage	Cage	笼	1051	1/2
+NOUN	CAGE	plural	cages	Cages	笼	1051	1/2
+NOUN	CAKE	singular	cake	Cake	蛋糕	1060	1/2
+NOUN	CAKE	plural	cakes	Cakes	蛋糕	1060	1/2
+NOUN	CALL	singular	call	Call	呼叫	1072	1/2
+NOUN	CALL	plural	calls	Calls	呼叫	1072	1/2
+NOUN	CAMP	singular	camp	Camp	营地	1083	1/2
+NOUN	CAMP	plural	camps	Camps	营地	1083	1/2
+NOUN	CANCER	singular	cancer	Cancer	癌	1096	1/2
+NOUN	CANCER	plural	cancers	Cancers	癌	1096	1/2
+NOUN	CANDLE	singular	candle	Candle	蜡烛	1106	1/2
+NOUN	CANDLE	plural	candles	Candles	蜡烛	1106	1/2
+NOUN	CANDY	singular	candy	Candy	糖果	1116	1/2
+NOUN	CANDY	plural	candies	Candies	糖果	1116	1/2
+NOUN	CANKER	singular	canker	Canker	溃烂	1127	1/2
+NOUN	CANKER	plural	cankers	Cankers	溃烂	1127	1/2
+NOUN	CANYON	singular	canyon	Canyon	峡谷	1136	1/2
+NOUN	CANYON	plural	canyons	Canyons	峡谷	1136	1/2
+NOUN	CARNAGE	singular	carnage	Carnage	屠戮	1146	1/2
+NOUN	CARNAGE	plural	carnages	Carnages	屠戮	1146	1/2
+NOUN	CASKET	singular	casket	Casket	棺材	1156	1/2
+NOUN	CASKET	plural	caskets	Caskets	棺材	1156	1/2
+NOUN	CASTLE	singular	castle	Castle	城堡	1165	1/2
+NOUN	CASTLE	plural	castles	Castles	城堡	1165	1/2
+NOUN	CAT	singular	cat	Cat	猫	1174	1/2
+NOUN	CAT	plural	cats	Cats	猫	1174	1/2
+NOUN	CAVE	singular	cave	Cave	洞	1183	1/2
+NOUN	CAVE	plural	caves	Caves	洞	1183	1/2
+NOUN	CELL	singular	cell	Cell	小室	1192	1/2
+NOUN	CELL	plural	cells	Cells	小室	1192	1/2
+NOUN	CHAIN	singular	chain	Chain	链	1201	1/2
+NOUN	CHAIN	plural	chains	Chains	链	1201	1/2
+NOUN	CHANT	singular	chant	Chant	圣歌	1213	1/2
+NOUN	CHANT	plural	chants	Chants	圣歌	1213	1/2
+NOUN	CHAOS	singular	chaos	Chaos	大混乱	1226	1/2
+NOUN	CHAOS	plural	chaoses	Chaoses	大混乱	1226	1/2
+NOUN	CHAMBER	singular	chamber	Chamber	房间	1235	1/2
+NOUN	CHAMBER	plural	chambers	Chambers	房间	1235	1/2
+NOUN	CHARM	singular	charm	Charm	吸引力	1249	1/2
+NOUN	CHARM	plural	charms	Charms	吸引力	1249	1/2
+NOUN	CHILD	singular	child	Child	孩子	1262	1/2
+NOUN	CHILD	plural	children	Children	孩子	1262	1/2
+NOUN	CHILL	singular	chill	Chill	寒意	1271	1/2
+NOUN	CHILL	plural	chills	Chills	寒意	1271	1/2
+NOUN	CHIP_NOUN	singular	chip	Chip	碎片	1284	1/2
+NOUN	CHIP_NOUN	plural	chips	Chips	碎片	1284	1/2
+NOUN	CINDER	singular	cinder	Cinder	灰烬	1315	1/2
+NOUN	CINDER	plural	cinders	Cinders	灰烬	1315	1/2
+NOUN	CLAM	singular	clam	Clam	蛤	1325	1/2
+NOUN	CLAM	plural	clams	Clams	蛤	1325	1/2
+NOUN	CLASP	singular	clasp	Clasp	扣子	1338	1/2
+NOUN	CLASP	plural	clasps	Clasps	扣子	1338	1/2
+NOUN	CLAW	singular	claw	Claw	爪	1350	1/2
+NOUN	CLAW	plural	claws	Claws	爪	1350	1/2
+ADJ	CLEAR		clear	Clear	清澈	1360	1
+NOUN	CLEARING	singular	clearing	Clearing	林间空地	1369	1/2
+NOUN	CLEARING	plural	clearings	Clearings	林间空地	1369	1/2
+NOUN	CLEAVE	singular	cleft	Cleft	裂缝	1379	1/2
+NOUN	CLEAVE	plural	clefts	Clefts	裂缝	1379	1/2
+NOUN	CLOAK	singular	cloak	Cloak	斗篷	1393	1/2
+NOUN	CLOAK	plural	cloaks	Cloaks	斗篷	1393	1/2
+NOUN	CLOCK	singular	clock	Clock	时钟	1406	1/2
+NOUN	CLOCK	plural	clocks	Clocks	时钟	1406	1/2
+NOUN	CLOD	singular	clod	Clod	土块	1416	1/2
+NOUN	CLOD	plural	clods	Clods	土块	1416	1/2
+NOUN	CLOISTER	singular	cloister	Cloister	修道院	1427	1/2
+NOUN	CLOISTER	plural	cloisters	Cloisters	修道院	1427	1/2
+NOUN	CLOSET	singular	closet	Closet	壁橱	1439	1/2
+NOUN	CLOSET	plural	closets	Closets	壁橱	1439	1/2
+NOUN	CLUB	singular	club	Club	棍棒	1449	1/2
+NOUN	CLUB	plural	clubs	Clubs	棍棒	1449	1/2
+NOUN	CLUSTER	singular	cluster	Cluster	簇	1458	1/2
+NOUN	CLUSTER	plural	clusters	Clusters	簇	1458	1/2
+NOUN	CLUTTER	singular	clutter	Clutter	杂乱	1470	1/2
+NOUN	CLUTTER	plural	clutter	Clutter	杂乱	1470	1/2
+NOUN	COBRA	singular	cobra	Cobra	眼镜蛇	1482	1/2
+NOUN	COBRA	plural	cobras	Cobras	眼镜蛇	1482	1/2
+NOUN	COIL	singular	coil	Coil	线圈	1491	1/2
+NOUN	COIL	plural	coils	Coils	线圈	1491	1/2
+ADJ	COLD		cold	Cold	寒冷	1506	1
+NOUN	COLD	singular	coldness	Coldness	寒冷	1504	1/2
+NOUN	COLD	plural	coldnesses	Coldnesses	寒冷	1504	1/2
+NOUN	COLOR	singular	color	Color	颜色	1513	1/2
+NOUN	COLOR	plural	colors	Colors	颜色	1513	1/2
+NOUN	COMET	singular	comet	Comet	彗星	1526	1/2
+NOUN	COMET	plural	comets	Comets	彗星	1526	1/2
+NOUN	CONQUEROR	singular	conqueror	Conqueror	征服者	1535	1/2
+NOUN	CONQUEROR	plural	conquerors	Conquerors	征服者	1535	1/2
+NOUN	COOK	singular	cook	Cook	厨子	1541	1/2
+NOUN	COOK	plural	cooks	Cooks	厨子	1541	1/2
+NOUN	COVER	singular	cover	Cover	盖子	1552	1/2
+NOUN	COVER	plural	covers	Covers	盖子	1552	1/2
+NOUN	COTTON	singular	cotton	Cotton	棉花	1566	1/2
+NOUN	COTTON	plural	cottons	Cottons	棉花	1566	1/2
+NOUN	COUPLE	singular	couple	Couple	一对	1575	1/2
+NOUN	COUPLE	plural	couples	Couples	一对	1575	1/2
+NOUN	CRAB	singular	crab	Crab	螃蟹	1584	1/2
+NOUN	CRAB	plural	crabs	Crabs	螃蟹	1584	1/2
+ADJ	CRAZE		crazed	Crazed	癫狂	1603	1
+NOUN	CRAZE	singular	craze	Craze	狂热	1597	1/2
+NOUN	CRAZE	plural	crazes	Crazes	狂热	1597	1/2
+ADJ	CRAZY		crazy	Crazy	发狂	1611	1
+NOUN	CRAZY	singular	craziness	Craziness	发狂	1609	1/2
+NOUN	CRAZY	plural	crazinesses	Crazinesses	发狂	1609	1/2
+ADJ	CREAM		creamy	Creamy	含乳脂	1629	1
+NOUN	CREAM	singular	cream	Cream	奶油	1618	1/2
+NOUN	CREAM	plural	creams	Creams	奶油	1618	1/2
+NOUN	CREEK	singular	creek	Creek	小溪	1635	1/2
+NOUN	CREEK	plural	creeks	Creeks	小溪	1635	1/2
+NOUN	CREEP	singular	creep	Creep	爬行	1644	1/2
+NOUN	CREEP	plural	creeps	Creeps	爬行	1644	1/2
+ADJ	CREEPY		creepy	Creepy	诡异	1656	1
+NOUN	CREEPY	singular	creepiness	Creepiness	诡异	1655	1/2
+NOUN	CREEPY	plural	creepinesses	Creepinesses	诡异	1655	1/2
+NOUN	CRESCENT	singular	crescent	Crescent	新月	1661	1/2
+NOUN	CRESCENT	plural	crescents	Crescents	新月	1661	1/2
+NOUN	CROSS_NOUN	singular	cross	Cross	十字架	1670	1/2
+NOUN	CROSS_NOUN	plural	crosses	Crosses	十字架	1670	1/2
+ADJ	CROSS_ADJ		cross	Cross	生气	1685	1
+NOUN	CROW	singular	crow	Crow	乌鸦	1690	1/2
+NOUN	CROW	plural	crows	Crows	乌鸦	1690	1/2
+NOUN	CROWN	singular	crown	Crown	王冠	1699	1/2
+NOUN	CROWN	plural	crowns	Crowns	王冠	1699	1/2
+NOUN	CRUCIFY	singular	crucifixion	Crucifixion	钉刑	1708	1/2
+NOUN	CRUCIFY	plural	crucifixions	Crucifixions	钉刑	1708	1/2
+NOUN	CRUSHER	singular	crusher	Crusher	粉碎者	1724	1/2
+NOUN	CRUSHER	plural	crushers	Crushers	粉碎者	1724	1/2
+NOUN	CRYPT	singular	crypt	Crypt	地穴	1735	1/2
+NOUN	CRYPT	plural	crypts	Crypts	地穴	1735	1/2
+ADJ	CRYSTAL		crystalline	Crystalline	晶莹	1754	1
+NOUN	CRYSTAL	singular	crystal	Crystal	水晶	1746	1/2
+NOUN	CRYSTAL	plural	crystals	Crystals	水晶	1746	1/2
+NOUN	CUDGEL	singular	cudgel	Cudgel	棍棒	1762	1/2
+NOUN	CUDGEL	plural	cudgels	Cudgels	棍棒	1762	1/2
+NOUN	CUP	singular	cup	Cup	杯子	1771	1/2
+NOUN	CUP	plural	cups	Cups	杯子	1771	1/2
+NOUN	CURSE	singular	curse	Curse	诅咒	1782	1/2
+NOUN	CURSE	plural	curses	Curses	诅咒	1782	1/2
+NOUN	CUT	singular	cut	Cut	切口	1792	1/2
+NOUN	CUT	plural	cuts	Cuts	切口	1792	1/2
+NOUN	CYST	singular	cyst	Cyst	包囊	1802	1/2
+NOUN	CYST	plural	cysts	Cysts	包囊	1802	1/2
+NOUN	DANCE	singular	dance	Dance	跳舞	1812	1/2
+NOUN	DANCE	plural	dances	Dances	跳舞	1812	1/2
+ADJ	DANK		dank	Dank	阴湿	1830	1
+NOUN	DANK	singular	dankness	Dankness	阴湿	1829	1/2
+NOUN	DANK	plural	danknesses	Danknesses	阴湿	1829	1/2
+NOUN	DAGGER	singular	dagger	Dagger	匕首	1837	1/2
+NOUN	DAGGER	plural	daggers	Daggers	匕首	1837	1/2
+ADJ	DARK		dark	Dark	黑暗	1848	1
+NOUN	DARK	singular	darkness	Darkness	黑暗	1847	1/2
+NOUN	DARK	plural	darknesses	Darknesses	黑暗	1847	1/2
+NOUN	DATE_FRUIT	singular	date	Date	枣	1855	1/2
+NOUN	DATE_FRUIT	plural	dates	Dates	枣	1855	1/2
+NOUN	DATE_VERB	singular	date	Date	约会	1866	1/2
+NOUN	DATE_VERB	plural	dates	Dates	约会	1866	1/2
+NOUN	DAWN	singular	dawn	Dawn	破晓	1879	1/2
+NOUN	DAWN	plural	dawns	Dawns	破晓	1879	1/2
+NOUN	DAY	singular	day	Day	天	1891	1/2
+NOUN	DAY	plural	days	Days	天	1891	1/2
+ADJ	DEAD		dead	Dead	死	1905	1
+NOUN	DEAD	singular	dead	Dead	死者	1902	1/2
+NOUN	DEAD	plural	dead	Dead	死者	1902	1/2
+ADJ	DEAR		dear	Dear	亲爱	1911	1
+NOUN	DEATH	singular	death	Death	死亡	1917	1/2
+NOUN	DEATH	plural	deaths	Deaths	死亡	1917	1/2
+NOUN	DECAY	singular	decay	Decay	衰败	1928	1/2
+NOUN	DECAY	plural	decays	Decays	衰败	1928	1/2
+NOUN	DECEIVER	singular	deceiver	Deceiver	欺人者	1937	1/2
+NOUN	DECEIVER	plural	deceivers	Deceivers	欺人者	1937	1/2
+ADJ	DEEP		deep	Deep	深邃	1951	1
+NOUN	DEEP	singular	deep	Deep	深处	1943	1/2
+NOUN	DEEP	plural	deeps	Deeps	深处	1943	1/2
+NOUN	DEER	singular	deer	Deer	鹿	1957	1/2
+NOUN	DEER	plural	deer	Deer	鹿	1957	1/2
+NOUN	DEMON	singular	demon	Demon	恶魔	1968	1/2
+NOUN	DEMON	plural	demons	Demons	恶魔	1968	1/2
+NOUN	DESPAIR	singular	despair	Despair	绝望	1977	1/2
+NOUN	DESPAIR	plural	despairs	Despairs	绝望	1977	1/2
+NOUN	DESTROYER	singular	destroyer	Destroyer	破坏者	1986	1/2
+NOUN	DESTROYER	plural	destroyers	Destroyers	破坏者	1986	1/2
+NOUN	DESTRUCTION	singular	destruction	Destruction	毁灭	1992	1/2
+NOUN	DESTRUCTION	plural	destructions	Destructions	毁灭	1992	1/2
+NOUN	DEVIL	singular	devil	Devil	魔鬼	1998	1/2
+NOUN	DEVIL	plural	devils	Devils	魔鬼	1998	1/2
+NOUN	DEVOURER	singular	devourer	Devourer	吞噬者	2007	1/2
+NOUN	DEVOURER	plural	devourers	Devourers	吞噬者	2007	1/2
+NOUN	DINNER	singular	dinner	Dinner	晚餐	2017	1/2
+NOUN	DINNER	plural	dinners	Dinners	晚餐	2017	1/2
+NOUN	DIRT	singular	dirt	Dirt	泥土	2028	1/2
+NOUN	DIRT	plural	dirts	Dirts	泥土	2028	1/2
+NOUN	DITCH	singular	ditch	Ditch	沟渠	2037	1/2
+NOUN	DITCH	plural	ditches	Ditches	沟渠	2037	1/2
+NOUN	DOG	singular	dog	Dog	狗	2046	1/2
+NOUN	DOG	plural	dogs	Dogs	狗	2046	1/2
+ADJ	DOMESTIC		domestic	Domestic	家养	2060	1
+NOUN	DOMESTIC	singular	domicile	Domicile	家园	2055	1/2
+NOUN	DOMESTIC	plural	domiciles	Domiciles	家园	2055	1/2
+NOUN	DONKEY	singular	donkey	Donkey	驴子	2064	1/2
+NOUN	DONKEY	plural	donkeys	Donkeys	驴子	2064	1/2
+ADJ	DOOM		doomed	Doomed	注定	2079	1
+NOUN	DOOM	singular	doom	Doom	厄运	2071	1/2
+NOUN	DOOM	plural	dooms	Dooms	厄运	2071	1/2
+NOUN	DOOR	singular	door	Door	门	2085	1/2
+NOUN	DOOR	plural	doors	Doors	门	2085	1/2
+NOUN	DRAGON	singular	dragon	Dragon	龙	2095	1/2
+NOUN	DRAGON	plural	dragons	Dragons	龙	2095	1/2
+NOUN	DRAIN	singular	drain	Drain	排水沟	2104	1/2
+NOUN	DRAIN	plural	drains	Drains	排水沟	2104	1/2
+NOUN	DRAWL	singular	drawl	Drawl	拖腔	2116	1/2
+NOUN	DRAWL	plural	drawls	Drawls	拖腔	2116	1/2
+NOUN	DREG	singular	dreg	Dreg	残渣	2128	1/2
+NOUN	DREG	plural	dregs	Dregs	残渣	2128	1/2
+NOUN	DRESS_CLOTHING	singular	dress	Dress	服装	2139	1/2
+NOUN	DRESS_CLOTHING	plural	dresses	Dresses	服装	2139	1/2
+NOUN	DRESS_GENERAL	singular	dress	Dress	服装	2151	1/2
+NOUN	DRESS_GENERAL	plural	dresses	Dresses	服装	2151	1/2
+NOUN	DRINKER	singular	drinker	Drinker	饮者	2164	1/2
+NOUN	DRINKER	plural	drinkers	Drinkers	饮者	2164	1/2
+NOUN	DRIP	singular	drip	Drip	水滴	2171	1/2
+NOUN	DRIP	plural	drips	Drips	水滴	2171	1/2
+NOUN	DROOL	singular	drool	Drool	口水	2183	1/2
+NOUN	DROOL	plural	drools	Drools	口水	2183	1/2
+NOUN	DRUM	singular	drum	Drum	鼓	2196	1/2
+NOUN	DRUM	plural	drums	Drums	鼓	2196	1/2
+NOUN	DUMP	singular	dump	Dump	垃圾堆	2209	1/2
+NOUN	DUMP	plural	dumps	Dumps	垃圾堆	2209	1/2
+NOUN	DUMPLING	singular	dumpling	Dumpling	饺子	2224	1/2
+NOUN	DUMPLING	plural	dumplings	Dumplings	饺子	2224	1/2
+NOUN	DUNG	singular	dung	Dung	粪	2235	1/2
+NOUN	DUNG	plural	dungs	Dungs	粪	2235	1/2
+NOUN	DUNGEON	singular	dungeon	Dungeon	地牢	2247	1/2
+NOUN	DUNGEON	plural	dungeons	Dungeons	地牢	2247	1/2
+NOUN	DUSK	singular	dusk	Dusk	薄暮	2257	1/2
+NOUN	DUSK	plural	dusks	Dusks	薄暮	2257	1/2
+NOUN	DUST	singular	dust	Dust	灰尘	2267	1/2
+NOUN	DUST	plural	dusts	Dusts	灰尘	2267	1/2
+ADJ	DUTY		dutiful	Dutiful	尽职	2285	1
+NOUN	DUTY	singular	duty	Duty	责任	2277	1/2
+NOUN	DUTY	plural	duties	Duties	责任	2277	1/2
+NOUN	DYE	singular	dye	Dye	颜料	2289	1/2
+NOUN	DYE	plural	dyes	Dyes	颜料	2289	1/2
+NOUN	EAGLE	singular	eagle	Eagle	鹰	2300	1/2
+NOUN	EAGLE	plural	eagles	Eagles	鹰	2300	1/2
+NOUN	EAR	singular	ear	Ear	耳朵	2311	1/2
+NOUN	EAR	plural	ears	Ears	耳朵	2311	1/2
+ADJ	EAST		east	East	东方	2321	1
+NOUN	EAT	singular	eater	Eater	吞食者	2328	1/2
+NOUN	EAT	plural	eaters	Eaters	吞食者	2328	1/2
+NOUN	EEL	singular	eel	Eel	鳗鱼	2342	1/2
+NOUN	EEL	plural	eels	Eels	鳗鱼	2342	1/2
+ADJ	EERIE		eerie	Eerie	诡异	2353	1
+NOUN	EERIE	singular	eerieness	Eerieness	诡异	2352	1/2
+NOUN	EERIE	plural	eerienesses	Eerienesses	诡异	2352	1/2
+NOUN	EGG	singular	egg	Egg	蛋	2360	1/2
+NOUN	EGG	plural	eggs	Eggs	蛋	2360	1/2
+ADJ	ELDER		elder	Elder	年长	2380	1
+NOUN	ELDER	singular	elder	Elder	年长者	2371	1/2
+NOUN	ELDER	plural	elders	Elders	年长者	2371	1/2
+NOUN	ENTRAILS	singular	entrails	Entrails	内脏	2387	1/2
+NOUN	ENTRAILS	plural	entrails	Entrails	内脏	2387	1/2
+ADJ	ETERNAL		eternal	Eternal	永恒	2392	1
+ADJ	EVERLASTING		everlasting	Everlasting	永恒	2402	1
+ADJ	EVERSEEING		everseeing	Everseeing	永视	2406	1
+ADJ	EVIL		evil	Evil	邪恶	2416	1
+NOUN	EVIL	singular	evil	Evil	邪恶	2410	1/2
+NOUN	EVIL	plural	evils	Evils	邪恶	2410	1/2
+NOUN	EXECUTE	singular	execution	Execution	实行	2422	1/2
+NOUN	EXECUTE	plural	executions	Executions	实行	2422	1/2
+NOUN	EXECUTIONER	singular	executioner	Executioner	刽子手	2430	1/2
+NOUN	EXECUTIONER	plural	executioners	Executioners	刽子手	2430	1/2
+NOUN	EYE	singular	eye	Eye	眼睛	2436	1/2
+NOUN	EYE	plural	eyes	Eyes	眼睛	2436	1/2
+NOUN	FACE	singular	face	Face	脸	2446	1/2
+NOUN	FACE	plural	faces	Faces	脸	2446	1/2
+NOUN	FALL	singular	fall	Fall	坠落	2456	1/2
+NOUN	FALL	plural	falls	Falls	坠落	2456	1/2
+ADJ	FALSE		false	False	虚假	2467	1
+NOUN	FALSE	singular	falsehood	Falsehood	谎言	2466	1/2
+NOUN	FALSE	plural	falsehoods	Falsehoods	谎言	2466	1/2
+NOUN	FAMINE	singular	famine	Famine	饥荒	2473	1/2
+NOUN	FAMINE	plural	famines	Famines	饥荒	2473	1/2
+NOUN	FANG	singular	fang	Fang	尖牙	2484	1/2
+NOUN	FANG	plural	fangs	Fangs	尖牙	2484	1/2
+ADJ	FAT		fat	Fat	肥	2502	1
+NOUN	FAT	singular	fat	Fat	脂肪	2494	1/2
+NOUN	FAT	plural	fats	Fats	脂肪	2494	1/2
+ADJ	FATAL		fatal	Fatal	致命	2508	1
+NOUN	FATHER	singular	father	Father	父亲	2515	1/2
+NOUN	FATHER	plural	fathers	Fathers	父亲	2515	1/2
+NOUN	FEAR	singular	fear	Fear	恐惧	2525	1/2
+NOUN	FEAR	plural	fears	Fears	恐惧	2525	1/2
+NOUN	FEAST	singular	feast	Feast	宴会	2536	1/2
+NOUN	FEAST	plural	feasts	Feasts	宴会	2536	1/2
+ADJ	FETID		fetid	Fetid	恶臭	2546	1
+NOUN	FIEND	singular	fiend	Fiend	恶魔	2553	1/2
+NOUN	FIEND	plural	fiends	Fiends	恶魔	2553	1/2
+ADJ	FIERCE		fierce	Fierce	凶猛	2564	1
+NOUN	FIERCE	singular	fierceness	Fierceness	凶猛	2562	1/2
+NOUN	FIERCE	plural	fiercenesses	Fiercenesses	凶猛	2562	1/2
+NOUN	FILTH	singular	filth	Filth	污秽	2571	1/2
+NOUN	FILTH	plural	filths	Filths	污秽	2571	1/2
+NOUN	FIN	singular	fin	Fin	鳍	2582	1/2
+NOUN	FIN	plural	fins	Fins	鳍	2582	1/2
+NOUN	FIND	singular	finder	Finder	发现者	2592	1/2
+NOUN	FIND	plural	finders	Finders	发现者	2592	1/2
+NOUN	FINGER	singular	finger	Finger	手指	2605	1/2
+NOUN	FINGER	plural	fingers	Fingers	手指	2605	1/2
+ADJ	FIRE		fiery	Fiery	炽热	2624	1
+NOUN	FIRE	singular	fire	Fire	火	2615	1/2
+NOUN	FIRE	plural	fires	Fires	火	2615	1/2
+ADJ	FIRST		first	First	第一	2629	1
+NOUN	FISH_ANIMAL	singular	fish	Fish	鱼	2636	1/2
+NOUN	FISH_ANIMAL	plural	fishes	Fishes	鱼	2636	1/2
+NOUN	FISH_VERB	singular	fisher	Fisher	渔夫	2646	1/2
+NOUN	FISH_VERB	plural	fishers	Fishers	渔夫	2646	1/2
+NOUN	FIST	singular	fist	Fist	拳头	2658	1/2
+NOUN	FIST	plural	fists	Fists	拳头	2658	1/2
+NOUN	FLAME	singular	flame	Flame	火焰	2668	1/2
+NOUN	FLAME	plural	flames	Flames	火焰	2668	1/2
+NOUN	FLANK	singular	flank	Flank	侧翼	2679	1/2
+NOUN	FLANK	plural	flanks	Flanks	侧翼	2679	1/2
+NOUN	FLEA	singular	flea	Flea	跳蚤	2688	1/2
+NOUN	FLEA	plural	fleas	Fleas	跳蚤	2688	1/2
+ADJ	FLESH		fleshy	Fleshy	肉	2705	1
+NOUN	FLESH	singular	flesh	Flesh	血肉	2698	1/2
+NOUN	FLESH	plural	fleshes	Fleshes	血肉	2698	1/2
+NOUN	FLOOD	singular	flood	Flood	洪水	2715	1/2
+NOUN	FLOOD	plural	floods	Floods	洪水	2715	1/2
+ADJ	FLOWER		flowery	Flowery	多花	2734	1
+NOUN	FLOWER	singular	flower	Flower	花	2727	1/2
+NOUN	FLOWER	plural	flowers	Flowers	花	2727	1/2
+NOUN	FLUTE	singular	flute	Flute	笛	2738	1/2
+NOUN	FLUTE	plural	flutes	Flutes	笛	2738	1/2
+NOUN	FLY_ANIMAL	singular	fly	Fly	苍蝇	2749	1/2
+NOUN	FLY_ANIMAL	plural	flies	Flies	苍蝇	2749	1/2
+NOUN	FLY_VERB	singular	flier	Flier	飞行者	2760	1/2
+NOUN	FLY_VERB	plural	fliers	Fliers	飞行者	2760	1/2
+NOUN	FOCUS	singular	focus	Focus	焦点	2772	1/2
+NOUN	FOCUS	plural	focuses	Focuses	焦点	2772	1/2
+ADJ	FOG		foggy	Foggy	多雾	2792	1
+NOUN	FOG	singular	fog	Fog	雾	2783	1/2
+NOUN	FOG	plural	fogs	Fogs	雾	2783	1/2
+ADJ	FOOL		foolish	Foolish	愚蠢	2804	1
+NOUN	FOOL	singular	fool	Fool	愚人	2797	1/2
+NOUN	FOOL	plural	fools	Fools	愚人	2797	1/2
+NOUN	FOOT	singular	foot	Foot	脚	2808	1/2
+NOUN	FOOT	plural	feet	Feet	脚	2808	1/2
+NOUN	FOREST	singular	forest	Forest	森林	2820	1/2
+NOUN	FOREST	plural	forests	Forests	森林	2820	1/2
+NOUN	FORK	singular	fork	Fork	叉子	2830	1/2
+NOUN	FORK	plural	forks	Forks	叉子	2830	1/2
+NOUN	FORTIFY	singular	fortification	Fortification	筑城	2842	1/2
+NOUN	FORTIFY	plural	fortifications	Fortifications	筑城	2842	1/2
+NOUN	FORTRESS	singular	fortress	Fortress	要塞	2849	1/2
+NOUN	FORTRESS	plural	fortresses	Fortresses	要塞	2849	1/2
+ADJ	FRAGILE		fragile	Fragile	易碎	2858	1
+NOUN	FRAGMENT	singular	fragment	Fragment	碎片	2864	1/2
+NOUN	FRAGMENT	plural	fragments	Fragments	碎片	2864	1/2
+NOUN	FRAME	singular	frame	Frame	框	2875	1/2
+NOUN	FRAME	plural	frames	Frames	框	2875	1/2
+ADJ	FREE		free	Free	自由	2892	1
+NOUN	FREE	singular	freedom	Freedom	自由	2891	1/2
+NOUN	FREE	plural	freedoms	Freedoms	自由	2891	1/2
+NOUN	FRENZY	singular	frenzy	Frenzy	疯狂	2899	1/2
+NOUN	FRENZY	plural	frenzies	Frenzies	疯狂	2899	1/2
+ADJ	FRILL		frilly	Frilly	有饰边	2922	1
+NOUN	FRILL	singular	frill	Frill	皱边	2913	1/2
+NOUN	FRILL	plural	frills	Frills	皱边	2913	1/2
+NOUN	FROG	singular	frog	Frog	青蛙	2928	1/2
+NOUN	FROG	plural	frogs	Frogs	青蛙	2928	1/2
+ADJ	FRUIT		fruity	Fruity	水果	2948	1
+NOUN	FRUIT	singular	fruit	Fruit	水果	2938	1/2
+NOUN	FRUIT	plural	fruits	Fruits	水果	2938	1/2
+NOUN	FUNGUS	singular	fungus	Fungus	真菌	2954	1/2
+NOUN	FUNGUS	plural	fungi	Fungi	真菌	2954	1/2
+NOUN	FUR	singular	fur	Fur	毛皮	2967	1/2
+NOUN	FUR	plural	furs	Furs	毛皮	2967	1/2
+NOUN	GALL	singular	gall	Gall	胆汁	2978	1/2
+NOUN	GALL	plural	galls	Galls	胆汁	2978	1/2
+NOUN	GAME	singular	game	Game	游戏	2988	1/2
+NOUN	GAME	plural	games	Games	游戏	2988	1/2
+ADJ	GARISH		garish	Garish	艳俗	2998	1
+NOUN	GARLIC	singular	garlic	Garlic	大蒜	3003	1/2
+NOUN	GARLIC	plural	garlics	Garlics	大蒜	3003	1/2
+NOUN	GARNISH	singular	garnish	Garnish	装饰	3013	1/2
+NOUN	GARNISH	plural	garnishes	Garnishes	装饰	3013	1/2
+NOUN	GATE	singular	gate	Gate	大门	3025	1/2
+NOUN	GATE	plural	gates	Gates	大门	3025	1/2
+ADJ	GAUNT		gaunt	Gaunt	瘦削	3035	1
+NOUN	GAZE	singular	gaze	Gaze	凝视	3041	1/2
+NOUN	GAZE	plural	gazes	Gazes	凝视	3041	1/2
+ADJ	GEAR		geared	Geared	齿轮驱动	3059	1
+NOUN	GEAR	singular	gear	Gear	齿轮	3050	1/2
+NOUN	GEAR	plural	gears	Gears	齿轮	3050	1/2
+NOUN	GERBIL	singular	gerbil	Gerbil	沙鼠	3065	1/2
+NOUN	GERBIL	plural	gerbils	Gerbils	沙鼠	3065	1/2
+NOUN	GHOST	singular	ghost	Ghost	鬼	3074	1/2
+NOUN	GHOST	plural	ghosts	Ghosts	鬼	3074	1/2
+NOUN	GHOUL	singular	ghoul	Ghoul	食尸鬼	3083	1/2
+NOUN	GHOUL	plural	ghouls	Ghouls	食尸鬼	3083	1/2
+NOUN	GIFT	singular	gift	Gift	礼物	3092	1/2
+NOUN	GIFT	plural	gifts	Gifts	礼物	3092	1/2
+NOUN	GILL	singular	gill	Gill	鳃	3104	1/2
+NOUN	GILL	plural	gills	Gills	鳃	3104	1/2
+ADJ	GIRDLE		girdled	Girdled	有环带	3122	1
+NOUN	GIRDLE	singular	girdle	Girdle	腰带	3114	1/2
+NOUN	GIRDLE	plural	girdles	Girdles	腰带	3114	1/2
+NOUN	GLAND	singular	gland	Gland	腺	3127	1/2
+NOUN	GLAND	plural	glands	Glands	腺	3127	1/2
+NOUN	GLAZE	singular	glaze	Glaze	釉	3136	1/2
+NOUN	GLAZE	plural	glazes	Glazes	釉	3136	1/2
+NOUN	GLEN	singular	glen	Glen	峡谷	3150	1/2
+NOUN	GLEN	plural	glens	Glens	峡谷	3150	1/2
+NOUN	GLIMMER	singular	glimmer	Glimmer	微光	3164	1/2
+NOUN	GLIMMER	plural	glimmers	Glimmers	微光	3164	1/2
+NOUN	GLOSS	singular	gloss	Gloss	光泽	3179	1/2
+NOUN	GLOSS	plural	glosses	Glosses	光泽	3179	1/2
+ADJ	GLOVE		gloved	Gloved	戴手套	3199	1
+NOUN	GLOVE	singular	glove	Glove	手套	3191	1/2
+NOUN	GLOVE	plural	gloves	Gloves	手套	3191	1/2
+NOUN	GLUTTON	singular	glutton	Glutton	暴食者	3204	1/2
+NOUN	GLUTTON	plural	gluttons	Gluttons	暴食者	3204	1/2
+NOUN	GOAT	singular	goat	Goat	山羊	3213	1/2
+NOUN	GOAT	plural	goats	Goats	山羊	3213	1/2
+ADJ	GOD		godly	Godly	神圣	3230	1
+NOUN	GOD	singular	god	God	神	3222	1/2
+NOUN	GOD	plural	gods	Gods	神	3222	1/2
+ADJ	GOD-FORSAKEN		god-forsaken	God-forsaken	神弃	3235	1
+ADJ	GOLD		golden	Golden	金	3246	1
+NOUN	GOLD	singular	gold	Gold	黄金	3239	1/2
+NOUN	GOLD	plural	golds	Golds	黄金	3239	1/2
+NOUN	GOOSE	singular	goose	Goose	鹅	3252	1/2
+NOUN	GOOSE	plural	geese	Geese	鹅	3252	1/2
+NOUN	GORGE_NOUN	singular	gorge	Gorge	峡谷	3267	1/2
+NOUN	GORGE_NOUN	plural	gorges	Gorges	峡谷	3267	1/2
+NOUN	GRAIN	singular	grain	Grain	谷粒	3280	1/2
+NOUN	GRAIN	plural	grains	Grains	谷粒	3280	1/2
+ADJ	GRAND		grand	Grand	宏伟	3291	1
+NOUN	GRAPE	singular	grape	Grape	葡萄	3298	1/2
+NOUN	GRAPE	plural	grapes	Grapes	葡萄	3298	1/2
+NOUN	GRASS	singular	grass	Grass	草	3309	1/2
+NOUN	GRASS	plural	grasses	Grasses	草	3309	1/2
+NOUN	GRAVE	singular	grave	Grave	墓	3320	1/2
+NOUN	GRAVE	plural	graves	Graves	墓	3320	1/2
+NOUN	GREASE	singular	grease	Grease	油脂	3329	1/2
+NOUN	GREASE	plural	greases	Greases	油脂	3329	1/2
+ADJ	GREAT		great	Great	大	3339	1
+NOUN	GREAT	singular	greatness	Greatness	大	3338	1/2
+NOUN	GREAT	plural	greatnesses	Greatnesses	大	3338	1/2
+NOUN	GREED	singular	greed	Greed	贪欲	3345	1/2
+NOUN	GREED	plural	greeds	Greeds	贪欲	3345	1/2
+ADJ	GREEN		green	Green	绿色	3355	1
+NOUN	GREEN	singular	greenness	Greenness	绿色	3354	1/2
+NOUN	GREEN	plural	greennessses	Greennessses	绿色	3354	1/2
+NOUN	GRIFFON	singular	griffon	Griffon	狮鹫	3360	1/2
+NOUN	GRIFFON	plural	griffons	Griffons	狮鹫	3360	1/2
+ADJ	GRIM		grim	Grim	冷酷	3374	1
+NOUN	GRIP	singular	grip	Grip	紧握	3383	1/2
+NOUN	GRIP	plural	grips	Grips	紧握	3383	1/2
+ADJ	GRISTLE		gristly	Gristly	软骨	3403	1
+NOUN	GRISTLE	singular	gristle	Gristle	软骨	3395	1/2
+NOUN	GRISTLE	plural	gristles	Gristles	软骨	3395	1/2
+ADJ	GRIZZLE		grizzly	Grizzly	灰白	3416	1
+NOUN	GRIZZLE	singular	grizzle	Grizzle	灰白	3409	1/2
+NOUN	GRIZZLE	plural	grizzles	Grizzles	灰白	3409	1/2
+NOUN	GROVE	singular	grove	Grove	小树林	3422	1/2
+NOUN	GROVE	plural	groves	Groves	小树林	3422	1/2
+NOUN	GROW	singular	grower	Grower	种植者	3431	1/2
+NOUN	GROW	plural	growers	Growers	种植者	3431	1/2
+NOUN	GROWL	singular	growl	Growl	吠声	3442	1/2
+NOUN	GROWL	plural	growls	Growls	吠声	3442	1/2
+NOUN	GROWTH	singular	growth	Growth	生长	3454	1/2
+NOUN	GROWTH	plural	growths	Growths	生长	3454	1/2
+NOUN	GRUB	singular	grub	Grub	幼虫	3465	1/2
+NOUN	GRUB	plural	grubs	Grubs	幼虫	3465	1/2
+NOUN	GUARD	singular	guard	Guard	守卫者	3475	1/2
+NOUN	GUARD	plural	guards	Guards	守卫者	3475	1/2
+NOUN	GUILE	singular	guile	Guile	狡猾	3486	1/2
+NOUN	GUILE	plural	guiles	Guiles	狡猾	3486	1/2
+NOUN	GUISE	singular	guise	Guise	外表	3496	1/2
+NOUN	GUISE	plural	guises	Guises	外表	3496	1/2
+NOUN	GUT	singular	gut	Gut	内脏	3506	1/2
+NOUN	GUT	plural	guts	Guts	内脏	3506	1/2
+NOUN	GUTTER	singular	gutter	Gutter	排水沟	3519	1/2
+NOUN	GUTTER	plural	gutters	Gutters	排水沟	3519	1/2
+NOUN	HAG	singular	hag	Hag	女巫	3529	1/2
+NOUN	HAG	plural	hags	Hags	女巫	3529	1/2
+NOUN	HAIR	singular	hair	Hair	头发	3538	1/2
+NOUN	HAIR	plural	hairs	Hairs	头发	3538	1/2
+ADJ	HAIRY		hairy	Hairy	多毛	3548	1
+NOUN	HAME	singular	hame	Hame	颈轭	3554	1/2
+NOUN	HAME	plural	hames	Hames	颈轭	3554	1/2
+NOUN	HAMMER	singular	hammer	Hammer	锤	3564	1/2
+NOUN	HAMMER	plural	hammers	Hammers	锤	3564	1/2
+NOUN	HAMMERER	singular	hammerer	Hammerer	锤手	3574	1/2
+NOUN	HAMMERER	plural	hammerers	Hammerers	锤手	3574	1/2
+NOUN	HAND	singular	hand	Hand	手	3580	1/2
+NOUN	HAND	plural	hands	Hands	手	3580	1/2
+ADJ	HANDY		handy	Handy	灵巧	3590	1
+NOUN	HARE	singular	hare	Hare	野兔	3596	1/2
+NOUN	HARE	plural	hares	Hares	野兔	3596	1/2
+NOUN	HARVEST	singular	harvest	Harvest	收获	3607	1/2
+NOUN	HARVEST	plural	harvests	Harvests	收获	3607	1/2
+NOUN	HARVEST_VERB	singular	harvester	Harvester	收获者	3617	1/2
+NOUN	HARVEST_VERB	plural	harvesters	Harvesters	收获者	3617	1/2
+NOUN	HATCHET	singular	hatchet	Hatchet	斧头	3624	1/2
+NOUN	HATCHET	plural	hatchets	Hatchets	斧头	3624	1/2
+ADJ	HATE		hateful	Hateful	憎恨	3641	1
+NOUN	HATE	singular	hate	Hate	憎恨	3634	1/2
+NOUN	HATE	plural	hates	Hates	憎恨	3634	1/2
+NOUN	HAUNT	singular	haunt	Haunt	幽所	3647	1/2
+NOUN	HAUNT	plural	haunts	Haunts	幽所	3647	1/2
+NOUN	HAWK	singular	hawk	Hawk	鹰	3660	1/2
+NOUN	HAWK	plural	hawks	Hawks	鹰	3660	1/2
+NOUN	HAY	singular	hay	Hay	干草	3669	1/2
+NOUN	HAY	plural	hays	Hays	干草	3669	1/2
+NOUN	HEAD	singular	head	Head	头	3679	1/2
+NOUN	HEAD	plural	heads	Heads	头	3679	1/2
+NOUN	HEART	singular	heart	Heart	心	3688	1/2
+NOUN	HEART	plural	hearts	Hearts	心	3688	1/2
+NOUN	HEARTH	singular	hearth	Hearth	炉床	3698	1/2
+NOUN	HEARTH	plural	hearths	Hearths	炉床	3698	1/2
+NOUN	HEATHER	singular	heather	Heather	石南花	3708	1/2
+NOUN	HEATHER	plural	heathers	Heathers	石南花	3708	1/2
+NOUN	HEDGE	singular	hedge	Hedge	树篱	3719	1/2
+NOUN	HEDGE	plural	hedges	Hedges	树篱	3719	1/2
+ADJ	HELL		hellish	Hellish	地狱	3737	1
+NOUN	HELL	singular	hell	Hell	地狱	3730	1/2
+NOUN	HELL	plural	hells	Hells	地狱	3730	1/2
+ADJ	HELM		helmed	Helmed	戴头盔	3751	1
+NOUN	HELM	singular	helm	Helm	头盔	3741	1/2
+NOUN	HELM	plural	helms	Helms	头盔	3741	1/2
+ADJ	HERO		heroic	Heroic	英勇	3763	1
+NOUN	HERO	singular	hero	Hero	英雄	3756	1/2
+NOUN	HERO	plural	heroes	Heroes	英雄	3756	1/2
+NOUN	HEX	singular	hex	Hex	诅咒	3768	1/2
+NOUN	HEX	plural	hexes	Hexes	诅咒	3768	1/2
+NOUN	HIDE	singular	hide	Hide	兽皮	3777	1/2
+NOUN	HIDE	plural	hides	Hides	兽皮	3777	1/2
+ADJ	HIDEOUS		hideous	Hideous	丑恶	3788	1
+ADJ	HIGH		high	High	高	3793	1
+NOUN	HILL	singular	hill	Hill	丘陵	3800	1/2
+NOUN	HILL	plural	hills	Hills	丘陵	3800	1/2
+NOUN	HIP	singular	hip	Hip	臀部	3810	1/2
+NOUN	HIP	plural	hips	Hips	臀部	3810	1/2
+ADJ	HOARY		hoary	Hoary	灰白	3821	1
+NOUN	HOG	singular	hog	Hog	猪	3831	1/2
+NOUN	HOG	plural	hogs	Hogs	猪	3831	1/2
+ADJ	HOLY		holy	Holy	神圣	3844	1
+NOUN	HOLY	singular	holiness	Holiness	神圣	3841	1/2
+NOUN	HOLY	plural	holinesses	Holinesses	神圣	3841	1/2
+NOUN	HOLE	singular	hole	Hole	孔	3855	1/2
+NOUN	HOLE	plural	holes	Holes	孔	3855	1/2
+NOUN	HOME	singular	home	Home	家	3865	1/2
+NOUN	HOME	plural	homes	Homes	家	3865	1/2
+NOUN	HONEY	singular	honey	Honey	蜂蜜	3878	1/2
+NOUN	HONEY	plural	honeys	Honeys	蜂蜜	3878	1/2
+NOUN	HOOD	singular	hood	Hood	头巾	3889	1/2
+NOUN	HOOD	plural	hoods	Hoods	头巾	3889	1/2
+NOUN	HOOF	singular	hoof	Hoof	蹄	3898	1/2
+NOUN	HOOF	plural	hooves	Hooves	蹄	3898	1/2
+NOUN	HOP_NOUN	singular	hop	Hop	单脚跳	3908	1/2
+NOUN	HOP_NOUN	plural	hops	Hops	单脚跳	3908	1/2
+NOUN	HOP_VERB	singular	hopper	Hopper	跃者	3918	1/2
+NOUN	HOP_VERB	plural	hoppers	Hoppers	跃者	3918	1/2
+NOUN	HORN	singular	horn	Horn	角	3930	1/2
+NOUN	HORN	plural	horns	Horns	角	3930	1/2
+NOUN	HORSE	singular	horse	Horse	马	3940	1/2
+NOUN	HORSE	plural	horses	Horses	马	3940	1/2
+NOUN	HOUND	singular	hound	Hound	猎犬	3950	1/2
+NOUN	HOUND	plural	hounds	Hounds	猎犬	3950	1/2
+NOUN	HOWL	singular	howl	Howl	嗥叫	3960	1/2
+NOUN	HOWL	plural	howls	Howls	嗥叫	3960	1/2
+NOUN	HUG	singular	hug	Hug	紧抱	3970	1/2
+NOUN	HUG	plural	hugs	Hugs	紧抱	3970	1/2
+ADJ	HUNGER		hungry	Hungry	饥饿	3995	1
+NOUN	HUNGER	singular	hunger	Hunger	饥饿	3988	1/2
+NOUN	HUNGER	plural	hungers	Hungers	饥饿	3988	1/2
+ADJ	ICE		icy	Icy	冰	4010	1
+NOUN	ICE	singular	ice	Ice	冰	4003	1/2
+NOUN	ICE	plural	ices	Ices	冰	4003	1/2
+ADJ	IDLE		idle	Idle	懒惰	4019	1
+NOUN	IDLE	singular	idleness	Idleness	懒惰	4015	1/2
+NOUN	IDLE	plural	idlenesses	Idlenesses	懒惰	4015	1/2
+NOUN	IDOL	singular	idol	Idol	偶像	4026	1/2
+NOUN	IDOL	plural	idols	Idols	偶像	4026	1/2
+ADJ	ILL		ill	Ill	生病	4042	1
+NOUN	ILL	singular	illness	Illness	疾病	4035	1/2
+NOUN	ILL	plural	illnesses	Illnesses	疾病	4035	1/2
+ADJ	IMPURE		impure	Impure	不纯	4048	1
+NOUN	IMPURE	singular	impurity	Impurity	杂质	4047	1/2
+NOUN	IMPURE	plural	impurities	Impurities	杂质	4047	1/2
+NOUN	INCENSE	singular	incense	Incense	香	4052	1/2
+NOUN	INCENSE	plural	incenses	Incenses	香	4052	1/2
+NOUN	INCH	singular	inch	Inch	英寸	4062	1/2
+NOUN	INCH	plural	inches	Inches	英寸	4062	1/2
+ADJ	INK		inky	Inky	墨水	4084	1
+NOUN	INK	singular	ink	Ink	墨水	4074	1/2
+NOUN	INK	plural	inks	Inks	墨水	4074	1/2
+NOUN	INN	singular	inn	Inn	旅馆	4091	1/2
+NOUN	INN	plural	inns	Inns	旅馆	4091	1/2
+NOUN	INSANITY	singular	insanity	Insanity	疯狂	4102	1/2
+NOUN	INSANITY	plural	insanities	Insanities	疯狂	4102	1/2
+ADJ	INVISIBLE		invisible	Invisible	看不见	4110	1
+NOUN	IRON	singular	iron	Iron	铁	4114	1/2
+NOUN	IRON	plural	irons	Irons	铁	4114	1/2
+NOUN	ITCH	singular	itch	Itch	痒	4125	1/2
+NOUN	ITCH	plural	itches	Itches	痒	4125	1/2
+NOUN	IVY	singular	ivy	Ivy	常春藤	4135	1/2
+NOUN	IVY	plural	ivy	Ivy	常春藤	4135	1/2
+NOUN	JACK	singular	jack	Jack	千斤顶	4147	1/2
+NOUN	JACK	plural	jacks	Jacks	千斤顶	4147	1/2
+NOUN	JACKAL	singular	jackal	Jackal	豺	4158	1/2
+NOUN	JACKAL	plural	jackals	Jackals	豺	4158	1/2
+ADJ	JAUNDICE		jaundiced	Jaundiced	黄疸	4174	1
+NOUN	JAUNDICE	singular	jaundice	Jaundice	黄疸	4167	1/2
+NOUN	JAUNDICE	plural	jaundices	Jaundices	黄疸	4167	1/2
+NOUN	JAW	singular	jaw	Jaw	颚	4181	1/2
+NOUN	JAW	plural	jaws	Jaws	颚	4181	1/2
+NOUN	JEST	singular	jester	Jester	弄臣	4191	1/2
+NOUN	JEST	plural	jesters	Jesters	弄臣	4191	1/2
+NOUN	JOKE	singular	joke	Joke	笑话	4204	1/2
+NOUN	JOKE	plural	jokes	Jokes	笑话	4204	1/2
+NOUN	JUGGLE	singular	juggler	Juggler	杂耍者	4217	1/2
+NOUN	JUGGLE	plural	jugglers	Jugglers	杂耍者	4217	1/2
+NOUN	JUICE	singular	juice	Juice	汁	4228	1/2
+NOUN	JUICE	plural	juices	Juices	汁	4228	1/2
+NOUN	JUNGLE	singular	jungle	Jungle	丛林	4239	1/2
+NOUN	JUNGLE	plural	jungles	Jungles	丛林	4239	1/2
+ADJ	JUST		just	Just	正直	4256	1
+NOUN	JUST	singular	justice	Justice	正义	4249	1/2
+NOUN	JUST	plural	justices	Justices	正义	4249	1/2
+NOUN	KEEPER	singular	keeper	Keeper	守护者	4263	1/2
+NOUN	KEEPER	plural	keepers	Keepers	守护者	4263	1/2
+NOUN	KEG	singular	keg	Keg	小桶	4272	1/2
+NOUN	KEG	plural	kegs	Kegs	小桶	4272	1/2
+NOUN	KEY	singular	key	Key	钥匙	4283	1/2
+NOUN	KEY	plural	keys	Keys	钥匙	4283	1/2
+ADJ	KINDNESS		kind	Kind	亲切	4301	1
+NOUN	KINDNESS	singular	kindness	Kindness	仁慈	4293	1/2
+NOUN	KINDNESS	plural	kindnesses	Kindnesses	仁慈	4293	1/2
+NOUN	KILLER	singular	killer	Killer	杀手	4307	1/2
+NOUN	KILLER	plural	killers	Killers	杀手	4307	1/2
+NOUN	KISS	singular	kiss	Kiss	吻	4318	1/2
+NOUN	KISS	plural	kisses	Kisses	吻	4318	1/2
+NOUN	KING	singular	king	King	国王	4330	1/2
+NOUN	KING	plural	kings	Kings	国王	4330	1/2
+NOUN	KNIFE	singular	knife	Knife	小刀	4343	1/2
+NOUN	KNIFE	plural	knives	Knives	小刀	4343	1/2
+NOUN	KNIGHT	singular	knight	Knight	骑士	4353	1/2
+NOUN	KNIGHT	plural	knights	Knights	骑士	4353	1/2
+NOUN	KNOT	singular	knot	Knot	结	4368	1/2
+NOUN	KNOT	plural	knots	Knots	结	4368	1/2
+ADJ	LACE		lacy	Lacy	丝带	4388	1
+NOUN	LACE	singular	lace	Lace	花边	4378	1/2
+NOUN	LACE	plural	laces	Laces	花边	4378	1/2
+NOUN	LAKE	singular	lake	Lake	湖	4394	1/2
+NOUN	LAKE	plural	lakes	Lakes	湖	4394	1/2
+ADJ	LARD		lardy	Lardy	猪油	4415	1
+NOUN	LARD	singular	lard	Lard	猪油	4406	1/2
+NOUN	LARD	plural	lards	Lards	猪油	4406	1/2
+NOUN	LARK	singular	lark	Lark	云雀	4421	1/2
+NOUN	LARK	plural	larks	Larks	云雀	4421	1/2
+ADJ	LARVA		larval	Larval	幼虫	4439	1
+NOUN	LARVA	singular	larva	Larva	幼虫	4432	1/2
+NOUN	LARVA	plural	larvae	Larvae	幼虫	4432	1/2
+ADJ	LAST		last	Last	最后	4444	1
+NOUN	LAW	singular	law	Law	法律	4451	1/2
+NOUN	LAW	plural	laws	Laws	法律	4451	1/2
+ADJ	LAZY		lazy	Lazy	懒惰	4466	1
+NOUN	LAZY	singular	laziness	Laziness	怠惰	4462	1/2
+NOUN	LAZY	plural	lazinesses	Lazinesses	怠惰	4462	1/2
+NOUN	LEADER	singular	leader	Leader	领导者	4473	1/2
+NOUN	LEADER	plural	leaders	Leaders	领导者	4473	1/2
+ADJ	LEAF		leafy	Leafy	叶茂盛	4493	1
+NOUN	LEAF	singular	leaf	Leaf	叶	4484	1/2
+NOUN	LEAF	plural	leaves	Leaves	叶	4484	1/2
+ADJ	LEAK		leaky	Leaky	有漏洞	4506	1
+NOUN	LEAK	singular	leak	Leak	漏洞	4498	1/2
+NOUN	LEAK	plural	leaks	Leaks	漏洞	4498	1/2
+ADJ	LEAN		lean	Lean	瘦	4513	1
+NOUN	LEECH	singular	leech	Leech	水蛭	4518	1/2
+NOUN	LEECH	plural	leeches	Leeches	水蛭	4518	1/2
+ADJ	LEGEND		legendary	Legendary	传说	4536	1
+NOUN	LEGEND	singular	legend	Legend	传说	4528	1/2
+NOUN	LEGEND	plural	legends	Legends	传说	4528	1/2
+NOUN	LENS	singular	lens	Lens	透镜	4541	1/2
+NOUN	LENS	plural	lenses	Lenses	透镜	4541	1/2
+NOUN	LEOPARD	singular	leopard	Leopard	豹	4552	1/2
+NOUN	LEOPARD	plural	leopards	Leopards	豹	4552	1/2
+NOUN	LEPER	singular	leper	Leper	麻风病人	4561	1/2
+NOUN	LEPER	plural	lepers	Lepers	麻风病人	4561	1/2
+NOUN	LEPROSY	singular	leprosy	Leprosy	麻疯病	4572	1/2
+NOUN	LEPROSY	plural	leprosies	Leprosies	麻疯病	4572	1/2
+NOUN	LETTER	singular	letter	Letter	字母	4579	1/2
+NOUN	LETTER	plural	letters	Letters	字母	4579	1/2
+NOUN	LIE	singular	lie	Lie	谎言	4588	1/2
+NOUN	LIE	plural	lies	Lies	谎言	4588	1/2
+ADJ	LIGHT		light	Light	轻	4607	1
+NOUN	LIGHT	singular	light	Light	光	4598	1/2
+NOUN	LIGHT	plural	lights	Lights	光	4598	1/2
+NOUN	LIGHTNING	singular	lightning	Lightning	闪电	4613	1/2
+NOUN	LIGHTNING	plural	lightnings	Lightnings	闪电	4613	1/2
+NOUN	LIMB	singular	limb	Limb	四肢	4622	1/2
+NOUN	LIMB	plural	limbs	Limbs	四肢	4622	1/2
+NOUN	LIP	singular	lip	Lip	唇	4632	1/2
+NOUN	LIP	plural	lips	Lips	唇	4632	1/2
+NOUN	LIZARD	singular	lizard	Lizard	蜥蜴	4647	1/2
+NOUN	LIZARD	plural	lizards	Lizards	蜥蜴	4647	1/2
+NOUN	LOBSTER	singular	lobster	Lobster	龙虾	4656	1/2
+NOUN	LOBSTER	plural	lobsters	Lobsters	龙虾	4656	1/2
+NOUN	LOCK	singular	lock	Lock	锁	4665	1/2
+NOUN	LOCK	plural	locks	Locks	锁	4665	1/2
+ADJ	LONE		lone	Lone	孤单	4677	1
+ADJ	LONG		long	Long	长	4691	1
+NOUN	LONG	singular	length	Length	长度	4683	1/2
+NOUN	LONG	plural	lengths	Lengths	长度	4683	1/2
+NOUN	LOOT	singular	loot	Loot	赃物	4698	1/2
+NOUN	LOOT	plural	loots	Loots	赃物	4698	1/2
+NOUN	LORD	singular	lord	Lord	领主	4707	1/2
+NOUN	LORD	plural	lords	Lords	领主	4707	1/2
+ADJ	LOST		lost	Lost	失去	4716	1
+NOUN	LOUSE	singular	louse	Louse	虱子	4723	1/2
+NOUN	LOUSE	plural	lice	Lice	虱子	4723	1/2
+ADJ	LOVE		lovely	Lovely	可爱	4744	1
+NOUN	LOVE	singular	love	Love	爱	4735	1/2
+NOUN	LOVE	plural	loves	Loves	爱	4735	1/2
+ADJ	LOW		low	Low	低	4759	1
+NOUN	LOW	singular	lowness	Lowness	低下	4752	1/2
+NOUN	LOW	plural	lownesses	Lownesses	低下	4752	1/2
+NOUN	LUNCH	singular	lunch	Lunch	午餐	4766	1/2
+NOUN	LUNCH	plural	lunches	Lunches	午餐	4766	1/2
+NOUN	LUNG	singular	lung	Lung	肺	4779	1/2
+NOUN	LUNG	plural	lungs	Lungs	肺	4779	1/2
+ADJ	LURID		lurid	Lurid	骇人	4789	1
+ADJ	LUSH		lush	Lush	繁茂	4804	1
+ADJ	LUST		lustful	Lustful	贪欲	4816	1
+NOUN	LUST	singular	lust	Lust	贪欲	4809	1/2
+NOUN	LUST	plural	lusts	Lusts	贪欲	4809	1/2
+NOUN	LUTE	singular	lute	Lute	鲁特琴	4822	1/2
+NOUN	LUTE	plural	lutes	Lutes	鲁特琴	4822	1/2
+ADJ	LYRIC		lyrical	Lyrical	抒情	4841	1
+NOUN	LYRIC	singular	lyric	Lyric	抒情诗	4833	1/2
+NOUN	LYRIC	plural	lyrics	Lyrics	抒情诗	4833	1/2
+NOUN	MAGGOT	singular	maggot	Maggot	蛆	4846	1/2
+NOUN	MAGGOT	plural	maggots	Maggots	蛆	4846	1/2
+ADJ	MAGIC		magical	Magical	魔法	4864	1
+NOUN	MAGIC	singular	magic	Magic	魔法	4856	1/2
+NOUN	MAGIC	plural	magics	Magics	魔法	4856	1/2
+NOUN	MAN	singular	man	Man	男人	4869	1/2
+NOUN	MAN	plural	men	Men	男人	4869	1/2
+ADJ	MANGE		mangy	Mangy	疥癣	4890	1
+NOUN	MANGE	singular	mange	Mange	兽疥癣	4881	1/2
+NOUN	MANGE	plural	manges	Manges	兽疥癣	4881	1/2
+NOUN	MARSH	singular	marsh	Marsh	沼泽	4901	1/2
+NOUN	MARSH	plural	marshes	Marshes	沼泽	4901	1/2
+NOUN	MARTYR	singular	martyr	Martyr	烈士	4912	1/2
+NOUN	MARTYR	plural	martyrs	Martyrs	烈士	4912	1/2
+NOUN	MASTER	singular	master	Master	主人	4923	1/2
+NOUN	MASTER	plural	masters	Masters	主人	4923	1/2
+NOUN	MAW	singular	maw	Maw	巨口	4934	1/2
+NOUN	MAW	plural	maws	Maws	巨口	4934	1/2
+NOUN	MEAD	singular	mead	Mead	蜂蜜酒	4943	1/2
+NOUN	MEAD	plural	meads	Meads	蜂蜜酒	4943	1/2
+NOUN	MEADOW	singular	meadow	Meadow	草地	4954	1/2
+NOUN	MEADOW	plural	meadows	Meadows	草地	4954	1/2
+NOUN	MEAL_DOM	singular	meal	Meal	餐	4963	1/2
+NOUN	MEAL_DOM	plural	meals	Meals	餐	4963	1/2
+NOUN	MEAL_GROUND	singular	meal	Meal	粉	4971	1/2
+NOUN	MEAL_GROUND	plural	meals	Meals	粉	4971	1/2
+NOUN	MEAT	singular	meat	Meat	肉	4979	1/2
+NOUN	MEAT	plural	meats	Meats	肉	4979	1/2
+NOUN	MEDITATION	singular	meditation	Meditation	沉思	4989	1/2
+NOUN	MEDITATION	plural	meditations	Meditations	沉思	4989	1/2
+ADJ	MELLOW		mellow	Mellow	醇和	4997	1
+NOUN	MENACE	singular	menace	Menace	威胁	5002	1/2
+NOUN	MENACE	plural	menaces	Menaces	威胁	5002	1/2
+NOUN	MESS	singular	mess	Mess	混乱	5013	1/2
+NOUN	MESS	plural	messes	Messes	混乱	5013	1/2
+NOUN	METAL	singular	metal	Metal	金属	5022	1/2
+NOUN	METAL	plural	metals	Metals	金属	5022	1/2
+NOUN	MIDNIGHT	singular	midnight	Midnight	午夜	5031	1/2
+NOUN	MIDNIGHT	plural	midnights	Midnights	午夜	5031	1/2
+ADJ	MIGHTY		mighty	Mighty	强大	5039	1
+NOUN	MIGHTY	singular	might	Might	力量	5038	1/2
+NOUN	MIGHTY	plural	mights	Mights	力量	5038	1/2
+NOUN	MIGHTINESS	singular	mightiness	Mightiness	强大	5046	1/2
+NOUN	MIGHTINESS	plural	mightinesses	Mightinesses	强大	5046	1/2
+NOUN	MILE	singular	mile	Mile	英里	5052	1/2
+NOUN	MILE	plural	miles	Miles	英里	5052	1/2
+ADJ	MIND		mindful	Mindful	留心	5073	1
+NOUN	MIND	singular	mind	Mind	思想	5066	1/2
+NOUN	MIND	plural	minds	Minds	思想	5066	1/2
+NOUN	MINION	singular	minion	Minion	爪牙	5079	1/2
+NOUN	MINION	plural	minions	Minions	爪牙	5079	1/2
+NOUN	MIRROR	singular	mirror	Mirror	镜子	5085	1/2
+NOUN	MIRROR	plural	mirrors	Mirrors	镜子	5085	1/2
+NOUN	MISERY	singular	misery	Misery	痛苦	5098	1/2
+NOUN	MISERY	plural	miseries	Miseries	痛苦	5098	1/2
+ADJ	MIST		misty	Misty	有雾	5115	1
+NOUN	MIST	singular	mist	Mist	雾	5106	1/2
+NOUN	MIST	plural	mists	Mists	雾	5106	1/2
+NOUN	MITE	singular	mite	Mite	螨虫	5120	1/2
+NOUN	MITE	plural	mites	Mites	螨虫	5120	1/2
+NOUN	MOLD	singular	mold	Mold	霉菌	5130	1/2
+NOUN	MOLD	plural	molds	Molds	霉菌	5130	1/2
+NOUN	MOLE	singular	mole	Mole	鼹鼠	5141	1/2
+NOUN	MOLE	plural	moles	Moles	鼹鼠	5141	1/2
+ADJ	MOLTEN		molten	Molten	熔化	5150	1
+NOUN	MONKEY	singular	monkey	Monkey	猴子	5157	1/2
+NOUN	MONKEY	plural	monkeys	Monkeys	猴子	5157	1/2
+NOUN	MOON	singular	moon	Moon	月亮	5166	1/2
+NOUN	MOON	plural	moons	Moons	月亮	5166	1/2
+NOUN	MONGER	singular	monger	Monger	商人	5175	1/2
+NOUN	MONGER	plural	mongers	Mongers	商人	5175	1/2
+NOUN	MOTH	singular	moth	Moth	蛾	5183	1/2
+NOUN	MOTH	plural	moths	Moths	蛾	5183	1/2
+NOUN	MOTHER	singular	mother	Mother	母亲	5192	1/2
+NOUN	MOTHER	plural	mothers	Mothers	母亲	5192	1/2
+ADJ	MOUSE		mousy	Mousy	象老鼠	5208	1
+NOUN	MOUSE	singular	mouse	Mouse	老鼠	5201	1/2
+NOUN	MOUSE	plural	mice	Mice	老鼠	5201	1/2
+NOUN	MOUTH	singular	mouth	Mouth	嘴	5213	1/2
+NOUN	MOUTH	plural	mouths	Mouths	嘴	5213	1/2
+NOUN	MUCK	singular	muck	Muck	垃圾	5222	1/2
+NOUN	MUCK	plural	mucks	Mucks	垃圾	5222	1/2
+ADJ	MUD		muddy	Muddy	泥泞	5242	1
+NOUN	MUD	singular	mud	Mud	泥	5233	1/2
+NOUN	MUD	plural	muds	Muds	泥	5233	1/2
+NOUN	MUFFIN	singular	muffin	Muffin	松饼	5248	1/2
+NOUN	MUFFIN	plural	muffins	Muffins	松饼	5248	1/2
+NOUN	MULE	singular	mule	Mule	骡	5259	1/2
+NOUN	MULE	plural	mules	Mules	骡	5259	1/2
+NOUN	MURDER	singular	murder	Murder	谋杀	5272	1/2
+NOUN	MURDER	plural	murders	Murders	谋杀	5272	1/2
+NOUN	MUSH	singular	mush	Mush	糊	5284	1/2
+NOUN	MUSH	plural	mushes	Mushes	糊	5284	1/2
+NOUN	MUSHROOM	singular	mushroom	Mushroom	蘑菇	5293	1/2
+NOUN	MUSHROOM	plural	mushrooms	Mushrooms	蘑菇	5293	1/2
+ADJ	MUSIC		musical	Musical	音乐	5312	1
+NOUN	MUSIC	singular	music	Music	音乐	5304	1/2
+NOUN	MUSIC	plural	musics	Musics	音乐	5304	1/2
+ADJ	MYSTERY		mysterious	Mysterious	神秘	5325	1
+NOUN	MYSTERY	singular	mystery	Mystery	秘密	5317	1/2
+NOUN	MYSTERY	plural	mysteries	Mysteries	秘密	5317	1/2
+ADJ	MYTH		mythical	Mythical	神话	5336	1
+NOUN	MYTH	singular	myth	Myth	神话	5329	1/2
+NOUN	MYTH	plural	myths	Myths	神话	5329	1/2
+NOUN	NAIL	singular	nail	Nail	钉子	5341	1/2
+NOUN	NAIL	plural	nails	Nails	钉子	5341	1/2
+ADJ	NASTY		nasty	Nasty	恶劣	5351	1
+ADJ	NATURE		natural	Natural	自然	5364	1
+NOUN	NATURE	singular	nature	Nature	自然	5356	1/2
+NOUN	NATURE	plural	natures	Natures	自然	5356	1/2
+ADJ	NEGATIVE		negative	Negative	否定	5374	1
+NOUN	NEGATE	singular	negator	Negator	否定者	5380	1/2
+NOUN	NEGATE	plural	negators	Negators	否定者	5380	1/2
+NOUN	NEST	singular	nest	Nest	巢	5393	1/2
+NOUN	NEST	plural	nests	Nests	巢	5393	1/2
+NOUN	NET	singular	net	Net	网	5408	1/2
+NOUN	NET	plural	nets	Nets	网	5408	1/2
+NOUN	NETTLE	singular	nettle	Nettle	荨麻	5418	1/2
+NOUN	NETTLE	plural	nettles	Nettles	荨麻	5418	1/2
+ADJ	NEW		new	New	新	5428	1
+NOUN	NEWT	singular	newt	Newt	水螈	5433	1/2
+NOUN	NEWT	plural	newts	Newts	水螈	5433	1/2
+NOUN	NIGHT	singular	night	Night	夜	5446	1/2
+NOUN	NIGHT	plural	nights	Nights	夜	5446	1/2
+NOUN	NIGHTMARE	singular	nightmare	Nightmare	梦魇	5457	1/2
+NOUN	NIGHTMARE	plural	nightmares	Nightmares	梦魇	5457	1/2
+ADJ	NOBLE		noble	Noble	高贵	5474	1
+NOUN	NOBLE	singular	noble	Noble	贵族	5467	1/2
+NOUN	NOBLE	plural	nobles	Nobles	贵族	5467	1/2
+NOUN	NOOSE	singular	noose	Noose	套索	5479	1/2
+NOUN	NOOSE	plural	nooses	Nooses	套索	5479	1/2
+ADJ	NORTH		north	North	北	5489	1
+NOUN	NOSE	singular	nose	Nose	鼻子	5494	1/2
+NOUN	NOSE	plural	noses	Noses	鼻子	5494	1/2
+ADJ	NULL		null	Null	虚无	5503	1
+NOUN	NUMBER	singular	number	Number	数	5509	1/2
+NOUN	NUMBER	plural	numbers	Numbers	数	5509	1/2
+NOUN	NUT	singular	nut	Nut	坚果	5523	1/2
+NOUN	NUT	plural	nuts	Nuts	坚果	5523	1/2
+ADJ	OAK		oaken	Oaken	橡木制	5543	1
+NOUN	OAK	singular	oak	Oak	橡树	5535	1/2
+NOUN	OAK	plural	oaks	Oaks	橡树	5535	1/2
+NOUN	OAR	singular	oar	Oar	桨	5549	1/2
+NOUN	OAR	plural	oars	Oars	桨	5549	1/2
+NOUN	OAT	singular	oat	Oat	燕麦	5560	1/2
+NOUN	OAT	plural	oats	Oats	燕麦	5560	1/2
+NOUN	OBLIVION	singular	oblivion	Oblivion	遗忘	5571	1/2
+NOUN	OBLIVION	plural	oblivions	Oblivions	遗忘	5571	1/2
+ADJ	OCEAN		oceanic	Oceanic	海洋	5585	1
+NOUN	OCEAN	singular	ocean	Ocean	海洋	5577	1/2
+NOUN	OCEAN	plural	oceans	Oceans	海洋	5577	1/2
+ADJ	OLD		old	Old	老	5589	1
+NOUN	OMEN	singular	omen	Omen	预兆	5596	1/2
+NOUN	OMEN	plural	omens	Omens	预兆	5596	1/2
+NOUN	ONE	singular	one	One	一	5606	1/2
+NOUN	ONE	plural	ones	Ones	一	5606	1/2
+NOUN	ONION	singular	onion	Onion	洋葱	5616	1/2
+NOUN	ONION	plural	onions	Onions	洋葱	5616	1/2
+NOUN	OOZE	singular	ooze	Ooze	污泥	5626	1/2
+NOUN	OOZE	plural	oozes	Oozes	污泥	5626	1/2
+NOUN	ORB	singular	orb	Orb	球体	5641	1/2
+NOUN	ORB	plural	orbs	Orbs	球体	5641	1/2
+NOUN	OWL	singular	owl	Owl	猫头鹰	5658	1/2
+NOUN	OWL	plural	owls	Owls	猫头鹰	5658	1/2
+NOUN	OX	singular	ox	Ox	牛	5667	1/2
+NOUN	OX	plural	oxen	Oxen	牛	5667	1/2
+NOUN	PACK	singular	pack	Pack	兽群	5676	1/2
+NOUN	PACK	plural	packs	Packs	兽群	5676	1/2
+ADJ	PAD_NOUN		padded	Padded	衬垫	5699	1
+NOUN	PAD_NOUN	singular	pad	Pad	垫	5689	1/2
+NOUN	PAD_NOUN	plural	pads	Pads	垫	5689	1/2
+NOUN	PAGE	singular	page	Page	页	5708	1/2
+NOUN	PAGE	plural	pages	Pages	页	5708	1/2
+ADJ	PAIN		painful	Painful	痛苦	5729	1
+NOUN	PAIN	singular	pain	Pain	痛苦	5721	1/2
+NOUN	PAIN	plural	pains	Pains	痛苦	5721	1/2
+NOUN	PAINT	singular	paint	Paint	油漆	5734	1/2
+NOUN	PAINT	plural	paints	Paints	油漆	5734	1/2
+ADJ	PALE		pale	Pale	苍白	5747	1
+NOUN	PALE	singular	paleness	Paleness	苍白	5746	1/2
+NOUN	PALE	plural	palenesses	Palenesses	苍白	5746	1/2
+NOUN	PALM	singular	palm	Palm	手掌	5754	1/2
+NOUN	PALM	plural	palms	Palms	手掌	5754	1/2
+NOUN	PANTHER	singular	panther	Panther	豹	5768	1/2
+NOUN	PANTHER	plural	panthers	Panthers	豹	5768	1/2
+NOUN	PANTS	singular	pants	Pants	裤子	5777	1/2
+NOUN	PANTS	plural	pants	Pants	裤子	5777	1/2
+NOUN	PAPER	singular	paper	Paper	纸	5788	1/2
+NOUN	PAPER	plural	papers	Papers	纸	5788	1/2
+ADJ	PEACE		peaceful	Peaceful	平静	5806	1
+NOUN	PEACE	singular	peace	Peace	和平	5799	1/2
+NOUN	PEACE	plural	peaces	Peaces	和平	5799	1/2
+NOUN	PEACH	singular	peach	Peach	桃子	5813	1/2
+NOUN	PEACH	plural	peaches	Peaches	桃子	5813	1/2
+NOUN	PEPPER	singular	pepper	Pepper	胡椒	5826	1/2
+NOUN	PEPPER	plural	peppers	Peppers	胡椒	5826	1/2
+NOUN	PHLEGM	singular	phlegm	Phlegm	痰	5838	1/2
+NOUN	PHLEGM	plural	phlegms	Phlegms	痰	5838	1/2
+NOUN	PIG	singular	pig	Pig	猪	5848	1/2
+NOUN	PIG	plural	pigs	Pigs	猪	5848	1/2
+NOUN	PIT	singular	pit	Pit	深坑	5857	1/2
+NOUN	PIT	plural	pits	Pits	深坑	5857	1/2
+NOUN	PITCH	singular	pitch	Pitch	沥青	5867	1/2
+NOUN	PITCH	plural	pitches	Pitches	沥青	5867	1/2
+NOUN	PLAGUE	singular	plague	Plague	瘟疫	5876	1/2
+NOUN	PLAGUE	plural	plagues	Plagues	瘟疫	5876	1/2
+NOUN	PLANT	singular	plant	Plant	植物	5887	1/2
+NOUN	PLANT	plural	plants	Plants	植物	5887	1/2
+NOUN	PLANTER	singular	planter	Planter	种植者	5899	1/2
+NOUN	PLANTER	plural	planters	Planters	种植者	5899	1/2
+NOUN	PLOT	singular	plot	Plot	阴谋	5908	1/2
+NOUN	PLOT	plural	plots	Plots	阴谋	5908	1/2
+NOUN	POCKET_NOUN	singular	pocket	Pocket	口袋	5920	1/2
+NOUN	POCKET_NOUN	plural	pockets	Pockets	口袋	5920	1/2
+ADJ	POISON		poisoned	Poisoned	中毒	5942	1
+NOUN	POISON	singular	poison	Poison	毒药	5933	1/2
+NOUN	POISON	plural	poisons	Poisons	毒药	5933	1/2
+NOUN	PORTAL	singular	portal	Portal	入口	5946	1/2
+NOUN	PORTAL	plural	portals	Portals	入口	5946	1/2
+NOUN	POWER	singular	power	Power	力	5956	1/2
+NOUN	POWER	plural	powers	Powers	力	5956	1/2
+NOUN	PRANK	singular	prank	Prank	恶作剧	5966	1/2
+NOUN	PRANK	plural	pranks	Pranks	恶作剧	5966	1/2
+ADJ	PREGNANT		pregnant	Pregnant	怀孕	5981	1
+NOUN	PREGNANT	singular	pregnancy	Pregnancy	怀孕	5976	1/2
+NOUN	PREGNANT	plural	pregnancies	Pregnancies	怀孕	5976	1/2
+NOUN	PRIDE	singular	pride	Pride	骄傲	5988	1/2
+NOUN	PRIDE	plural	prides	Prides	骄傲	5988	1/2
+NOUN	PRIEST	singular	priest	Priest	祭司	5997	1/2
+NOUN	PRIEST	plural	priests	Priests	祭司	5997	1/2
+ADJ	PRIM		prim	Prim	整洁	6006	1
+ADJ	PRIME		prime	Prime	主要	6011	1
+ADJ	PRIMITIVE		primitive	Primitive	原始	6016	1
+ADJ	PROFANE		profane	Profane	亵渎	6021	1
+NOUN	PROFANE	singular	profanity	Profanity	亵渎	6020	1/2
+NOUN	PROFANE	plural	profanities	Profanities	亵渎	6020	1/2
+NOUN	PROPHECY	singular	prophecy	Prophecy	预言	6028	1/2
+NOUN	PROPHECY	plural	prophecies	Prophecies	预言	6028	1/2
+NOUN	PROPHET	singular	prophet	Prophet	预言者	6036	1/2
+NOUN	PROPHET	plural	prophets	Prophets	预言者	6036	1/2
+NOUN	PROWL	singular	prowler	Prowler	徘徊者	6045	1/2
+NOUN	PROWL	plural	prowlers	Prowlers	徘徊者	6045	1/2
+NOUN	PUKE	singular	puke	Puke	呕吐	6056	1/2
+NOUN	PUKE	plural	pukes	Pukes	呕吐	6056	1/2
+NOUN	PULLEY	singular	pulley	Pulley	滑轮	6069	1/2
+NOUN	PULLEY	plural	pulleys	Pulleys	滑轮	6069	1/2
+ADJ	PULP		pulpy	Pulpy	果肉状	6088	1
+NOUN	PULP	singular	pulp	Pulp	果肉	6078	1/2
+NOUN	PULP	plural	pulps	Pulps	果肉	6078	1/2
+NOUN	PUNCH	singular	punch	Punch	重拳	6093	1/2
+NOUN	PUNCH	plural	punches	Punches	重拳	6093	1/2
+ADJ	PURPLE		purple	Purple	紫色	6103	1
+NOUN	PUS	singular	pus	Pus	脓	6108	1/2
+NOUN	PUS	plural	pusses	Pusses	脓	6108	1/2
+ADJ	PUTRID		putrid	Putrid	腐败	6119	1
+NOUN	PUTRID	singular	putrescence	Putrescence	腐败	6118	1/2
+NOUN	PUTRID	plural	putrescences	Putrescences	腐败	6118	1/2
+NOUN	QUAKE	singular	quake	Quake	震颤	6126	1/2
+NOUN	QUAKE	plural	quakes	Quakes	震颤	6126	1/2
+NOUN	QUEEN	singular	queen	Queen	女王	6136	1/2
+NOUN	QUEEN	plural	queens	Queens	女王	6136	1/2
+ADJ	QUICK		quick	Quick	快	6152	1
+NOUN	QUICK	singular	quickness	Quickness	急速	6145	1/2
+NOUN	QUICK	plural	quicknesses	Quicknesses	急速	6145	1/2
+NOUN	QUILL	singular	quill	Quill	羽毛笔	6159	1/2
+NOUN	QUILL	plural	quills	Quills	羽毛笔	6159	1/2
+NOUN	RABBIT	singular	rabbit	Rabbit	兔子	6169	1/2
+NOUN	RABBIT	plural	rabbits	Rabbits	兔子	6169	1/2
+NOUN	RABBLE	singular	rabble	Rabble	乌合之众	6179	1/2
+NOUN	RABBLE	plural	rabbles	Rabbles	乌合之众	6179	1/2
+NOUN	RACE_GROUP	singular	race	Race	种族	6189	1/2
+NOUN	RACE_GROUP	plural	races	Races	种族	6189	1/2
+NOUN	RACE_VERB	singular	race	Race	赛跑	6198	1/2
+NOUN	RACE_VERB	plural	races	Races	赛跑	6198	1/2
+NOUN	RACK	singular	rack	Rack	架	6203	1/2
+NOUN	RACK	plural	racks	Racks	架	6203	1/2
+NOUN	RAG	singular	rag	Rag	碎布	6212	1/2
+NOUN	RAG	plural	rags	Rags	碎布	6212	1/2
+NOUN	RAGE	singular	rage	Rage	愤怒	6223	1/2
+NOUN	RAGE	plural	rages	Rages	愤怒	6223	1/2
+ADJ	RAIN		rainy	Rainy	下雨	6242	1
+NOUN	RAIN	singular	rain	Rain	雨	6234	1/2
+NOUN	RAIN	plural	rains	Rains	雨	6234	1/2
+NOUN	RAM	singular	ram	Ram	公羊	6254	1/2
+NOUN	RAM	plural	rams	Rams	公羊	6254	1/2
+NOUN	RAMPAGE	singular	rampage	Rampage	乱闹	6263	1/2
+NOUN	RAMPAGE	plural	rampages	Rampages	乱闹	6263	1/2
+ADJ	RANDOM		random	Random	任意	6276	1
+NOUN	RAPTOR	singular	raptor	Raptor	猛禽	6285	1/2
+NOUN	RAPTOR	plural	raptors	Raptors	猛禽	6285	1/2
+NOUN	RAT	singular	rat	Rat	鼠	6294	1/2
+NOUN	RAT	plural	rats	Rats	鼠	6294	1/2
+NOUN	RAUNCH	singular	raunch	Raunch	粗俗	6303	1/2
+NOUN	RAUNCH	plural	raunches	Raunches	粗俗	6303	1/2
+NOUN	RAVAGER	singular	ravager	Ravager	破坏者	6312	1/2
+NOUN	RAVAGER	plural	ravagers	Ravagers	破坏者	6312	1/2
+NOUN	RAVEN	singular	raven	Raven	渡鸦	6318	1/2
+NOUN	RAVEN	plural	ravens	Ravens	渡鸦	6318	1/2
+ADJ	RAW		raw	Raw	生	6334	1
+NOUN	RAW	singular	rawness	Rawness	生	6327	1/2
+NOUN	RAW	plural	rawnesses	Rawnesses	生	6327	1/2
+NOUN	RAZOR	singular	razor	Razor	剃刀	6341	1/2
+NOUN	RAZOR	plural	razors	Razors	剃刀	6341	1/2
+ADJ	RED		red	Red	红	6352	1
+NOUN	RED	singular	redness	Redness	红	6351	1/2
+NOUN	RED	plural	rednesses	Rednesses	红	6351	1/2
+ADJ	REGAL		regal	Regal	帝王	6359	1
+NOUN	REIGN	singular	reign	Reign	统治	6364	1/2
+NOUN	REIGN	plural	reigns	Reigns	统治	6364	1/2
+NOUN	REIN	singular	rein	Rein	缰绳	6376	1/2
+NOUN	REIN	plural	reins	Reins	缰绳	6376	1/2
+NOUN	RIDER	singular	rider	Rider	骑手	6385	1/2
+NOUN	RIDER	plural	riders	Riders	骑手	6385	1/2
+NOUN	RIM	singular	rim	Rim	边	6394	1/2
+NOUN	RIM	plural	rims	Rims	边	6394	1/2
+NOUN	RING_OBJECT	singular	ring	Ring	环	6403	1/2
+NOUN	RING_OBJECT	plural	rings	Rings	环	6403	1/2
+NOUN	RIP	singular	rip	Rip	裂痕	6418	1/2
+NOUN	RIP	plural	rips	Rips	裂痕	6418	1/2
+ADJ	RIPE		ripe	Ripe	成熟	6429	1
+NOUN	RIPE	singular	ripeness	Ripeness	成熟	6428	1/2
+NOUN	RIPE	plural	ripenesses	Ripenesses	成熟	6428	1/2
+NOUN	RIPPER	singular	ripper	Ripper	撕裂者	6436	1/2
+NOUN	RIPPER	plural	rippers	Rippers	撕裂者	6436	1/2
+NOUN	RITE	singular	rite	Rite	仪式	6449	1/2
+NOUN	RITE	plural	rites	Rites	仪式	6449	1/2
+NOUN	RIVER	singular	river	River	河	6459	1/2
+NOUN	RIVER	plural	rivers	Rivers	河	6459	1/2
+NOUN	ROCK	singular	rock	Rock	岩石	6469	1/2
+NOUN	ROCK	plural	rocks	Rocks	岩石	6469	1/2
+NOUN	ROGUE	singular	rogue	Rogue	恶棍	6481	1/2
+NOUN	ROGUE	plural	rogues	Rogues	恶棍	6481	1/2
+ADJ	ROMANCE		romantic	Romantic	浪漫	6499	1
+NOUN	ROMANCE	singular	romance	Romance	浪漫	6490	1/2
+NOUN	ROMANCE	plural	romances	Romances	浪漫	6490	1/2
+NOUN	ROOM	singular	room	Room	房间	6507	1/2
+NOUN	ROOM	plural	rooms	Rooms	房间	6507	1/2
+ADJ	ROOMY		roomy	Roomy	广阔	6517	1
+NOUN	ROOT	singular	root	Root	根	6523	1/2
+NOUN	ROOT	plural	roots	Roots	根	6523	1/2
+ADJ	ROSE		rosy	Rosy	蔷薇色	6541	1
+NOUN	ROSE	singular	rose	Rose	玫瑰	6533	1/2
+NOUN	ROSE	plural	roses	Roses	玫瑰	6533	1/2
+NOUN	ROT	singular	rot	Rot	腐烂	6546	1/2
+NOUN	ROT	plural	rots	Rots	腐烂	6546	1/2
+ADJ	ROUGH		rough	Rough	粗糙	6561	1
+NOUN	ROUGH	singular	roughness	Roughness	粗糙	6555	1/2
+NOUN	ROUGH	plural	roughnesses	Roughnesses	粗糙	6555	1/2
+ADJ	ROYAL		royal	Royal	王室	6568	1
+ADJ	RUIN		ruined	Ruined	毁灭	6582	1
+NOUN	RUIN	singular	ruin	Ruin	毁灭	6573	1/2
+NOUN	RUIN	plural	ruins	Ruins	毁灭	6573	1/2
+NOUN	RULER	singular	ruler	Ruler	统治者	6591	1/2
+NOUN	RULER	plural	rulers	Rulers	统治者	6591	1/2
+ADJ	RUMOR		rumored	Rumored	传闻	6610	1
+NOUN	RUMOR	singular	rumor	Rumor	谣言	6602	1/2
+NOUN	RUMOR	plural	rumors	Rumors	谣言	6602	1/2
+NOUN	RUST	singular	rust	Rust	锈	6615	1/2
+NOUN	RUST	plural	rusts	Rusts	锈	6615	1/2
+NOUN	SABRE	singular	sabre	Sabre	军刀	6624	1/2
+NOUN	SABRE	plural	sabres	Sabres	军刀	6624	1/2
+NOUN	SACK	singular	sack	Sack	麻布袋	6634	1/2
+NOUN	SACK	plural	sacks	Sacks	麻布袋	6634	1/2
+NOUN	SAINT	singular	saint	Saint	圣徒	6645	1/2
+NOUN	SAINT	plural	saints	Saints	圣徒	6645	1/2
+ADJ	SALT		salty	Salty	有盐分	6663	1
+NOUN	SALT	singular	salt	Salt	盐	6654	1/2
+NOUN	SALT	plural	salts	Salts	盐	6654	1/2
+NOUN	SALVE	singular	salve	Salve	油膏	6667	1/2
+NOUN	SALVE	plural	salves	Salves	油膏	6667	1/2
+NOUN	SAP	singular	sap	Sap	树液	6677	1/2
+NOUN	SAP	plural	saps	Saps	树液	6677	1/2
+ADJ	SATIN		satiny	Satiny	缎子似	6694	1
+NOUN	SATIN	singular	satin	Satin	缎子	6686	1/2
+NOUN	SATIN	plural	satins	Satins	缎子	6686	1/2
+ADJ	SAVAGE		savage	Savage	野蛮	6706	1
+NOUN	SAVAGE	singular	savage	Savage	野人	6699	1/2
+NOUN	SAVAGE	plural	savages	Savages	野人	6699	1/2
+NOUN	SAVAGERY	singular	savagery	Savagery	兽性	6713	1/2
+NOUN	SAVAGERY	plural	savageries	Savageries	兽性	6713	1/2
+NOUN	SAVIOR	singular	savior	Savior	救世主	6720	1/2
+NOUN	SAVIOR	plural	saviors	Saviors	救世主	6720	1/2
+ADJ	SCAB		scabrous	Scabrous	粗糙	6739	1
+NOUN	SCAB	singular	scab	Scab	痂	6729	1/2
+NOUN	SCAB	plural	scabs	Scabs	痂	6729	1/2
+NOUN	SCAR	singular	scar	Scar	疤痕	6745	1/2
+NOUN	SCAR	plural	scars	Scars	疤痕	6745	1/2
+NOUN	SCORPION	singular	scorpion	Scorpion	蝎子	6762	1/2
+NOUN	SCORPION	plural	scorpions	Scorpions	蝎子	6762	1/2
+NOUN	SCRATCH	singular	scratch	Scratch	抓痕	6771	1/2
+NOUN	SCRATCH	plural	scratches	Scratches	抓痕	6771	1/2
+NOUN	SCOURGE	singular	scourge	Scourge	鞭	6781	1/2
+NOUN	SCOURGE	plural	scourges	Scourges	鞭	6781	1/2
+NOUN	SCREAM	singular	scream	Scream	尖叫声	6790	1/2
+NOUN	SCREAM	plural	screams	Screams	尖叫声	6790	1/2
+NOUN	SCUM	singular	scum	Scum	浮渣	6802	1/2
+NOUN	SCUM	plural	scum	Scum	浮渣	6802	1/2
+NOUN	SEA	singular	sea	Sea	海	6810	1/2
+NOUN	SEA	plural	seas	Seas	海	6810	1/2
+NOUN	SEAL_ANIMAL	singular	seal	Seal	海豹	6821	1/2
+NOUN	SEAL_ANIMAL	plural	seals	Seals	海豹	6821	1/2
+NOUN	SEAL_ART	singular	seal	Seal	印章	6831	1/2
+NOUN	SEAL_ART	plural	seals	Seals	印章	6831	1/2
+NOUN	SEAM	singular	seam	Seam	接缝	6841	1/2
+NOUN	SEAM	plural	seams	Seams	接缝	6841	1/2
+NOUN	SEASON	singular	season	Season	季节	6851	1/2
+NOUN	SEASON	plural	seasons	Seasons	季节	6851	1/2
+ADJ	SECRET		secretive	Secretive	秘密	6869	1
+NOUN	SECRET	singular	secret	Secret	秘密	6861	1/2
+NOUN	SECRET	plural	secrets	Secrets	秘密	6861	1/2
+NOUN	SEDUCE	singular	seduction	Seduction	诱惑	6875	1/2
+NOUN	SEDUCE	plural	seductions	Seductions	诱惑	6875	1/2
+NOUN	SEDUCER	singular	seducer	Seducer	诱惑者	6884	1/2
+NOUN	SEDUCER	plural	seducers	Seducers	诱惑者	6884	1/2
+NOUN	SEED	singular	seed	Seed	种子	6890	1/2
+NOUN	SEED	plural	seeds	Seeds	种子	6890	1/2
+NOUN	SEER	singular	seer	Seer	预言者	6900	1/2
+NOUN	SEER	plural	seers	Seers	预言者	6900	1/2
+NOUN	SEIZE	singular	seizure	Seizure	捕获	6909	1/2
+NOUN	SEIZE	plural	seizures	Seizures	捕获	6909	1/2
+NOUN	SERPENT	singular	serpent	Serpent	巨蛇	6920	1/2
+NOUN	SERPENT	plural	serpents	Serpents	巨蛇	6920	1/2
+NOUN	SERVANT	singular	servant	Servant	仆人	6929	1/2
+NOUN	SERVANT	plural	servants	Servants	仆人	6929	1/2
+NOUN	SEVER	singular	sever	Sever	切断	6938	1/2
+NOUN	SEVER	plural	severs	Severs	切断	6938	1/2
+NOUN	SEWER	singular	sewer	Sewer	下水道	6949	1/2
+NOUN	SEWER	plural	sewers	Sewers	下水道	6949	1/2
+NOUN	SHADOW	singular	shadow	Shadow	阴影	6959	1/2
+NOUN	SHADOW	plural	shadows	Shadows	阴影	6959	1/2
+NOUN	SHAFT	singular	shaft	Shaft	轴	6970	1/2
+NOUN	SHAFT	plural	shafts	Shafts	轴	6970	1/2
+NOUN	SHANK	singular	shank	Shank	胫	6980	1/2
+NOUN	SHANK	plural	shanks	Shanks	胫	6980	1/2
+NOUN	SHARK	singular	shark	Shark	鲨鱼	6990	1/2
+NOUN	SHARK	plural	sharks	Sharks	鲨鱼	6990	1/2
+NOUN	SHEEN	singular	sheen	Sheen	光辉	7003	1/2
+NOUN	SHEEN	plural	sheens	Sheens	光辉	7003	1/2
+NOUN	SHELL	singular	shell	Shell	贝壳	7014	1/2
+NOUN	SHELL	plural	shells	Shells	贝壳	7014	1/2
+NOUN	SHELTER	singular	shelter	Shelter	庇护所	7027	1/2
+NOUN	SHELTER	plural	shelters	Shelters	庇护所	7027	1/2
+NOUN	SHIELD	singular	shield	Shield	盾	7040	1/2
+NOUN	SHIELD	plural	shields	Shields	盾	7040	1/2
+NOUN	SHIP	singular	ship	Ship	船	7055	1/2
+NOUN	SHIP	plural	ships	Ships	船	7055	1/2
+NOUN	SHOW	singular	show	Show	展示	7069	1/2
+NOUN	SHOW	plural	shows	Shows	展示	7069	1/2
+NOUN	SHRED	singular	shred	Shred	碎布条	7081	1/2
+NOUN	SHRED	plural	shreds	Shreds	碎布条	7081	1/2
+NOUN	SHRIEK	singular	shriek	Shriek	尖啸	7091	1/2
+NOUN	SHRIEK	plural	shrieks	Shrieks	尖啸	7091	1/2
+ADJ	SICK		sick	Sick	病弱	7108	1
+NOUN	SICK	singular	sick	Sick	病患	7105	1/2
+NOUN	SICK	plural	sick	Sick	病患	7105	1/2
+NOUN	SICKNESS	singular	sickness	Sickness	疾病	7115	1/2
+NOUN	SICKNESS	plural	sicknesses	Sicknesses	疾病	7115	1/2
+NOUN	SIEGE	singular	siege	Siege	围城	7124	1/2
+NOUN	SIEGE	plural	sieges	Sieges	围城	7124	1/2
+ADJ	SILENCE		silent	Silent	沉默	7144	1
+NOUN	SILENCE	singular	silence	Silence	沉默	7136	1/2
+NOUN	SILENCE	plural	silences	Silences	沉默	7136	1/2
+ADJ	SILK		silken	Silken	丝	7160	1
+NOUN	SILK	singular	silk	Silk	丝	7152	1/2
+NOUN	SILK	plural	silks	Silks	丝	7152	1/2
+ADJ	SILKY		silky	Silky	丝	7171	1
+NOUN	SILKY	singular	silkiness	Silkiness	丝般	7166	1/2
+NOUN	SILKY	plural	silkinesses	Silkinesses	丝般	7166	1/2
+ADJ	SILT		silty	Silty	淤泥	7184	1
+NOUN	SILT	singular	silt	Silt	淤泥	7178	1/2
+NOUN	SILT	plural	silt	Silt	淤泥	7178	1/2
+ADJ	SILVER		silvery	Silvery	像银	7198	1
+NOUN	SILVER	singular	silver	Silver	银	7190	1/2
+NOUN	SILVER	plural	silvers	Silvers	银	7190	1/2
+ADJ	SIN		sinful	Sinful	有罪	7212	1
+NOUN	SIN	singular	sin	Sin	罪	7203	1/2
+NOUN	SIN	plural	sins	Sins	罪	7203	1/2
+NOUN	SINEW	singular	sinew	Sinew	筋腱	7218	1/2
+NOUN	SINEW	plural	sinews	Sinews	筋腱	7218	1/2
+NOUN	SING	singular	song	Song	歌	7229	1/2
+NOUN	SING	plural	songs	Songs	歌	7229	1/2
+NOUN	SISTER	singular	sister	Sister	姐妹	7242	1/2
+NOUN	SISTER	plural	sisters	Sisters	姐妹	7242	1/2
+NOUN	SKIRT_CLOTHING	singular	skirt	Skirt	裙子	7251	1/2
+NOUN	SKIRT_CLOTHING	plural	skirts	Skirts	裙子	7251	1/2
+NOUN	SKUNK	singular	skunk	Skunk	臭鼬	7265	1/2
+NOUN	SKUNK	plural	skunks	Skunks	臭鼬	7265	1/2
+NOUN	SKULL	singular	skull	Skull	头盖骨	7274	1/2
+NOUN	SKULL	plural	skulls	Skulls	头盖骨	7274	1/2
+NOUN	SKY	singular	sky	Sky	天空	7286	1/2
+NOUN	SKY	plural	skies	Skies	天空	7286	1/2
+NOUN	SLAUGHTER	singular	slaughter	Slaughter	残杀	7296	1/2
+NOUN	SLAUGHTER	plural	slaughters	Slaughters	残杀	7296	1/2
+NOUN	SLAVE	singular	slave	Slave	奴隶	7309	1/2
+NOUN	SLAVE	plural	slaves	Slaves	奴隶	7309	1/2
+NOUN	SLAYER	singular	slayer	Slayer	杀人者	7318	1/2
+NOUN	SLAYER	plural	slayers	Slayers	杀人者	7318	1/2
+ADJ	SLIM		slim	Slim	瘦	7327	1
+NOUN	SLIME	singular	slime	Slime	烂泥	7332	1/2
+NOUN	SLIME	plural	slimes	Slimes	烂泥	7332	1/2
+NOUN	SLING	singular	sling	Sling	投石索	7343	1/2
+NOUN	SLING	plural	slings	Slings	投石索	7343	1/2
+ADJ	SLIT		slitted	Slitted	撕裂	7366	1
+NOUN	SLIT	singular	slit	Slit	裂缝	7356	1/2
+NOUN	SLIT	plural	slits	Slits	裂缝	7356	1/2
+NOUN	SLIVER	singular	sliver	Sliver	碎片	7377	1/2
+NOUN	SLIVER	plural	slivers	Slivers	碎片	7377	1/2
+NOUN	SLOTH	singular	sloth	Sloth	懒惰	7387	1/2
+NOUN	SLOTH	plural	sloths	Sloths	懒惰	7387	1/2
+NOUN	SLUG	singular	slug	Slug	鼻涕虫	7397	1/2
+NOUN	SLUG	plural	slugs	Slugs	鼻涕虫	7397	1/2
+NOUN	SMILE	singular	smile	Smile	微笑	7411	1/2
+NOUN	SMILE	plural	smiles	Smiles	微笑	7411	1/2
+NOUN	SMITH	singular	smith	Smith	铁匠	7423	1/2
+NOUN	SMITH	plural	smiths	Smiths	铁匠	7423	1/2
+NOUN	SMOKE	singular	smoke	Smoke	烟	7432	1/2
+NOUN	SMOKE	plural	smokes	Smokes	烟	7432	1/2
+ADJ	SMOOTH		smooth	Smooth	平滑	7449	1
+NOUN	SMOOTH	singular	smoothness	Smoothness	柔滑	7443	1/2
+NOUN	SMOOTH	plural	smoothnesses	Smoothnesses	柔滑	7443	1/2
+NOUN	SNACK	singular	snack	Snack	小吃	7458	1/2
+NOUN	SNACK	plural	snacks	Snacks	小吃	7458	1/2
+NOUN	SNAKE	singular	snake	Snake	蛇	7471	1/2
+NOUN	SNAKE	plural	snakes	Snakes	蛇	7471	1/2
+NOUN	SNEER	singular	sneer	Sneer	冷笑	7481	1/2
+NOUN	SNEER	plural	sneers	Sneers	冷笑	7481	1/2
+NOUN	SNOT	singular	snot	Snot	鼻水	7491	1/2
+NOUN	SNOT	plural	snots	Snots	鼻水	7491	1/2
+NOUN	SOIL	singular	soil	Soil	土壤	7508	1/2
+NOUN	SOIL	plural	soils	Soils	土壤	7508	1/2
+NOUN	SOLDIER	singular	soldier	Soldier	军人	7521	1/2
+NOUN	SOLDIER	plural	soldiers	Soldiers	军人	7521	1/2
+ADJ	SOOT		sooty	Sooty	烟熏	7538	1
+NOUN	SOOT	singular	soot	Soot	煤烟	7530	1/2
+NOUN	SOOT	plural	soots	Soots	煤烟	7530	1/2
+NOUN	SORROW	singular	sorrow	Sorrow	悲伤	7547	1/2
+NOUN	SORROW	plural	sorrows	Sorrows	悲伤	7547	1/2
+NOUN	SOUL	singular	soul	Soul	灵魂	7558	1/2
+NOUN	SOUL	plural	souls	Souls	灵魂	7558	1/2
+NOUN	SOUND	singular	sound	Sound	声音	7570	1/2
+NOUN	SOUND	plural	sounds	Sounds	声音	7570	1/2
+ADJ	SOUTH		south	South	南	7582	1
+NOUN	SPASM	singular	spasm	Spasm	痉挛	7588	1/2
+NOUN	SPASM	plural	spasms	Spasms	痉挛	7588	1/2
+NOUN	SPAWN	singular	spawn	Spawn	卵	7598	1/2
+NOUN	SPAWN	plural	spawns	Spawns	卵	7598	1/2
+NOUN	SPEAR	singular	spear	Spear	矛	7607	1/2
+NOUN	SPEAR	plural	spears	Spears	矛	7607	1/2
+NOUN	SPELL	singular	spell	Spell	咒语	7617	1/2
+NOUN	SPELL	plural	spells	Spells	咒语	7617	1/2
+ADJ	SPICE		spicy	Spicy	辛香	7636	1
+NOUN	SPICE	singular	spice	Spice	香料	7627	1/2
+NOUN	SPICE	plural	spices	Spices	香料	7627	1/2
+NOUN	SPIDER	singular	spider	Spider	蜘蛛	7642	1/2
+NOUN	SPIDER	plural	spiders	Spiders	蜘蛛	7642	1/2
+ADJ	SPIDERY		spidery	Spidery	蛛形	7652	1
+NOUN	SPIKE	singular	spike	Spike	长钉	7657	1/2
+NOUN	SPIKE	plural	spikes	Spikes	长钉	7657	1/2
+NOUN	SPINE	singular	spine	Spine	脊柱	7673	1/2
+NOUN	SPINE	plural	spines	Spines	脊柱	7673	1/2
+NOUN	SPIRIT	singular	spirit	Spirit	精神	7685	1/2
+NOUN	SPIRIT	plural	spirits	Spirits	精神	7685	1/2
+NOUN	SPIT	singular	spit	Spit	唾液	7696	1/2
+NOUN	SPIT	plural	spits	Spits	唾液	7696	1/2
+NOUN	SPITTLE	singular	spittle	Spittle	唾沫	7705	1/2
+NOUN	SPITTLE	plural	spittles	Spittles	唾沫	7705	1/2
+NOUN	SPOIL	singular	spoils	Spoils	赃物	7714	1/2
+NOUN	SPOIL	plural	spoils	Spoils	赃物	7714	1/2
+NOUN	SPOON	singular	spoon	Spoon	匙	7724	1/2
+NOUN	SPOON	plural	spoons	Spoons	匙	7724	1/2
+NOUN	SPRING_NOUN	singular	spring	Spring	泉	7738	1/2
+NOUN	SPRING_NOUN	plural	springs	Springs	泉	7738	1/2
+NOUN	SPRING_SEASON	singular	spring	Spring	春天	7750	1/2
+NOUN	SPRING_SEASON	plural	springs	Springs	春天	7750	1/2
+ADJ	SPRY		spry	Spry	精神好	7763	1
+NOUN	SPY	singular	spy	Spy	间谍	7768	1/2
+NOUN	SPY	plural	spies	Spies	间谍	7768	1/2
+NOUN	SQUID	singular	squid	Squid	枪乌贼	7777	1/2
+NOUN	SQUID	plural	squids	Squids	枪乌贼	7777	1/2
+NOUN	STAFF	singular	staff	Staff	杖	7794	1/2
+NOUN	STAFF	plural	staves	Staves	杖	7794	1/2
+NOUN	STALK	singular	stalker	Stalker	潜猎者	7803	1/2
+NOUN	STALK	plural	stalkers	Stalkers	潜猎者	7803	1/2
+NOUN	STAND	singular	stance	Stance	姿态	7814	1/2
+NOUN	STAND	plural	stances	Stances	姿态	7814	1/2
+NOUN	STAR	singular	star	Star	星	7826	1/2
+NOUN	STAR	plural	stars	Stars	星	7826	1/2
+NOUN	STEED	singular	steed	Steed	战马	7835	1/2
+NOUN	STEED	plural	steeds	Steeds	战马	7835	1/2
+NOUN	STARVE	singular	starvation	Starvation	饥饿	7844	1/2
+NOUN	STARVE	plural	starvations	Starvations	饥饿	7844	1/2
+NOUN	STEEL	singular	steel	Steel	钢	7857	1/2
+NOUN	STEEL	plural	steels	Steels	钢	7857	1/2
+NOUN	STENCH	singular	stench	Stench	恶臭	7866	1/2
+NOUN	STENCH	plural	stenches	Stenches	恶臭	7866	1/2
+ADJ	STERN		stern	Stern	严厉	7877	1
+NOUN	STICK_WOOD	singular	stick	Stick	棍	7884	1/2
+NOUN	STICK_WOOD	plural	sticks	Sticks	棍	7884	1/2
+ADJ	STICKY		sticky	Sticky	粘	7900	1
+NOUN	STONE	singular	stone	Stone	石头	7905	1/2
+NOUN	STONE	plural	stones	Stones	石头	7905	1/2
+ADJ	STORM		stormy	Stormy	暴风雨	7924	1
+NOUN	STORM	singular	storm	Storm	暴风雨	7916	1/2
+NOUN	STORM	plural	storms	Storms	暴风雨	7916	1/2
+ADJ	STRANGE		strange	Strange	奇异	7933	1
+NOUN	STRANGE	singular	strangeness	Strangeness	奇异	7928	1/2
+NOUN	STRANGE	plural	strangenesses	Strangenesses	奇异	7928	1/2
+NOUN	STRAP	singular	strap	Strap	带	7940	1/2
+NOUN	STRAP	plural	straps	Straps	带	7940	1/2
+ADJ	STRAPPING_ADJ		strapping	Strapping	魁伟	7954	1
+NOUN	STRAW	singular	straw	Straw	稻草	7959	1/2
+NOUN	STRAW	plural	straws	Straws	稻草	7959	1/2
+NOUN	STRAY	singular	stray	Stray	迷途者	7972	1/2
+NOUN	STRAY	plural	strays	Strays	迷途者	7972	1/2
+ADJ	STRENGTH		strong	Strong	强壮	7991	1
+NOUN	STRENGTH	singular	strength	Strength	力量	7984	1/2
+NOUN	STRENGTH	plural	strengths	Strengths	力量	7984	1/2
+NOUN	STRIKE	singular	strike	Strike	打击	8002	1/2
+NOUN	STRIKE	plural	strikes	Strikes	打击	8002	1/2
+NOUN	STROKE	singular	stroke	Stroke	抚触	8014	1/2
+NOUN	STROKE	plural	strokes	Strokes	抚触	8014	1/2
+NOUN	STUNT	singular	stunt	Stunt	绝技	8026	1/2
+NOUN	STUNT	plural	stunts	Stunts	绝技	8026	1/2
+ADJ	STUNTED		stunted	Stunted	发育不良	8038	1
+ADJ	STUPID		stupid	Stupid	愚蠢	8044	1
+NOUN	STYLE	singular	style	Style	风格	8054	1/2
+NOUN	STYLE	plural	styles	Styles	风格	8054	1/2
+ADJ	SUBORDINATE		subordinate	Subordinate	下级	8072	1
+NOUN	SUBORDINATE	singular	subordinate	Subordinate	属下	8068	1/2
+NOUN	SUBORDINATE	plural	subordinates	Subordinates	属下	8068	1/2
+NOUN	SUCK	singular	sucker	Sucker	乳儿	8077	1/2
+NOUN	SUCK	plural	suckers	Suckers	乳儿	8077	1/2
+NOUN	SUFFERING	singular	suffering	Suffering	苦难	8089	1/2
+NOUN	SUFFERING	plural	sufferings	Sufferings	苦难	8089	1/2
+ADJ	SUGAR		sugary	Sugary	含糖	8104	1
+NOUN	SUGAR	singular	sugar	Sugar	糖	8095	1/2
+NOUN	SUGAR	plural	sugars	Sugars	糖	8095	1/2
+ADJ	SULLEN		sullen	Sullen	阴郁	8114	1
+NOUN	SUMMER	singular	summer	Summer	夏季	8119	1/2
+NOUN	SUMMER	plural	summers	Summers	夏季	8119	1/2
+ADJ	SUN		sunny	Sunny	晴朗	8139	1
+NOUN	SUN	singular	sun	Sun	太阳	8129	1/2
+NOUN	SUN	plural	suns	Suns	太阳	8129	1/2
+NOUN	SUPPER	singular	supper	Supper	晚餐	8149	1/2
+NOUN	SUPPER	plural	suppers	Suppers	晚餐	8149	1/2
+NOUN	SURPRISE	singular	surprise	Surprise	惊奇	8161	1/2
+NOUN	SURPRISE	plural	surprises	Surprises	惊奇	8161	1/2
+NOUN	SWAMP	singular	swamp	Swamp	沼泽	8172	1/2
+NOUN	SWAMP	plural	swamps	Swamps	沼泽	8172	1/2
+NOUN	SWEAT	singular	sweat	Sweat	汗	8182	1/2
+NOUN	SWEAT	plural	sweats	Sweats	汗	8182	1/2
+ADJ	SWEET		sweet	Sweet	甜	8200	1
+NOUN	SWEET	singular	sweetness	Sweetness	甜蜜	8193	1/2
+NOUN	SWEET	plural	sweetnesses	Sweetnesses	甜蜜	8193	1/2
+ADJ	SWIFT		swift	Swift	迅速	8207	1
+NOUN	SWINE	singular	swine	Swine	猪	8217	1/2
+NOUN	SWINE	plural	swines	Swines	猪	8217	1/2
+NOUN	SWORD	singular	sword	Sword	刀	8226	1/2
+NOUN	SWORD	plural	swords	Swords	刀	8226	1/2
+NOUN	SYRUP	singular	syrup	Syrup	糖浆	8236	1/2
+NOUN	SYRUP	plural	syrups	Syrups	糖浆	8236	1/2
+NOUN	TAKER	singular	taker	Taker	夺取者	8246	1/2
+NOUN	TAKER	plural	takers	Takers	夺取者	8246	1/2
+NOUN	TAIL	singular	tail	Tail	尾部	8255	1/2
+NOUN	TAIL	plural	tails	Tails	尾部	8255	1/2
+NOUN	TALON	singular	talon	Talon	爪	8265	1/2
+NOUN	TALON	plural	talons	Talons	爪	8265	1/2
+NOUN	TAR	singular	tar	Tar	焦油	8275	1/2
+NOUN	TAR	plural	tars	Tars	焦油	8275	1/2
+NOUN	TARNISH	singular	tarnish	Tarnish	失泽	8285	1
+NOUN	TEMPEST	singular	tempest	Tempest	暴风雨	8298	1/2
+NOUN	TEMPEST	plural	tempests	Tempests	暴风雨	8298	1/2
+NOUN	TEAR	singular	tear	Tear	泪滴	8308	1/2
+NOUN	TEAR	plural	tears	Tears	泪滴	8308	1/2
+ADJ	TERROR		terrible	Terrible	可怕	8327	1
+NOUN	TERROR	singular	terror	Terror	恐怖	8318	1/2
+NOUN	TERROR	plural	terrors	Terrors	恐怖	8318	1/2
+NOUN	THIEF	singular	thief	Thief	小偷	8332	1/2
+NOUN	THIEF	plural	thieves	Thieves	小偷	8332	1/2
+NOUN	THIRST	singular	thirst	Thirst	口渴	8341	1/2
+NOUN	THIRST	plural	thirsts	Thirsts	口渴	8341	1/2
+NOUN	THORN	singular	thorn	Thorn	刺	8352	1/2
+NOUN	THORN	plural	thorns	Thorns	刺	8352	1/2
+NOUN	THRALL	singular	thrall	Thrall	奴隶	8362	1/2
+NOUN	THRALL	plural	thralls	Thralls	奴隶	8362	1/2
+NOUN	THROAT	singular	throat	Throat	咽喉	8376	1/2
+NOUN	THROAT	plural	throats	Throats	咽喉	8376	1/2
+NOUN	THRONE	singular	throne	Throne	王座	8385	1/2
+NOUN	THRONE	plural	thrones	Thrones	王座	8385	1/2
+NOUN	THROWER	singular	thrower	Thrower	投掷者	8394	1/2
+NOUN	THROWER	plural	throwers	Throwers	投掷者	8394	1/2
+NOUN	THUNDER	singular	thunder	Thunder	雷	8405	1/2
+NOUN	THUNDER	plural	thunders	Thunders	雷	8405	1/2
+NOUN	TICK_ANIMAL	singular	tick	Tick	蜱虫	8417	1/2
+NOUN	TICK_ANIMAL	plural	ticks	Ticks	蜱虫	8417	1/2
+NOUN	TICK_CLOCK	singular	tick	Tick	滴答声	8427	1/2
+NOUN	TICK_CLOCK	plural	ticks	Ticks	滴答声	8427	1/2
+ADJ	TIGHT		tight	Tight	紧绷	8448	1
+NOUN	TIGHT	singular	tightness	Tightness	紧束	8441	1/2
+NOUN	TIGHT	plural	tightnesses	Tightnesses	紧束	8441	1/2
+NOUN	TIME	singular	time	Time	时间	8452	1/2
+NOUN	TIME	plural	times	Times	时间	8452	1/2
+NOUN	TOAD	singular	toad	Toad	蟾蜍	8462	1/2
+NOUN	TOAD	plural	toads	Toads	蟾蜍	8462	1/2
+NOUN	TOE	singular	toe	Toe	足趾	8471	1/2
+NOUN	TOE	plural	toes	Toes	足趾	8471	1/2
+NOUN	TOMB	singular	tomb	Tomb	坟墓	8481	1/2
+NOUN	TOMB	plural	tombs	Tombs	坟墓	8481	1/2
+NOUN	TOME	singular	tome	Tome	典籍	8493	1/2
+NOUN	TOME	plural	tomes	Tomes	典籍	8493	1/2
+NOUN	TONGUE	singular	tongue	Tongue	舌	8505	1/2
+NOUN	TONGUE	plural	tongues	Tongues	舌	8505	1/2
+NOUN	TOOTH	singular	tooth	Tooth	牙齿	8515	1/2
+NOUN	TOOTH	plural	teeth	Teeth	牙齿	8515	1/2
+NOUN	TORMENT	singular	torment	Torment	折磨	8527	1/2
+NOUN	TORMENT	plural	torments	Torments	折磨	8527	1/2
+NOUN	TOUCH	singular	touch	Touch	触碰	8539	1/2
+NOUN	TOUCH	plural	touches	Touches	触碰	8539	1/2
+ADJ	TOUCHY		touchy	Touchy	易怒	8551	1
+NOUN	TOUR	singular	tour	Tour	巡游	8557	1/2
+NOUN	TOUR	plural	tours	Tours	巡游	8557	1/2
+NOUN	TOWER	singular	tower	Tower	塔	8567	1/2
+NOUN	TOWER	plural	towers	Towers	塔	8567	1/2
+NOUN	TRAIL	singular	trail	Trail	踪迹	8577	1/2
+NOUN	TRAIL	plural	trails	Trails	踪迹	8577	1/2
+NOUN	TRANCE	singular	trance	Trance	恍惚	8589	1/2
+NOUN	TRANCE	plural	trances	Trances	恍惚	8589	1/2
+NOUN	TRAP	singular	trap	Trap	圈套	8599	1/2
+NOUN	TRAP	plural	traps	Traps	圈套	8599	1/2
+NOUN	TRASH	singular	trash	Trash	垃圾	8611	1/2
+NOUN	TRASH	plural	trashes	Trashes	垃圾	8611	1/2
+NOUN	TREASURE	singular	treasure	Treasure	宝物	8620	1/2
+NOUN	TREASURE	plural	treasures	Treasures	宝物	8620	1/2
+NOUN	TREAT	singular	treat	Treat	款待	8631	1/2
+NOUN	TREAT	plural	treats	Treats	款待	8631	1/2
+NOUN	TREATY	singular	treaty	Treaty	条约	8643	1/2
+NOUN	TREATY	plural	treaties	Treaties	条约	8643	1/2
+NOUN	TRENCH	singular	trench	Trench	渠	8653	1/2
+NOUN	TRENCH	plural	trenches	Trenches	渠	8653	1/2
+NOUN	TRIBE	singular	tribe	Tribe	宗族	8663	1/2
+NOUN	TRIBE	plural	tribes	Tribes	宗族	8663	1/2
+NOUN	TRICK	singular	trick	Trick	诡计	8672	1/2
+NOUN	TRICK	plural	tricks	Tricks	诡计	8672	1/2
+NOUN	TRICKERY	singular	trickery	Trickery	欺骗	8686	1/2
+NOUN	TRICKERY	plural	trickeries	Trickeries	欺骗	8686	1/2
+ADJ	TRIM		trim	Trim	整齐	8703	1
+NOUN	TRIM	singular	trim	Trim	整齐	8693	1/2
+NOUN	TRIM	plural	trims	Trims	整齐	8693	1/2
+NOUN	TROUBLE	singular	trouble	Trouble	烦恼	8710	1/2
+NOUN	TROUBLE	plural	troubles	Troubles	烦恼	8710	1/2
+NOUN	TULIP	singular	tulip	Tulip	郁金香	8726	1/2
+NOUN	TULIP	plural	tulips	Tulips	郁金香	8726	1/2
+NOUN	TUMOR	singular	tumor	Tumor	肿大	8741	1/2
+NOUN	TUMOR	plural	tumors	Tumors	肿大	8741	1/2
+NOUN	TURMOIL	singular	turmoil	Turmoil	动荡	8752	1/2
+NOUN	TURMOIL	plural	turmoils	Turmoils	动荡	8752	1/2
+NOUN	TUSK	singular	tusk	Tusk	长牙	8762	1/2
+NOUN	TUSK	plural	tusks	Tusks	长牙	8762	1/2
+NOUN	TWILIGHT	singular	twilight	Twilight	暮光	8775	1/2
+NOUN	TWILIGHT	plural	twilights	Twilights	暮光	8775	1/2
+NOUN	TWINE	singular	twine	Twine	绞线	8784	1/2
+NOUN	TWINE	plural	twines	Twines	绞线	8784	1/2
+NOUN	TWIST	singular	twist	Twist	扭曲	8794	1/2
+NOUN	TWIST	plural	twists	Twists	扭曲	8794	1/2
+ADJ	UGLY		ugly	Ugly	丑陋	8810	1
+NOUN	UGLY	singular	ugliness	Ugliness	丑陋	8809	1/2
+NOUN	UGLY	plural	uglinesses	Uglinesses	丑陋	8809	1/2
+NOUN	ULCER	singular	ulcer	Ulcer	溃疡	8817	1/2
+NOUN	ULCER	plural	ulcers	Ulcers	溃疡	8817	1/2
+ADJ	ULTIMATE		ultimate	Ultimate	终极	8828	1
+ADJ	UNBRIDLED		unbridled	Unbridled	狂放	8837	1
+NOUN	UNCLE	singular	uncle	Uncle	叔父	8841	1/2
+NOUN	UNCLE	plural	uncles	Uncles	叔父	8841	1/2
+ADJ	UNGODLY		ungodly	Ungodly	亵神	8850	1
+ADJ	UNHOLY		unholy	Unholy	不神圣	8855	1
+NOUN	UNHOLY	singular	unholiness	Unholiness	不神圣	8854	1/2
+NOUN	UNHOLY	plural	unholinesses	Unholinesses	不神圣	8854	1/2
+ADJ	UNKEMPT		unkempt	Unkempt	蓬乱	8859	1
+ADJ	UNSEEN		unseen	Unseen	无形	8863	1
+ADJ	UNTOWARD		untoward	Untoward	乖戾	8867	1
+ADJ	UNWELCOME		unwelcome	Unwelcome	不受欢迎	8872	1
+NOUN	URN	singular	urn	Urn	瓮	8876	1/2
+NOUN	URN	plural	urns	Urns	瓮	8876	1/2
+ADJ	USELESS		useless	Useless	无用	8886	1
+NOUN	VANDAL	singular	vandal	Vandal	破坏者	8891	1/2
+NOUN	VANDAL	plural	vandals	Vandals	破坏者	8891	1/2
+NOUN	VEGETABLE	singular	vegetable	Vegetable	蔬菜	8901	1/2
+NOUN	VEGETABLE	plural	vegetables	Vegetables	蔬菜	8901	1/2
+NOUN	VEGETATION	singular	vegetation	Vegetation	植被	8912	1/2
+NOUN	VEGETATION	plural	vegetations	Vegetations	植被	8912	1/2
+ADJ	VELVET		velvety	Velvety	柔绒	8925	1
+NOUN	VELVET	singular	velvet	Velvet	天鹅绒	8918	1/2
+NOUN	VELVET	plural	velvets	Velvets	天鹅绒	8918	1/2
+NOUN	VENOM	singular	venom	Venom	毒液	8930	1/2
+NOUN	VENOM	plural	venoms	Venoms	毒液	8930	1/2
+NOUN	VERMIN	singular	vermin	Vermin	害虫	8941	1/2
+NOUN	VERMIN	plural	vermins	Vermins	害虫	8941	1/2
+ADJ	VILE		vile	Vile	卑劣	8951	1
+NOUN	VILE	singular	vileness	Vileness	卑劣	8950	1/2
+NOUN	VILE	plural	vilenesses	Vilenesses	卑劣	8950	1/2
+NOUN	VIOLATOR	singular	violator	Violator	违反者	8958	1/2
+NOUN	VIOLATOR	plural	violators	Violators	违反者	8958	1/2
+ADJ	VIOLENCE		violent	Violent	暴力	8970	1
+NOUN	VIOLENCE	singular	violence	Violence	暴力	8964	1/2
+NOUN	VIOLENCE	plural	violences	Violences	暴力	8964	1/2
+ADJ	VIOLET		violet	Violet	紫色	8975	1
+NOUN	VIPER	singular	viper	Viper	蝰蛇	8980	1/2
+NOUN	VIPER	plural	vipers	Vipers	蝰蛇	8980	1/2
+NOUN	VOICE	singular	voice	Voice	声音	8989	1/2
+NOUN	VOICE	plural	voices	Voices	声音	8989	1/2
+NOUN	VOID	singular	void	Void	虚空	9002	1/2
+NOUN	VOID	plural	voids	Voids	虚空	9002	1/2
+NOUN	VOLCANO	singular	volcano	Volcano	火山	9013	1/2
+NOUN	VOLCANO	plural	volcanos	Volcanos	火山	9013	1/2
+NOUN	VOMIT	singular	vomit	Vomit	呕吐	9019	1/2
+NOUN	VOMIT	plural	vomits	Vomits	呕吐	9019	1/2
+NOUN	VULTURE	singular	vulture	Vulture	秃鹫	9028	1/2
+NOUN	VULTURE	plural	vultures	Vultures	秃鹫	9028	1/2
+NOUN	WAIL	singular	wail	Wail	哀号	9037	1/2
+NOUN	WAIL	plural	wails	Wails	哀号	9037	1/2
+NOUN	WANDER	singular	wanderer	Wanderer	漫游者	9047	1/2
+NOUN	WANDER	plural	wanderers	Wanderers	漫游者	9047	1/2
+NOUN	WAR	singular	war	War	战争	9055	1/2
+NOUN	WAR	plural	wars	Wars	战争	9055	1/2
+NOUN	WARRIOR	singular	warrior	Warrior	战士	9065	1/2
+NOUN	WARRIOR	plural	warriors	Warriors	战士	9065	1/2
+NOUN	WASP	singular	wasp	Wasp	黄蜂	9071	1/2
+NOUN	WASP	plural	wasps	Wasps	黄蜂	9071	1/2
+NOUN	WASTE	singular	waste	Waste	荒地	9081	1/2
+NOUN	WASTE	plural	wastes	Wastes	荒地	9081	1/2
+NOUN	WATCH	singular	watch	Watch	守望	9094	1/2
+NOUN	WATCH	plural	watches	Watches	守望	9094	1/2
+ADJ	WATCHFUL		watchful	Watchful	警觉	9110	1
+NOUN	WATCHFUL	singular	watchfulness	Watchfulness	警觉	9106	1/2
+NOUN	WATCHFUL	plural	watchfulnesses	Watchfulnesses	警觉	9106	1/2
+NOUN	WAVE	singular	wave	Wave	波	9116	1/2
+NOUN	WAVE	plural	waves	Waves	波	9116	1/2
+ADJ	WAVY		wavy	Wavy	有波浪	9132	1
+NOUN	WAVY	singular	waviness	Waviness	波状	9128	1/2
+NOUN	WAVY	plural	wavinesses	Wavinesses	波状	9128	1/2
+NOUN	WEASEL	singular	weasel	Weasel	鼬鼠	9142	1/2
+NOUN	WEASEL	plural	weasels	Weasels	鼬鼠	9142	1/2
+NOUN	WEAVER	singular	weaver	Weaver	织布者	9151	1/2
+NOUN	WEAVER	plural	weavers	Weavers	织布者	9151	1/2
+NOUN	WEED	singular	weed	Weed	杂草	9160	1/2
+NOUN	WEED	plural	weeds	Weeds	杂草	9160	1/2
+NOUN	WEIGHT	singular	weight	Weight	重量	9170	1/2
+NOUN	WEIGHT	plural	weights	Weights	重量	9170	1/2
+NOUN	WEIRD	singular	weird	Weird	命运	9180	1/2
+NOUN	WEIRD	plural	weirds	Weirds	命运	9180	1/2
+ADJ	WEST		west	West	西方	9194	1
+NOUN	WHEAT	singular	wheat	Wheat	小麦	9199	1/2
+NOUN	WHEAT	plural	wheats	Wheats	小麦	9199	1/2
+NOUN	WHEEL	singular	wheel	Wheel	轮	9209	1/2
+NOUN	WHEEL	plural	wheels	Wheels	轮	9209	1/2
+NOUN	WHIP	singular	whip	Whip	鞭子	9223	1/2
+NOUN	WHIP	plural	whips	Whips	鞭子	9223	1/2
+NOUN	WHISKY	singular	whisky	Whisky	威士忌酒	9239	1/2
+NOUN	WHISKY	plural	whiskies	Whiskies	威士忌酒	9239	1/2
+NOUN	WHISPER	singular	whisper	Whisper	耳语	9248	1/2
+NOUN	WHISPER	plural	whispers	Whispers	耳语	9248	1/2
+ADJ	WHITE		white	White	白色	9263	1
+NOUN	WHITE	singular	whiteness	Whiteness	白	9262	1/2
+NOUN	WHITE	plural	whitenesses	Whitenesses	白	9262	1/2
+ADJ	WICKED		wicked	Wicked	坏	9274	1
+NOUN	WICKED	singular	wickedness	Wickedness	邪恶	9270	1/2
+NOUN	WICKED	plural	wickednesses	Wickednesses	邪恶	9270	1/2
+ADJ	WILD		wild	Wild	野性	9287	1
+NOUN	WILD	singular	wildness	Wildness	野生	9281	1/2
+NOUN	WILD	plural	wildnesses	Wildnesses	野生	9281	1/2
+ADJ	WILL		willful	Willful	任性	9302	1
+NOUN	WILL	singular	will	Will	意志	9294	1/2
+NOUN	WILL	plural	wills	Wills	意志	9294	1/2
+NOUN	WING	singular	wing	Wing	翅膀	9307	1/2
+NOUN	WING	plural	wings	Wings	翅膀	9307	1/2
+NOUN	WINTER	singular	winter	Winter	冬季	9317	1/2
+NOUN	WINTER	plural	winters	Winters	冬季	9317	1/2
+ADJ	WISP		wispy	Wispy	小束状	9335	1
+NOUN	WISP	singular	wisp	Wisp	缕	9327	1/2
+NOUN	WISP	plural	wisps	Wisps	缕	9327	1/2
+NOUN	WITCH	singular	witch	Witch	巫婆	9340	1/2
+NOUN	WITCH	plural	witches	Witches	巫婆	9340	1/2
+ADJ	WONDER_NOUN		wondrous	Wondrous	奇妙	9357	1
+NOUN	WONDER_NOUN	singular	wonder	Wonder	奇迹	9349	1/2
+NOUN	WONDER_NOUN	plural	wonders	Wonders	奇迹	9349	1/2
+ADJ	WOOD		wooden	Wooden	木制	9375	1
+NOUN	WOOD	singular	wood	Wood	木材	9366	1/2
+NOUN	WOOD	plural	woods	Woods	木材	9366	1/2
+NOUN	WORK	singular	work	Work	工作	9380	1/2
+NOUN	WORK	plural	works	Works	工作	9380	1/2
+NOUN	WORM	singular	worm	Worm	虫	9393	1/2
+NOUN	WORM	plural	worms	Worms	虫	9393	1/2
+NOUN	WRAITH	singular	wraith	Wraith	幽灵	9403	1/2
+NOUN	WRAITH	plural	wraiths	Wraiths	幽灵	9403	1/2
+NOUN	WRATH	singular	wrath	Wrath	愤怒	9412	1/2
+NOUN	WRATH	plural	wraths	Wraths	愤怒	9412	1/2
+ADJ	WRETCH		wretched	Wretched	悲惨	9428	1
+NOUN	WRETCH	singular	wretch	Wretch	可怜虫	9421	1/2
+NOUN	WRETCH	plural	wretches	Wretches	可怜虫	9421	1/2
+NOUN	YARN	singular	yarn	Yarn	纱	9435	1/2
+NOUN	YARN	plural	yarns	Yarns	纱	9435	1/2
+NOUN	YEAR	singular	year	Year	年	9445	1/2
+NOUN	YEAR	plural	years	Years	年	9445	1/2
+NOUN	YEARLING	singular	yearling	Yearling	一岁幼兽	9455	1/2
+NOUN	YEARLING	plural	yearlings	Yearlings	一岁幼兽	9455	1/2
+ADJ	YELLOW		yellow	Yellow	黄色	9465	1
+NOUN	YELLOW	singular	yellowness	Yellowness	黄色	9464	1/2
+NOUN	YELLOW	plural	yellownesses	Yellownesses	黄色	9464	1/2
+NOUN	YORE	singular	yore	Yore	从前	9470	1/2
+NOUN	YORE	plural	yore	Yore	从前	9470	1/2
+ADJ	YOUNG		young	Young	年轻	9483	1
+ADJ	YOUTH		youthful	Youthful	年轻	9498	1
+NOUN	YOUTH	singular	youth	Youth	青春	9490	1/2
+NOUN	YOUTH	plural	youths	Youths	青春	9490	1/2
+NOUN	ZEAL	singular	zeal	Zeal	热忱	9503	1/2
+NOUN	ZEAL	plural	zeals	Zeals	热忱	9503	1/2
+NOUN	ZEALOT	singular	zealot	Zealot	狂信徒	9512	1/2
+NOUN	ZEALOT	plural	zealots	Zealots	狂信徒	9512	1/2
+NOUN	ZEPHYR	singular	zephyr	Zephyr	西风	9521	1/2
+NOUN	ZEPHYR	plural	zephyrs	Zephyrs	西风	9521	1/2
+ADJ	EARTH		earthen	Earthen	土质	9537	1
+NOUN	EARTH	singular	earth	Earth	大地	9530	1/2
+NOUN	EARTH	plural	earths	Earths	大地	9530	1/2
+NOUN	ARTIFACT	singular	artifact	Artifact	造物	9544	1/2
+NOUN	ARTIFACT	plural	artifacts	Artifacts	造物	9544	1/2
+NOUN	BED	singular	bed	Bed	床	9549	1/2
+NOUN	BED	plural	beds	Beds	床	9549	1/2
+NOUN	BUD	singular	bud	Bud	芽	9558	1/2
+NOUN	BUD	plural	buds	Buds	芽	9558	1/2
+ADJ	COMMON		common	Common	普通	9573	1
+NOUN	DAUB	singular	daub	Daub	污迹	9580	1/2
+NOUN	DAUB	plural	daubs	Daubs	污迹	9580	1/2
+NOUN	DESERT	singular	desert	Desert	沙漠	9591	1/2
+NOUN	DESERT	plural	deserts	Deserts	沙漠	9591	1/2
+NOUN	DESSERT	singular	dessert	Dessert	餐后甜点	9600	1/2
+NOUN	DESSERT	plural	desserts	Desserts	餐后甜点	9600	1/2
+ADJ	DIAMOND		diamond	Diamond	钻石	9619	1
+NOUN	DIAMOND	singular	diamond	Diamond	钻石	9610	1/2
+NOUN	DIAMOND	plural	diamonds	Diamonds	钻石	9610	1/2
+NOUN	DOMAIN	singular	domain	Domain	领域	9624	1/2
+NOUN	DOMAIN	plural	domains	Domains	领域	9624	1/2
+ADJ	DREAM		dreamy	Dreamy	空幻	9642	1
+NOUN	DREAM	singular	dream	Dream	梦	9633	1/2
+NOUN	DREAM	plural	dreams	Dreams	梦	9633	1/2
+ADJ	TIN		tin	Tin	锡制	9655	1
+NOUN	TIN	singular	tin	Tin	锡	9651	1/2
+NOUN	TIN	plural	tin	Tin	锡	9651	1/2
+ADJ	COPPER		copper	Copper	铜	9666	1
+NOUN	COPPER	singular	copper	Copper	铜	9662	1/2
+NOUN	COPPER	plural	copper	Copper	铜	9662	1/2
+ADJ	BRONZE		bronze	Bronze	青铜色	9677	1
+NOUN	BRONZE	singular	bronze	Bronze	青铜	9673	1/2
+NOUN	BRONZE	plural	bronze	Bronze	青铜	9673	1/2
+ADJ	GRANITE		granite	Granite	花岗岩	9688	1
+NOUN	GRANITE	singular	granite	Granite	花岗岩	9684	1/2
+NOUN	GRANITE	plural	granite	Granite	花岗岩	9684	1/2
+ADJ	FANCY		fancy	Fancy	华丽	9697	1
+NOUN	FANCY	singular	fanciness	Fanciness	幻想	9695	1/2
+NOUN	FANCY	plural	fancinesses	Fancinesses	幻想	9695	1/2
+NOUN	FARM	singular	farm	Farm	农场	9703	1/2
+NOUN	FARM	plural	farms	Farms	农场	9703	1/2
+NOUN	FIELD	singular	field	Field	田野	9714	1/2
+NOUN	FIELD	plural	fields	Fields	田野	9714	1/2
+ADJ	FROTH		frothy	Frothy	泡沫	9733	1
+NOUN	FROTH	singular	froth	Froth	泡沫	9724	1/2
+NOUN	FROTH	plural	froths	Froths	泡沫	9724	1/2
+NOUN	GENIUS	singular	genius	Genius	天才	9742	1/2
+NOUN	GENIUS	plural	geniuses	Geniuses	天才	9742	1/2
+ADJ	GLACIER		glacial	Glacial	冰	9758	1
+NOUN	GLACIER	singular	glacier	Glacier	冰川	9751	1/2
+NOUN	GLACIER	plural	glaciers	Glaciers	冰川	9751	1/2
+ADJ	JADE		jade	Jade	绿色	9781	1
+NOUN	JADE	singular	jade	Jade	玉	9776	1/2
+NOUN	JADE	plural	jades	Jades	玉	9776	1/2
+ADJ	IVORY		ivory	Ivory	象牙制	9792	1
+NOUN	IVORY	singular	ivory	Ivory	象牙	9788	1/2
+NOUN	IVORY	plural	ivory	Ivory	象牙	9788	1/2
+NOUN	LAND	singular	land	Land	陆地	9799	1/2
+NOUN	LAND	plural	lands	Lands	陆地	9799	1/2
+ADJ	LIMP		limp	Limp	松软	9814	1
+ADJ	LUCID		lucid	Lucid	明晰	9824	1
+NOUN	LUCID	singular	lucidity	Lucidity	明朗	9821	1/2
+NOUN	LUCID	plural	lucidities	Lucidities	明朗	9821	1/2
+ADJ	MOUNTAIN		mountainous	Mountainous	多山	9838	1
+NOUN	MOUNTAIN	singular	mountain	Mountain	山	9831	1/2
+NOUN	MOUNTAIN	plural	mountains	Mountains	山	9831	1/2
+ADJ	MUCUS		mucous	Mucous	粘液	9849	1
+NOUN	MUCUS	singular	mucus	Mucus	粘液	9842	1/2
+NOUN	MUCUS	plural	mucuses	Mucuses	粘液	9842	1/2
+ADJ	PATTERN		patterned	Patterned	斑纹	9863	1
+NOUN	PATTERN	singular	pattern	Pattern	图案	9855	1/2
+NOUN	PATTERN	plural	patterns	Patterns	图案	9855	1/2
+NOUN	PEBBLE	singular	pebble	Pebble	小圆石	9871	1/2
+NOUN	PEBBLE	plural	pebbles	Pebbles	小圆石	9871	1/2
+NOUN	BOULDER	singular	boulder	Boulder	大圆石	9881	1/2
+NOUN	BOULDER	plural	boulders	Boulders	大圆石	9881	1/2
+NOUN	PETAL	singular	petal	Petal	花瓣	9891	1/2
+NOUN	PETAL	plural	petals	Petals	花瓣	9891	1/2
+NOUN	DROPLET	singular	droplet	Droplet	小滴	9901	1/2
+NOUN	DROPLET	plural	droplets	Droplets	小滴	9901	1/2
+NOUN	PINNACLE	singular	pinnacle	Pinnacle	顶峰	9911	1/2
+NOUN	PINNACLE	plural	pinnacles	Pinnacles	顶峰	9911	1/2
+NOUN	PLAIN	singular	plain	Plain	平原	9918	1/2
+NOUN	PLAIN	plural	plains	Plains	平原	9918	1/2
+ADJ	PLAINADJ		plain	Plain	简单	9930	1
+ADJ	POINT		pointy	Pointy	尖锐	9942	1
+NOUN	POINT	singular	point	Point	尖端	9934	1/2
+NOUN	POINT	plural	points	Points	尖端	9934	1/2
+NOUN	POT	singular	pot	Pot	罐	9949	1/2
+NOUN	POT	plural	pots	Pots	罐	9949	1/2
+NOUN	PRAIRIE	singular	prairie	Prairie	大草原	9959	1/2
+NOUN	PRAIRIE	plural	prairies	Prairies	大草原	9959	1/2
+NOUN	SLEEVE	singular	sleeve	Sleeve	袖子	9977	1/2
+NOUN	SLEEVE	plural	sleeves	Sleeves	袖子	9977	1/2
+ADJ	SPECK		speckled	Speckled	有斑点	9994	1
+NOUN	SPECK	singular	speck	Speck	斑点	9987	1/2
+NOUN	SPECK	plural	specks	Specks	斑点	9987	1/2
+NOUN	STEPPE	singular	steppe	Steppe	大草原	10001	1/2
+NOUN	STEPPE	plural	steppes	Steppes	大草原	10001	1/2
+NOUN	TENTACLE	singular	tentacle	Tentacle	触须	10011	1/2
+NOUN	TENTACLE	plural	tentacles	Tentacles	触须	10011	1/2
+NOUN	TEST	singular	test	Test	考验	10018	1/2
+NOUN	TEST	plural	tests	Tests	考验	10018	1/2
+NOUN	TUB	singular	tub	Tub	桶	10034	1/2
+NOUN	TUB	plural	tubs	Tubs	桶	10034	1/2
+NOUN	TUBE	singular	tube	Tube	管	10044	1/2
+NOUN	TUBE	plural	tubes	Tubes	管	10044	1/2
+NOUN	TUNDRA	singular	tundra	Tundra	苔原	10055	1/2
+NOUN	TUNDRA	plural	tundras	Tundras	苔原	10055	1/2
+ADJ	WEALTH		wealthy	Wealthy	富有	10084	1
+NOUN	WEALTH	singular	wealth	Wealth	财富	10074	1/2
+NOUN	WEALTH	plural	wealths	Wealths	财富	10074	1/2
+NOUN	WEEVIL	singular	weevil	Weevil	象甲	10091	1/2
+NOUN	WEEVIL	plural	weevils	Weevils	象甲	10091	1/2
+ADJ	WHIM		whimsical	Whimsical	奇想	10109	1
+NOUN	WHIM	singular	whim	Whim	奇想	10100	1/2
+NOUN	WHIM	plural	whims	Whims	奇想	10100	1/2
+ADJ	WHIRL		whirling	Whirling	旋转	10114	1
+NOUN	WORLD	singular	world	World	世界	10120	1/2
+NOUN	WORLD	plural	worlds	Worlds	世界	10120	1/2
+NOUN	PANTOMIME	singular	pantomime	Pantomime	手势	10144	1/2
+NOUN	PANTOMIME	plural	pantomimes	Pantomimes	手势	10144	1/2
+NOUN	SLUDGE	singular	sludge	Sludge	软泥	10151	1/2
+NOUN	SLUDGE	plural	sludges	Sludges	软泥	10151	1/2
+NOUN	GOO	singular	goo	Goo	粘性物	10160	1/2
+NOUN	GOO	plural	goos	Goos	粘性物	10160	1/2
+NOUN	REALM	singular	realm	Realm	领域	10169	1/2
+NOUN	REALM	plural	realms	Realms	领域	10169	1/2
+NOUN	PLANE	singular	plane	Plane	平面	10180	1/2
+NOUN	PLANE	plural	planes	Planes	平面	10180	1/2
+NOUN	DIMENSION	singular	dimension	Dimension	维度	10191	1/2
+NOUN	DIMENSION	plural	dimensions	Dimensions	维度	10191	1/2
+NOUN	UNIVERSE	singular	universe	Universe	宇宙	10198	1/2
+NOUN	UNIVERSE	plural	universes	Universes	宇宙	10198	1/2
+NOUN	PLANET	singular	planet	Planet	行星	10205	1/2
+NOUN	PLANET	plural	planets	Planets	行星	10205	1/2
+ADJ	LIVID		livid	Livid	铁青	10212	1
+ADJ	TEPID		tepid	Tepid	微温	10219	1
+ADJ	HONEST		honest	Honest	诚实	10231	1
+NOUN	HONEST	singular	honesty	Honesty	诚实	10226	1/2
+NOUN	HONEST	plural	honesties	Honesties	诚实	10226	1/2
+NOUN	KINGDOM	singular	kingdom	Kingdom	王国	10236	1/2
+NOUN	KINGDOM	plural	kingdoms	Kingdoms	王国	10236	1/2
+ADJ	EMPIRE		imperial	Imperial	帝王	10256	1
+NOUN	EMPIRE	singular	empire	Empire	帝国	10247	1/2
+NOUN	EMPIRE	plural	empires	Empires	帝国	10247	1/2
+NOUN	CONFEDERATION	singular	confederation	Confederation	同盟	10260	1/2
+NOUN	CONFEDERATION	plural	confederations	Confederations	同盟	10260	1/2
+ADJ	SIMPLE		simple	Simple	简单	10273	1
+NOUN	SIMPLE	singular	simplicity	Simplicity	单纯	10268	1/2
+NOUN	SIMPLE	plural	simplicities	Simplicities	单纯	10268	1/2
+NOUN	TROOPER	singular	trooper	Trooper	士兵	10280	1/2
+NOUN	TROOPER	plural	troopers	Troopers	士兵	10280	1/2
+ADJ	CRIMSON		crimson	Crimson	深红色	10288	1
+NOUN	DUNE	singular	dune	Dune	沙丘	10295	1/2
+NOUN	DUNE	plural	dunes	Dunes	沙丘	10295	1/2
+NOUN	DIRECT	singular	direction	Direction	方向	10306	1/2
+NOUN	DIRECT	plural	directions	Directions	方向	10306	1/2
+NOUN	CLASH	singular	clash	Clash	冲突	10315	1/2
+NOUN	CLASH	plural	clashes	Clashes	冲突	10315	1/2
+NOUN	FOREVER	singular	forever	Forever	永远	10329	1/2
+NOUN	FOREVER	plural	forever	Forever	永远	10329	1/2
+ADJ	SUBTLE		subtle	Subtle	敏锐	10340	1
+NOUN	SUBTLE	singular	subtlety	Subtlety	微妙	10334	1/2
+NOUN	SUBTLE	plural	subtleties	Subtleties	微妙	10334	1/2
+NOUN	PUPPET	singular	puppet	Puppet	傀儡	10347	1/2
+NOUN	PUPPET	plural	puppets	Puppets	傀儡	10347	1/2
+NOUN	HEGEMON	singular	hegemon	Hegemon	霸主	10358	1/2
+NOUN	HEGEMON	plural	hegemons	Hegemons	霸主	10358	1/2
+ADJ	AMAZE		amazing	Amazing	惊人	10370	1
+NOUN	AMAZE	singular	amazement	Amazement	惊愕	10364	1/2
+NOUN	AMAZE	plural	amazements	Amazements	惊愕	10364	1/2
+ADJ	ALCHEMY		alchemical	Alchemical	炼金	10383	1
+NOUN	ALCHEMY	singular	alchemy	Alchemy	炼金术	10377	1/2
+NOUN	ALCHEMY	plural	alchemies	Alchemies	炼金术	10377	1/2
+ADJ	INSIGHT		insightful	Insightful	洞察	10398	1
+NOUN	INSIGHT	singular	insight	Insight	洞察	10388	1/2
+NOUN	INSIGHT	plural	insights	Insights	洞察	10388	1/2
+NOUN	UNION	singular	union	Union	联盟	10403	1/2
+NOUN	UNION	plural	unions	Unions	联盟	10403	1/2
+NOUN	CONFEDERACY	singular	confederacy	Confederacy	联盟	10416	1/2
+NOUN	CONFEDERACY	plural	confederacies	Confederacies	联盟	10416	1/2
+NOUN	SPEAK	singular	speech	Speech	言语	10425	1/2
+NOUN	SPEAK	plural	speeches	Speeches	言语	10425	1/2
+NOUN	SPEAKER	singular	speaker	Speaker	说话人	10438	1/2
+NOUN	SPEAKER	plural	speakers	Speakers	说话人	10438	1/2
+ADJ	PERSUADE		persuasive	Persuasive	善辩	10453	1
+NOUN	PERSUADE	singular	persuasion	Persuasion	说服	10448	1/2
+NOUN	PERSUADE	plural	persuasions	Persuasions	说服	10448	1/2
+NOUN	PERSUADER	singular	persuader	Persuader	说服者	10459	1/2
+NOUN	PERSUADER	plural	persuaders	Persuaders	说服者	10459	1/2
+NOUN	CONTROL	singular	control	Control	控制	10466	1/2
+NOUN	CONTROL	plural	controls	Controls	控制	10466	1/2
+NOUN	CONTROLLER	singular	controller	Controller	控制者	10480	1/2
+NOUN	CONTROLLER	plural	controllers	Controllers	控制者	10480	1/2
+NOUN	WORKER	singular	worker	Worker	工人	10487	1/2
+NOUN	WORKER	plural	workers	Workers	工人	10487	1/2
+ADJ	BASIC		basic	Basic	基本	10506	1
+NOUN	BASIC	singular	basis	Basis	基础	10497	1/2
+NOUN	BASIC	plural	bases	Bases	基础	10497	1/2
+ADJ	SYSTEM		systemic	Systemic	系统	10522	1
+NOUN	SYSTEM	singular	system	System	系统	10513	1/2
+NOUN	SYSTEM	plural	systems	Systems	系统	10513	1/2
+NOUN	RAY	singular	ray	Ray	光线	10526	1/2
+NOUN	RAY	plural	rays	Rays	光线	10526	1/2
+NOUN	TARGET	singular	target	Target	目标	10537	1/2
+NOUN	TARGET	plural	targets	Targets	目标	10537	1/2
+NOUN	BANK	singular	bank	Bank	河岸	10548	1/2
+NOUN	BANK	plural	banks	Banks	河岸	10548	1/2
+ADJ	CLEAN		clean	Clean	干净	10558	1
+ADJ	GLORY		glorious	Glorious	光荣	10585	1
+NOUN	GLORY	singular	glory	Glory	光荣	10575	1/2
+NOUN	GLORY	plural	glories	Glories	光荣	10575	1/2
+ADJ	DISMAL		dismal	Dismal	阴沉	10591	1
+ADJ	RADIANCE		radiant	Radiant	发光	10604	1
+NOUN	RADIANCE	singular	radiance	Radiance	光辉	10598	1/2
+NOUN	RADIANCE	plural	radiances	Radiances	光辉	10598	1/2
+NOUN	PINE	singular	pine	Pine	松树	10609	1/2
+NOUN	PINE	plural	pines	Pines	松树	10609	1/2
+ADJ	MESSIAH		messianic	Messianic	弥赛亚	10627	1
+NOUN	MESSIAH	singular	messiah	Messiah	救世主	10621	1/2
+NOUN	MESSIAH	plural	messiahs	Messiahs	救世主	10621	1/2
+NOUN	CRAFT	singular	craft	Craft	技艺	10632	1/2
+NOUN	CRAFT	plural	crafts	Crafts	技艺	10632	1/2
+ADJ	LABOR		laborious	Laborious	艰苦	10655	1
+NOUN	LABOR	singular	labor	Labor	劳动	10646	1/2
+NOUN	LABOR	plural	labors	Labors	劳动	10646	1/2
+NOUN	DISCOVER	singular	discovery	Discovery	发现	10662	1/2
+NOUN	DISCOVER	plural	discoveries	Discoveries	发现	10662	1/2
+NOUN	PROLIFERATE	singular	proliferation	Proliferation	增殖	10671	1/2
+NOUN	PROLIFERATE	plural	proliferations	Proliferations	增殖	10671	1/2
+ADJ	CHUNK		chunky	Chunky	矮胖	10687	1
+NOUN	CHUNK	singular	chunk	Chunk	块	10679	1/2
+NOUN	CHUNK	plural	chunks	Chunks	块	10679	1/2
+ADJ	SLIP		slippery	Slippery	湿滑	10694	1
+ADJ	SINGLE		single	Single	单一	10705	1
+NOUN	PICK	singular	pick	Pick	鹤嘴锄	10712	1/2
+NOUN	PICK	plural	picks	Picks	鹤嘴锄	10712	1/2
+NOUN	TONGS	singular	tongs	Tongs	钳子	10722	1/2
+NOUN	TONGS	plural	tongs	Tongs	钳子	10722	1/2
+ADJ	PERMANENCY		permanent	Permanent	永久	10741	1
+NOUN	PERMANENCY	singular	permanency	Permanency	永恒	10735	1/2
+NOUN	PERMANENCY	plural	permanencies	Permanencies	永恒	10735	1/2
+ADJ	RESPONSIBLE		responsible	Responsible	有责任	10752	1
+NOUN	RESPONSIBLE	singular	responsibility	Responsibility	责任	10746	1/2
+NOUN	RESPONSIBLE	plural	responsibilities	Responsibilities	责任	10746	1/2
+NOUN	REQUIRE	singular	requirement	Requirement	需求	10757	1/2
+NOUN	REQUIRE	plural	requirements	Requirements	需求	10757	1/2
+NOUN	ROOTVERB	singular	rooter	Rooter	拔根者	10765	1/2
+NOUN	ROOTVERB	plural	rooters	Rooters	拔根者	10765	1/2
+NOUN	BLIZZARD	singular	blizzard	Blizzard	大风雪	10777	1/2
+NOUN	BLIZZARD	plural	blizzards	Blizzards	大风雪	10777	1/2
+NOUN	GENERAL	singular	general	General	将军	10787	1/2
+NOUN	GENERAL	plural	generals	Generals	将军	10787	1/2
+NOUN	MEMORY	singular	memory	Memory	记忆	10794	1/2
+NOUN	MEMORY	plural	memories	Memories	记忆	10794	1/2
+ADJ	CONSTRUCT		constructive	Constructive	建设性	10810	1
+NOUN	CONSTRUCT	singular	construct	Construct	构成物	10802	1/2
+NOUN	CONSTRUCT	plural	constructs	Constructs	构成物	10802	1/2
+NOUN	LAMB	singular	lamb	Lamb	小羊	10816	1/2
+NOUN	LAMB	plural	lambs	Lambs	小羊	10816	1/2
+NOUN	TOAST	singular	toast	Toast	吐司	10827	1/2
+NOUN	TOAST	plural	toasts	Toasts	吐司	10827	1/2
+ADJ	GROSS		gross	Gross	恶心	10839	1
+NOUN	PADDLE	singular	paddle	Paddle	桨	10846	1/2
+NOUN	PADDLE	plural	paddles	Paddles	桨	10846	1/2
+NOUN	COUNCIL	singular	council	Council	议会	10858	1/2
+NOUN	COUNCIL	plural	councils	Councils	议会	10858	1/2
+NOUN	COUNSEL	singular	counsellor	Counsellor	顾问	10867	1/2
+NOUN	COUNSEL	plural	counsellors	Counsellors	顾问	10867	1/2
+ADJ	GNARLED		gnarled	Gnarled	多节	10876	1
+NOUN	STUMP	singular	stump	Stump	残株	10882	1/2
+NOUN	STUMP	plural	stumps	Stumps	残株	10882	1/2
+ADJ	NAUGHTY		naughty	Naughty	顽皮	10894	1
+NOUN	NAUGHTY	singular	naughtiness	Naughtiness	顽皮	10891	1
+ADJ	PLAY FUN		playful	Playful	爱打趣	10904	1
+NOUN	PLAY FUN	singular	play	Play	游戏	10899	1
+NOUN	PLAY PERFORM	singular	play	Play	戏剧	10911	1/2
+NOUN	PLAY PERFORM	plural	plays	Plays	戏剧	10911	1/2
+ADJ	FLIMSY		flimsy	Flimsy	易坏	10924	1
+NOUN	FLIMSY	singular	flimsiness	Flimsiness	脆弱	10921	1
+ADJ	GREATER		greater	Greater	更伟大	10929	1
+ADJ	GREATEST		greatest	Greatest	最伟大	10934	1
+ADJ	LESSER		lesser	Lesser	较少	10939	1
+ADJ	LEAST		least	Least	最少	10944	1
+ADJ	BEARD		bearded	Bearded	有须	10956	1
+NOUN	BEARD	singular	beard	Beard	胡须	10949	1/2
+NOUN	BEARD	plural	beards	Beards	胡须	10949	1/2
+ADJ	DREAD		dreadful	Dreadful	可怕	10968	1
+NOUN	DREAD	singular	dread	Dread	恐惧	10962	1
+ADJ	WALL		walled	Walled	有城墙	10981	1
+NOUN	WALL	singular	wall	Wall	墙	10974	1/2
+NOUN	WALL	plural	walls	Walls	墙	10974	1/2
+NOUN	TAX	singular	tax	Tax	税	10991	1/2
+NOUN	TAX	plural	taxes	Taxes	税	10991	1/2
+ADJ	FRAGRANCE		fragrant	Fragrant	芬香	11008	1
+NOUN	FRAGRANCE	singular	fragrance	Fragrance	芬芳	11002	1/2
+NOUN	FRAGRANCE	plural	fragrances	Fragrances	芬芳	11002	1/2
+NOUN	LANTERN	singular	lantern	Lantern	灯笼	11013	1/2
+NOUN	LANTERN	plural	lanterns	Lanterns	灯笼	11013	1/2
+NOUN	TORCH	singular	torch	Torch	火把	11022	1/2
+NOUN	TORCH	plural	torches	Torches	火把	11022	1/2
+NOUN	WATER	singular	water	Water	水	11031	1/2
+NOUN	WATER	plural	waters	Waters	水	11031	1/2
+NOUN	WINE	singular	wine	Wine	果酒	11041	1/2
+NOUN	WINE	plural	wines	Wines	果酒	11041	1/2
+ADJ	LINE		lined	Lined	有内衬	11058	1
+NOUN	LINE	singular	line	Line	列	11051	1/2
+NOUN	LINE	plural	lines	Lines	列	11051	1/2
+NOUN	MINE	singular	mine	Mine	矿	11064	1/2
+NOUN	MINE	plural	mines	Mines	矿	11064	1/2
+ADJ	WAX		waxy	Waxy	蜡制	11084	1
+NOUN	WAX	singular	wax	Wax	蜡	11076	1/2
+NOUN	WAX	plural	waxes	Waxes	蜡	11076	1/2
+NOUN	SHOVE	singular	shove	Shove	推	11091	1/2
+NOUN	SHOVE	plural	shoves	Shoves	推	11091	1/2
+NOUN	SHOVEL	singular	shovel	Shovel	铲	11101	1/2
+NOUN	SHOVEL	plural	shovels	Shovels	铲	11101	1/2
+NOUN	WRACK	singular	wrack	Wrack	毁坏	11116	1
+ADJ	GLITTER		glittery	Glittery	闪光	11129	1
+NOUN	GLITTER	singular	glitter	Glitter	闪光	11124	1
+NOUN	SPARK	singular	spark	Spark	火花	11135	1/2
+NOUN	SPARK	plural	sparks	Sparks	火花	11135	1/2
+NOUN	SPARKLE	singular	sparkle	Sparkle	闪耀	11144	1/2
+NOUN	SPARKLE	plural	sparkles	Sparkles	闪耀	11144	1/2
+NOUN	FLASH	singular	flash	Flash	闪光	11155	1/2
+NOUN	FLASH	plural	flashes	Flashes	闪光	11155	1/2
+NOUN	GLEAM	singular	gleam	Gleam	光束	11166	1/2
+NOUN	GLEAM	plural	gleams	Gleams	光束	11166	1/2
+NOUN	SAVANT	singular	savant	Savant	学者	11185	1/2
+NOUN	SAVANT	plural	savants	Savants	学者	11185	1/2
+NOUN	ROAR	singular	roar	Roar	吼	11194	1/2
+NOUN	ROAR	plural	roars	Roars	吼	11194	1/2
+NOUN	YELL	singular	yell	Yell	叫声	11206	1/2
+NOUN	YELL	plural	yells	Yells	叫声	11206	1/2
+NOUN	ECHO	singular	echo	Echo	回声	11218	1/2
+NOUN	ECHO	plural	echoes	Echoes	回声	11218	1/2
+ADJ	HOLLOW		hollow	Hollow	空	11236	1
+NOUN	HOLLOW	singular	hollow	Hollow	洞	11229	1/2
+NOUN	HOLLOW	plural	hollows	Hollows	洞	11229	1/2
+ADJ	FULL		full	Full	充满	11243	1
+ADJ	EMPTY		empty	Empty	空	11253	1
+NOUN	EMPTY	singular	emptiness	Emptiness	空虚	11251	1
+ADJ	WORD		wordy	Wordy	罗唆	11270	1
+NOUN	WORD	singular	word	Word	词	11262	1/2
+NOUN	WORD	plural	words	Words	词	11262	1/2
+ADJ	INTENSE		intense	Intense	强烈	11279	1
+NOUN	INTENSE	singular	intensity	Intensity	强烈	11276	1
+ADJ	SAD		sad	Sad	忧愁	11291	1
+NOUN	SAD	singular	sadness	Sadness	悲哀	11285	1/2
+NOUN	SAD	plural	sadnesses	Sadnesses	悲哀	11285	1/2
+ADJ	GLAD		glad	Glad	高兴	11302	1
+NOUN	GLAD	singular	gladness	Gladness	欢乐	11297	1
+ADJ	TRAGEDY		tragic	Tragic	悲惨	11313	1
+NOUN	TRAGEDY	singular	tragedy	Tragedy	悲剧	11308	1/2
+NOUN	TRAGEDY	plural	tragedies	Tragedies	悲剧	11308	1/2
+NOUN	BELL	singular	bell	Bell	铃	11319	1/2
+NOUN	BELL	plural	bells	Bells	铃	11319	1/2
+NOUN	BELLY	singular	belly	Belly	腹部	11329	1/2
+NOUN	BELLY	plural	bellies	Bellies	腹部	11329	1/2
+NOUN	TUMMY	singular	tummy	Tummy	肚子	11338	1/2
+NOUN	TUMMY	plural	tummies	Tummies	肚子	11338	1/2
+NOUN	SHOCK	singular	shock	Shock	震撼	11347	1/2
+NOUN	SHOCK	plural	shocks	Shocks	震撼	11347	1/2
+ADJ	PONDEROUS		ponderous	Ponderous	沉重	11362	1
+ADJ	HEAVEN		heavenly	Heavenly	天上	11375	1
+NOUN	HEAVEN	singular	heaven	Heaven	天堂	11366	1/2
+NOUN	HEAVEN	plural	heavens	Heavens	天堂	11366	1/2
+ADJ	ROUND		round	Round	圆	11379	1
+ADJ	ROUNDED		rounded	Rounded	圆形	11385	1
+ADJ	UNSPEAKABLE		unspeakable	Unspeakable	难以言说	11391	1
+ADJ	UNTHINKABLE		unthinkable	Unthinkable	难以想象	11395	1
+ADJ	UNNAMEABLE		unnameable	Unnameable	不可名状	11399	1
+ADJ	CALAMITY		calamitous	Calamitous	灾难性	11407	1
+NOUN	CALAMITY	singular	calamity	Calamity	灾难	11403	1/2
+NOUN	CALAMITY	plural	calamities	Calamities	灾难	11403	1/2
+ADJ	CYCLOPEAN		cyclopean	Cyclopean	巨石	11411	1
+ADJ	TAME		tame	Tame	驯服	11415	1
+ADJ	UNTAMED		untamed	Untamed	野性	11423	1
+NOUN	METEOR	singular	meteor	Meteor	流星	11431	1/2
+NOUN	METEOR	plural	meteors	Meteors	流星	11431	1/2
+ADJ	TRITE		trite	Trite	老一套	11437	1
+ADJ	TRIFLE		trifling	Trifling	微不足道	11449	1
+NOUN	TRIFLE	singular	trifle	Trifle	琐事	11443	1/2
+NOUN	TRIFLE	plural	trifles	Trifles	琐事	11443	1/2
+ADJ	RANK		rank	Rank	腐臭	11454	1
+ADJ	RANCOR		rancorous	Rancorous	深恨	11466	1
+NOUN	RANCOR	singular	rancor	Rancor	敌意	11461	1
+ADJ	BITTER		bitter	Bitter	苦	11473	1
+NOUN	BITTER	singular	bitterness	Bitterness	苦味	11470	1
+ADJ	SOUR		sour	Sour	酸	11482	1
+NOUN	SOUR	singular	sourness	Sourness	酸味	11479	1
+ADJ	DANGER		dangerous	Dangerous	危险	11496	1
+NOUN	DANGER	singular	danger	Danger	危险	11488	1/2
+NOUN	DANGER	plural	dangers	Dangers	危险	11488	1/2
+ADJ	IMPERVIOUS		impervious	Impervious	透不过	11500	1
+ADJ	UNSWERVING		unswerving	Unswerving	不歪	11504	1
+ADJ	LUXURY		luxurious	Luxurious	豪华	11517	1
+NOUN	LUXURY	singular	luxury	Luxury	奢侈	11512	1/2
+NOUN	LUXURY	plural	luxuries	Luxuries	奢侈	11512	1/2
+ADJ	EUPHORIA		euphoric	Euphoric	欣快症	11524	1
+NOUN	EUPHORIA	singular	euphoria	Euphoria	兴奋	11521	1
+ADJ	SCINTILLATE		scintillating	Scintillating	闪耀	11528	1
+ADJ	DIVINE		divine	Divine	神	11533	1
+ADJ	TAINT		tainted	Tainted	腐坏	11542	1
+ADJ	CORRUPT		corrupt	Corrupt	腐败	11553	1
+NOUN	CORRUPT	singular	corruption	Corruption	腐败	11550	1
+ADJ	MALIGN SLANDER V		maligned	Maligned	被谤	11560	1
+ADJ	MALIGN ADJ		malign	Malign	有害	11568	1
+ADJ	MALIGNANT		malignant	Malignant	有恶意	11574	1
+NOUN	TRUST	singular	trust	Trust	信任	11578	1
+NOUN	DISTRUST	singular	distrust	Distrust	不信任	11587	1
+ADJ	TRUSTWORTHY		trustworthy	Trustworthy	可信赖	11595	1
+ADJ	UNTRUSTWORTHY		untrustworthy	Untrustworthy	不可信	11599	1
+ADJ	DISHONEST		dishonest	Dishonest	不诚实	11603	1
+ADJ	BLIGHT		blighted	Blighted	枯萎	11614	1
+NOUN	BLIGHT	singular	blight	Blight	枯萎	11607	1/2
+NOUN	BLIGHT	plural	blights	Blights	枯萎	11607	1/2
+ADJ	CUNNING		cunning	Cunning	狡猾	11622	1
+ADJ	SLY		sly	Sly	狡猾	11628	1
+ADJ	RUSTIC		rustic	Rustic	乡村	11634	1
+ADJ	HOMELY		homely	Homely	朴素	11640	1
+ADJ	LONELY		lonely	Lonely	孤单	11646	1
+ADJ	LONESOME		lonesome	Lonesome	寂寞	11652	1
+ADJ	CLOSE		closed	Closed	封闭	11658	1
+NOUN	FORD	singular	ford	Ford	浅滩	11664	1/2
+NOUN	FORD	plural	fords	Fords	浅滩	11664	1/2
+NOUN	WAY	singular	way	Way	路	11675	1/2
+NOUN	WAY	plural	ways	Ways	路	11675	1/2
+ADJ	WAYWARD		wayward	Wayward	任性	11684	1
+NOUN	BANDIT	singular	bandit	Bandit	强盗	11690	1/2
+NOUN	BANDIT	plural	bandits	Bandits	强盗	11690	1/2
+NOUN	BRIGAND	singular	brigand	Brigand	土匪	11700	1/2
+NOUN	BRIGAND	plural	brigands	Brigands	土匪	11700	1/2
+ADJ	MONSTER		monstrous	Monstrous	巨大	11717	1
+NOUN	MONSTER	singular	monster	Monster	怪物	11709	1/2
+NOUN	MONSTER	plural	monsters	Monsters	怪物	11709	1/2
+ADJ	SENSE		sensitive	Sensitive	敏感	11731	1
+NOUN	SENSE	singular	sense	Sense	感觉	11723	1/2
+NOUN	SENSE	plural	senses	Senses	感觉	11723	1/2
+ADJ	INSENSITIVE		insensitive	Insensitive	麻木	11737	1
+ADJ	SENSUAL		sensual	Sensual	肉欲	11741	1
+ADJ	ODOR		odorous	Odorous	芬芳	11754	1
+NOUN	ODOR	singular	odor	Odor	气味	11746	1/2
+NOUN	ODOR	plural	odors	Odors	气味	11746	1/2
+ADJ	MALODOROUS		malodorous	Malodorous	有恶臭	11763	1
+NOUN	MALODOROUS	singular	malodor	Malodor	恶臭	11758	1/2
+NOUN	MALODOROUS	plural	malodors	Malodors	恶臭	11758	1/2
+ADJ	IGNORANT		ignorant	Ignorant	无知识	11770	1
+NOUN	IGNORANT	singular	ignorance	Ignorance	无知	11767	1
+ADJ	IGNOBLE		ignoble	Ignoble	卑贱	11774	1
+ADJ	HUMBLE		humble	Humble	低下	11781	1
+NOUN	HUMBLE	singular	humility	Humility	谦逊	11778	1
+ADJ	MORAL		moral	Moral	道德	11792	1
+NOUN	MORAL	singular	moral	Moral	道德	11785	1/2
+NOUN	MORAL	plural	morals	Morals	道德	11785	1/2
+ADJ	IMMORAL		immoral	Immoral	不道德	11798	1
+ADJ	SUPERIOR		superior	Superior	上级	11802	1
+ADJ	INFERIOR		inferior	Inferior	次等	11806	1
+ADJ	INFINITE		infinite	Infinite	无穷	11810	1
+ADJ	SABLE COLOR		sable	Sable	深黑	11814	1
+ADJ	FELL CRUEL		fell	Fell	凶猛	11820	1
+NOUN	FELL HIDE	singular	fell	Fell	兽皮	11827	1/2
+NOUN	FELL HIDE	plural	fells	Fells	兽皮	11827	1/2
+NOUN	PELT HIDE	singular	pelt	Pelt	毛皮	11836	1/2
+NOUN	PELT HIDE	plural	pelts	Pelts	毛皮	11836	1/2
+ADJ	DIGNITY		dignified	Dignified	有尊严	11848	1
+NOUN	DIGNITY	singular	dignity	Dignity	尊严	11845	1
+ADJ	UNDIGNIFIED		undignified	Undignified	不庄严	11852	1
+NOUN	INDIGNATION	singular	indignation	Indignation	愤怒	11856	1
+ADJ	RIGHT BETTER		righteous	Righteous	正义	11870	1
+NOUN	RIGHT BETTER	singular	right	Right	正义	11861	1/2
+NOUN	RIGHT BETTER	plural	rights	Rights	正义	11861	1/2
+ADJ	ABSOLUTE		absolute	Absolute	绝对	11876	1
+ADJ	FAIR EVEN		fair	Fair	公平	11880	1
+ADJ	FAIR COLOR		fair	Fair	白皙	11886	1
+ADJ	SNARL		snarling	Snarling	吠	11899	1
+NOUN	SNARL	singular	snarl	Snarl	咆哮	11892	1/2
+NOUN	SNARL	plural	snarls	Snarls	咆哮	11892	1/2
+ADJ	LOYAL		loyal	Loyal	忠诚	11910	1
+NOUN	LOYAL	singular	loyalty	Loyalty	忠贞	11907	1
+ADJ	DISLOYAL		disloyal	Disloyal	不实	11919	1
+NOUN	DISLOYAL	singular	disloyalty	Disloyalty	不忠实	11916	1
+ADJ	HELP		helpful	Helpful	有帮助	11927	1
+NOUN	HELP	singular	help	Help	帮忙	11923	1
+ADJ	FRIEND		friendly	Friendly	友好	11942	1
+NOUN	FRIEND	singular	friend	Friend	朋友	11935	1/2
+NOUN	FRIEND	plural	friends	Friends	朋友	11935	1/2
+ADJ	COURTESY		courteous	Courteous	有礼	11953	1
+NOUN	COURTESY	singular	courtesy	Courtesy	礼貌	11948	1/2
+NOUN	COURTESY	plural	courtesies	Courtesies	礼貌	11948	1/2
+ADJ	CHEERFUL		cheerful	Cheerful	快活	11957	1
+ADJ	THRIFT		thrifty	Thrifty	节俭	11968	1
+NOUN	THRIFT	singular	thrift	Thrift	节约	11963	1
+ADJ	BRAVERY		brave	Brave	勇敢	11977	1
+NOUN	BRAVERY	singular	bravery	Bravery	勇敢	11974	1
+ADJ	REVERE		revered	Revered	可敬	11990	1
+NOUN	REVERE	singular	reverence	Reverence	尊敬	11985	1/2
+NOUN	REVERE	plural	reverences	Reverences	尊敬	11985	1/2
+ADJ	VENERATE		venerable	Venerable	庄严	12001	1
+NOUN	VENERATE	singular	veneration	Veneration	尊敬	11998	1
+NOUN	SALUTE	singular	salute	Salute	敬礼	12006	1/2
+NOUN	SALUTE	plural	salutes	Salutes	敬礼	12006	1/2
+ADJ	NATION		national	National	国家	12024	1
+NOUN	NATION	singular	nation	Nation	国家	12016	1/2
+NOUN	NATION	plural	nations	Nations	国家	12016	1/2
+NOUN	DRINK	singular	drink	Drink	饮料	12028	1/2
+NOUN	DRINK	plural	drinks	Drinks	饮料	12028	1/2
+ADJ	CONSIDERATE		considerate	Considerate	体贴	12043	1
+NOUN	CONSIDERATE	singular	consideration	Consideration	体谅	12040	1
+ADJ	CONVENIENT		convenient	Convenient	方便	12052	1
+NOUN	CONVENIENT	singular	convenience	Convenience	便利	12047	1/2
+NOUN	CONVENIENT	plural	conveniences	Conveniences	便利	12047	1/2
+ADJ	INCONSIDERATE		inconsiderate	Inconsiderate	无情	12056	1
+ADJ	INCONVENIENT		inconvenient	Inconvenient	不便	12065	1
+NOUN	INCONVENIENT	singular	inconvenience	Inconvenience	不便	12060	1/2
+NOUN	INCONVENIENT	plural	inconveniences	Inconveniences	不便	12060	1/2
+NOUN	CONTINENT	singular	continent	Continent	大陆	12069	1/2
+NOUN	CONTINENT	plural	continents	Continents	大陆	12069	1/2
+NOUN	FLIGHT	singular	flight	Flight	飞行	12076	1/2
+NOUN	FLIGHT	plural	flights	Flights	飞行	12076	1/2
+ADJ	FLIGHTY		flighty	Flighty	轻浮	12084	1
+ADJ	GILD		gilded	Gilded	镀金	12090	1
+NOUN	GUILD	singular	guild	Guild	行会	12096	1/2
+NOUN	GUILD	plural	guilds	Guilds	行会	12096	1/2
+NOUN	MERCHANT	singular	merchant	Merchant	商人	12105	1/2
+NOUN	MERCHANT	plural	merchants	Merchants	商人	12105	1/2
+NOUN	TRADE	singular	trade	Trade	贸易	12114	1/2
+NOUN	TRADE	plural	trades	Trades	贸易	12114	1/2
+ADJ	PLAIT		plaited	Plaited	编织	12133	1
+NOUN	PLAIT	singular	plait	Plait	发辫	12126	1/2
+NOUN	PLAIT	plural	plaits	Plaits	发辫	12126	1/2
+ADJ	BRAID		braided	Braided	编辫子	12149	1
+NOUN	BRAID	singular	braid	Braid	辫子	12142	1/2
+NOUN	BRAID	plural	braids	Braids	辫子	12142	1/2
+ADJ	PLEAT		pleated	Pleated	打褶裥	12165	1
+NOUN	PLEAT	singular	pleat	Pleat	褶	12158	1/2
+NOUN	PLEAT	plural	pleats	Pleats	褶	12158	1/2
+ADJ	FOLD		folded	Folded	折叠	12181	1
+NOUN	FOLD	singular	fold	Fold	折层	12174	1/2
+NOUN	FOLD	plural	folds	Folds	折层	12174	1/2
+NOUN	BUNION	singular	bunion	Bunion	拇囊炎	12189	1/2
+NOUN	BUNION	plural	bunions	Bunions	拇囊炎	12189	1/2
+ADJ	UNCOMMON		uncommon	Uncommon	不寻常	12198	1
+ADJ	RARE		rare	Rare	稀罕	12202	1
+ADJ	SCARCE		scarce	Scarce	难得	12208	1
+ADJ	REMARKABLE		remarkable	Remarkable	不平常	12214	1
+ADJ	UNREMARKABLE		unremarkable	Unremarkable	不显著	12218	1
+ADJ	SOLITARY		solitary	Solitary	孤独	12222	1
+ADJ	BEND		bent	Bent	弯曲	12233	1
+NOUN	BEND	singular	bend	Bend	弯曲	12226	1/2
+NOUN	BEND	plural	bends	Bends	弯曲	12226	1/2
+NOUN	BLAME	singular	blame	Blame	过失	12241	1/2
+NOUN	BLAME	plural	blames	Blames	过失	12241	1/2
+ADJ	BLAMELESS		blameless	Blameless	无辜	12252	1
+NOUN	TWIG	singular	twig	Twig	小枝	12258	1/2
+NOUN	TWIG	plural	twigs	Twigs	小枝	12258	1/2
+NOUN	GIRDER	singular	girder	Girder	大梁	12267	1/2
+NOUN	GIRDER	plural	girders	Girders	大梁	12267	1/2
+ADJ	TRUSS		trussed	Trussed	捆绑	12283	1
+NOUN	TRUSS	singular	truss	Truss	捆	12276	1/2
+NOUN	TRUSS	plural	trusses	Trusses	捆	12276	1/2
+ADJ	SKEWER		skewered	Skewered	串起	12297	1
+NOUN	SKEWER	singular	skewer	Skewer	串肉棒	12290	1/2
+NOUN	SKEWER	plural	skewers	Skewers	串肉棒	12290	1/2
+ADJ	SCULPT		sculpted	Sculpted	雕刻	12313	1
+NOUN	SCULPT	singular	sculpture	Sculpture	雕刻	12305	1/2
+NOUN	SCULPT	plural	sculptures	Sculptures	雕刻	12305	1/2
+ADJ	TRESS		tressed	Tressed	束发	12328	1
+NOUN	TRESS	singular	tress	Tress	发绺	12321	1/2
+NOUN	TRESS	plural	tresses	Tresses	发绺	12321	1/2
+NOUN	LOCK HAIR	singular	lock	Lock	发绺	12334	1/2
+NOUN	LOCK HAIR	plural	locks	Locks	发绺	12334	1/2
+ADJ	CURL		curled	Curled	鬈发	12350	1
+NOUN	CURL	singular	curl	Curl	拳曲	12343	1/2
+NOUN	CURL	plural	curls	Curls	拳曲	12343	1/2
+ADJ	TUFT		tufted	Tufted	植绒	12364	1
+NOUN	TUFT	singular	tuft	Tuft	一簇	12357	1/2
+NOUN	TUFT	plural	tufts	Tufts	一簇	12357	1/2
+ADJ	MEAN NASTY		mean	Mean	卑鄙	12374	1
+NOUN	MEAN NASTY	singular	meanness	Meanness	卑鄙	12370	1
+ADJ	MEAN LOW		mean	Mean	低贱	12384	1
+NOUN	MEAN LOW	singular	meanness	Meanness	低贱	12380	1
+ADJ	SHAME		shameful	Shameful	可耻	12398	1
+NOUN	SHAME	singular	shame	Shame	羞耻	12390	1/2
+NOUN	SHAME	plural	shames	Shames	羞耻	12390	1/2
+ADJ	ASHAMED		ashamed	Ashamed	惭愧	12406	1
+ADJ	STEAM		steamy	Steamy	蒸汽	12417	1
+NOUN	STEAM	singular	steam	Steam	蒸汽	12412	1
+NOUN	FERN	singular	fern	Fern	蕨	12423	1/2
+NOUN	FERN	plural	ferns	Ferns	蕨	12423	1/2
+NOUN	FERRY	singular	ferry	Ferry	渡船	12432	1/2
+NOUN	FERRY	plural	ferries	Ferries	渡船	12432	1/2
+NOUN	GULLY	singular	gully	Gully	小峡谷	12443	1/2
+NOUN	GULLY	plural	gullies	Gullies	小峡谷	12443	1/2
+ADJ	WORRY		worried	Worried	担心	12460	1
+NOUN	WORRY	singular	worry	Worry	担心	12452	1/2
+NOUN	WORRY	plural	worries	Worries	担心	12452	1/2
+NOUN	LION	singular	lion	Lion	狮子	12468	1/2
+NOUN	LION	plural	lions	Lions	狮子	12468	1/2
+NOUN	CACTUS	singular	cactus	Cactus	仙人掌	12477	1/2
+NOUN	CACTUS	plural	cacti	Cacti	仙人掌	12477	1/2
+NOUN	DESK	singular	desk	Desk	书桌	12486	1/2
+NOUN	DESK	plural	desks	Desks	书桌	12486	1/2
+NOUN	BOTTLE	singular	bottle	Bottle	瓶子	12495	1/2
+NOUN	BOTTLE	plural	bottles	Bottles	瓶子	12495	1/2
+NOUN	SHINGLE	singular	shingle	Shingle	木瓦	12506	1/2
+NOUN	SHINGLE	plural	shingles	Shingles	木瓦	12506	1/2
+ADJ	BLANKET		blanketed	Blanketed	覆盖	12522	1
+NOUN	BLANKET	singular	blanket	Blanket	毛毯	12515	1/2
+NOUN	BLANKET	plural	blankets	Blankets	毛毯	12515	1/2
+ADJ	CLOUD		cloudy	Cloudy	多云	12533	1
+NOUN	CLOUD	singular	cloud	Cloud	云	12526	1/2
+NOUN	CLOUD	plural	clouds	Clouds	云	12526	1/2
+ADJ	PLATE		plated	Plated	镀层	12546	1
+NOUN	PLATE	singular	plate	Plate	盘	12539	1/2
+NOUN	PLATE	plural	plates	Plates	盘	12539	1/2
+NOUN	ROAD	singular	road	Road	路	12552	1/2
+NOUN	ROAD	plural	roads	Roads	路	12552	1/2
+NOUN	HOUSE	singular	house	House	房子	12561	1/2
+NOUN	HOUSE	plural	houses	Houses	房子	12561	1/2
+NOUN	BEAN	singular	bean	Bean	豆子	12570	1/2
+NOUN	BEAN	plural	beans	Beans	豆子	12570	1/2
+NOUN	BLOCK SQUARE	singular	block	Block	方块	12583	1/2
+NOUN	BLOCK SQUARE	plural	blocks	Blocks	方块	12583	1/2
+NOUN	FOUNTAIN	singular	fountain	Fountain	喷泉	12592	1/2
+NOUN	FOUNTAIN	plural	fountains	Fountains	喷泉	12592	1/2
+NOUN	PEARL	singular	pearl	Pearl	珍珠	12601	1/2
+NOUN	PEARL	plural	pearls	Pearls	珍珠	12601	1/2
+NOUN	PEAR	singular	pear	Pear	梨子	12610	1/2
+NOUN	PEAR	plural	pears	Pears	梨子	12610	1/2
+NOUN	THIMBLE	singular	thimble	Thimble	顶针	12619	1/2
+NOUN	THIMBLE	plural	thimbles	Thimbles	顶针	12619	1/2
+NOUN	BUNNY	singular	bunny	Bunny	兔子	12628	1/2
+NOUN	BUNNY	plural	bunnies	Bunnies	兔子	12628	1/2
+NOUN	ROPE	singular	rope	Rope	绳	12637	1/2
+NOUN	ROPE	plural	ropes	Ropes	绳	12637	1/2
+NOUN	STRING	singular	string	String	线	12647	1/2
+NOUN	STRING	plural	strings	Strings	线	12647	1/2
+NOUN	WIRE	singular	wire	Wire	丝	12657	1/2
+NOUN	WIRE	plural	wires	Wires	丝	12657	1/2
+NOUN	LASH	singular	lash	Lash	鞭子	12667	1/2
+NOUN	LASH	plural	lashes	Lashes	鞭子	12667	1/2
+ADJ	SORCERY		sorcerous	Sorcerous	巫术	12681	1
+NOUN	SORCERY	singular	sorcery	Sorcery	巫术	12678	1
+NOUN	SORCERER	singular	sorcerer	Sorcerer	男巫士	12685	1/2
+NOUN	SORCERER	plural	sorcerers	Sorcerers	男巫士	12685	1/2
+ADJ	BEWITCH		bewitched	Bewitched	中咒	12694	1
+NOUN	MAGICIAN	singular	magician	Magician	法师	12702	1/2
+NOUN	MAGICIAN	plural	magicians	Magicians	法师	12702	1/2
+NOUN	CONJURER	singular	conjurer	Conjurer	召唤师	12712	1/2
+NOUN	CONJURER	plural	conjurers	Conjurers	召唤师	12712	1/2
+ADJ	ENCHANT		enchanted	Enchanted	附魔	12723	1
+NOUN	ENCHANT	singular	enchantment	Enchantment	魔法	12718	1/2
+NOUN	ENCHANT	plural	enchantments	Enchantments	魔法	12718	1/2
+NOUN	ENCHANTER	singular	enchanter	Enchanter	附魔师	12728	1/2
+NOUN	ENCHANTER	plural	enchanters	Enchanters	附魔师	12728	1/2
+NOUN	LANCE	singular	lance	Lance	长矛	12734	1/2
+NOUN	LANCE	plural	lances	Lances	长矛	12734	1/2
+NOUN	LANCER	singular	lancer	Lancer	枪骑兵	12745	1/2
+NOUN	LANCER	plural	lancers	Lancers	枪骑兵	12745	1/2
+ADJ	STINK		stinky	Stinky	发恶臭	12754	1
+NOUN	FRECKLE	singular	freckle	Freckle	雀斑	12762	1/2
+NOUN	FRECKLE	plural	freckles	Freckles	雀斑	12762	1/2
+NOUN	PIMPLE	singular	pimple	Pimple	丘疹	12771	1/2
+NOUN	PIMPLE	plural	pimples	Pimples	丘疹	12771	1/2
+NOUN	WART	singular	wart	Wart	疣	12780	1/2
+NOUN	WART	plural	warts	Warts	疣	12780	1/2
+NOUN	BLOTCH	singular	blotch	Blotch	大斑点	12789	1/2
+NOUN	BLOTCH	plural	blotches	Blotches	大斑点	12789	1/2
+NOUN	CALLUS	singular	callus	Callus	老茧	12798	1/2
+NOUN	CALLUS	plural	calluses	Calluses	老茧	12798	1/2
+ADJ	WIND STORM		windy	Windy	多风	12814	1
+NOUN	WIND STORM	singular	wind	Wind	风	12806	1/2
+NOUN	WIND STORM	plural	winds	Winds	风	12806	1/2
+ADJ	HAZE		hazy	Hazy	朦胧	12829	1
+NOUN	HAZE	singular	haze	Haze	薄雾	12824	1
+NOUN	SKIN	singular	skin	Skin	皮肤	12835	1/2
+NOUN	SKIN	plural	skins	Skins	皮肤	12835	1/2
+NOUN	SHIN	singular	shin	Shin	胫骨	12844	1/2
+NOUN	SHIN	plural	shins	Shins	胫骨	12844	1/2
+ADJ	TORTURE		torturous	Torturous	折磨人	12861	1
+NOUN	TORTURE	singular	torture	Torture	拷问	12853	1/2
+NOUN	TORTURE	plural	tortures	Tortures	拷问	12853	1/2
+NOUN	TOOL	singular	tool	Tool	工具	12867	1/2
+NOUN	TOOL	plural	tools	Tools	工具	12867	1/2
+ADJ	SCHOLAR		scholarly	Scholarly	博学	12883	1
+NOUN	SCHOLAR	singular	scholar	Scholar	学者	12876	1/2
+NOUN	SCHOLAR	plural	scholars	Scholars	学者	12876	1/2
+ADJ	MASSIVE		massive	Massive	大而重	12891	1
+ADJ	LARGE		large	Large	大	12897	1
+ADJ	SMALL		small	Small	小	12903	1
+NOUN	LOAF	singular	loaf	Loaf	面包	12909	1/2
+NOUN	LOAF	plural	loaves	Loaves	面包	12909	1/2
+ADJ	TILE		tiled	Tiled	铺砖	12926	1
+NOUN	TILE	singular	tile	Tile	砖瓦	12918	1/2
+NOUN	TILE	plural	tiles	Tiles	砖瓦	12918	1/2
+NOUN	SPORT	singular	sport	Sport	运动	12932	1/2
+NOUN	SPORT	plural	sports	Sports	运动	12932	1/2
+NOUN	SEARCH	singular	search	Search	搜寻	12942	1/2
+NOUN	SEARCH	plural	searches	Searches	搜寻	12942	1/2
+ADJ	STALE		stale	Stale	不新鲜	12950	1
+ADJ	FRESH		fresh	Fresh	新鲜	12956	1
+ADJ	WORTHY		worthy	Worthy	有价值	12971	1
+NOUN	WORTHY	singular	worth	Worth	价值	12966	1
+ADJ	WORTHLESS		worthless	Worthless	无价值	12977	1
+ADJ	FRIGHT		frightful	Frightful	可怕	12988	1
+NOUN	FRIGHT	singular	fright	Fright	惊骇	12983	1
+ADJ	REVOLTING		revolting	Revolting	恶心	12996	1
+ADJ	DISGUST		disgusting	Disgusting	恶心	13006	1
+NOUN	DISGUST	singular	disgust	Disgust	厌恶	13001	1
+ADJ	OUTRAGE		outrageous	Outrageous	暴虐	13016	1
+NOUN	OUTRAGE	singular	outrage	Outrage	暴行	13011	1
+ADJ	CRUEL		cruel	Cruel	残酷	13026	1
+NOUN	CRUEL	singular	cruelty	Cruelty	残酷	13020	1/2
+NOUN	CRUEL	plural	cruelties	Cruelties	残酷	13020	1/2
+ADJ	DEVIANT		deviant	Deviant	反常	13037	1
+NOUN	DEVIANT	singular	deviance	Deviance	反常	13032	1
+ADJ	DEVIOUS		devious	Devious	阴险	13043	1
+ADJ	FABULOUS		fabulous	Fabulous	神奇	13049	1
+NOUN	MORALITY	singular	morality	Morality	道德	13053	1
+NOUN	IMMORALITY	singular	immorality	Immorality	不道德	13058	1
+ADJ	SKINNY		skinny	Skinny	瘦削	13067	1
+ADJ	NARROW		narrow	Narrow	狭窄	13073	1
+ADJ	GRIEF		grieving	Grieving	悲恸	13084	1
+NOUN	GRIEF	singular	grief	Grief	伤心	13079	1
+ADJ	BELT		belted	Belted	束带	13099	1
+NOUN	BELT	singular	belt	Belt	带子	13092	1/2
+NOUN	BELT	plural	belts	Belts	带子	13092	1/2
+ADJ	SANDAL		sandaled	Sandaled	穿凉鞋	13112	1
+NOUN	SANDAL	singular	sandal	Sandal	凉鞋	13105	1/2
+NOUN	SANDAL	plural	sandals	Sandals	凉鞋	13105	1/2
+ADJ	FUTURE		future	Future	将来	13121	1
+NOUN	FUTURE	singular	future	Future	未来	13117	1
+ADJ	PAST		past	Past	过去	13131	1
+NOUN	PAST	singular	past	Past	过去	13127	1
+ADJ	PRESENT		present	Present	现在	13141	1
+NOUN	PRESENT	singular	present	Present	现在	13137	1
+NOUN	BITE	singular	bite	Bite	咬	13147	1/2
+NOUN	BITE	plural	bites	Bites	咬	13147	1/2
+ADJ	SPLIT		split	Split	劈开	13158	1
+ADJ	BRASH		brash	Brash	性急	13166	1
+ADJ	BRAZEN		brazen	Brazen	厚颜	13172	1
+ADJ	STRANGLE		strangled	Strangled	扼死	13181	1
+NOUN	STRANGLE	singular	strangulation	Strangulation	勒杀	13178	1
+NOUN	GALLOWS	singular	gallows	Gallows	绞架	13189	1/2
+NOUN	GALLOWS	plural	gallows	Gallows	绞架	13189	1/2
+ADJ	MUSCLE		muscular	Muscular	强壮	13206	1
+NOUN	MUSCLE	singular	muscle	Muscle	肌肉	13198	1/2
+NOUN	MUSCLE	plural	muscles	Muscles	肌肉	13198	1/2
+ADJ	DIM		dim	Dim	暗淡	13210	1
+ADJ	SPURT		spurting	Spurting	喷射状	13225	1
+NOUN	SPURT	singular	spurt	Spurt	喷射	13218	1/2
+NOUN	SPURT	plural	spurts	Spurts	喷射	13218	1/2
+NOUN	GRAVEL	singular	gravel	Gravel	砂砾	13233	1
+ADJ	RISK		risky	Risky	危险	13248	1
+NOUN	RISK	singular	risk	Risk	冒险	13240	1/2
+NOUN	RISK	plural	risks	Risks	冒险	13240	1/2
+NOUN	CHANCE	singular	chance	Chance	机会	13256	1/2
+NOUN	CHANCE	plural	chances	Chances	机会	13256	1/2
+NOUN	CHANNEL	singular	channel	Channel	渠道	13268	1/2
+NOUN	CHANNEL	plural	channels	Channels	渠道	13268	1/2
+ADJ	MIRTH		mirthful	Mirthful	愉快	13284	1
+NOUN	MIRTH	singular	mirth	Mirth	欢笑	13279	1
+ADJ	GLEE		gleeful	Gleeful	愉快	13295	1
+NOUN	GLEE	singular	glee	Glee	欢乐	13290	1
+NOUN	VICTIM	singular	victim	Victim	受害人	13301	1/2
+NOUN	VICTIM	plural	victims	Victims	受害人	13301	1/2
+NOUN	STRANGER	singular	stranger	Stranger	陌生人	13310	1/2
+NOUN	STRANGER	plural	strangers	Strangers	陌生人	13310	1/2
+ADJ	DRAB		drab	Drab	土褐色	13319	1
+NOUN	VISION	singular	vision	Vision	异象	13325	1/2
+NOUN	VISION	plural	visions	Visions	异象	13325	1/2
+NOUN	VISIONARY	singular	visionary	Visionary	先知	13335	1/2
+NOUN	VISIONARY	plural	visionaries	Visionaries	先知	13335	1/2
+ADJ	ORACLE		oracular	Oracular	神谕	13345	1
+NOUN	ORACLE	singular	oracle	Oracle	神谕	13340	1/2
+NOUN	ORACLE	plural	oracles	Oracles	神谕	13340	1/2
+NOUN	UTTER	singular	utterance	Utterance	发声	13349	1/2
+NOUN	UTTER	plural	utterances	Utterances	发声	13349	1/2
+NOUN	DECIDE	singular	decision	Decision	决定	13357	1/2
+NOUN	DECIDE	plural	decisions	Decisions	决定	13357	1/2
+ADJ	DECISIVE		decisive	Decisive	决定性	13364	1
+ADJ	SPECIAL		special	Special	特别	13368	1
+NOUN	AUTHOR	singular	author	Author	作家	13374	1/2
+NOUN	AUTHOR	plural	authors	Authors	作家	13374	1/2
+NOUN	AUTHORITY	singular	authority	Authority	权力	13384	1
+ADJ	PORTENT		portentous	Portentous	前兆	13397	1
+NOUN	PORTENT	singular	portent	Portent	前兆	13389	1/2
+NOUN	PORTENT	plural	portents	Portents	前兆	13389	1/2
+ADJ	MOMENTOUS		momentous	Momentous	重大	13401	1
+ADJ	INFALLIBLE		infallible	Infallible	无误	13405	1
+ADJ	AMBIGUOUS		ambiguous	Ambiguous	不明确	13412	1
+NOUN	AMBIGUOUS	singular	ambiguity	Ambiguity	不明确	13409	1
+ADJ	CURIOUS		curious	Curious	好奇	13419	1
+NOUN	CURIOUS	singular	curiosity	Curiosity	好奇心	13416	1
+ADJ	OBSCURE		obscure	Obscure	模糊	13427	1
+NOUN	OBSCURE	singular	obscurity	Obscurity	阴暗	13424	1
+ADJ	OBSCENE		obscene	Obscene	淫秽	13435	1
+NOUN	OBSCENE	singular	obscenity	Obscenity	淫秽	13433	1
+NOUN	OBSTACLE	singular	obstacle	Obstacle	障碍	13441	1/2
+NOUN	OBSTACLE	plural	obstacles	Obstacles	障碍	13441	1/2
+ADJ	VULGAR		vulgar	Vulgar	粗俗	13452	1
+NOUN	VULGAR	singular	vulgarity	Vulgarity	粗俗	13447	1/2
+NOUN	VULGAR	plural	vulgarities	Vulgarities	粗俗	13447	1/2
+ADJ	OMINOUS		ominous	Ominous	恶兆	13458	1
+NOUN	ISLAND	singular	island	Island	岛	13462	1/2
+NOUN	ISLAND	plural	islands	Islands	岛	13462	1/2
+NOUN	CHURCH	singular	church	Church	教堂	13470	1/2
+NOUN	CHURCH	plural	churches	Churches	教堂	13470	1/2
+NOUN	TEMPLE	singular	temple	Temple	圣堂	13480	1/2
+NOUN	TEMPLE	plural	temples	Temples	圣堂	13480	1/2
+NOUN	CULT	singular	cult	Cult	膜拜	13489	1/2
+NOUN	CULT	plural	cults	Cults	膜拜	13489	1/2
+NOUN	COVEN	singular	coven	Coven	女巫会	13498	1/2
+NOUN	COVEN	plural	covens	Covens	女巫会	13498	1/2
+NOUN	SECT	singular	sect	Sect	宗派	13507	1/2
+NOUN	SECT	plural	sects	Sects	宗派	13507	1/2
+NOUN	ORDER GROUP	singular	order	Order	教团	13516	1/2
+NOUN	ORDER GROUP	plural	orders	Orders	教团	13516	1/2
+NOUN	CREED	singular	creed	Creed	信条	13525	1/2
+NOUN	CREED	plural	creeds	Creeds	信条	13525	1/2
+NOUN	COMMUNION	singular	communion	Communion	共融	13534	1/2
+NOUN	COMMUNION	plural	communions	Communions	共融	13534	1/2
+NOUN	DOCTRINE	singular	doctrine	Doctrine	教条	13540	1/2
+NOUN	DOCTRINE	plural	doctrines	Doctrines	教条	13540	1/2
+NOUN	FAITH	singular	faith	Faith	信心	13551	1/2
+NOUN	FAITH	plural	faiths	Faiths	信心	13551	1/2
+NOUN	DENOMINATION	singular	denomination	Denomination	教派	13560	1/2
+NOUN	DENOMINATION	plural	denominations	Denominations	教派	13560	1/2
+NOUN	TEMPLE HEAD	singular	temple	Temple	太阳穴	13565	1/2
+NOUN	TEMPLE HEAD	plural	temples	Temples	太阳穴	13565	1/2
+ADJ	OCCULT		occult	Occult	神秘	13575	1
+ADJ	ORDER CONCEPT		ordered	Ordered	有序	13586	1
+NOUN	ORDER CONCEPT	singular	order	Order	秩序	13580	1
+ADJ	FAITH LOYALTY		faithful	Faithful	忠诚	13597	1
+NOUN	FAITH LOYALTY	singular	faith	Faith	忠信	13591	1
+ADJ	GUILT		guilty	Guilty	犯罪	13609	1
+NOUN	GUILT	singular	guilt	Guilt	罪行	13603	1
+NOUN	BABY	singular	baby	Baby	婴孩	13615	1/2
+NOUN	BABY	plural	babies	Babies	婴孩	13615	1/2
+ADJ	GIRL		girlish	Girlish	少女	13635	1
+NOUN	GIRL	singular	girl	Girl	女孩	13628	1/2
+NOUN	GIRL	plural	girls	Girls	女孩	13628	1/2
+ADJ	BOY		boyish	Boyish	男孩	13648	1
+NOUN	BOY	singular	boy	Boy	男孩	13641	1/2
+NOUN	BOY	plural	boys	Boys	男孩	13641	1/2
+NOUN	WOMAN	singular	woman	Woman	女人	13654	1/2
+NOUN	WOMAN	plural	women	Women	女人	13654	1/2
+NOUN	FLAG	singular	flag	Flag	旗	13664	1/2
+NOUN	FLAG	plural	flags	Flags	旗	13664	1/2
+NOUN	BANNER	singular	banner	Banner	旗帜	13674	1/2
+NOUN	BANNER	plural	banners	Banners	旗帜	13674	1/2
+NOUN	WREATH	singular	wreath	Wreath	花圈	13684	1/2
+NOUN	WREATH	plural	wreaths	Wreaths	花圈	13684	1/2
+NOUN	STANDARD FLAG	singular	standard	Standard	军旗	13694	1/2
+NOUN	STANDARD FLAG	plural	standards	Standards	军旗	13694	1/2
+NOUN	TRUMPET	singular	trumpet	Trumpet	喇叭	13704	1/2
+NOUN	TRUMPET	plural	trumpets	Trumpets	喇叭	13704	1/2
+NOUN	GOAL	singular	goal	Goal	目标	13714	1/2
+NOUN	GOAL	plural	goals	Goals	目标	13714	1/2
+NOUN	JAIL	singular	jail	Jail	监牢	13723	1/2
+NOUN	JAIL	plural	jails	Jails	监牢	13723	1/2
+NOUN	PRISON	singular	prison	Prison	监狱	13733	1/2
+NOUN	PRISON	plural	prisons	Prisons	监狱	13733	1/2
+NOUN	LIBRARY	singular	library	Library	图书馆	13743	1/2
+NOUN	LIBRARY	plural	libraries	Libraries	图书馆	13743	1/2
+NOUN	AVALANCHE	singular	avalanche	Avalanche	雪崩	13749	1/2
+NOUN	AVALANCHE	plural	avalanches	Avalanches	雪崩	13749	1/2
+NOUN	STIGMA	singular	stigma	Stigma	耻辱	13755	1/2
+NOUN	STIGMA	plural	stigmata	Stigmata	耻辱	13755	1/2
+ADJ	SLICK		slick	Slick	光滑	13763	1
+NOUN	JAILER	singular	jailer	Jailer	狱卒	13773	1/2
+NOUN	JAILER	plural	jailers	Jailers	狱卒	13773	1/2
+ADJ	STILL UNMOVING		still	Still	静止	13782	1
+ADJ	CALM		calm	Calm	平静	13795	1
+NOUN	CALM	singular	calm	Calm	平稳	13790	1
+ADJ	LACONIC		laconic	Laconic	简洁	13807	1
+NOUN	LULL	singular	lull	Lull	暂停	13811	1/2
+NOUN	LULL	plural	lulls	Lulls	暂停	13811	1/2
+ADJ	MUTE		mute	Mute	哑	13821	1
+ADJ	NOISELESS		noiseless	Noiseless	无声	13831	1
+NOUN	NOISELESS	singular	noiselessness	Noiselessness	无噪音	13829	1
+ADJ	QUIESCENT		quiescent	Quiescent	静止	13840	1
+NOUN	QUIESCENT	singular	quiescence	Quiescence	静止	13837	1
+ADJ	QUIET		quiet	Quiet	安静	13847	1
+NOUN	QUIET	singular	quietness	Quietness	平静	13844	1
+ADJ	RETICENT		reticent	Reticent	无言	13857	1
+NOUN	RETICENT	singular	reticence	Reticence	无言	13854	1
+ADJ	SATURNINE		saturnine	Saturnine	阴郁	13864	1
+NOUN	SATURNINE	singular	saturninity	Saturninity	忧郁	13861	1
+ADJ	SPEECHLESS		speechless	Speechless	无言	13871	1
+NOUN	SPEECHLESS	singular	speechlessness	Speechlessness	失语	13868	1
+ADJ	TACITURN		taciturn	Taciturn	寡言	13877	1
+ADJ	FORTUNE LUCK		fortunate	Fortunate	幸运	13889	1
+NOUN	FORTUNE LUCK	singular	fortune	Fortune	幸运	13881	1/2
+NOUN	FORTUNE LUCK	plural	fortunes	Fortunes	幸运	13881	1/2
+NOUN	FORTUNE WEALTH	singular	fortune	Fortune	财富	13893	1/2
+NOUN	FORTUNE WEALTH	plural	fortunes	Fortunes	财富	13893	1/2
+ADJ	ACCIDENT		accidental	Accidental	意外	13906	1
+NOUN	ACCIDENT	singular	accident	Accident	意外	13903	1/2
+NOUN	ACCIDENT	plural	accidents	Accidents	意外	13903	1/2
+ADJ	CIRCUMSTANCE		circumstantial	Circumstantial	因势	13914	1
+NOUN	CIRCUMSTANCE	singular	circumstance	Circumstance	境遇	13910	1/2
+NOUN	CIRCUMSTANCE	plural	circumstances	Circumstances	境遇	13910	1/2
+NOUN	CONTINGENT	singular	contingent	Contingent	偶发	13918	1/2
+NOUN	CONTINGENT	plural	contingents	Contingents	偶发	13918	1/2
+ADJ	CONTINGENCY		contingent	Contingent	偶然	13927	1
+NOUN	CONTINGENCY	singular	contingency	Contingency	偶然性	13923	1/2
+NOUN	CONTINGENCY	plural	contingencies	Contingencies	偶然性	13923	1/2
+ADJ	COINCIDENCE		coincidental	Coincidental	巧合	13936	1
+NOUN	COINCIDENCE	singular	coincidence	Coincidence	巧合	13931	1/2
+NOUN	COINCIDENCE	plural	coincidences	Coincidences	巧合	13931	1/2
+NOUN	FLUKE	singular	fluke	Fluke	偶然	13940	1/2
+NOUN	FLUKE	plural	flukes	Flukes	偶然	13940	1/2
+ADJ	LUCK		lucky	Lucky	幸运	13953	1
+NOUN	LUCK	singular	luck	Luck	运气	13948	1
+ADJ	CERTAIN		certain	Certain	确定	13962	1
+NOUN	CERTAIN	singular	certainty	Certainty	确定	13959	1
+ADJ	UNCERTAIN		uncertain	Uncertain	不确定	13971	1
+NOUN	UNCERTAIN	singular	uncertainty	Uncertainty	不确定	13968	1
+ADJ	FORTUITOUS		fortuitous	Fortuitous	偶然	13975	1
+ADJ	INCIDENTAL		incidental	Incidental	附带	13982	1
+NOUN	INCIDENTAL	singular	incident	Incident	事件	13979	1/2
+NOUN	INCIDENTAL	plural	incidents	Incidents	事件	13979	1/2
+ADJ	AMUSE		amusing	Amusing	有趣	13989	1
+NOUN	AMUSE	singular	amusement	Amusement	兴味	13986	1
+NOUN	PASTIME	singular	pastime	Pastime	消遣	13995	1/2
+NOUN	PASTIME	plural	pastimes	Pastimes	消遣	13995	1/2
+ADJ	DISTRACT ANNOY		distracting	Distracting	扰人	14007	1
+NOUN	DISTRACT ANNOY	singular	distraction	Distraction	打扰	14003	1/2
+NOUN	DISTRACT ANNOY	plural	distractions	Distractions	打扰	14003	1/2
+NOUN	DISTRACTION GAME	singular	distraction	Distraction	消遣	14012	1/2
+NOUN	DISTRACTION GAME	plural	distractions	Distractions	消遣	14012	1/2
+NOUN	DIVERSION GAME	singular	diversion	Diversion	娱乐	14018	1/2
+NOUN	DIVERSION GAME	plural	diversions	Diversions	娱乐	14018	1/2
+NOUN	DIVERT DETOUR	singular	diversion	Diversion	改道	14024	1/2
+NOUN	DIVERT DETOUR	plural	diversions	Diversions	改道	14024	1/2
+NOUN	RECREATION GAME	singular	recreation	Recreation	娱乐	14031	1/2
+NOUN	RECREATION GAME	plural	recreations	Recreations	娱乐	14031	1/2
+ADJ	COMPETE		competitive	Competitive	竞争	14041	1
+NOUN	COMPETE	singular	competition	Competition	竞争	14037	1/2
+NOUN	COMPETE	plural	competitions	Competitions	竞争	14037	1/2
+ADJ	CONTEST		contested	Contested	争夺	14052	1
+NOUN	CONTEST	singular	contest	Contest	竞赛	14046	1/2
+NOUN	CONTEST	plural	contests	Contests	竞赛	14046	1/2
+ADJ	MATCH CONTEST		matched	Matched	相配	14063	1
+NOUN	MATCH CONTEST	singular	match	Match	比赛	14057	1/2
+NOUN	MATCH CONTEST	plural	matches	Matches	比赛	14057	1/2
+ADJ	MATCH EQUAL		matched	Matched	相配	14078	1
+NOUN	MATCH EQUAL	singular	match	Match	匹配	14071	1/2
+NOUN	MATCH EQUAL	plural	matches	Matches	匹配	14071	1/2
+NOUN	TOURNAMENT	singular	tournament	Tournament	比赛	14086	1/2
+NOUN	TOURNAMENT	plural	tournaments	Tournaments	比赛	14086	1/2
+NOUN	PLAN	singular	plan	Plan	计划	14091	1/2
+NOUN	PLAN	plural	plans	Plans	计划	14091	1/2
+NOUN	SCENARIO	singular	scenario	Scenario	场景	14101	1/2
+NOUN	SCENARIO	plural	scenarios	Scenarios	场景	14101	1/2
+ADJ	STRATEGY		strategic	Strategic	战略	14110	1
+NOUN	STRATEGY	singular	strategy	Strategy	战略	14106	1/2
+NOUN	STRATEGY	plural	strategies	Strategies	战略	14106	1/2
+ADJ	TACTIC		tactical	Tactical	战术	14121	1
+NOUN	TACTIC	singular	tactic	Tactic	战术	14114	1/2
+NOUN	TACTIC	plural	tactics	Tactics	战术	14114	1/2
+ADJ	AUTONOMY		autonomous	Autonomous	自治	14128	1
+NOUN	AUTONOMY	singular	autonomy	Autonomy	自治	14125	1
+ADJ	EMANCIPATE		emancipated	Emancipated	解放	14135	1
+NOUN	EMANCIPATE	singular	emancipation	Emancipation	释放	14132	1
+NOUN	EXTRICATE	singular	extrication	Extrication	救出	14140	1
+NOUN	IMPUNITY	singular	impunity	Impunity	免罚	14146	1
+NOUN	LIBERATE	singular	liberation	Liberation	释放	14151	1
+NOUN	LIBERTY	singular	liberty	Liberty	自由	14157	1/2
+NOUN	LIBERTY	plural	liberties	Liberties	自由	14157	1/2
+ADJ	RELEASE		released	Released	释放	14168	1
+NOUN	RELEASE	singular	release	Release	释放	14163	1
+ADJ	RELIEVE		relieved	Relieved	宽慰	14181	1
+NOUN	RELIEVE	singular	relief	Relief	减轻	14176	1
+ADJ	EVEN		even	Even	平坦	14192	1
+NOUN	EVEN	singular	evenness	Evenness	平均	14189	1
+ADJ	BALANCE		balanced	Balanced	公平	14205	1
+NOUN	BALANCE	singular	balance	Balance	平衡	14200	1/2
+NOUN	BALANCE	plural	balances	Balances	平衡	14200	1/2
+NOUN	EQUITY	singular	equity	Equity	公平	14213	1
+ADJ	EQUIVALENCE		equivalent	Equivalent	相等	14221	1
+NOUN	EQUIVALENCE	singular	equivalence	Equivalence	同等	14218	1
+NOUN	PARITY	singular	parity	Parity	同等	14225	1
+ADJ	STASIS		static	Static	静态	14235	1
+NOUN	STASIS	singular	stasis	Stasis	停滞	14230	1
+ADJ	SYMMETRY		symmetric	Symmetric	对称	14245	1
+NOUN	SYMMETRY	singular	symmetry	Symmetry	对称	14241	1/2
+NOUN	SYMMETRY	plural	symmetries	Symmetries	对称	14241	1/2
+ADJ	EQUAL		equal	Equal	相等	14252	1
+NOUN	EQUAL	singular	equality	Equality	平等	14249	1
+ADJ	HARMONY		harmonious	Harmonious	和睦	14265	1
+NOUN	HARMONY	singular	harmony	Harmony	协调	14260	1/2
+NOUN	HARMONY	plural	harmonies	Harmonies	协调	14260	1/2
+NOUN	NEUTRALIZE	singular	neutralization	Neutralization	中立化	14270	1
+ADJ	NEUTRAL		neutral	Neutral	中立	14279	1
+NOUN	NEUTRAL	singular	neutrality	Neutrality	中立	14276	1
+ADJ	STABLE UNCHANGING		stable	Stable	稳定	14288	1
+NOUN	STABLE UNCHANGING	singular	stability	Stability	安定	14285	1
+ADJ	DOUR		dour	Dour	阴沉	14302	1
+NOUN	DOUR	singular	dourness	Dourness	严峻	14299	1
+ADJ	GLOOM		gloomy	Gloomy	抑沉	14313	1
+NOUN	GLOOM	singular	gloom	Gloom	忧郁	14308	1
+ADJ	SEVERE		severe	Severe	严格	14322	1
+NOUN	SEVERE	singular	severity	Severity	严格	14319	1
+ADJ	GLUM		glum	Glum	愁闷	14333	1
+NOUN	GLUM	singular	glumness	Glumness	忧郁	14328	1
+NOUN	IMAGE	singular	image	Image	影像	14339	1/2
+NOUN	IMAGE	plural	images	Images	影像	14339	1/2
+NOUN	SHRINE	singular	shrine	Shrine	神龛	14347	1/2
+NOUN	SHRINE	plural	shrines	Shrines	神龛	14347	1/2
+NOUN	SANCTUARY	singular	sanctuary	Sanctuary	圣所	14355	1/2
+NOUN	SANCTUARY	plural	sanctuaries	Sanctuaries	圣所	14355	1/2
+NOUN	MONASTERY	singular	monastery	Monastery	修道院	14361	1/2
+NOUN	MONASTERY	plural	monasteries	Monasteries	修道院	14361	1/2
+NOUN	CONVENT	singular	convent	Convent	修道院	14366	1/2
+NOUN	CONVENT	plural	convents	Convents	修道院	14366	1/2
+NOUN	CATHEDRAL	singular	cathedral	Cathedral	大教堂	14374	1/2
+NOUN	CATHEDRAL	plural	cathedrals	Cathedrals	大教堂	14374	1/2
+NOUN	CHAPEL	singular	chapel	Chapel	小教堂	14379	1/2
+NOUN	CHAPEL	plural	chapels	Chapels	小教堂	14379	1/2
+NOUN	SANCTUM	singular	sanctum	Sanctum	圣所	14387	1/2
+NOUN	SANCTUM	plural	sanctums	Sanctums	圣所	14387	1/2
+NOUN	INFERNO	singular	inferno	Inferno	烈焰	14395	1/2
+NOUN	INFERNO	plural	infernos	Infernos	烈焰	14395	1/2
+NOUN	CONFLAGRATION	singular	conflagration	Conflagration	大火灾	14400	1/2
+NOUN	CONFLAGRATION	plural	conflagrations	Conflagrations	大火灾	14400	1/2
+NOUN	FLARE	singular	flare	Flare	火光	14406	1/2
+NOUN	FLARE	plural	flares	Flares	火光	14406	1/2
+ADJ	HEAT		hot	Hot	热	14419	1
+NOUN	HEAT	singular	heat	Heat	热	14414	1
+NOUN	SAND	singular	sand	Sand	沙	14427	1/2
+NOUN	SAND	plural	sands	Sands	沙	14427	1/2
+NOUN	PILLAR	singular	pillar	Pillar	柱子	14437	1/2
+NOUN	PILLAR	plural	pillars	Pillars	柱子	14437	1/2
+NOUN	COLUMN	singular	column	Column	柱	14446	1/2
+NOUN	COLUMN	plural	columns	Columns	柱	14446	1/2
+NOUN	ARCH NOUN	singular	arch	Arch	拱门	14455	1/2
+NOUN	ARCH NOUN	plural	arches	Arches	拱门	14455	1/2
+NOUN	GROTTO	singular	grotto	Grotto	洞穴	14464	1/2
+NOUN	GROTTO	plural	grottoes	Grottoes	洞穴	14464	1/2
+ADJ	CAVERN		cavernous	Cavernous	似巨穴	14478	1
+NOUN	CAVERN	singular	cavern	Cavern	巨穴	14472	1/2
+NOUN	CAVERN	plural	caverns	Caverns	巨穴	14472	1/2
+NOUN	DEPTH	singular	depth	Depth	深度	14482	1/2
+NOUN	DEPTH	plural	depths	Depths	深度	14482	1/2
+ADJ	SHADE		shady	Shady	荫凉	14499	1
+NOUN	SHADE	singular	shade	Shade	阴影	14492	1/2
+NOUN	SHADE	plural	shades	Shades	阴影	14492	1/2
+ADJ	VEIL		veiled	Veiled	蒙面	14510	1
+NOUN	VEIL	singular	veil	Veil	面纱	14504	1/2
+NOUN	VEIL	plural	veils	Veils	面纱	14504	1/2
+NOUN	RELIC	singular	relic	Relic	遗物	14518	1/2
+NOUN	RELIC	plural	relics	Relics	遗物	14518	1/2
+ADJ	UMBRA		umbral	Umbral	有荫影	14532	1
+NOUN	UMBRA	singular	umbra	Umbra	阴影	14526	1/2
+NOUN	UMBRA	plural	umbras	Umbras	阴影	14526	1/2
+NOUN	PHANTOM	singular	phantom	Phantom	幻影	14538	1/2
+NOUN	PHANTOM	plural	phantoms	Phantoms	幻影	14538	1/2
+ADJ	MURK		murky	Murky	黑暗	14551	1
+NOUN	MURK	singular	murk	Murk	阴霾	14546	1
+ADJ	FAINT INTENSITY		faint	Faint	模糊	14556	1
+ADJ	SOMBER		somber	Somber	昏暗	14566	1
+ADJ	TENEBROUS		tenebrous	Tenebrous	黑暗	14572	1
+ADJ	MOROSE		morose	Morose	郁闷	14576	1
+NOUN	LOVER	singular	lover	Lover	爱人	14582	1/2
+NOUN	LOVER	plural	lovers	Lovers	爱人	14582	1/2
+ADJ	BELOVED		beloved	Beloved	心爱	14590	1
+ADJ	ESCORT		escorted	Escorted	护送	14601	1
+NOUN	ESCORT	singular	escort	Escort	护送者	14595	1/2
+NOUN	ESCORT	plural	escorts	Escorts	护送者	14595	1/2
+NOUN	SUITOR	singular	suitor	Suitor	追求者	14606	1/2
+NOUN	SUITOR	plural	suitors	Suitors	追求者	14606	1/2
+ADJ	PUNGENT		pungent	Pungent	刺激性	14617	1
+NOUN	PUNGENT	singular	pungency	Pungency	辛辣	14614	1
+ADJ	MUSTY		musty	Musty	发霉	14623	1
+ADJ	INFECT		infected	Infected	感染	14632	1
+NOUN	INFECT	singular	infection	Infection	传染	14629	1
+NOUN	LESION	singular	lesion	Lesion	病灶	14637	1/2
+NOUN	LESION	plural	lesions	Lesions	病灶	14637	1/2
+ADJ	AFFLICT		afflicted	Afflicted	折磨	14650	1
+NOUN	AFFLICT	singular	affliction	Affliction	苦恼	14646	1/2
+NOUN	AFFLICT	plural	afflictions	Afflictions	苦恼	14646	1/2
+ADJ	ACHE		aching	Aching	疼痛	14661	1
+NOUN	ACHE	singular	ache	Ache	疼痛	14655	1/2
+NOUN	ACHE	plural	aches	Aches	疼痛	14655	1/2
+ADJ	EPIDEMIC		epidemic	Epidemic	流行	14672	1
+NOUN	EPIDEMIC	singular	epidemic	Epidemic	传染病	14669	1/2
+NOUN	EPIDEMIC	plural	epidemics	Epidemics	传染病	14669	1/2
+NOUN	FIGHT	singular	fight	Fight	打架	14676	1/2
+NOUN	FIGHT	plural	fights	Fights	打架	14676	1/2
+NOUN	SCUFFLE	singular	scuffle	Scuffle	扭打	14686	1/2
+NOUN	SCUFFLE	plural	scuffles	Scuffles	扭打	14686	1/2
+ADJ	YAWN		yawning	Yawning	呵欠	14702	1
+NOUN	YAWN	singular	yawn	Yawn	哈欠	14696	1/2
+NOUN	YAWN	plural	yawns	Yawns	哈欠	14696	1/2
+NOUN	ACTION	singular	action	Action	行动	14710	1/2
+NOUN	ACTION	plural	actions	Actions	行动	14710	1/2
+ADJ	ASSAULT		assaulted	Assaulted	受袭	14728	1
+NOUN	ASSAULT	singular	assault	Assault	攻击	14720	1/2
+NOUN	ASSAULT	plural	assaults	Assaults	攻击	14720	1/2
+ADJ	CARNAL		carnal	Carnal	肉体	14736	1
+NOUN	CARNAL	singular	carnality	Carnality	肉欲	14733	1
+ADJ	STRIFE		strifeful	Strifeful	纷争	14747	1
+NOUN	STRIFE	singular	strife	Strife	争斗	14742	1
+NOUN	COMBAT	singular	combat	Combat	争斗	14752	1/2
+NOUN	COMBAT	plural	combats	Combats	争斗	14752	1/2
+NOUN	CITADEL	singular	citadel	Citadel	堡垒	14761	1/2
+NOUN	CITADEL	plural	citadels	Citadels	堡垒	14761	1/2
+NOUN	CITY	singular	city	City	城市	14766	1/2
+NOUN	CITY	plural	cities	Cities	城市	14766	1/2
+NOUN	TOWN	singular	town	Town	城镇	14774	1/2
+NOUN	TOWN	plural	towns	Towns	城镇	14774	1/2
+NOUN	VILLAGE	singular	village	Village	村庄	14782	1/2
+NOUN	VILLAGE	plural	villages	Villages	村庄	14782	1/2
+NOUN	MANOR	singular	manor	Manor	庄园	14789	1/2
+NOUN	MANOR	plural	manors	Manors	庄园	14789	1/2
+NOUN	MANSION	singular	mansion	Mansion	豪宅	14797	1/2
+NOUN	MANSION	plural	mansions	Mansions	豪宅	14797	1/2
+NOUN	PALACE	singular	palace	Palace	宫	14805	1/2
+NOUN	PALACE	plural	palaces	Palaces	宫	14805	1/2
+NOUN	COTTAGE	singular	cottage	Cottage	小屋	14812	1/2
+NOUN	COTTAGE	plural	cottages	Cottages	小屋	14812	1/2
+NOUN	SHACK	singular	shack	Shack	陋屋	14819	1/2
+NOUN	SHACK	plural	shacks	Shacks	陋屋	14819	1/2
+NOUN	HUT	singular	hut	Hut	小屋	14827	1/2
+NOUN	HUT	plural	huts	Huts	小屋	14827	1/2
+NOUN	HOVEL	singular	hovel	Hovel	陋屋	14835	1/2
+NOUN	HOVEL	plural	hovels	Hovels	陋屋	14835	1/2
+NOUN	BASTION	singular	bastion	Bastion	堡垒	14843	1/2
+NOUN	BASTION	plural	bastions	Bastions	堡垒	14843	1/2
+NOUN	FURNACE	singular	furnace	Furnace	火炉	14851	1/2
+NOUN	FURNACE	plural	furnaces	Furnaces	火炉	14851	1/2
+NOUN	ANVIL	singular	anvil	Anvil	铁砧	14859	1/2
+NOUN	ANVIL	plural	anvils	Anvils	铁砧	14859	1/2
+NOUN	BRIDGE	singular	bridge	Bridge	桥	14867	1/2
+NOUN	BRIDGE	plural	bridges	Bridges	桥	14867	1/2
+ADJ	SAFE		safe	Safe	安全	14882	1
+NOUN	SAFE	singular	safety	Safety	安全	14877	1
+NOUN	GOAD	singular	goad	Goad	赶牛棒	14890	1/2
+NOUN	GOAD	plural	goads	Goads	赶牛棒	14890	1/2
+NOUN	MACHINE	singular	machine	Machine	机器	14900	1/2
+NOUN	MACHINE	plural	machines	Machines	机器	14900	1/2
+ADJ	FLAY		flayed	Flayed	剥皮	14914	1
+NOUN	FLAY	singular	flayer	Flayer	剥皮者	14908	1/2
+NOUN	FLAY	plural	flayers	Flayers	剥皮者	14908	1/2
+ADJ	OIL		oily	Oily	油	14929	1
+NOUN	OIL	singular	oil	Oil	油	14922	1/2
+NOUN	OIL	plural	oils	Oils	油	14922	1/2
+ADJ	SUICIDE		suicidal	Suicidal	自杀	14939	1
+NOUN	SUICIDE	singular	suicide	Suicide	自杀	14936	1/2
+NOUN	SUICIDE	plural	suicides	Suicides	自杀	14936	1/2
+NOUN	MARBLE BALL	singular	marble	Marble	弹珠	14943	1/2
+NOUN	MARBLE BALL	plural	marbles	Marbles	弹珠	14943	1/2
+NOUN	BAIT	singular	bait	Bait	饵	14951	1/2
+NOUN	BAIT	plural	baits	Baits	饵	14951	1/2
+NOUN	LURE	singular	lure	Lure	饵	14961	1/2
+NOUN	LURE	plural	lures	Lures	饵	14961	1/2
+NOUN	REWARD	singular	reward	Reward	报酬	14971	1/2
+NOUN	REWARD	plural	rewards	Rewards	报酬	14971	1/2
+NOUN	WARD	singular	ward	Ward	守护	14981	1/2
+NOUN	WARD	plural	wards	Wards	守护	14981	1/2
+NOUN	PRICE	singular	price	Price	价格	14991	1/2
+NOUN	PRICE	plural	prices	Prices	价格	14991	1/2
+NOUN	PRINCE	singular	prince	Prince	王子	15001	1/2
+NOUN	PRINCE	plural	princes	Princes	王子	15001	1/2
+NOUN	PRINCESS	singular	princess	Princess	公主	15009	1/2
+NOUN	PRINCESS	plural	princesses	Princesses	公主	15009	1/2
+ADJ	TEMPT		tempted	Tempted	受诱	15019	1
+NOUN	TEMPT	singular	temptation	Temptation	诱惑	15016	1
+NOUN	SPURN	singular	spurn	Spurn	踢开	15027	1/2
+NOUN	SPURN	plural	spurns	Spurns	踢开	15027	1/2
+NOUN	SCORN	singular	scorn	Scorn	轻蔑	15036	1/2
+NOUN	SCORN	plural	scorns	Scorns	轻蔑	15036	1/2
+ADJ	CONTEMPT		contemptible	Contemptible	卑鄙	15051	1
+NOUN	CONTEMPT	singular	contempt	Contempt	轻视	15046	1
+NOUN	AFFECTION	singular	affection	Affection	爱意	15055	1
+NOUN	COMPASSION	singular	compassion	Compassion	同情	15059	1
+ADJ	SACRIFICE		sacrificial	Sacrificial	牺牲	15067	1
+NOUN	SACRIFICE	singular	sacrifice	Sacrifice	牺牲	15063	1/2
+NOUN	SACRIFICE	plural	sacrifices	Sacrifices	牺牲	15063	1/2
+NOUN	CHARITY	singular	charity	Charity	慈悲	15072	1
+ADJ	TRAMPLE		trampled	Trampled	踩	15081	1
+ADJ	MALICE		malicious	Malicious	怀恶意	15094	1
+NOUN	MALICE	singular	malice	Malice	恶意	15089	1
+NOUN	HATRED	singular	hatred	Hatred	憎恨	15098	1
+ADJ	SPITE		spiteful	Spiteful	怀恨	15110	1
+NOUN	SPITE	singular	spite	Spite	恶意	15105	1
+NOUN	SHORE	singular	shore	Shore	海岸	15117	1/2
+NOUN	SHORE	plural	shores	Shores	海岸	15117	1/2
+NOUN	BEACH	singular	beach	Beach	海滩	15126	1/2
+NOUN	BEACH	plural	beaches	Beaches	海滩	15126	1/2
+ADJ	COAST		coastal	Coastal	海岸	15144	1
+NOUN	COAST	singular	coast	Coast	海岸	15137	1/2
+NOUN	COAST	plural	coasts	Coasts	海岸	15137	1/2
+NOUN	INSECT	singular	insect	Insect	昆虫	15150	1/2
+NOUN	INSECT	plural	insects	Insects	昆虫	15150	1/2
+NOUN	BUG	singular	bug	Bug	虫	15158	1/2
+NOUN	BUG	plural	bugs	Bugs	虫	15158	1/2
+NOUN	CRITTER	singular	critter	Critter	小兽	15166	1/2
+NOUN	CRITTER	plural	critters	Critters	小兽	15166	1/2
+ADJ	BRUTE		brutal	Brutal	残暴	15180	1
+NOUN	BRUTE	singular	brute	Brute	野兽	15174	1/2
+NOUN	BRUTE	plural	brutes	Brutes	野兽	15174	1/2
+NOUN	PET	singular	pet	Pet	宠物	15187	1/2
+NOUN	PET	plural	pets	Pets	宠物	15187	1/2
+NOUN	BARBARIAN	singular	barbarian	Barbarian	野蛮人	15195	1/2
+NOUN	BARBARIAN	plural	barbarians	Barbarians	野蛮人	15195	1/2
+ADJ	HARSH		harsh	Harsh	严酷	15205	1
+NOUN	HARSH	singular	harshness	Harshness	严酷	15200	1
+ADJ	PRISTINE		pristine	Pristine	纯净	15211	1
+ADJ	FEROCITY		ferocious	Ferocious	残忍	15220	1
+NOUN	FEROCITY	singular	ferocity	Ferocity	凶猛	15217	1
+ADJ	BARBARITY		barbarous	Barbarous	野蛮	15227	1
+NOUN	BARBARITY	singular	barbarity	Barbarity	野蛮	15224	1
+ADJ	FERAL		feral	Feral	野生	15231	1
+ADJ	FURY		furious	Furious	狂怒	15242	1
+NOUN	FURY	singular	fury	Fury	愤怒	15237	1
+ADJ	RUTHLESS		ruthless	Ruthless	无情	15249	1
+NOUN	RUTHLESS	singular	ruthlessness	Ruthlessness	无情	15246	1
+ADJ	GORE NOUN		gory	Gory	血腥	15260	1
+NOUN	GORE NOUN	singular	gore	Gore	鲜血	15255	1
+NOUN	CHAMPION	singular	champion	Champion	勇士	15266	1/2
+NOUN	CHAMPION	plural	champions	Champions	勇士	15266	1/2
+ADJ	VIRTUE		virtuous	Virtuous	高尚	15281	1
+NOUN	VIRTUE	singular	virtue	Virtue	德行	15274	1/2
+NOUN	VIRTUE	plural	virtues	Virtues	德行	15274	1/2
+ADJ	SCANDAL		scandalous	Scandalous	不体面	15292	1
+NOUN	SCANDAL	singular	scandal	Scandal	丑闻	15285	1/2
+NOUN	SCANDAL	plural	scandals	Scandals	丑闻	15285	1/2
+NOUN	APOGEE	singular	apogee	Apogee	顶点	15296	1/2
+NOUN	APOGEE	plural	apogees	Apogees	顶点	15296	1/2
+NOUN	SPIRE	singular	spire	Spire	尖塔	15301	1/2
+NOUN	SPIRE	plural	spires	Spires	尖塔	15301	1/2
+NOUN	SPIRAL	singular	spiral	Spiral	螺旋	15310	1/2
+NOUN	SPIRAL	plural	spirals	Spirals	螺旋	15310	1/2
+ADJ	CLIMAX		climactic	Climactic	顶点	15325	1
+NOUN	CLIMAX	singular	climax	Climax	顶峰	15320	1/2
+NOUN	CLIMAX	plural	climaxes	Climaxes	顶峰	15320	1/2
+NOUN	CLIMATE	singular	climate	Climate	气候	15329	1/2
+NOUN	CLIMATE	plural	climates	Climates	气候	15329	1/2
+NOUN	WEATHER	singular	weather	Weather	天气	15337	1
+ADJ	CREST		crested	Crested	有顶饰	15350	1
+NOUN	CREST	singular	crest	Crest	冠	15344	1/2
+NOUN	CREST	plural	crests	Crests	冠	15344	1/2
+NOUN	CULMINATE	singular	culmination	Culmination	顶点	15358	1
+NOUN	CUSP	singular	cusp	Cusp	尖端	15364	1/2
+NOUN	CUSP	plural	cusps	Cusps	尖端	15364	1/2
+ADJ	MOST		most	Most	至高	15372	1
+NOUN	PEAK	singular	peak	Peak	山峰	15378	1/2
+NOUN	PEAK	plural	peaks	Peaks	山峰	15378	1/2
+ADJ	BLUNT		blunt	Blunt	钝	15389	1
+NOUN	ROOF	singular	roof	Roof	屋顶	15397	1/2
+NOUN	ROOF	plural	roofs	Roofs	屋顶	15397	1/2
+NOUN	CEILING	singular	ceiling	Ceiling	天花板	15405	1/2
+NOUN	CEILING	plural	ceilings	Ceilings	天花板	15405	1/2
+NOUN	FLOOR	singular	floor	Floor	地板	15413	1/2
+NOUN	FLOOR	plural	floors	Floors	地板	15413	1/2
+NOUN	SUMMIT	singular	summit	Summit	顶峰	15421	1/2
+NOUN	SUMMIT	plural	summits	Summits	顶峰	15421	1/2
+NOUN	TIP	singular	tip	Tip	顶	15429	1/2
+NOUN	TIP	plural	tips	Tips	顶	15429	1/2
+NOUN	TOP	singular	top	Top	顶部	15437	1/2
+NOUN	TOP	plural	tops	Tops	顶部	15437	1/2
+NOUN	BOTTOM	singular	bottom	Bottom	底部	15445	1/2
+NOUN	BOTTOM	plural	bottoms	Bottoms	底部	15445	1/2
+NOUN	SIDE	singular	side	Side	旁边	15453	1/2
+NOUN	SIDE	plural	sides	Sides	旁边	15453	1/2
+NOUN	ZENITH	singular	zenith	Zenith	顶点	15462	1/2
+NOUN	ZENITH	plural	zeniths	Zeniths	顶点	15462	1/2
+NOUN	PASS MOUNTAIN	singular	pass	Pass	山口	15474	1/2
+NOUN	PASS MOUNTAIN	plural	passes	Passes	山口	15474	1/2
+NOUN	PASSAGE	singular	passage	Passage	通道	15486	1/2
+NOUN	PASSAGE	plural	passages	Passages	通道	15486	1/2
+NOUN	CORRIDOR	singular	corridor	Corridor	走廊	15493	1/2
+NOUN	CORRIDOR	plural	corridors	Corridors	走廊	15493	1/2
+NOUN	HALL	singular	hall	Hall	门厅	15499	1/2
+NOUN	HALL	plural	halls	Halls	门厅	15499	1/2
+NOUN	GALLERY	singular	gallery	Gallery	走廊	15508	1/2
+NOUN	GALLERY	plural	galleries	Galleries	走廊	15508	1/2
+NOUN	GALLEY	singular	galley	Galley	桨帆船	15513	1/2
+NOUN	GALLEY	plural	galleys	Galleys	桨帆船	15513	1/2
+NOUN	ARENA	singular	arena	Arena	角斗场	15521	1/2
+NOUN	ARENA	plural	arenas	Arenas	角斗场	15521	1/2
+NOUN	ARMORY	singular	armory	Armory	武库	15526	1/2
+NOUN	ARMORY	plural	armories	Armories	武库	15526	1/2
+NOUN	ASSEMBLE	singular	assembly	Assembly	集会	15531	1/2
+NOUN	ASSEMBLE	plural	assemblies	Assemblies	集会	15531	1/2
+NOUN	MEET	singular	meeting	Meeting	会面	15537	1/2
+NOUN	MEET	plural	meetings	Meetings	会面	15537	1/2
+NOUN	THEATER	singular	theater	Theater	戏院	15547	1/2
+NOUN	THEATER	plural	theaters	Theaters	戏院	15547	1/2
+NOUN	ENTRANCE	singular	entrance	Entrance	入口	15556	1/2
+NOUN	ENTRANCE	plural	entrances	Entrances	入口	15556	1/2
+NOUN	EXIT	singular	exit	Exit	出口	15563	1/2
+NOUN	EXIT	plural	exits	Exits	出口	15563	1/2
+NOUN	ENTRY	singular	entry	Entry	入口	15572	1/2
+NOUN	ENTRY	plural	entries	Entries	入口	15572	1/2
+NOUN	VESTIBULE	singular	vestibule	Vestibule	前庭	15582	1/2
+NOUN	VESTIBULE	plural	vestibules	Vestibules	前庭	15582	1/2
+ADJ	FROST		frosty	Frosty	霜冻	15592	1
+NOUN	FROST	singular	frost	Frost	霜	15587	1
+ADJ	FEVER		feverish	Feverish	发热	15604	1
+NOUN	FEVER	singular	fever	Fever	发烧	15597	1/2
+NOUN	FEVER	plural	fevers	Fevers	发烧	15597	1/2
+ADJ	HUMID		humid	Humid	潮湿	15610	1
+NOUN	HUMID	singular	humidity	Humidity	湿气	15608	1
+ADJ	HUMOR		humorous	Humorous	幽默	15621	1
+NOUN	HUMOR	singular	humor	Humor	幽默	15616	1
+ADJ	COMEDY		comedic	Comedic	喜剧	15628	1
+NOUN	COMEDY	singular	comedy	Comedy	喜剧	15625	1
+ADJ	SIZZLE		sizzling	Sizzling	嘶响	15632	1
+ADJ	SWELTER		sweltering	Sweltering	闷热	15638	1
+ADJ	WARM		warm	Warm	暖和	15649	1
+NOUN	WARM	singular	warmth	Warmth	温暖	15644	1
+ADJ	TORRID		torrid	Torrid	晒热	15655	1
+ADJ	ACRID		acrid	Acrid	辛辣	15661	1
+NOUN	DALE	singular	dale	Dale	小谷	15667	1/2
+NOUN	DALE	plural	dales	Dales	小谷	15667	1/2
+NOUN	DELL	singular	dell	Dell	小谷	15675	1/2
+NOUN	DELL	plural	dells	Dells	小谷	15675	1/2
+NOUN	GLADE	singular	glade	Glade	林间空地	15683	1/2
+NOUN	GLADE	plural	glades	Glades	林间空地	15683	1/2
+NOUN	VALE	singular	vale	Vale	谷	15691	1/2
+NOUN	VALE	plural	vales	Vales	谷	15691	1/2
+NOUN	BASIN	singular	basin	Basin	盆	15699	1/2
+NOUN	BASIN	plural	basins	Basins	盆	15699	1/2
+NOUN	BOWL	singular	bowl	Bowl	碗	15707	1/2
+NOUN	BOWL	plural	bowls	Bowls	碗	15707	1/2
+NOUN	CAVITY	singular	cavity	Cavity	洞	15715	1/2
+NOUN	CAVITY	plural	cavities	Cavities	洞	15715	1/2
+ADJ	CRATER		craterous	Craterous	坑洼	15726	1
+NOUN	CRATER	singular	crater	Crater	火山口	15720	1/2
+NOUN	CRATER	plural	craters	Craters	火山口	15720	1/2
+NOUN	DEN	singular	den	Den	兽穴	15730	1/2
+NOUN	DEN	plural	dens	Dens	兽穴	15730	1/2
+ADJ	DENT		dented	Dented	凹陷	15745	1
+NOUN	DENT	singular	dent	Dent	凹痕	15738	1/2
+NOUN	DENT	plural	dents	Dents	凹痕	15738	1/2
+ADJ	DEPRESS SAD		depressed	Depressed	沮丧	15756	1
+NOUN	DEPRESS SAD	singular	depression	Depression	沮丧	15753	1
+NOUN	DEPRESSION LOW	singular	depression	Depression	洼地	15763	1/2
+NOUN	DEPRESSION LOW	plural	depressions	Depressions	洼地	15763	1/2
+ADJ	DIMPLE		dimpled	Dimpled	带酒窝	15775	1
+NOUN	DIMPLE	singular	dimple	Dimple	酒窝	15768	1/2
+NOUN	DIMPLE	plural	dimples	Dimples	酒窝	15768	1/2
+ADJ	DIP		dipped	Dipped	浸	15788	1
+NOUN	DIP	singular	dip	Dip	凹陷	15782	1/2
+NOUN	DIP	plural	dips	Dips	凹陷	15782	1/2
+NOUN	DISH	singular	dish	Dish	盘子	15796	1/2
+NOUN	DISH	plural	dishes	Dishes	盘子	15796	1/2
+ADJ	EXCAVATE		excavated	Excavated	挖掘	15808	1
+NOUN	EXCAVATE	singular	excavation	Excavation	挖掘	15804	1/2
+NOUN	EXCAVATE	plural	excavations	Excavations	挖掘	15804	1/2
+ADJ	GROOVE		grooved	Grooved	带纹道	15820	1
+NOUN	GROOVE	singular	groove	Groove	凹槽	15813	1/2
+NOUN	GROOVE	plural	grooves	Grooves	凹槽	15813	1/2
+NOUN	GULF SEA	singular	gulf	Gulf	海湾	15828	1/2
+NOUN	GULF SEA	plural	gulfs	Gulfs	海湾	15828	1/2
+NOUN	GULF PIT	singular	gulf	Gulf	深渊	15836	1/2
+NOUN	GULF PIT	plural	gulfs	Gulfs	深渊	15836	1/2
+NOUN	GULF DISTANCE	singular	gulf	Gulf	鸿沟	15844	1/2
+NOUN	GULF DISTANCE	plural	gulfs	Gulfs	鸿沟	15844	1/2
+ADJ	DISTANCE		distant	Distant	远	15856	1
+NOUN	DISTANCE	singular	distance	Distance	距离	15851	1/2
+NOUN	DISTANCE	plural	distances	Distances	距离	15851	1/2
+ADJ	NOTCH		notched	Notched	有凹口	15868	1
+NOUN	NOTCH	singular	notch	Notch	刻痕	15862	1/2
+NOUN	NOTCH	plural	notches	Notches	刻痕	15862	1/2
+ADJ	SAG		sagging	Sagging	下垂	15876	1
+NOUN	SCOOP	singular	scoop	Scoop	铲子	15884	1/2
+NOUN	SCOOP	plural	scoops	Scoops	铲子	15884	1/2
+ADJ	SOCKET		socketed	Socketed	嵌入	15901	1
+NOUN	SOCKET	singular	socket	Socket	凹窝	15894	1/2
+NOUN	SOCKET	plural	sockets	Sockets	凹窝	15894	1/2
+NOUN	TROUGH	singular	trough	Trough	槽	15906	1/2
+NOUN	TROUGH	plural	troughs	Troughs	槽	15906	1/2
+NOUN	VALLEY	singular	valley	Valley	山谷	15915	1/2
+NOUN	VALLEY	plural	valleys	Valleys	山谷	15915	1/2
+ADJ	FENCE		fenced	Fenced	围栏	15930	1
+NOUN	FENCE	singular	fence	Fence	围墙	15923	1/2
+NOUN	FENCE	plural	fences	Fences	围墙	15923	1/2
+ADJ	BARRICADE		barricaded	Barricaded	街垒	15939	1
+NOUN	BARRICADE	singular	barricade	Barricade	路障	15936	1/2
+NOUN	BARRICADE	plural	barricades	Barricades	路障	15936	1/2
+ADJ	BLOCKADE		blockaded	Blockaded	封锁	15950	1
+NOUN	BLOCKADE	singular	blockade	Blockade	阻塞	15944	1/2
+NOUN	BLOCKADE	plural	blockades	Blockades	阻塞	15944	1/2
+NOUN	BOARD PLANK	singular	board	Board	木板	15955	1/2
+NOUN	BOARD PLANK	plural	boards	Boards	木板	15955	1/2
+NOUN	PLANK	singular	plank	Plank	厚木板	15967	1/2
+NOUN	PLANK	plural	planks	Planks	厚木板	15967	1/2
+ADJ	DEFEND		defended	Defended	辩护	15978	1
+NOUN	DEFEND	singular	defender	Defender	防卫者	15975	1/2
+NOUN	DEFEND	plural	defenders	Defenders	防卫者	15975	1/2
+ADJ	DEFENSE		defensive	Defensive	防卫	15989	1
+NOUN	DEFENSE	singular	defense	Defense	防卫	15983	1/2
+NOUN	DEFENSE	plural	defenses	Defenses	防卫	15983	1/2
+NOUN	DIKE	singular	dike	Dike	堤防	15993	1/2
+NOUN	DIKE	plural	dikes	Dikes	堤防	15993	1/2
+NOUN	PALISADE	singular	palisade	Palisade	木栅	16001	1/2
+NOUN	PALISADE	plural	palisades	Palisades	木栅	16001	1/2
+NOUN	POST	singular	post	Post	柱	16006	1/2
+NOUN	POST	plural	posts	Posts	柱	16006	1/2
+NOUN	RAMPART	singular	rampart	Rampart	垒	16014	1/2
+NOUN	RAMPART	plural	ramparts	Ramparts	垒	16014	1/2
+NOUN	STAKE	singular	stake	Stake	桩	16021	1/2
+NOUN	STAKE	plural	stakes	Stakes	桩	16021	1/2
+NOUN	STOP	singular	stop	Stop	停止	16029	1/2
+NOUN	STOP	plural	stops	Stops	停止	16029	1/2
+NOUN	STOCKADE	singular	stockade	Stockade	栅栏	16039	1/2
+NOUN	STOCKADE	plural	stockades	Stockades	栅栏	16039	1/2
+ADJ	ABYSS		abyssal	Abyssal	深渊	16053	1
+NOUN	ABYSS	singular	abyss	Abyss	深渊	16047	1/2
+NOUN	ABYSS	plural	abysses	Abysses	深渊	16047	1/2
+NOUN	CHASM	singular	chasm	Chasm	陷窟	16057	1/2
+NOUN	CHASM	plural	chasms	Chasms	陷窟	16057	1/2
+NOUN	CREVICE	singular	crevice	Crevice	裂缝	16066	1/2
+NOUN	CREVICE	plural	crevices	Crevices	裂缝	16066	1/2
+NOUN	RIFT	singular	rift	Rift	裂口	16074	1/2
+NOUN	RIFT	plural	rifts	Rifts	裂口	16074	1/2
+NOUN	FISSURE	singular	fissure	Fissure	裂缝	16082	1/2
+NOUN	FISSURE	plural	fissures	Fissures	裂缝	16082	1/2
+ADJ	ABYSMAL		abysmal	Abysmal	深渊	16095	1
+ADJ	SUBMERGE		submerged	Submerged	水下	16099	1
+NOUN	CYCLONE	singular	cyclone	Cyclone	旋风	16105	1/2
+NOUN	CYCLONE	plural	cyclones	Cyclones	旋风	16105	1/2
+NOUN	TYPHOON	singular	typhoon	Typhoon	台风	16113	1/2
+NOUN	TYPHOON	plural	typhoons	Typhoons	台风	16113	1/2
+NOUN	HURRICANE	singular	hurricane	Hurricane	飓风	16121	1/2
+NOUN	HURRICANE	plural	hurricanes	Hurricanes	飓风	16121	1/2
+NOUN	GALE	singular	gale	Gale	狂风	16126	1/2
+NOUN	GALE	plural	gales	Gales	狂风	16126	1/2
+NOUN	TORNADO	singular	tornado	Tornado	旋风	16134	1/2
+NOUN	TORNADO	plural	tornados	Tornados	旋风	16134	1/2
+NOUN	HAIL ICE	singular	hail	Hail	冰雹	16143	1
+ADJ	HALE		hale	Hale	强壮	16152	1
+ADJ	ROBUST		robust	Robust	健康	16161	1
+NOUN	ROBUST	singular	robustness	Robustness	强健	16158	1
+ADJ	HARDY		hardy	Hardy	坚韧	16170	1
+NOUN	HARDY	singular	hardiness	Hardiness	强壮	16167	1
+ADJ	VIGOR		vigorous	Vigorous	健壮	16180	1
+NOUN	VIGOR	singular	vigor	Vigor	精力	16175	1
+NOUN	AIR	singular	air	Air	空气	16184	1
+NOUN	SPLASH	singular	splash	Splash	飞溅	16191	1/2
+NOUN	SPLASH	plural	splashes	Splashes	飞溅	16191	1/2
+ADJ	DABBLE		dabbling	Dabbling	涉猎	16207	1
+NOUN	DABBLE	singular	dabbler	Dabbler	戏水者	16201	1/2
+NOUN	DABBLE	plural	dabblers	Dabblers	戏水者	16201	1/2
+ADJ	DOUSE		doused	Doused	浇灭	16215	1
+ADJ	DRENCH		drenched	Drenched	湿透	16223	1
+ADJ	MOIST		moist	Moist	潮湿	16235	1
+NOUN	MOIST	singular	moistness	Moistness	湿	16230	1
+NOUN	PLUNGE	singular	plunge	Plunge	猛冲	16243	1/2
+NOUN	PLUNGE	plural	plunges	Plunges	猛冲	16243	1/2
+NOUN	SHOWER	singular	shower	Shower	阵雨	16253	1/2
+NOUN	SHOWER	plural	showers	Showers	阵雨	16253	1/2
+ADJ	SLOP		sloppy	Sloppy	泥泞	16268	1
+NOUN	SLOP	singular	slop	Slop	污水	16263	1
+ADJ	SOAK		soaked	Soaked	湿透	16280	1
+ADJ	SPATTER		spattered	Spattered	溅	16287	1
+ADJ	SPLATTER		splattered	Splattered	溅泼	16294	1
+ADJ	SPRAY		sprayed	Sprayed	喷雾	16308	1
+NOUN	SPRAY	singular	spray	Spray	水沫	16301	1/2
+NOUN	SPRAY	plural	sprays	Sprays	水沫	16301	1/2
+ADJ	SPREAD		spread	Spread	展开	16315	1
+ADJ	TWINKLE		twinkling	Twinkling	闪烁	16332	1
+NOUN	TWINKLE	singular	twinkle	Twinkle	闪烁	16326	1/2
+NOUN	TWINKLE	plural	twinkles	Twinkles	闪烁	16326	1/2
+NOUN	WAD	singular	wad	Wad	小软团	16344	1/2
+NOUN	WAD	plural	wads	Wads	小软团	16344	1/2
+ADJ	WET		wet	Wet	湿	16356	1
+ADJ	FADE		faded	Faded	褪色	16364	1
+ADJ	COLORLESS		colorless	Colorless	无色	16371	1
+NOUN	APPEAR	singular	appearance	Appearance	出现	16391	1/2
+NOUN	APPEAR	plural	appearances	Appearances	出现	16391	1/2
+NOUN	DISAPPEAR	singular	disappearance	Disappearance	看不见	16399	1/2
+NOUN	DISAPPEAR	plural	disappearances	Disappearances	看不见	16399	1/2
+ADJ	DULL		dull	Dull	钝	16410	1
+ADJ	EVAPORATE		evaporated	Evaporated	浓缩	16421	1
+NOUN	EVAPORATE	singular	evaporation	Evaporation	蒸发	16418	1
+ADJ	LUSTER		lustrous	Lustrous	有光泽	16432	1
+NOUN	LUSTER	singular	luster	Luster	光彩	16426	1/2
+NOUN	LUSTER	plural	lusters	Lusters	光彩	16426	1/2
+NOUN	TONE	singular	tone	Tone	色调	16438	1/2
+NOUN	TONE	plural	tones	Tones	色调	16438	1/2
+ADJ	VANISH		vanished	Vanished	消逝	16453	1
+NOUN	VANISH	singular	vanishment	Vanishment	消失	16450	1
+ADJ	WASH		washed	Washed	洗过	16460	1
+ADJ	ABATE		abated	Abated	减轻	16470	1
+NOUN	ABATE	singular	abatement	Abatement	减少	16467	1
+ADJ	DECLINE		declining	Declining	倾斜	16482	1
+NOUN	DECLINE	singular	decline	Decline	衰退	16475	1/2
+NOUN	DECLINE	plural	declines	Declines	衰退	16475	1/2
+ADJ	DETERIORATE		deteriorated	Deteriorated	恶化	16491	1
+NOUN	DETERIORATE	singular	deterioration	Deterioration	恶化	16488	1
+ADJ	DIMINISH		diminished	Diminished	减退了	16499	1
+NOUN	DIMINISH	singular	diminishment	Diminishment	缩减	16496	1
+ADJ	DISPERSE		dispersed	Dispersed	散布	16507	1
+NOUN	DISPERSE	singular	dispersal	Dispersal	散布	16504	1
+ADJ	DROOP		droopy	Droopy	下垂	16517	1
+NOUN	DROOP	singular	droopiness	Droopiness	萎靡	16514	1
+ADJ	DWINDLE		dwindling	Dwindling	衰减	16525	1
+ADJ	KINDLE		kindled	Kindled	燃烧	16538	1
+NOUN	KINDLE	singular	kindling	Kindling	点火	16533	1
+ADJ	STOKE		stoked	Stoked	热烈	16551	1
+NOUN	STOKE	singular	stoker	Stoker	司炉	16545	1/2
+NOUN	STOKE	plural	stokers	Stokers	司炉	16545	1/2
+NOUN	POKE	singular	poker	Poker	戳刺者	16558	1/2
+NOUN	POKE	plural	pokers	Pokers	戳刺者	16558	1/2
+ADJ	STIR		stirred	Stirred	移动	16568	1
+ADJ	FEED		fed	Fed	饱食	16580	1
+NOUN	FEED	singular	feed	Feed	饲料	16575	1
+ADJ	FAIL		failed	Failed	失败	16594	1
+NOUN	FAIL	singular	failure	Failure	失败	16587	1/2
+NOUN	FAIL	plural	failures	Failures	失败	16587	1/2
+ADJ	LANGUISH		languishing	Languishing	憔悴	16602	1
+ADJ	LESSEN		lessened	Lessened	减少	16608	1
+NOUN	LESSON	singular	lesson	Lesson	课	16615	1/2
+NOUN	LESSON	plural	lessons	Lessons	课	16615	1/2
+NOUN	TEACH	singular	teacher	Teacher	教师	16624	1/2
+NOUN	TEACH	plural	teachers	Teachers	教师	16624	1/2
+NOUN	MASTERY	singular	mastery	Mastery	精通	16634	1
+NOUN	PERISH	singular	perishment	Perishment	消亡	16639	1
+ADJ	SHRIVEL		shriveled	Shriveled	皱缩	16646	1
+ADJ	SINK		sunken	Sunken	沉没	16653	1
+ADJ	TAPER		tapered	Tapered	锥形	16661	1
+ADJ	THIN		thin	Thin	薄	16668	1
+ADJ	TIRE		tired	Tired	疲累	16679	1
+NOUN	TIRE	singular	tiredness	Tiredness	疲劳	16676	1
+ADJ	WANE		waning	Waning	减弱	16691	1
+NOUN	WANE	singular	wane	Wane	减少	16686	1/2
+NOUN	WANE	plural	wanes	Wanes	减少	16686	1/2
+ADJ	WEAK		weak	Weak	虚弱	16705	1
+NOUN	WEAK	singular	weakness	Weakness	虚弱	16699	1/2
+NOUN	WEAK	plural	weaknesses	Weaknesses	虚弱	16699	1/2
+ADJ	WILT		wilted	Wilted	枯萎	16720	1
+NOUN	WILT	singular	wilt	Wilt	枯萎	16713	1/2
+NOUN	WILT	plural	wilts	Wilts	枯萎	16713	1/2
+ADJ	WITHER		withered	Withered	枯萎了	16726	1
+ADJ	HONOR		honorable	Honorable	光荣	16738	1
+NOUN	HONOR	singular	honor	Honor	荣誉	16733	1
+ADJ	ADORE		adorable	Adorable	可崇拜	16747	1
+NOUN	ADORE	singular	adoration	Adoration	崇拜	16744	1
+NOUN	ADULATE	singular	adulation	Adulation	谄媚	16753	1
+ADJ	CELEBRATE		celebrated	Celebrated	驰名	16762	1
+NOUN	CELEBRATE	singular	celebration	Celebration	庆典	16758	1/2
+NOUN	CELEBRATE	plural	celebrations	Celebrations	庆典	16758	1/2
+ADJ	CONFIDENT		confident	Confident	有信心	16770	1
+NOUN	CONFIDENT	singular	confidence	Confidence	信心	16767	1
+ADJ	DEFERENCE		deferent	Deferent	传送	16777	1
+NOUN	DEFERENCE	singular	deference	Deference	敬意	16774	1
+NOUN	DEITY	singular	deity	Deity	神	16781	1/2
+NOUN	DEITY	plural	deities	Deities	神	16781	1/2
+ADJ	DISTINCT		distinct	Distinct	清楚	16790	1
+NOUN	DISTINCT	singular	distinction	Distinction	区别	16786	1/2
+NOUN	DISTINCT	plural	distinctions	Distinctions	区别	16786	1/2
+ADJ	ELEVATE		elevated	Elevated	提高	16800	1
+NOUN	ELEVATE	singular	elevation	Elevation	高位	16797	1
+ADJ	ESTEEM		esteemed	Esteemed	受敬	16810	1
+NOUN	ESTEEM	singular	esteem	Esteem	尊敬	16805	1
+ADJ	EXALT		exalted	Exalted	高尚	16819	1
+NOUN	EXALT	singular	exaltation	Exaltation	提升	16816	1
+ADJ	FAME		famous	Famous	出名	16829	1
+NOUN	FAME	singular	fame	Fame	名望	16824	1
+NOUN	FEALTY	singular	fealty	Fealty	忠诚	16835	1/2
+NOUN	FEALTY	plural	fealties	Fealties	忠诚	16835	1/2
+NOUN	HOMAGE	singular	homage	Homage	尊崇	16843	1/2
+NOUN	HOMAGE	plural	homages	Homages	尊崇	16843	1/2
+ADJ	MORTAL		mortal	Mortal	凡俗	16857	1
+NOUN	MORTAL	singular	mortal	Mortal	凡人	16851	1/2
+NOUN	MORTAL	plural	mortals	Mortals	凡人	16851	1/2
+ADJ	IMMORTAL		immortal	Immortal	不朽	16866	1
+NOUN	IMMORTAL	singular	immortal	Immortal	不朽者	16863	1/2
+NOUN	IMMORTAL	plural	immortals	Immortals	不朽者	16863	1/2
+ADJ	LAUD		lauded	Lauded	称赞	16870	1
+ADJ	OBEISANCE		obeisant	Obeisant	恭顺	16880	1
+NOUN	OBEISANCE	singular	obeisance	Obeisance	敬礼	16877	1
+ADJ	PRAISE		praised	Praised	受赞	16892	1
+NOUN	PRAISE	singular	praise	Praise	赞美	16884	1/2
+NOUN	PRAISE	plural	praises	Praises	赞美	16884	1/2
+ADJ	PRESTIGE		prestigious	Prestigious	显赫	16904	1
+NOUN	PRESTIGE	singular	prestige	Prestige	声望	16899	1
+ADJ	RENOWN		renowned	Renowned	有名	16913	1
+NOUN	RENOWN	singular	renown	Renown	名声	16908	1
+ADJ	REPUTATION		reputed	Reputed	名誉好	16922	1
+NOUN	REPUTATION	singular	reputation	Reputation	名誉	16919	1/2
+NOUN	REPUTATION	plural	reputations	Reputations	名誉	16919	1/2
+NOUN	TRIBUTE	singular	tribute	Tribute	贡物	16927	1/2
+NOUN	TRIBUTE	plural	tributes	Tributes	贡物	16927	1/2
+ADJ	WORSHIP		worshipful	Worshipful	崇拜	16941	1
+NOUN	WORSHIP	singular	worship	Worship	崇拜	16936	1
+ADJ	CHASTITY		chaste	Chaste	贞洁	16950	1
+NOUN	CHASTITY	singular	chastity	Chastity	纯洁	16947	1
+ADJ	COURAGE		courageous	Courageous	勇敢	16961	1
+NOUN	COURAGE	singular	courage	Courage	勇气	16956	1
+ADJ	DECENT		decent	Decent	有分寸	16968	1
+NOUN	DECENT	singular	decency	Decency	得体	16965	1
+ADJ	GOOD		good	Good	好	16979	1
+NOUN	GOOD	singular	good	Good	善行	16974	1
+ADJ	INNOCENT		innocent	Innocent	无罪	16988	1
+NOUN	INNOCENT	singular	innocence	Innocence	无罪	16985	1
+ADJ	MODEST		modest	Modest	谦逊	16995	1
+NOUN	MODEST	singular	modesty	Modesty	谦逊	16992	1
+NOUN	PRINCIPLE	singular	principle	Principle	原则	17001	1/2
+NOUN	PRINCIPLE	plural	principles	Principles	原则	17001	1/2
+ADJ	PURE		pure	Pure	纯	17010	1
+NOUN	PURE	singular	purity	Purity	纯净	17007	1
+NOUN	RIGHTEOUSNESS	singular	righteousness	Righteousness	正义	17017	1
+ADJ	TRUTH		true	True	真实	17029	1
+NOUN	TRUTH	singular	truth	Truth	真理	17022	1/2
+NOUN	TRUTH	plural	truths	Truths	真理	17022	1/2
+ADJ	TRUTHFUL		truthful	Truthful	说真话	17035	1
+ADJ	VIRGIN		virginal	Virginal	处女	17047	1
+NOUN	VIRGIN	singular	virgin	Virgin	处女	17041	1/2
+NOUN	VIRGIN	plural	virgins	Virgins	处女	17041	1/2
+NOUN	VIRGINITY	singular	virginity	Virginity	贞洁	17051	1
+ADJ	HOLD		held	Held	持守	17062	1
+NOUN	HOLD	singular	hold	Hold	握持	17056	1/2
+NOUN	HOLD	plural	holds	Holds	握持	17056	1/2
+ADJ	SCALD		scalded	Scalded	烫伤	17069	1
+ADJ	SCALE SKIN		scaly	Scaly	覆鳞	17087	1
+NOUN	SCALE SKIN	singular	scale	Scale	鳞片	17080	1/2
+NOUN	SCALE SKIN	plural	scales	Scales	鳞片	17080	1/2
+NOUN	CLAN	singular	clan	Clan	氏族	17093	1/2
+NOUN	CLAN	plural	clans	Clans	氏族	17093	1/2
+ADJ	LABYRINTH		labyrinthine	Labyrinthine	迷宫般	17104	1
+NOUN	LABYRINTH	singular	labyrinth	Labyrinth	迷宫	17101	1/2
+NOUN	LABYRINTH	plural	labyrinths	Labyrinths	迷宫	17101	1/2
+NOUN	MAZE	singular	maze	Maze	迷宫	17108	1/2
+NOUN	MAZE	plural	mazes	Mazes	迷宫	17108	1/2
+NOUN	WEB	singular	web	Web	网	17116	1/2
+NOUN	WEB	plural	webs	Webs	网	17116	1/2
+ADJ	CROWD		crowded	Crowded	拥挤	17133	1
+NOUN	CROWD	singular	crowd	Crowd	群众	17127	1/2
+NOUN	CROWD	plural	crowds	Crowds	群众	17127	1/2
+ADJ	FAMILY		familial	Familial	家族	17143	1
+NOUN	FAMILY	singular	family	Family	家庭	17140	1/2
+NOUN	FAMILY	plural	families	Families	家庭	17140	1/2
+NOUN	KIN	singular	kin	Kin	亲戚	17147	1
+NOUN	MOB	singular	mob	Mob	暴民	17154	1/2
+NOUN	MOB	plural	mobs	Mobs	暴民	17154	1/2
+NOUN	ORGAN	singular	organ	Organ	器官	17164	1/2
+NOUN	ORGAN	plural	organs	Organs	器官	17164	1/2
+ADJ	ORGANIZE		organized	Organized	有组织	17176	1
+NOUN	ORGANIZE	singular	organization	Organization	组织	17172	1/2
+NOUN	ORGANIZE	plural	organizations	Organizations	组织	17172	1/2
+NOUN	MESH	singular	mesh	Mesh	网孔	17181	1/2
+NOUN	MESH	plural	meshes	Meshes	网孔	17181	1/2
+ADJ	TANGLE		tangled	Tangled	纠缠	17197	1
+NOUN	TANGLE	singular	tangle	Tangle	缠结	17190	1/2
+NOUN	TANGLE	plural	tangles	Tangles	缠结	17190	1/2
+ADJ	ENTANGLE		entangled	Entangled	卷入	17207	1
+NOUN	ENTANGLE	singular	entanglement	Entanglement	纠缠	17204	1
+ADJ	PUZZLE		puzzling	Puzzling	迷惑	17218	1
+NOUN	PUZZLE	singular	puzzle	Puzzle	难题	17212	1/2
+NOUN	PUZZLE	plural	puzzles	Puzzles	难题	17212	1/2
+ADJ	PERPLEX		perplexing	Perplexing	费解	17226	1
+NOUN	QUANDARY	singular	quandary	Quandary	困惑	17232	1/2
+NOUN	QUANDARY	plural	quandaries	Quandaries	困惑	17232	1/2
+ADJ	COMBINE		combined	Combined	结合	17240	1
+NOUN	COMBINE	singular	combination	Combination	组合	17237	1/2
+NOUN	COMBINE	plural	combinations	Combinations	组合	17237	1/2
+ADJ	FLICKER		flickering	Flickering	闪烁	17253	1
+NOUN	FLICKER	singular	flicker	Flicker	闪烁	17247	1/2
+NOUN	FLICKER	plural	flickers	Flickers	闪烁	17247	1/2
+ADJ	BRAND		branded	Branded	烙印	17266	1
+NOUN	BRAND	singular	brand	Brand	烙印	17259	1/2
+NOUN	BRAND	plural	brands	Brands	烙印	17259	1/2
+ADJ	SINGE		singed	Singed	焦灼	17274	1
+ADJ	SEAR		searing	Searing	灼热	17281	1
+ADJ	SCORCH		scorching	Scorching	灼热	17288	1
+ADJ	ROAST		roasted	Roasted	烤	17296	1
+ADJ	PARCH		parched	Parched	炒过	17303	1
+ADJ	IGNITE		ignited	Ignited	点燃	17313	1
+NOUN	IGNITE	singular	ignition	Ignition	点火	17310	1
+ADJ	INCINERATE		incinerated	Incinerated	焚毁	17321	1
+NOUN	INCINERATE	singular	incineration	Incineration	烧成灰	17318	1
+ADJ	GLOW		glowing	Glowing	白热	17332	1
+NOUN	GLOW	singular	glow	Glow	赤热	17326	1/2
+NOUN	GLOW	plural	glows	Glows	赤热	17326	1/2
+ADJ	CREMATE		cremated	Cremated	火葬	17344	1
+NOUN	CREMATE	singular	cremation	Cremation	烧	17340	1/2
+NOUN	CREMATE	plural	cremations	Cremations	烧	17340	1/2
+ADJ	FACTION		factional	Factional	派系	17355	1
+NOUN	FACTION	singular	faction	Faction	小派系	17349	1/2
+NOUN	FACTION	plural	factions	Factions	小派系	17349	1/2
+ADJ	CREW		crewed	Crewed	载员	17365	1
+NOUN	CREW	singular	crew	Crew	船员	17359	1/2
+NOUN	CREW	plural	crews	Crews	船员	17359	1/2
+NOUN	VESSEL	singular	vessel	Vessel	船	17372	1/2
+NOUN	VESSEL	plural	vessels	Vessels	船	17372	1/2
+NOUN	LEAGUE GROUP	singular	league	League	同盟	17380	1/2
+NOUN	LEAGUE GROUP	plural	leagues	Leagues	同盟	17380	1/2
+ADJ	COOPERATE		cooperative	Cooperative	合作	17391	1
+NOUN	COOPERATE	singular	cooperation	Cooperation	合作	17388	1
+NOUN	GROUP	singular	group	Group	团体	17396	1/2
+NOUN	GROUP	plural	groups	Groups	团体	17396	1/2
+NOUN	GANG	singular	gang	Gang	队	17406	1/2
+NOUN	GANG	plural	gangs	Gangs	队	17406	1/2
+NOUN	FELLOWSHIP	singular	fellowship	Fellowship	伙伴	17414	1/2
+NOUN	FELLOWSHIP	plural	fellowships	Fellowships	伙伴	17414	1/2
+NOUN	PARTNER	singular	partner	Partner	合伙人	17420	1/2
+NOUN	PARTNER	plural	partners	Partners	合伙人	17420	1/2
+NOUN	RIDDLE	singular	riddle	Riddle	谜	17430	1/2
+NOUN	RIDDLE	plural	riddles	Riddles	谜	17430	1/2
+ADJ	ROUT		routed	Routed	溃散	17447	1
+NOUN	ROUT	singular	rout	Rout	溃败	17441	1/2
+NOUN	ROUT	plural	routs	Routs	溃败	17441	1/2
+ADJ	SCRAPE		scraped	Scraped	刮掉	17460	1
+NOUN	SCRAPE	singular	scrape	Scrape	刮	17454	1/2
+NOUN	SCRAPE	plural	scrapes	Scrapes	刮	17454	1/2
+NOUN	SCRAP	singular	scrap	Scrap	碎片	17467	1/2
+NOUN	SCRAP	plural	scraps	Scraps	碎片	17467	1/2
+ADJ	SCOUR		scoured	Scoured	擦洗	17476	1
+ADJ	SCRUB		scrubbed	Scrubbed	擦净	17483	1
+ADJ	SHAKE		shaken	Shaken	动摇	17490	1
+ADJ	SOAP		soapy	Soapy	皂洗	17504	1
+NOUN	SOAP	singular	soap	Soap	肥皂	17498	1/2
+NOUN	SOAP	plural	soaps	Soaps	肥皂	17498	1/2
+ADJ	SPONGE		spongy	Spongy	海绵状	17516	1
+NOUN	SPONGE	singular	sponge	Sponge	海绵	17510	1/2
+NOUN	SPONGE	plural	sponges	Sponges	海绵	17510	1/2
+ADJ	WHISKER		whiskered	Whiskered	有须	17533	1
+NOUN	WHISKER	singular	whisker	Whisker	腮须	17526	1/2
+NOUN	WHISKER	plural	whiskers	Whiskers	腮须	17526	1/2
+NOUN	WINNOW	singular	winnower	Winnower	扬场者	17543	1/2
+NOUN	WINNOW	plural	winnowers	Winnowers	扬场者	17543	1/2
+NOUN	CLINCH	singular	clinch	Clinch	紧扣	17558	1/2
+NOUN	CLINCH	plural	clinches	Clinches	紧扣	17558	1/2
+NOUN	CLOUT	singular	clout	Clout	敲击	17568	1/2
+NOUN	CLOUT	plural	clouts	Clouts	敲击	17568	1/2
+NOUN	CLUTCH	singular	clutch	Clutch	抓紧	17578	1/2
+NOUN	CLUTCH	plural	clutches	Clutches	抓紧	17578	1/2
+ADJ	DOMINATE		dominant	Dominant	主导	17592	1
+NOUN	DOMINATE	singular	domination	Domination	支配	17589	1
+NOUN	DOMINION	singular	dominion	Dominion	支配	17597	1/2
+NOUN	DOMINION	plural	dominions	Dominions	支配	17597	1/2
+ADJ	GRASP		grasping	Grasping	抓	17610	1
+NOUN	GRASP	singular	grasp	Grasp	抓握	17603	1/2
+NOUN	GRASP	plural	grasps	Grasps	抓握	17603	1/2
+ADJ	INFLUENCE		influential	Influential	有影响	17623	1
+NOUN	INFLUENCE	singular	influence	Influence	影响力	17618	1/2
+NOUN	INFLUENCE	plural	influences	Influences	影响力	17618	1/2
+NOUN	OWN	singular	owner	Owner	拥有者	17628	1/2
+NOUN	OWN	plural	owners	Owners	拥有者	17628	1/2
+NOUN	OWNERSHIP	singular	ownership	Ownership	所有权	17638	1
+ADJ	TENACITY		tenacious	Tenacious	坚韧	17646	1
+NOUN	TENACITY	singular	tenacity	Tenacity	坚韧	17643	1
+NOUN	CATCH	singular	catch	Catch	捕捉	17658	1/2
+NOUN	CATCH	plural	catches	Catches	捕捉	17658	1/2
+ADJ	CONFINE		confining	Confining	受限	17671	1
+NOUN	CONFINE	singular	confinement	Confinement	限制	17668	1
+ADJ	CONTAIN		contained	Contained	克制	17680	1
+NOUN	CONTAIN	singular	container	Container	容器	17677	1/2
+NOUN	CONTAIN	plural	containers	Containers	容器	17677	1/2
+ADJ	CRADLE		cradled	Cradled	怀抱	17694	1
+NOUN	CRADLE	singular	cradle	Cradle	摇篮	17687	1/2
+NOUN	CRADLE	plural	cradles	Cradles	摇篮	17687	1/2
+ADJ	EMBRACE		embraced	Embraced	拥抱	17706	1
+NOUN	EMBRACE	singular	embrace	Embrace	拥抱	17700	1/2
+NOUN	EMBRACE	plural	embraces	Embraces	拥抱	17700	1/2
+NOUN	POOL	singular	pool	Pool	池	17714	1/2
+NOUN	POOL	plural	pools	Pools	池	17714	1/2
+NOUN	SOCIETY	singular	society	Society	社群	17723	1/2
+NOUN	SOCIETY	plural	societies	Societies	社群	17723	1/2
+ADJ	CIRCLE		circular	Circular	圆形	17735	1
+NOUN	CIRCLE	singular	circle	Circle	圆周	17729	1/2
+NOUN	CIRCLE	plural	circles	Circles	圆周	17729	1/2
+ADJ	SQUARE		square	Square	正方形	17747	1
+NOUN	SQUARE	singular	square	Square	正方形	17741	1/2
+NOUN	SQUARE	plural	squares	Squares	正方形	17741	1/2
+ADJ	TRIANGLE		triangular	Triangular	三角形	17756	1
+NOUN	TRIANGLE	singular	triangle	Triangle	三角形	17753	1/2
+NOUN	TRIANGLE	plural	triangles	Triangles	三角形	17753	1/2
+ADJ	CONNECT		connected	Connected	连接	17763	1
+NOUN	CONNECT	singular	connection	Connection	连接	17760	1/2
+NOUN	CONNECT	plural	connections	Connections	连接	17760	1/2
+ADJ	MERGE		merged	Merged	合并	17768	1
+ADJ	CONFUSE		confusing	Confusing	混乱	17779	1
+NOUN	CONFUSE	singular	confusion	Confusion	混乱	17776	1
+ADJ	COMPLEX		complex	Complex	复杂	17788	1
+NOUN	COMPLEX	singular	complexity	Complexity	复杂	17785	1
+ADJ	MEANDER		meandering	Meandering	曲折	17793	1
+ADJ	MUDDLE		muddled	Muddled	混乱	17798	1
+ADJ	BEWILDER		bewildering	Bewildering	迷惑	17808	1
+NOUN	BEWILDER	singular	bewilderment	Bewilderment	困惑	17805	1
+NOUN	MORASS	singular	morass	Morass	沼泽	17813	1/2
+NOUN	MORASS	plural	morasses	Morasses	沼泽	17813	1/2
+ADJ	PROBLEM		problematic	Problematic	成问题	17826	1
+NOUN	PROBLEM	singular	problem	Problem	问题	17820	1/2
+NOUN	PROBLEM	plural	problems	Problems	问题	17820	1/2
+ADJ	INTRICATE		intricate	Intricate	复杂	17835	1
+NOUN	INTRICATE	singular	intricacy	Intricacy	纷乱	17830	1/2
+NOUN	INTRICATE	plural	intricacies	Intricacies	纷乱	17830	1/2
+NOUN	MOP	singular	mop	Mop	拖把	17843	1/2
+NOUN	MOP	plural	mops	Mops	拖把	17843	1/2
+ADJ	POLISH		polished	Polished	光亮	17858	1
+NOUN	POLISH	singular	polish	Polish	光泽	17853	1
+ADJ	PURGE		purged	Purged	净化	17871	1
+NOUN	PURGE	singular	purge	Purge	净化	17865	1/2
+NOUN	PURGE	plural	purges	Purges	净化	17865	1/2
+NOUN	RASP	singular	rasp	Rasp	粗锉刀	17878	1/2
+NOUN	RASP	plural	rasps	Rasps	粗锉刀	17878	1/2
+ADJ	BAND OBJECT		banded	Banded	条纹	17900	1
+NOUN	BAND OBJECT	singular	band	Band	带子	17893	1/2
+NOUN	BAND OBJECT	plural	bands	Bands	带子	17893	1/2
+NOUN	BAND GROUP	singular	band	Band	团伙	17906	1/2
+NOUN	BAND GROUP	plural	bands	Bands	团伙	17906	1/2
+ADJ	TALL		tall	Tall	高	17914	1
+ADJ	SHORT		short	Short	短	17920	1
+ADJ	BULBOUS		bulbous	Bulbous	球茎	17926	1
+NOUN	BULB	singular	bulb	Bulb	球茎	17932	1/2
+NOUN	BULB	plural	bulbs	Bulbs	球茎	17932	1/2
+ADJ	ALLY		allied	Allied	联盟	17946	1
+NOUN	ALLY	singular	ally	Ally	同盟者	17940	1/2
+NOUN	ALLY	plural	allies	Allies	同盟者	17940	1/2
+NOUN	ALLIANCE	singular	alliance	Alliance	联盟	17954	1/2
+NOUN	ALLIANCE	plural	alliances	Alliances	联盟	17954	1/2
+NOUN	ALLEGIANCE	singular	allegiance	Allegiance	效忠	17960	1/2
+NOUN	ALLEGIANCE	plural	allegiances	Allegiances	效忠	17960	1/2
+NOUN	COALITION	singular	coalition	Coalition	联盟	17966	1/2
+NOUN	COALITION	plural	coalitions	Coalitions	联盟	17966	1/2
+NOUN	COAL	singular	coal	Coal	煤	17971	1
+ADJ	ENJOY		enjoyable	Enjoyable	愉悦	17981	1
+NOUN	ENJOY	singular	enjoyment	Enjoyment	享乐	17978	1
+ADJ	FONDLE		fondled	Fondled	爱抚	17987	1
+NOUN	HANDLE OBJECT	singular	handle	Handle	柄	17994	1/2
+NOUN	HANDLE OBJECT	plural	handles	Handles	柄	17994	1/2
+ADJ	IMPRISON		imprisoned	Imprisoned	下狱	18010	1
+NOUN	IMPRISON	singular	imprisonment	Imprisonment	监禁	18007	1
+ADJ	NOURISH		nourishing	Nourishing	有营养	18018	1
+NOUN	NOURISH	singular	nourishment	Nourishment	滋养品	18015	1
+ADJ	SQUEEZE		squeezing	Squeezing	挤压	18024	1
+NOUN	TRAMMEL	singular	trammel	Trammel	鱼网	18031	1/2
+NOUN	TRAMMEL	plural	trammels	Trammels	鱼网	18031	1/2
+NOUN	VICE	singular	vice	Vice	恶德	18041	1
+NOUN	VISE	singular	vise	Vise	虎钳	18048	1/2
+NOUN	VISE	plural	vises	Vises	虎钳	18048	1/2
+ADJ	DEFECT FAULT		defective	Defective	有缺陷	18066	1
+NOUN	DEFECT FAULT	singular	defect	Defect	缺点	18059	1/2
+NOUN	DEFECT FAULT	plural	defects	Defects	缺点	18059	1/2
+ADJ	PERFECT		perfect	Perfect	完美	18073	1
+NOUN	PERFECT	singular	perfection	Perfection	完美	18070	1
+NOUN	GEM	singular	gem	Gem	宝石	18080	1/2
+NOUN	GEM	plural	gems	Gems	宝石	18080	1/2
+ADJ	JEWEL		bejeweled	Bejeweled	饰宝	18095	1
+NOUN	JEWEL	singular	jewel	Jewel	珠宝	18088	1/2
+NOUN	JEWEL	plural	jewels	Jewels	珠宝	18088	1/2
+NOUN	CONJUNCTION	singular	conjunction	Conjunction	结合	18107	1/2
+NOUN	CONJUNCTION	plural	conjunctions	Conjunctions	结合	18107	1/2
+ADJ	BLOT		blotted	Blotted	涂污	18118	1
+NOUN	BLOT	singular	blot	Blot	污迹	18112	1/2
+NOUN	BLOT	plural	blots	Blots	污迹	18112	1/2
+ADJ	BLOW		blowing	Blowing	吹	18124	1
+ADJ	BRUSH		brushed	Brushed	刷过	18138	1
+NOUN	BRUSH	singular	brush	Brush	刷子	18132	1/2
+NOUN	BRUSH	plural	brushes	Brushes	刷子	18132	1/2
+NOUN	CLARIFY	singular	clarity	Clarity	清楚	18145	1
+ADJ	ERASE		erased	Erased	抹除	18162	1
+NOUN	ERASE	singular	erasure	Erasure	擦除	18159	1
+NOUN	MORSEL	singular	morsel	Morsel	食物	18169	1/2
+NOUN	MORSEL	plural	morsels	Morsels	食物	18169	1/2
+NOUN	MONGREL	singular	mongrel	Mongrel	杂种	18178	1/2
+NOUN	MONGREL	plural	mongrels	Mongrels	杂种	18178	1/2
+ADJ	TENDER		tender	Tender	温柔	18189	1
+NOUN	TENDER	singular	tenderness	Tenderness	温柔	18186	1
+NOUN	URGE	singular	urge	Urge	冲动	18195	1/2
+NOUN	URGE	plural	urges	Urges	冲动	18195	1/2
+ADJ	MECHANISM		mechanical	Mechanical	机械	18210	1
+NOUN	MECHANISM	singular	mechanism	Mechanism	机理	18206	1/2
+NOUN	MECHANISM	plural	mechanisms	Mechanisms	机理	18206	1/2
+ADJ	SMEAR		smeared	Smeared	弄脏	18220	1
+NOUN	SMEAR	singular	smear	Smear	污点	18214	1/2
+NOUN	SMEAR	plural	smears	Smears	污点	18214	1/2
+ADJ	TATTOO		tattooed	Tattooed	纹身	18234	1
+NOUN	TATTOO	singular	tattoo	Tattoo	纹身	18227	1/2
+NOUN	TATTOO	plural	tattoos	Tattoos	纹身	18227	1/2
+ADJ	WEATHER VERB		weathered	Weathered	风化	18244	1
+NOUN	WEATHER VERB	singular	weathering	Weathering	风化	18241	1
+NOUN	CRUX	singular	crux	Crux	关键	18251	1/2
+NOUN	CRUX	plural	cruxes	Cruxes	关键	18251	1/2
+NOUN	PEEK	singular	peek	Peek	偷看	18259	1/2
+NOUN	PEEK	plural	peeks	Peeks	偷看	18259	1/2
+NOUN	ATTIC	singular	attic	Attic	阁楼	18273	1/2
+NOUN	ATTIC	plural	attics	Attics	阁楼	18273	1/2
+NOUN	BASEMENT	singular	basement	Basement	地下室	18281	1/2
+NOUN	BASEMENT	plural	basements	Basements	地下室	18281	1/2
+NOUN	DEARTH	singular	dearth	Dearth	缺乏	18289	1
+NOUN	APEX	singular	apex	Apex	顶	18295	1/2
+NOUN	APEX	plural	apexes	Apexes	顶	18295	1/2
+NOUN	NADIR	singular	nadir	Nadir	天底	18302	1/2
+NOUN	NADIR	plural	nadirs	Nadirs	天底	18302	1/2
+NOUN	TUNNEL	singular	tunnel	Tunnel	隧道	18310	1/2
+NOUN	TUNNEL	plural	tunnels	Tunnels	隧道	18310	1/2
+ADJ	ENTRANCE VERB		entrancing	Entrancing	迷人	18320	1
+ADJ	DELIGHT		delightful	Delightful	愉快	18334	1
+NOUN	DELIGHT	singular	delight	Delight	高兴	18326	1/2
+NOUN	DELIGHT	plural	delights	Delights	高兴	18326	1/2
+ADJ	JOY		joyous	Joyous	快乐	18347	1
+NOUN	JOY	singular	joy	Joy	欢喜	18339	1/2
+NOUN	JOY	plural	joys	Joys	欢喜	18339	1/2
+ADJ	FRIGID		frigid	Frigid	寒冷	18356	1
+NOUN	FRIGID	singular	frigidity	Frigidity	寒冷	18353	1
+NOUN	ANKLE	singular	ankle	Ankle	踝	18362	1/2
+NOUN	ANKLE	plural	ankles	Ankles	踝	18362	1/2
+NOUN	ELBOW	singular	elbow	Elbow	手肘	18371	1/2
+NOUN	ELBOW	plural	elbows	Elbows	手肘	18371	1/2
+ADJ	PASSION		passionate	Passionate	热情	18388	1
+NOUN	PASSION	singular	passion	Passion	激情	18380	1/2
+NOUN	PASSION	plural	passions	Passions	激情	18380	1/2
+ADJ	ARDENT		ardent	Ardent	炽烈	18393	1
+NOUN	STREAM	singular	stream	Stream	水流	18399	1/2
+NOUN	STREAM	plural	streams	Streams	水流	18399	1/2
+NOUN	BOWEL GUT	singular	bowel	Bowel	肠	18407	1/2
+NOUN	BOWEL GUT	plural	bowels	Bowels	肠	18407	1/2
+NOUN	BOWEL INTERIOR	singular	bowel	Bowel	内部	18416	1/2
+NOUN	BOWEL INTERIOR	plural	bowels	Bowels	内部	18416	1/2
+NOUN	DRILL ROUTINE	singular	drill	Drill	训练	18429	1/2
+NOUN	DRILL ROUTINE	plural	drills	Drills	训练	18429	1/2
+ADJ	BOREDOM		boring	Boring	烦人	18448	1
+NOUN	BOREDOM	singular	boredom	Boredom	厌烦	18443	1
+ADJ	FLECK		flecked	Flecked	有斑点	18463	1
+NOUN	FLECK	singular	fleck	Fleck	斑点	18456	1/2
+NOUN	FLECK	plural	flecks	Flecks	斑点	18456	1/2
+ADJ	SPOT		spotted	Spotted	有斑点	18475	1
+NOUN	SPOT	singular	spot	Spot	污点	18468	1/2
+NOUN	SPOT	plural	spots	Spots	污点	18468	1/2
+NOUN	DOT	singular	dot	Dot	点	18481	1/2
+NOUN	DOT	plural	dots	Dots	点	18481	1/2
+ADJ	CREATE		creative	Creative	创造	18494	1
+NOUN	CREATE	singular	creation	Creation	创造	18490	1/2
+NOUN	CREATE	plural	creations	Creations	创造	18490	1/2
+NOUN	POEM	singular	poem	Poem	诗	18499	1/2
+NOUN	POEM	plural	poems	Poems	诗	18499	1/2
+ADJ	POETRY		poetic	Poetic	诗	18510	1
+NOUN	POETRY	singular	poetry	Poetry	诗	18507	1
+NOUN	POET	singular	poet	Poet	诗人	18514	1/2
+NOUN	POET	plural	poets	Poets	诗人	18514	1/2
+NOUN	SCRIBE	singular	scribe	Scribe	文书	18522	1/2
+NOUN	SCRIBE	plural	scribes	Scribes	文书	18522	1/2
+NOUN	MONK	singular	monk	Monk	修道士	18532	1/2
+NOUN	MONK	plural	monks	Monks	修道士	18532	1/2
+ADJ	HERMIT		hermitic	Hermitic	遁世	18546	1
+NOUN	HERMIT	singular	hermit	Hermit	隐士	18540	1/2
+NOUN	HERMIT	plural	hermits	Hermits	隐士	18540	1/2
+ADJ	RECLUSE		reclusive	Reclusive	隐遁	18556	1
+NOUN	RECLUSE	singular	recluse	Recluse	隐遁者	18550	1/2
+NOUN	RECLUSE	plural	recluses	Recluses	隐遁者	18550	1/2
+ADJ	NAME		named	Named	命名	18566	1
+NOUN	NAME	singular	name	Name	名字	18560	1/2
+NOUN	NAME	plural	names	Names	名字	18560	1/2
+NOUN	LANGUAGE	singular	language	Language	语言	18573	1/2
+NOUN	LANGUAGE	plural	languages	Languages	语言	18573	1/2
+NOUN	PHRASE	singular	phrase	Phrase	惯用语	18581	1/2
+NOUN	PHRASE	plural	phrases	Phrases	惯用语	18581	1/2
+ADJ	RHYME		rhyming	Rhyming	押韵	18600	1
+NOUN	RHYME	singular	rhyme	Rhyme	韵	18592	1/2
+NOUN	RHYME	plural	rhymes	Rhymes	韵	18592	1/2
+ADJ	RHYTHM		rhythmic	Rhythmic	有韵律	18614	1
+NOUN	RHYTHM	singular	rhythm	Rhythm	节奏	18608	1/2
+NOUN	RHYTHM	plural	rhythms	Rhythms	节奏	18608	1/2
+NOUN	VERSE	singular	verse	Verse	诗	18620	1/2
+NOUN	VERSE	plural	verses	Verses	诗	18620	1/2
+NOUN	CREATURE	singular	creature	Creature	生物	18634	1/2
+NOUN	CREATURE	plural	creatures	Creatures	生物	18634	1/2
+NOUN	SNAIL	singular	snail	Snail	蜗牛	18642	1/2
+NOUN	SNAIL	plural	snails	Snails	蜗牛	18642	1/2
+NOUN	VINE	singular	vine	Vine	藤	18650	1/2
+NOUN	VINE	plural	vines	Vines	藤	18650	1/2
+ADJ	SQUASH		squashed	Squashed	压碎	18659	1
+NOUN	DWELL	singular	dweller	Dweller	居民	18671	1/2
+NOUN	DWELL	plural	dwellers	Dwellers	居民	18671	1/2
+ADJ	HABIT		habitual	Habitual	习惯	18688	1
+NOUN	HABIT	singular	habit	Habit	习惯	18681	1/2
+NOUN	HABIT	plural	habits	Habits	习惯	18681	1/2
+NOUN	SWALLOW	singular	swallow	Swallow	燕子	18696	1/2
+NOUN	SWALLOW	plural	swallows	Swallows	燕子	18696	1/2
+ADJ	DISEMBOWEL		disemboweled	Disemboweled	剖腹	18709	1
+NOUN	DISEMBOWEL	singular	disemboweler	Disemboweler	剖腹者	18706	1/2
+NOUN	DISEMBOWEL	plural	disembowelers	Disembowelers	剖腹者	18706	1/2
+ADJ	EVISCERATE		eviscerated	Eviscerated	开膛	18717	1
+NOUN	EVISCERATE	singular	eviscerator	Eviscerator	开膛者	18714	1/2
+NOUN	EVISCERATE	plural	eviscerators	Eviscerators	开膛者	18714	1/2
+ADJ	RAPID		rapid	Rapid	迅速	18725	1
+NOUN	RAPID	singular	rapidity	Rapidity	迅速	18722	1
+NOUN	MEDICINE	singular	medicine	Medicine	药	18731	1
+ADJ	HEAL		healing	Healing	治愈	18742	1
+NOUN	HEAL	singular	healer	Healer	医者	18736	1/2
+NOUN	HEAL	plural	healers	Healers	医者	18736	1/2
+NOUN	MARKET	singular	market	Market	市场	18753	1/2
+NOUN	MARKET	plural	markets	Markets	市场	18753	1/2
+ADJ	SLOW		slow	Slow	慢	18760	1
+ADJ	MIRE		mired	Mired	微倒度	18774	1
+NOUN	MIRE	singular	mire	Mire	泥沼	18768	1/2
+NOUN	MIRE	plural	mires	Mires	泥沼	18768	1/2
+ADJ	ADMIRE		admired	Admired	仰慕	18784	1
+NOUN	ADMIRE	singular	admirer	Admirer	仰慕者	18781	1/2
+NOUN	ADMIRE	plural	admirers	Admirers	仰慕者	18781	1/2
+NOUN	DIRGE	singular	dirge	Dirge	挽歌	18791	1/2
+NOUN	DIRGE	plural	dirges	Dirges	挽歌	18791	1/2
+ADJ	LAMENT		lamented	Lamented	哀悼	18802	1
+NOUN	LAMENT	singular	lamentation	Lamentation	悲叹	18799	1
+NOUN	FUNERAL	singular	funeral	Funeral	葬礼	18807	1/2
+NOUN	FUNERAL	plural	funerals	Funerals	葬礼	18807	1/2
+NOUN	QUEST	singular	quest	Quest	探索	18812	1/2
+NOUN	QUEST	plural	quests	Quests	探索	18812	1/2
+ADJ	ADVENTURE		adventurous	Adventurous	冒险	18826	1
+NOUN	ADVENTURE	singular	adventure	Adventure	冒险	18822	1/2
+NOUN	ADVENTURE	plural	adventures	Adventures	冒险	18822	1/2
+ADJ	MOURN		mournful	Mournful	悲恸	18831	1
+NOUN	MORNING	singular	morning	Morning	早晨	18839	1/2
+NOUN	MORNING	plural	mornings	Mornings	早晨	18839	1/2
+NOUN	BULWARK	singular	bulwark	Bulwark	壁垒	18848	1/2
+NOUN	BULWARK	plural	bulwarks	Bulwarks	壁垒	18848	1/2
+NOUN	COSMOS	singular	cosmos	Cosmos	宇宙	18856	1
+ADJ	ANGUISH		anguished	Anguished	痛苦	18867	1
+NOUN	ANGUISH	singular	anguish	Anguish	剧痛	18862	1
+ADJ	TAUT		taut	Taut	拉紧	18874	1
+ADJ	DEIFY		deified	Deified	神化	18883	1
+NOUN	DEIFY	singular	deification	Deification	奉为神	18880	1
+ADJ	INFAMY		infamous	Infamous	无耻	18891	1
+NOUN	INFAMY	singular	infamy	Infamy	恶名	18888	1
+NOUN	MORTALITY	singular	mortality	Mortality	必死	18895	1
+NOUN	IMMORTALITY	singular	immortality	Immortality	不朽	18900	1
+ADJ	MORTIFY		mortified	Mortified	受辱	18908	1
+NOUN	MORTIFY	singular	mortification	Mortification	屈辱	18905	1
+NOUN	WORSHIPPER	singular	worshipper	Worshipper	信徒	18917	1/2
+NOUN	WORSHIPPER	plural	worshippers	Worshippers	信徒	18917	1/2
+ADJ	RIDDLE HOLES		riddled	Riddled	穿孔	18922	1
+NOUN	DWELLING	singular	dwelling	Dwelling	住处	18929	1/2
+NOUN	DWELLING	plural	dwellings	Dwellings	住处	18929	1/2
+NOUN	DISEMBOWELMENT	singular	disembowelment	Disembowelment	剖腹	18937	1
+NOUN	EVISCERATION	singular	evisceration	Evisceration	开膛	18942	1
+NOUN	HEALING	singular	healing	Healing	疗愈	18947	1
+NOUN	ADMIRATION	singular	admiration	Admiration	赞赏	18952	1
+NOUN	CONFLICT	singular	conflict	Conflict	战斗	18957	1/2
+NOUN	CONFLICT	plural	conflicts	Conflicts	战斗	18957	1/2
+NOUN	ATTACK	singular	attack	Attack	攻击	18965	1/2
+NOUN	ATTACK	plural	attacks	Attacks	攻击	18965	1/2
+NOUN	ONSLAUGHT	singular	onslaught	Onslaught	突击	18974	1/2
+NOUN	ONSLAUGHT	plural	onslaughts	Onslaughts	突击	18974	1/2
+NOUN	TREE	singular	tree	Tree	树	18982	1/2
+NOUN	TREE	plural	trees	Trees	树	18982	1/2
+ADJ	AMBER		amber	Amber	琥珀色	18997	1
+NOUN	AMBER	singular	amber	Amber	琥珀	18990	1/2
+NOUN	AMBER	plural	ambers	Ambers	琥珀	18990	1/2
+ADJ	AMETHYST		amethyst	Amethyst	紫晶	19007	1
+NOUN	AMETHYST	singular	amethyst	Amethyst	紫水晶	19003	1/2
+NOUN	AMETHYST	plural	amethysts	Amethysts	紫水晶	19003	1/2
+ADJ	AQUA		aqua	Aqua	水色	19011	1
+ADJ	AQUAMARINE		aquamarine	Aquamarine	海蓝	19021	1
+NOUN	AQUAMARINE	singular	aquamarine	Aquamarine	海蓝宝石	19017	1/2
+NOUN	AQUAMARINE	plural	aquamarines	Aquamarines	海蓝宝石	19017	1/2
+ADJ	GRAY		gray	Gray	灰色	19026	1
+NOUN	GRAY	singular	grayness	Grayness	灰色	19025	1/2
+NOUN	GRAY	plural	graynesses	Graynesses	灰色	19025	1/2
+ADJ	AUBURN		auburn	Auburn	赤褐色	19032	1
+ADJ	AZURE		azure	Azure	蔚蓝	19038	1
+ADJ	BEIGE		beige	Beige	淡棕色	19044	1
+ADJ	BRASS		brass	Brass	黄铜色	19054	1
+NOUN	BRASS	singular	brass	Brass	黄铜	19050	1
+ADJ	BROWN		brown	Brown	褐色	19060	1
+ADJ	BUFF		buff	Buff	暗黄色	19066	1
+ADJ	SIENNA		sienna	Sienna	赭褐	19072	1
+ADJ	UMBER		umber	Umber	棕色	19076	1
+ADJ	CARDINAL_COLOR		cardinal	Cardinal	鲜红	19082	1
+ADJ	CARMINE		carmine	Carmine	胭脂红	19086	1
+ADJ	CERULEAN		cerulean	Cerulean	蔚蓝	19092	1
+ADJ	CHARCOAL		charcoal	Charcoal	炭灰	19101	1
+NOUN	CHARCOAL	singular	charcoal	Charcoal	木炭	19096	1
+ADJ	CHARTREUSE		chartreuse	Chartreuse	黄绿色	19107	1
+ADJ	CHESTNUT		chestnut	Chestnut	栗色	19116	1
+NOUN	CHESTNUT	singular	chestnut	Chestnut	栗子	19111	1/2
+NOUN	CHESTNUT	plural	chestnuts	Chestnuts	栗子	19111	1/2
+ADJ	CHOCOLATE		chocolate	Chocolate	巧克力色	19124	1
+NOUN	CHOCOLATE	singular	chocolate	Chocolate	巧克力	19121	1/2
+NOUN	CHOCOLATE	plural	chocolates	Chocolates	巧克力	19121	1/2
+ADJ	CINNAMON		cinnamon	Cinnamon	肉桂色	19131	1
+NOUN	CINNAMON	singular	cinnamon	Cinnamon	肉桂	19128	1
+ADJ	COBALT		cobalt	Cobalt	钴蓝	19139	1
+NOUN	COBALT	singular	cobalt	Cobalt	钴	19135	1
+ADJ	INDIGO		indigo	Indigo	靛蓝色	19145	1
+ADJ	OLIVE		olive	Olive	黄绿色	19156	1
+NOUN	OLIVE	singular	olive	Olive	橄榄	19150	1/2
+NOUN	OLIVE	plural	olives	Olives	橄榄	19150	1/2
+ADJ	PINK		pink	Pink	粉红	19162	1
+ADJ	SCARLET		scarlet	Scarlet	绯红色	19168	1
+ADJ	TAN		tan	Tan	黄褐色	19174	1
+ADJ	ECRU		ecru	Ecru	本色	19180	1
+ADJ	EMERALD		emerald	Emerald	翡翠绿	19192	1
+NOUN	EMERALD	singular	emerald	Emerald	翡翠	19186	1/2
+NOUN	EMERALD	plural	emeralds	Emeralds	翡翠	19186	1/2
+ADJ	FLAX		flaxen	Flaxen	亚麻	19203	1
+NOUN	FLAX	singular	flax	Flax	亚麻	19198	1
+ADJ	FUCHSIA		fuchsia	Fuchsia	品红	19209	1
+ADJ	GOLDENROD		goldenrod	Goldenrod	金黄	19215	1
+ADJ	HELIOTROPE		heliotrope	Heliotrope	紫红	19219	1
+ADJ	LAVENDER		lavender	Lavender	淡紫色	19223	1
+NOUN	BLUSH	singular	blush	Blush	红晕	19227	1/2
+NOUN	BLUSH	plural	blushes	Blushes	红晕	19227	1/2
+NOUN	LEMON	singular	lemon	Lemon	柠檬黄	19237	1/2
+NOUN	LEMON	plural	lemons	Lemons	柠檬黄	19237	1/2
+NOUN	LILAC	singular	lilac	Lilac	淡紫	19245	1/2
+NOUN	LILAC	plural	lilacs	Lilacs	淡紫	19245	1/2
+NOUN	LIME	singular	lime	Lime	黄绿	19253	1/2
+NOUN	LIME	plural	limes	Limes	黄绿	19253	1/2
+ADJ	MAHOGANY		mahogany	Mahogany	红褐	19261	1
+ADJ	MAROON_COLOR		maroon	Maroon	褐紫红色	19265	1
+ADJ	MAUVE		mauve	Mauve	淡紫色	19271	1
+ADJ	TAUPE		taupe	Taupe	褐灰色	19277	1
+ADJ	MINT		mint	Mint	薄荷绿	19283	1
+NOUN	MOSS	singular	moss	Moss	苔藓	19289	1/2
+NOUN	MOSS	plural	mosses	Mosses	苔藓	19289	1/2
+ADJ	OCHRE		ochre	Ochre	赭黄	19297	1
+NOUN	ORANGE	singular	orange	Orange	橙色	19303	1/2
+NOUN	ORANGE	plural	oranges	Oranges	橙色	19303	1/2
+NOUN	PERIWINKLE	singular	periwinkle	Periwinkle	长春花蓝	19311	1/2
+NOUN	PERIWINKLE	plural	periwinkles	Periwinkles	长春花蓝	19311	1/2
+NOUN	PLUM	singular	plum	Plum	梅紫	19316	1/2
+NOUN	PLUM	plural	plums	Plums	梅紫	19316	1/2
+ADJ	PUCE		puce	Puce	紫褐色	19324	1
+NOUN	PUMPKIN	singular	pumpkin	Pumpkin	南瓜橙	19330	1/2
+NOUN	PUMPKIN	plural	pumpkins	Pumpkins	南瓜橙	19330	1/2
+ADJ	RUSSET		russet	Russet	枯叶色	19338	1
+ADJ	SAFFRON		saffron	Saffron	藏红花黄	19349	1
+NOUN	SAFFRON	singular	saffron	Saffron	藏红花黄	19344	1
+ADJ	SEPIA		sepia	Sepia	乌贼墨色	19355	1
+ADJ	TEAL		teal	Teal	青绿	19359	1
+ADJ	TURQUOISE		turquoise	Turquoise	绿松石色	19368	1
+NOUN	TURQUOISE	singular	turquoise	Turquoise	绿松石	19365	1/2
+NOUN	TURQUOISE	plural	turquoises	Turquoises	绿松石	19365	1/2
+ADJ	VERMILION		vermilion	Vermilion	朱红	19372	1
+NOUN	PATH	singular	path	Path	路径	19376	1/2
+NOUN	PATH	plural	paths	Paths	路径	19376	1/2
+NOUN	THREAT	singular	threat	Threat	威胁	19384	1/2
+NOUN	THREAT	plural	threats	Threats	威胁	19384	1/2
+NOUN	WARNING	singular	warning	Warning	警告	19393	1/2
+NOUN	WARNING	plural	warnings	Warnings	警告	19393	1/2
+ADJ	FATE		fated	Fated	宿命	19409	1
+NOUN	FATE	singular	fate	Fate	命运	19403	1/2
+NOUN	FATE	plural	fates	Fates	命运	19403	1/2
+ADJ	DESTINY		destined	Destined	预定	19418	1
+NOUN	DESTINY	singular	destiny	Destiny	命运	19415	1/2
+NOUN	DESTINY	plural	destinies	Destinies	命运	19415	1/2
+NOUN	HORROR	singular	horror	Horror	惊骇	19424	1/2
+NOUN	HORROR	plural	horrors	Horrors	惊骇	19424	1/2
+ADJ	LITTLE		little	Little	小	19432	1
+ADJ	EARLY		early	Early	早	19438	1
+ADJ	LATE		late	Late	迟	19444	1
+ADJ	LIFE		living	Living	活	19456	1
+NOUN	LIFE	singular	life	Life	生命	19450	1/2
+NOUN	LIFE	plural	lives	Lives	生命	19450	1/2
+NOUN	CHEESE	singular	cheese	Cheese	乳酪	19463	1/2
+NOUN	CHEESE	plural	cheeses	Cheeses	乳酪	19463	1/2
+NOUN	FIGURE_OBJECT	singular	figure	Figure	人像	19471	1/2
+NOUN	FIGURE_OBJECT	plural	figures	Figures	人像	19471	1/2
+ADJ	HOPE		hopeful	Hopeful	有希望	19485	1
+NOUN	HOPE	singular	hope	Hope	希望	19479	1/2
+NOUN	HOPE	plural	hopes	Hopes	希望	19479	1/2
+NOUN	BODY	singular	body	Body	身体	19492	1/2
+NOUN	BODY	plural	bodies	Bodies	身体	19492	1/2
+NOUN	WALK	singular	walk	Walk	步行	19500	1/2
+NOUN	WALK	plural	walks	Walks	步行	19500	1/2
+NOUN	HOUR	singular	hour	Hour	小时	19510	1/2
+NOUN	HOUR	plural	hours	Hours	小时	19510	1/2
+NOUN	MOMENT	singular	moment	Moment	片刻	19521	1/2
+NOUN	MOMENT	plural	moments	Moments	片刻	19521	1/2
+ADJ	BEAUTY		beautiful	Beautiful	美丽	19534	1
+NOUN	BEAUTY	singular	beauty	Beauty	美	19529	1
+NOUN	JUDGE	singular	judge	Judge	审判者	19538	1/2
+NOUN	JUDGE	plural	judges	Judges	审判者	19538	1/2
+NOUN	WISH	singular	wish	Wish	希望	19548	1/2
+NOUN	WISH	plural	wishes	Wishes	希望	19548	1/2
+ADJ	RESPECT		respectful	Respectful	敬重	19562	1
+NOUN	RESPECT	singular	respect	Respect	尊敬	19557	1
+NOUN	MARK	singular	mark	Mark	标志	19567	1/2
+NOUN	MARK	plural	marks	Marks	标志	19567	1/2
+ADJ	HEAVY		heavy	Heavy	重	19579	1
+NOUN	HEAVY	singular	heaviness	Heaviness	重	19576	1
+NOUN	TRIAL	singular	trial	Trial	审判	19585	1/2
+NOUN	TRIAL	plural	trials	Trials	审判	19585	1/2
+NOUN	PRACTICE	singular	practice	Practice	练习	19593	1
+NOUN	END	singular	end	End	结束	19602	1/2
+NOUN	END	plural	ends	Ends	结束	19602	1/2
+NOUN	START	singular	start	Start	开端	19613	1/2
+NOUN	START	plural	starts	Starts	开端	19613	1/2
+NOUN	BEGIN	singular	beginning	Beginning	开始	19619	1/2
+NOUN	BEGIN	plural	beginnings	Beginnings	开始	19619	1/2
+ADJ	BIRTH		born	Born	天生	19633	1
+NOUN	BIRTH	singular	birth	Birth	诞生	19626	1/2
+NOUN	BIRTH	plural	births	Births	诞生	19626	1/2
+ADJ	LEARN		learned	Learned	有学问	19644	1
+NOUN	LEARN	singular	learning	Learning	学问	19640	1
+ADJ	MISCHIEF		mischievous	Mischievous	淘气	19657	1
+NOUN	MISCHIEF	singular	mischief	Mischief	恶作剧	19652	1
+ADJ	WISDOM		wise	Wise	明智	19666	1
+NOUN	WISDOM	singular	wisdom	Wisdom	智慧	19661	1
+ADJ	KNOW		knowing	Knowing	博学	19675	1
+NOUN	KNOW	singular	knower	Knower	智者	19672	1/2
+NOUN	KNOW	plural	knowers	Knowers	智者	19672	1/2
+NOUN	KNOWLEDGE	singular	knowledge	Knowledge	知识	19683	1
+ADJ	CRACK		cracked	Cracked	破碎	19696	1
+NOUN	CRACK	singular	crack	Crack	裂缝	19690	1/2
+NOUN	CRACK	plural	cracks	Cracks	裂缝	19690	1/2
+ADJ	SHATTER		shattered	Shattered	破碎	19704	1
+NOUN	LEAP	singular	leap	Leap	跳跃	19711	1/2
+NOUN	LEAP	plural	leaps	Leaps	跳跃	19711	1/2
+NOUN	JUMP	singular	jump	Jump	跳跃	19720	1/2
+NOUN	JUMP	plural	jumps	Jumps	跳跃	19720	1/2
+NOUN	DIVE	singular	dive	Dive	潜水	19729	1/2
+NOUN	DIVE	plural	dives	Dives	潜水	19729	1/2
+NOUN	VAULT PLACE	singular	vault	Vault	秘库	19742	1/2
+NOUN	VAULT PLACE	plural	vaults	Vaults	秘库	19742	1/2
+NOUN	TREASURY	singular	treasury	Treasury	国库	19750	1/2
+NOUN	TREASURY	plural	treasuries	Treasuries	国库	19750	1/2
+NOUN	BETRAY	singular	betrayal	Betrayal	背叛	19755	1/2
+NOUN	BETRAY	plural	betrayals	Betrayals	背叛	19755	1/2
+NOUN	TREASON	singular	treason	Treason	叛国	19761	1
+NOUN	REASON	singular	reason	Reason	理由	19768	1/2
+NOUN	REASON	plural	reasons	Reasons	理由	19768	1/2
+ADJ	SQUAT		squat	Squat	蹲着	19776	1
+ADJ	FESTIVAL		festive	Festive	庆祝	19786	1
+NOUN	FESTIVAL	singular	festival	Festival	节	19783	1/2
+NOUN	FESTIVAL	plural	festivals	Festivals	节	19783	1/2
+NOUN	COMPANY	singular	company	Company	团体	19791	1/2
+NOUN	COMPANY	plural	companies	Companies	团体	19791	1/2

@@ -1,0 +1,27 @@
+order_if_all	type_id	written_content_type	zh	text_set_if_kept	facets_all_gt_60	flag_type	required_bits_all	required_mask	required_flag_keys_all	known_form_nonempty	known_vector_offset	form_draw_call_rva	form_id_write_rva	world_vector_rva	form_flag_offset	form_required_mask	form_test_rva	candidate_store_rva
+0	1	Guide	指南	BOOK_INSTRUCTION														0xbe71bf|0xbe71e9
+1	10	Essay	论说	BOOK_INSTRUCTION														0xbe71c6|0xbe71f4
+2	0	Manual	手册	BOOK_INSTRUCTION	ORDERLINESS													0xbe7212
+3	2	Chronicle	编年史	BOOK_INSTRUCTION	ORDERLINESS													0xbe721e
+4	9	Letter	信件	SKIP	GREGARIOUSNESS													0xbe7240
+5	11	Dialog	对话	BOOK_ART	ABSTRACT_INCLINED|GREGARIOUSNESS	0	5	0x00000020	philosophy_logic_dialectic_reasoning									0xbe728b
+6	22	Dictionary	词典	BOOK_INSTRUCTION	ORDERLINESS	1	4	0x00000010	philosophy_specialized_language_dictionary									0xbe72b9
+7	5	Biography	传记	BOOK_ART		4	8	0x00000100	history_form_biography									0xbe72cf
+8	14	ComparativeBiography	对比传记	BOOK_ART		4	9	0x00000200	history_form_comparative_biography									0xbe72e1
+9	6	Autobiography	自传	BOOK_ART		4	11	0x00000800	history_form_autobiographical_adventure									0xbe72f3
+10	15	BiographicalDictionary	人物辞典	BOOK_INSTRUCTION	ORDERLINESS	4	10	0x00000400	history_form_biographical_dictionaries									0xbe7321
+11	16	Genealogy	家谱	BOOK_INSTRUCTION	ORDERLINESS	4	12	0x00001000	history_form_genealogy									0xbe7334
+12	17	Encyclopedia	百科全书	BOOK_INSTRUCTION	ORDERLINESS	4	13	0x00002000	history_form_encyclopedia									0xbe7347
+13	18	CulturalHistory	文化史	BOOK_INSTRUCTION		4	14	0x00004000	history_form_cultural_history									0xbe735a
+14	19	CulturalComparison	文化比较	BOOK_INSTRUCTION		4	15	0x00008000	history_form_cultural_comparison									0xbe736d
+15	20	AlternateHistory	架空历史	BOOK_ART	IMAGINATION	4	17	0x00020000	history_form_alternate_history									0xbe739f
+16	21	TreatiseOnTechnologicalEvolution	技术演变论著	BOOK_INSTRUCTION		4	19	0x00080000	history_form_treatise_on_tech_evolution									0xbe73b2
+17	23	StarChart	星图	BOOK_INSTRUCTION	ORDERLINESS	5	11	0x00000800	astronomy_star_charts									0xbe73e4
+18	24	StarCatalogue	星表	BOOK_INSTRUCTION	ORDERLINESS	5	12|13	0x00003000	astronomy_star_catalogues_100|astronomy_star_catalogues_1000									0xbe73ff
+19	25	Atlas	地图集	BOOK_INSTRUCTION	ORDERLINESS	8	14	0x00004000	geography_form_atlas									0xbe7430
+20	3	ShortStory	短篇小说	BOOK_ART	ART_INCLINED													0xbe7464
+21	4	Novel	长篇小说	BOOK_ART	ART_INCLINED													0xbe7471
+22	7	Poem	诗	BOOK_ART	ART_INCLINED					poetic_form	0xf8	0xbe780a	0xbe7856	0x2510d28	0x8c	0x02	0xbe7868	0xbe7495
+23	12	MusicalComposition	音乐作品	BOOK_ART	ART_INCLINED					musical_form	0x110	0xbe76fb	0xbe7740	0x2510d58	0x120	0x02	0xbe77d8	0xbe74b9
+24	13	Choreography	编舞	BOOK_ART	ART_INCLINED					dance_form	0x128	0xbe759d	0xbe75e2	0x2510d88	0x94	0x02	0xbe7668	0xbe74dd
+25	8	Play	戏剧	BOOK_ART	ART_INCLINED|GREGARIOUSNESS													0xbe74f0

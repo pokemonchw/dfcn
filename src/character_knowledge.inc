@@ -206,8 +206,10 @@ void Overlay::append_character_knowledge_matches(std::vector<std::string> &rows,
         // before any global literal or generated-name fallback can turn
         // Biography/Diseases into a name, or Rainfall into a compound surname.
         const bool topic_kind = is_character_knowledge_discipline(kind->source);
+        const int32_t work_type = written_work_type(kind->source);
         auto title_target = topic_kind
             ? RULESETS.compose_bound_rule("::activities::topic", lower(complete))
+            : work_type >= 0 ? translate_legends_book(complete, 0, -1, work_type)
             : translate_creative_title(complete);
         const bool subject_kind = is_character_knowledge_subject(kind->source);
         auto kind_target = subject_kind ? exact_literal_translation(kind->source)

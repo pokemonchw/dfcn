@@ -1,0 +1,210 @@
+role	va	instruction	literal_json
+init_book	0x140c7c520	rex push rbx	
+init_book	0x140c7c522	sub    rsp,0x20	
+init_book	0x140c7c526	mov    ecx,0x108	
+init_book	0x140c7c52b	call   0x141557600	
+init_book	0x140c7c530	mov    rbx,rax	
+init_book	0x140c7c533	mov    QWORD PTR [rsp+0x30],rax	
+init_book	0x140c7c538	xor    edx,edx	
+init_book	0x140c7c53a	mov    rcx,rax	
+init_book	0x140c7c53d	call   0x1400fe6a0	
+init_book	0x140c7c542	lea    rax,[rip+0xaa6bcf]        # 0x141723118	
+init_book	0x140c7c549	mov    QWORD PTR [rbx],rax	
+init_book	0x140c7c54c	xorps  xmm0,xmm0	
+init_book	0x140c7c54f	movups XMMWORD PTR [rbx+0xe8],xmm0	
+init_book	0x140c7c556	mov    QWORD PTR [rbx+0xf8],0x0	
+init_book	0x140c7c561	mov    QWORD PTR [rbx+0x100],0xf	
+init_book	0x140c7c56c	mov    BYTE PTR [rbx+0xe8],0x0	
+init_book	0x140c7c573	mov    rax,rbx	
+init_book	0x140c7c576	add    rsp,0x20	
+init_book	0x140c7c57a	pop    rbx	
+init_book	0x140c7c57b	ret	
+clone_book	0x140c7c580	mov    QWORD PTR [rsp+0x8],rbx	
+clone_book	0x140c7c585	mov    QWORD PTR [rsp+0x10],rbp	
+clone_book	0x140c7c58a	mov    QWORD PTR [rsp+0x18],rsi	
+clone_book	0x140c7c58f	push   rdi	
+clone_book	0x140c7c590	sub    rsp,0x20	
+clone_book	0x140c7c594	movzx  esi,r8b	
+clone_book	0x140c7c598	mov    ebp,edx	
+clone_book	0x140c7c59a	mov    rdi,rcx	
+clone_book	0x140c7c59d	call   0x140c7c520	
+clone_book	0x140c7c5a2	lea    rdx,[rdi+0xe8]	
+clone_book	0x140c7c5a9	mov    rbx,rax	
+clone_book	0x140c7c5ac	lea    rcx,[rax+0xe8]	
+clone_book	0x140c7c5b3	cmp    rcx,rdx	
+clone_book	0x140c7c5b6	je     0x140c7c5cb	
+clone_book	0x140c7c5b8	cmp    QWORD PTR [rdx+0x18],0xf	
+clone_book	0x140c7c5bd	mov    r8,QWORD PTR [rdx+0x10]	
+clone_book	0x140c7c5c1	jbe    0x140c7c5c6	
+clone_book	0x140c7c5c3	mov    rdx,QWORD PTR [rdx]	
+clone_book	0x140c7c5c6	call   0x140070e90	
+clone_book	0x140c7c5cb	movzx  r9d,sil	
+clone_book	0x140c7c5cf	mov    r8d,ebp	
+clone_book	0x140c7c5d2	mov    rdx,rbx	
+clone_book	0x140c7c5d5	mov    rcx,rdi	
+clone_book	0x140c7c5d8	call   0x140cb39d0	
+artifact	0x140c8062a	mov    rbx,QWORD PTR [rcx+0x38]	
+artifact	0x140c8062e	mov    rdi,QWORD PTR [rcx+0x40]	
+artifact	0x140c80632	cmp    rbx,rdi	
+artifact	0x140c80635	jae    0x140c80687	
+artifact	0x140c80637	mov    rcx,QWORD PTR [rbx]	
+artifact	0x140c8063a	mov    rax,QWORD PTR [rcx]	
+artifact	0x140c8063d	call   QWORD PTR [rax+0x10]	
+artifact	0x140c80640	cmp    eax,0x1	
+artifact	0x140c80643	je     0x140c8064b	
+artifact	0x140c80645	add    rbx,0x8	
+artifact	0x140c80649	jmp    0x140c80632	
+artifact	0x140c8064b	mov    rcx,QWORD PTR [rbx]	
+artifact	0x140c8064e	mov    rax,QWORD PTR [rcx]	
+artifact	0x140c80651	call   QWORD PTR [rax+0x40]	
+artifact	0x140c80654	test   rax,rax	
+artifact	0x140c80657	je     0x140c80687	
+artifact	0x140c80659	cmp    BYTE PTR [rax+0x7a],0x0	
+artifact	0x140c8065d	movzx  ebx,BYTE PTR [rbp+0x48]	
+artifact	0x140c80661	je     0x140c808b6	
+artifact	0x140c80667	test   bl,bl	
+artifact	0x140c80669	jne    0x140c808b6	
+artifact	0x140c8066f	lea    rcx,[rax+0x8]	
+artifact	0x140c80673	mov    rdx,r15	
+artifact	0x140c80676	add    rsp,0x38	
+artifact	0x140c8067a	pop    r15	
+artifact	0x140c8067c	pop    r13	
+artifact	0x140c8067e	pop    rdi	
+artifact	0x140c8067f	pop    rsi	
+artifact	0x140c80680	pop    rbx	
+artifact	0x140c80681	pop    rbp	
+artifact	0x140c80682	jmp    0x140ab0800	
+book	0x140c80687	movzx  ebx,BYTE PTR [rbp+0x48]	
+book	0x140c8068b	test   bl,bl	
+book	0x140c8068d	jne    0x140c808b6	
+book	0x140c80693	mov    rax,QWORD PTR [r13+0x0]	
+book	0x140c80697	mov    rcx,r13	
+book	0x140c8069a	call   QWORD PTR [rax]	
+book	0x140c8069c	cmp    ax,0x59	
+book	0x140c806a0	jne    0x140c806b8	
+book	0x140c806a2	cmp    QWORD PTR [r13+0xf8],0x0	
+book	0x140c806aa	je     0x140c806b8	
+book	0x140c806ac	lea    rdx,[r13+0xe8]	
+book	0x140c806b3	jmp    0x140c80873	
+tool	0x140c806b8	mov    rax,QWORD PTR [r13+0x0]	
+tool	0x140c806bc	mov    rcx,r13	
+tool	0x140c806bf	call   QWORD PTR [rax]	
+tool	0x140c806c1	cmp    ax,0x56	
+tool	0x140c806c5	jne    0x140c808b6	
+tool	0x140c806cb	mov    rbx,QWORD PTR [r13+0xd0]	
+tool	0x140c806d2	mov    rdi,QWORD PTR [r13+0xd8]	
+tool	0x140c806d9	nop    DWORD PTR [rax+0x0]	
+tool	0x140c806e0	cmp    rbx,rdi	
+tool	0x140c806e3	jae    0x140c808af	
+writing	0x140c806e9	mov    rcx,QWORD PTR [rbx]	
+writing	0x140c806ec	mov    rax,QWORD PTR [rcx]	
+writing	0x140c806ef	call   QWORD PTR [rax+0x28]	
+writing	0x140c806f2	cmp    eax,0xc	
+writing	0x140c806f5	jne    0x140c807a3	
+writing	0x140c806fb	mov    rax,QWORD PTR [rbx]	
+writing	0x140c806fe	mov    rsi,QWORD PTR [rax+0x28]	
+writing	0x140c80702	mov    rcx,QWORD PTR [rax+0x30]	
+writing	0x140c80706	sub    rcx,rsi	
+writing	0x140c80709	sar    rcx,0x2	
+writing	0x140c8070d	test   rcx,rcx	
+writing	0x140c80710	je     0x140c807a3	
+writing	0x140c80716	mov    r10,QWORD PTR [rip+0x1890403]        # 0x142510b20	
+writing	0x140c8071d	mov    r11,QWORD PTR [rip+0x18903f4]        # 0x142510b18	
+writing	0x140c80724	mov    esi,DWORD PTR [rsi]	
+writing_title	0x140c8078c	movsxd rax,r9d	
+writing_title	0x140c8078f	mov    rdx,QWORD PTR [r11+rax*8]	
+writing_title	0x140c80793	test   rdx,rdx	
+writing_title	0x140c80796	je     0x140c807a3	
+writing_title	0x140c80798	cmp    QWORD PTR [rdx+0x18],0x0	
+writing_title	0x140c8079d	jne    0x140c8086f	
+pages	0x140c807a3	mov    rcx,QWORD PTR [rbx]	
+pages	0x140c807a6	mov    rax,QWORD PTR [rcx]	
+pages	0x140c807a9	call   QWORD PTR [rax+0x28]	
+pages	0x140c807ac	cmp    eax,0x9	
+pages	0x140c807af	jne    0x140c80866	
+pages	0x140c807b5	mov    rax,QWORD PTR [rbx]	
+pages	0x140c807b8	mov    rsi,QWORD PTR [rax+0x30]	
+pages	0x140c807bc	mov    rcx,QWORD PTR [rax+0x38]	
+pages	0x140c807c0	sub    rcx,rsi	
+pages	0x140c807c3	sar    rcx,0x2	
+pages	0x140c807c7	test   rcx,rcx	
+pages	0x140c807ca	je     0x140c80866	
+pages	0x140c807d0	mov    r10,QWORD PTR [rip+0x1890349]        # 0x142510b20	
+pages	0x140c807d7	mov    r11,QWORD PTR [rip+0x189033a]        # 0x142510b18	
+pages	0x140c807de	mov    esi,DWORD PTR [rsi]	
+pages_title	0x140c80853	movsxd rax,r9d	
+pages_title	0x140c80856	mov    rdx,QWORD PTR [r11+rax*8]	
+pages_title	0x140c8085a	test   rdx,rdx	
+pages_title	0x140c8085d	je     0x140c80866	
+pages_title	0x140c8085f	cmp    QWORD PTR [rdx+0x18],0x0	
+pages_title	0x140c80864	jne    0x140c8086f	
+pages_title	0x140c80866	add    rbx,0x8	
+pages_title	0x140c8086a	jmp    0x140c806e0	
+copy	0x140c8086f	add    rdx,0x8	
+copy	0x140c80873	cmp    r15,rdx	
+copy	0x140c80876	je     0x140c8088e	
+copy	0x140c80878	cmp    QWORD PTR [rdx+0x18],0xf	
+copy	0x140c8087d	mov    r8,QWORD PTR [rdx+0x10]	
+copy	0x140c80881	jbe    0x140c80886	
+copy	0x140c80883	mov    rdx,QWORD PTR [rdx]	
+copy	0x140c80886	mov    rcx,r15	
+copy	0x140c80889	call   0x140070e90	
+copy	0x140c8088e	mov    r8d,0x7	
+copy	0x140c80894	lea    rdx,[rip+0xaa6acd]        # 0x141727368	" (copy)"
+copy	0x140c8089b	mov    rcx,r15	
+copy	0x140c8089e	add    rsp,0x38	
+copy	0x140c808a2	pop    r15	
+copy	0x140c808a4	pop    r13	
+copy	0x140c808a6	pop    rdi	
+copy	0x140c808a7	pop    rsi	
+copy	0x140c808a8	pop    rbx	
+copy	0x140c808a9	pop    rbp	
+copy	0x140c808aa	jmp    0x140070fd0	
+book_title	0x140cbbd8f	cmp    QWORD PTR [rcx+0xf8],0x0	
+book_title	0x140cbbd97	je     0x140cbbe7d	
+book_title	0x140cbbd9d	test   r8b,r8b	
+book_title	0x140cbbda0	jne    0x140cbbe7d	
+book_title	0x140cbbda6	lea    rdx,[rcx+0xe8]	
+book_title	0x140cbbdad	mov    r8,QWORD PTR [rdx+0x10]	
+book_title	0x140cbbdb1	cmp    QWORD PTR [rdx+0x18],0xf	
+book_title	0x140cbbdb6	jbe    0x140cbbdbb	
+book_title	0x140cbbdb8	mov    rdx,QWORD PTR [rdx]	
+book_title	0x140cbbdbb	mov    rcx,rdi	
+book_title	0x140cbbdbe	call   0x140070fd0	
+book_title	0x140cbbdc3	mov    r8d,0x2	
+book_title	0x140cbbdc9	lea    rdx,[rip+0x97a3d4]        # 0x1416361a4	" ("
+book_title	0x140cbbdd0	mov    rcx,rdi	
+book_title	0x140cbbdd3	call   0x140070fd0	
+book_title	0x140cbbdd8	xorps  xmm0,xmm0	
+book_title	0x140cbbddb	movups XMMWORD PTR [rsp+0x20],xmm0	
+book_title	0x140cbbde0	mov    QWORD PTR [rsp+0x30],0x0	
+book_title	0x140cbbde9	mov    QWORD PTR [rsp+0x38],0xf	
+book_title	0x140cbbdf2	mov    BYTE PTR [rsp+0x20],0x0	
+book_title	0x140cbbdf7	xor    r8d,r8d	
+book_title	0x140cbbdfa	lea    rdx,[rsp+0x20]	
+book_title	0x140cbbdff	mov    rcx,rbx	
+book_title	0x140cbbe02	call   0x140cc0d50	
+book_title	0x140cbbe07	lea    rdx,[rsp+0x20]	
+book_title	0x140cbbe0c	cmp    QWORD PTR [rsp+0x38],0xf	
+book_title	0x140cbbe12	cmova  rdx,QWORD PTR [rsp+0x20]	
+book_title	0x140cbbe18	mov    r8,QWORD PTR [rsp+0x30]	
+book_title	0x140cbbe1d	mov    rcx,rdi	
+book_title	0x140cbbe20	call   0x140070fd0	
+book_title	0x140cbbe25	mov    r8d,0x1	
+book_title	0x140cbbe2b	lea    rdx,[rip+0x97a36e]        # 0x1416361a0	")"
+book_title	0x140cbbe32	mov    rcx,rdi	
+book_title	0x140cbbe35	call   0x140070fd0	
+book_generic	0x140cbbe7d	call   0x140cc0d50	
+attach_page_contents	0x140e73bd7	cmp    DWORD PTR [r14+0x28],0x0	
+attach_page_contents	0x140e73bdc	jg     0x140e73be6	
+attach_page_contents	0x140e73bde	mov    DWORD PTR [r14+0x28],0x1	
+attach_page_contents	0x140e73be6	lea    rax,[r14+0x30]	
+attach_page_contents	0x140e73bea	lea    rcx,[rbp-0x28]	
+attach_page_contents	0x140e73bee	cmp    rax,rcx	
+attach_page_contents	0x140e73bf1	je     0x140e73c0a	
+attach_page_contents	0x140e73bf3	sub    r12,QWORD PTR [rbp-0x28]	
+attach_page_contents	0x140e73bf7	sar    r12,0x2	
+attach_page_contents	0x140e73bfb	mov    r8,r12	
+attach_page_contents	0x140e73bfe	mov    rdx,QWORD PTR [rbp-0x28]	
+attach_page_contents	0x140e73c02	mov    rcx,rax	
+attach_page_contents	0x140e73c05	call   0x1400bbf00	

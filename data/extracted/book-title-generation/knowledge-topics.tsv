@@ -1,0 +1,313 @@
+flag_type	discipline_zh	bit	flag	flag_key	topic_en	topic_project_zh	draw_n	ordered_NAME	ordered_project_zh
+0	哲学	0	0x00000001	philosophy_logic_formal_reasoning	formal reasoning	形式推理	5	Reason | Reasoning | Logic | Proof | Method	理性 | 推理 | 逻辑 | 证明 | 方法
+0	哲学	1	0x00000002	philosophy_logic_deductive_reasoning	deductive reasoning	演绎推理	5	Reason | Reasoning | Logic | Proof | Method	理性 | 推理 | 逻辑 | 证明 | 方法
+0	哲学	2	0x00000004	philosophy_logic_syllogistic_logic	syllogistic logic	三段论逻辑	5	Reason | Reasoning | Logic | Proof | Method	理性 | 推理 | 逻辑 | 证明 | 方法
+0	哲学	3	0x00000008	philosophy_logic_hypothetical_syllogisms	hypothetical syllogisms	假言三段论	5	Reason | Reasoning | Logic | Proof | Method	理性 | 推理 | 逻辑 | 证明 | 方法
+0	哲学	4	0x00000010	philosophy_logic_propositional_logic	propositional logic	命题逻辑	5	Reason | Reasoning | Logic | Proof | Method	理性 | 推理 | 逻辑 | 证明 | 方法
+0	哲学	5	0x00000020	philosophy_logic_dialectic_reasoning	dialectic reasoning	辩证推理	2	Dialogue | Reasoning	对话 | 推理
+0	哲学	6	0x00000040	philosophy_logic_analogical_inference	analogical inference	类比推理	2	Analogy | Inference	类比 | 推理
+0	哲学	7	0x00000080	philosophy_ethics_applied_medical	discourse on medical ethics	关于医学伦理的论述	3	Medical Ethics | Harm | Healing	医学伦理 | 伤害 | 医治
+0	哲学	8	0x00000100	philosophy_ethics_individual_value	discourse on the meaning of individual happiness	关于个人幸福的意义的论述	2	the Individual | Happiness	个人 | 幸福
+0	哲学	9	0x00000200	philosophy_ethics_state_consequentialism	discourse on ethics as it regards the benefit of the state	关于国家利益伦理的论述	3	the State | Prosperity | Stability	国家 | 繁荣 | 稳定
+0	哲学	10	0x00000400	philosophy_epistemology_truth	discourse on the nature of truth	关于真理的本质的论述	2	the Truth | the Facts	真理 | 事实
+0	哲学	11	0x00000800	philosophy_epistemology_perception	discourse on the nature of perception	关于知觉的本质的论述	1	Perception	知觉
+0	哲学	12	0x00001000	philosophy_epistemology_justification	discourse on the nature of justification	关于证成的本质的论述	2	Justification | Proof	证成 | 证明
+0	哲学	13	0x00002000	philosophy_epistemology_belief	discourse on the nature of belief	关于信念的本质的论述	3	the Believer | Belief | Beliefs	信徒 | 信念 | 信仰
+0	哲学	14	0x00004000	philosophy_metaphysics_existence	discourse on the nature of existence	关于存在的本质的论述	2	Existence | Everything	存在 | 万物
+0	哲学	15	0x00008000	philosophy_metaphysics_time	discourse on the nature of time	关于时间的本质的论述	1	Time	时间
+0	哲学	16	0x00010000	philosophy_metaphysics_mind_body	discourse on the nature of mind and body	关于心灵与身体的本质的论述	4	the Mind | the Body | the Soul | Thought	心灵 | 身体 | 灵魂 | 思想
+0	哲学	17	0x00020000	philosophy_metaphysics_objects_and_properties	discourse on the relationship between objects and their properties	关于事物与其属性的关系的论述	3	the Object | Objects | Properties	事物 | 事物 | 属性
+0	哲学	18	0x00040000	philosophy_metaphysics_wholes_and_parts	discourse on the relationship between wholes and parts	关于整体与部分的关系的论述	2	the Whole | Parts	整体 | 部分
+0	哲学	19	0x00080000	philosophy_metaphysics_events	discourse on the nature of events	关于事件的本质的论述	4	the Event | Events | Happenings | Occurrences	事件 | 事件 | 事件 | 事件
+0	哲学	20	0x00100000	philosophy_metaphysics_processes	discourse on the nature of processes	关于过程的本质的论述	2	the Process | Processes	过程 | 过程
+0	哲学	21	0x00200000	philosophy_metaphysics_causation	discourse on the nature of causation	关于因果关系的本质的论述	6	the Cause | the Effect | Causes | Effects | Cause and Effect | Effect from Cause	原因 | 结果 | 原因 | 结果 | 因果关系 | 由因及果
+0	哲学	22	0x00400000	philosophy_ethics_applied_military	discourse on ethics as applied to war	关于战争伦理的论述	4	the Military | the Soldier | the Warrior | the War	军事 | 士兵 | 战士 | 战争
+0	哲学	23	0x00800000	philosophy_ethics_applied_interpersonal_conduct	discourse on ethics as applied to interpersonal conduct	关于人际行为伦理的论述	5	Relationships | the Relationship | Interpersonal Conduct | Transactions | Dealings	关系 | 关系 | 人际行为 | 交易 | 交往
+0	哲学	24	0x01000000	philosophy_specialized_law	discourse on law	关于法律的论述	4	the Law | the Rule | Laws | Rules	法律 | 法则 | 法律 | 法则
+0	哲学	25	0x02000000	philosophy_specialized_education	discourse on education	关于教育的论述	4	the Teacher | the Student | Education | Training	教师 | 学徒 | 教育 | 训练
+0	哲学	26	0x04000000	philosophy_specialized_language_grammar	discourse on grammar	关于语法的论述	1	Grammar	语法
+0	哲学	27	0x08000000	philosophy_specialized_language_etymology	the notion of etymology	词源学的概念	3	the Word | Words | the Meaning	词 | 词 | 意义
+0	哲学	28	0x10000000	philosophy_specialized_politics_diplomacy	discourse on diplomacy	关于外交的论述	2	Diplomacy | Relations	外交 | 关系
+0	哲学	29	0x20000000	philosophy_specialized_politics_government_forms	discourse on government	关于政府的论述	2	Government | the State	政府 | 国家
+0	哲学	30	0x40000000	philosophy_specialized_politics_economic_policy	discourse on economic policy	关于经济政策的论述	2	Economics | Economic Policy	经济学 | 经济政策
+0	哲学	31	0x80000000	philosophy_specialized_politics_social_welfare	discourse on social welfare	关于社会福利的论述	3	Social Welfare | the Poor | Those in Need	社会福利 | 穷人 | 困苦者
+1	哲学	0	0x00000001	philosophy_logic_inductive_reasoning	inductive reasoning	归纳推理	3	Inference | Reasoning | Generalization	推理 | 推理 | 概括
+1	哲学	1	0x00000002	philosophy_logic_direct_inference	direct inference	直接推理	3	Inference | Reasoning | Generalization	推理 | 推理 | 概括
+1	哲学	2	0x00000004	philosophy_aesthetics_nature_of_beauty	discourse on the nature of beauty	关于美的本质的论述	1	Beauty	美
+1	哲学	3	0x00000008	philosophy_aesthetics_value_of_art	discourse on the value of art	关于艺术价值的论述	1	Art	艺术
+1	哲学	4	0x00000010	philosophy_specialized_language_dictionary	dictionaries	词典	3	Dictionary | the Word | the Words	词典 | 词 | 词
+2	数学	0	0x00000001	mathematics_method_proof_by_contradiction	the method of proof by contradiction	反证法	4	the Contradiction | the Proof | the Negation | the Assumption	矛盾 | 证明 | 否定 | 假设
+2	数学	1	0x00000002	mathematics_notation_zero	a symbol for nothingness	表示零的符号	3	Nothing | Nothingness | Absence	无 | 零 | 无
+2	数学	2	0x00000004	mathematics_notation_negative_numbers	notation for negative quantities	表示负数的记号	3	Negativity | the Numbers | Opposites	负数 | 数 | 相反之数
+2	数学	3	0x00000008	mathematics_notation_large_numbers	notation for very large numbers	表示极大数的记号	3	Large Numbers | Vast Amounts | Grains of Sand	大数 | 极大数 | 沙粒
+2	数学	4	0x00000010	mathematics_notation_positional	positional notation	位值记数法	2	Position | Place Holders	位值 | 占位符
+2	数学	5	0x00000020	mathematics_geometry_basic_objects	geometric objects: points, lines, circles, triangles, and so on	几何对象：点、线、圆、三角形等	4	the Line | the Shape | the Point | Shapes	直线 | 形状 | 点 | 形状
+2	数学	6	0x00000040	mathematics_method_exhaustion	the method of exhaustion	穷竭法	4	Exhaustion | the Proof | Approximation | the Method	穷竭法 | 证明 | 近似计算 | 方法
+2	数学	7	0x00000080	mathematics_geometry_similar_and_congruent_triangles	the properties of similar and congruent triangles	相似三角形与全等三角形的性质	4	Similarity | Similar Triangles | Congruence | the Triangles	相似 | 相似三角形 | 全等 | 三角形
+2	数学	8	0x00000100	mathematics_geometry_geometric_mean_theorem	the relationship between the length of the altitude of a right triangle and the lengths of the segments into which it divides the hypotenuse	直角三角形斜边上的高与其划分出的两段斜边的长度关系	3	the Altitude | Right Triangles | Perpendicularity	高 | 直角三角形 | 垂直
+2	数学	9	0x00000200	mathematics_geometry_isosceles_base_angles_equal	the equality of the base angle of isosceles triangles	等腰三角形的底角相等	2	the Angles | Isoceles Triangles	角 | 等腰三角形
+2	数学	10	0x00000400	mathematics_geometry_inscribed_triangle_on_diameter_is_right	the angles of triangles inscribed in a circle with one edge on the diameter	一边为圆直径的内接三角形的角度	2	the Inscribed Triangle | Triangles and Circles	内接三角形 | 三角形与圆
+2	数学	11	0x00000800	mathematics_geometry_pythagorean_theorem	the relationship between the lengths of the hypotenuse of a right triangle and the other two sides	直角三角形斜边与另两边的长度关系	5	Right Triangles | the Hypotenuse | the Right Triangle | Sides and Hypotenuse | the Sum of Squares	直角三角形 | 斜边 | 直角三角形 | 边与斜边 | 平方和
+2	数学	12	0x00001000	mathematics_geometry_pythagorean_triples_small	examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle	较小的三个整数组成直角三角形三边长度的例子	5	Right Triangles | the Hypotenuse | the Right Triangle | Sides and Hypotenuse | the Sum of Squares	直角三角形 | 斜边 | 直角三角形 | 边与斜边 | 平方和
+2	数学	13	0x00002000	mathematics_geometry_pythagorean_triples_3_digit	examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle	较大的三个整数组成直角三角形三边长度的例子	5	Right Triangles | the Hypotenuse | the Right Triangle | Sides and Hypotenuse | the Sum of Squares	直角三角形 | 斜边 | 直角三角形 | 边与斜边 | 平方和
+2	数学	14	0x00004000	mathematics_geometry_pythagorean_triples_4_digit	examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	极大的三个整数组成直角三角形三边长度的例子	5	Right Triangles | the Hypotenuse | the Right Triangle | Sides and Hypotenuse | the Sum of Squares	直角三角形 | 斜边 | 直角三角形 | 边与斜边 | 平方和
+2	数学	15	0x00008000	mathematics_geometry_existence_of_incommensurable_ratios	the existence of incommensurable ratios	不可公度比的存在	1	Incommensurable Ratios	不可公度比
+2	数学	16	0x00010000	mathematics_method_axiomatic_reasoning	axiomatic reasoning	公理化推理	3	the Axioms | Assumptions | the Postulates	公理 | 假设 | 公设
+2	数学	17	0x00020000	mathematics_numbers_unique_prime_factorization	the unique decomposition of a number into products of its prime divisors	将一个数唯一地分解为其质因数的乘积	3	the Primes | the Prime Divisors | Uniqueness	质数 | 质因数 | 唯一性
+2	数学	18	0x00040000	mathematics_numbers_algorithm_for_computing_gcd	an algorithm for computing the greatest common divisor of two numbers	计算两个数最大公约数的算法	2	the Algorithm | the Greatest Common Divisor	算法 | 最大公约数
+2	数学	19	0x00080000	mathematics_geometry_volume_of_pyramid	the computation of the volume of different pyramids	不同棱锥体积的计算	2	the Pyramid | the Volume	棱锥 | 体积
+2	数学	20	0x00100000	mathematics_geometry_volume_of_cone	the computation of the volume of a cone	圆锥体积的计算	2	the Cone | the Volume	圆锥 | 体积
+2	数学	21	0x00200000	mathematics_geometry_volume_of_sphere	the computation of the volume of a sphere	球体体积的计算	2	the Sphere | the Volume	球体 | 体积
+2	数学	22	0x00400000	mathematics_geometry_pi_to_4_digits	an approximate value of the ratio of the circumference of a circle to its diameter, using the circumference of polygons and the method of exhaustion	利用多边形周长与穷竭法求圆周长与直径之比的近似值	3	the Circumference | the Ratio | Circles	周长 | 比 | 圆
+2	数学	23	0x00800000	mathematics_numbers_division_algorithm	an algorithm for dividing one number into another, possibly yielding a remainder	求一个数除以另一个数的商与余数的算法	2	the Algorithm | Division	算法 | 除法
+2	数学	24	0x01000000	mathematics_geometry_table_of_chord_values	a table of chord lengths indexed by angle	按角度编排的弦长表	2	the Table | Chords	数表 | 弦
+2	数学	25	0x02000000	mathematics_geometry_area_of_triangle_from_side_lengths	the computation of the area of a triangle from its three side lengths alone	仅用三边长计算三角形面积	3	the Area | the Triangle | Area and Sides	面积 | 三角形 | 面积与边长
+2	数学	26	0x04000000	mathematics_geometry_area_of_circle	the relationship between the area of a circle and its radius, involving the ratio of the circumference of the circle to its diameter	圆的面积、半径以及圆周长与直径之比之间的关系	4	the Area of Circles | the Area | the Circle | Area and Circumference	圆的面积 | 面积 | 圆 | 面积与周长
+2	数学	27	0x08000000	mathematics_geometry_pi_to_6_digits	an approximation of the ratio of the circumference of a circle to its diameter, using the area of polygons and the method of exhaustion	利用多边形面积与穷竭法求圆周长与直径之比的近似值	3	the Circumference | the Ratio | Circles	周长 | 比 | 圆
+2	数学	28	0x10000000	mathematics_geometry_definitions_and_basic_properties_of_conic_sections	the categorization and properties of conic sections	圆锥曲线的分类与性质	2	the Cone | Conic Sections	圆锥 | 圆锥曲线
+2	数学	29	0x20000000	mathematics_numbers_chinese_remainder_algorithm	an algorithm for computing a number which has given remainders when divided by several given primes	求被若干给定质数除后具有指定余数的数的算法	2	the Algorithm | Remainders	算法 | 余数
+2	数学	30	0x40000000	mathematics_geometry_area_enclosed_by_line_and_parabola	the area enclosed by a parabola and a line	抛物线与直线围成的面积	2	the Parabola | the Area	抛物线 | 面积
+2	数学	31	0x80000000	mathematics_numbers_sieve_algorithm_for_primes	an algorithm for calculating prime numbers	求质数的算法	2	the Algorithm | the Primes	算法 | 质数
+3	数学	0	0x00000001	mathematics_numbers_root_2_to_5_digits	an approximation for the length of the diagonal of a square	正方形对角线长度的近似值	1	the Diagonal	对角线
+3	数学	1	0x00000002	mathematics_numbers_infinite_primes	a proof that there are infinitely many prime numbers	质数有无穷多个的证明	2	the Infinite | the Primes	无限 | 质数
+3	数学	2	0x00000004	mathematics_numbers_root_2_irrational	a proof that the length of the diagonal of a square is incommensurable with its edge	正方形对角线与边长不可公度的证明	2	the Diagonal | the Incommensurable	对角线 | 不可公度量
+3	数学	3	0x00000008	mathematics_geometry_surface_area_of_sphere	the computation of the surface area of a sphere	球体表面积的计算	2	Surface Area | the Sphere	表面积 | 球体
+3	数学	4	0x00000010	mathematics_algebra_finite_summation_formulas	simple formulas for certain arbitrarily large sums	求某些任意多项之和的简明公式	2	the Formula | the Sums	公式 | 和
+3	数学	5	0x00000020	mathematics_algebra_solving_linear_systems	methods for solving systems of equations	方程组的求解方法	3	the Solution | Simultaneous Solutions | Linear Equations	解 | 联立求解 | 线性方程
+3	数学	6	0x00000040	mathematics_algebra_balancing_and_completion	the techniques of balancing and completion for solving equations	通过平衡与配方求解方程的技巧	4	Balancing | Completion | the Equation | Balancing and Completion	平衡 | 配方 | 方程 | 平衡与配方
+3	数学	7	0x00000080	mathematics_algebra_quadratic_by_completing_square	the solving of quadratic equations by completion of the square	用配方法解二次方程	2	Quadratics | Completing the Square	二次方程 | 配方法
+3	数学	8	0x00000100	mathematics_algebra_quadratic_formula	a formula which solves quadratic equations	二次方程的求根公式	3	the Quadratic Equation | the Solution | Knowledge	二次方程 | 解 | 知识
+3	数学	9	0x00000200	mathematics_notation_syncopated_algebra	notation for abbreviating the unknown and other elements of an equation in a systematic and useful fashion	系统且实用地简写未知数及方程其他要素的记号	2	Notation | the Equation	数学记号 | 方程
+3	数学	10	0x00000400	mathematics_geometry_law_of_sines	the relationship between the half chords of a triangle's angles, the opposite side lengths, and the diameter of the triangle's circumscribed circle	三角形各角的半弦长、对边长与其外接圆直径之间的关系	3	Chords and Sides | Chord and Diameter | Ratios	弦与边 | 弦与直径 | 比
+3	数学	11	0x00000800	mathematics_geometry_angle_sum_difference_trig_identities	trigonometric identities relating to the sums and differences of angles	关于角的和与差的三角恒等式	3	Angle Sums | Sums and Differences | the Chords	角度和 | 和与差 | 弦
+3	数学	12	0x00001000	mathematics_algebra_pascals_triangle	a triangular configuration of numbers relating to the successive powers of any sum	与两数之和的各次幂有关的三角形数阵	3	Powers of Sums | the Triangle | Coefficients	和的幂 | 三角形 | 系数
+3	数学	13	0x00002000	mathematics_algebra_solving_higher_order_polynomials	methods for solving certain equations involving powers higher than the quadratic	某些高于二次的方程的求解方法	2	the Solution | the Powers	解 | 幂
+3	数学	14	0x00004000	mathematics_notation_early_symbols_for_operations	the idea of using symbolic notation for addition	使用符号表示加法的思想	2	Notation | the Equation	数学记号 | 方程
+3	数学	15	0x00008000	mathematics_algebra_divergence_of_harmonic_series	the divergence of the harmonic series	调和级数的发散性	2	the Infinite | the Sum	无限 | 和
+3	数学	16	0x00010000	mathematics_geometry_properties_of_chords	the properties of chords	弦的性质	2	the Chord | Circle and Angle	弦 | 圆与角
+4	历史学	0	0x00000001	history_sourcing_basic_reliability	the idea of source reliability	史料可靠性的概念	2	Sources | Reliability	史料 | 可靠性
+4	历史学	1	0x00000002	history_sourcing_role_of_systemic_bias	the role of systemic bias in sources	系统性偏见对史料的影响	2	Bias | Systemic Bias	偏见 | 系统性偏见
+4	历史学	2	0x00000004	history_sourcing_role_of_state_bias_and_propaganda	the role of state bias and propaganda in sources	国家偏见与宣传对史料的影响	2	Bias | Propaganda	偏见 | 宣传
+4	历史学	3	0x00000008	history_sourcing_personal_interviews	using personal interviews as sources	将个人访谈用作史料	2	Interviews | Conversations	访谈 | 交谈
+4	历史学	4	0x00000010	history_theory_historical_causation	discourse on the causes of historical events	关于历史事件成因的论述	2	Cause and Effect | Causation	因果关系 | 因果关系
+4	历史学	5	0x00000020	history_theory_historical_cycles	the notion of historical, governmental and social cycles	历史、政体与社会循环的概念	3	Cycles | Repetition | Historical Cycles	历史、政体与社会的循环 | 重复 | 历史周期
+4	历史学	6	0x00000040	history_theory_social_cohesion	the notion of bonds between members of a community	社群成员之间纽带的概念	2	Bonds | the Bond	纽带 | 纽带
+4	历史学	7	0x00000080	history_theory_social_conflict	the notion of conflict between members of a community	社群成员之间冲突的概念	2	Disputes | Conflict	争端 | 冲突
+4	历史学	8	0x00000100	history_form_biography	the method of writing the history of a single individual	撰写个人生平历史的方法	2	Biography | Personal History	传记 | 个人史
+4	历史学	9	0x00000200	history_form_comparative_biography	the method of compiling several biographies to compare and contrast the subjects' character and to gain insight into history	汇编多篇传记以比较人物性格异同并深入理解历史的方法	2	Biographies | Comparison	传记 | 比较
+4	历史学	10	0x00000400	history_form_biographical_dictionaries	the compilation of brief biographies into one large collection	将简短传记汇编为大型文集	2	Biographies | Summaries	传记 | 概要
+4	历史学	11	0x00000800	history_form_autobiographical_adventure	the method of writing a biography of oneself, particularly as it concerns a military campaign or adventure	撰写自传的方法，尤其是记述军事行动或冒险经历	2	Adventure | Your Own Story	冒险 | 你自己的故事
+4	历史学	12	0x00001000	history_form_genealogy	the compilation of family lineages and methods of displaying them artfully	家族谱系的编纂与艺术化呈现方法	2	Lineage | Family	家系 | 家庭
+4	历史学	13	0x00002000	history_form_encyclopedia	the compilation of many summaries into a single text	将多篇概述汇编为一部著作	2	the Collection | Summaries	汇编 | 概要
+4	历史学	14	0x00004000	history_form_cultural_history	the method of accurately and comprehensively describing cultures and civilizations	准确而全面地描述文化与政权的方法	2	Cultures | Civilization	文化 | 政权
+4	历史学	15	0x00008000	history_form_cultural_comparison	the method of comparing and contrasting different cultures	比较不同文化的异同的方法	3	Cultures | Comparison | Cultural Differences	文化 | 比较 | 文化差异
+4	历史学	16	0x00010000	history_sourcing_role_of_cultural_differences	the role of cultural differences in source reliability and interpretation	文化差异对史料可靠性与解读的影响	3	Reliability | Cultures | Cultural Differences	可靠性 | 文化 | 文化差异
+4	历史学	17	0x00020000	history_form_alternate_history	the exploration of how history would be different if some key past events had transpired differently	探究若关键历史事件以不同方式发生，历史将如何改变	3	Alternatives | Another History | Outcomes	其他可能 | 另一种历史 | 结果
+4	历史学	18	0x00040000	history_sourcing_basic_archaeology	the method of collecting and evaluating artifacts to learn about history and culture	通过收集与评估造物了解历史与文化的方法	3	Artifacts | Ruins | Relics	造物 | 遗迹 | 遗物
+4	历史学	19	0x00080000	history_form_treatise_on_tech_evolution	the method of examining artifacts to determine how techniques have changed over time	通过考察造物判断技术随时间变化的方法	3	Techniques | Methods | Technology	技术 | 方法 | 技术
+5	天文学	0	0x00000001	astronomy_phases_of_the_moon	the phases of the moon	月相	4	the Phases | the Moon | Lunar Phases | Waxing and Waning	月相 | 月亮 | 月相 | 盈亏
+5	天文学	1	0x00000002	astronomy_summer_winter_moon	the rise of the moon according to the season	月出随季节的变化	2	the Rising of the Moon | Seasons and the Moon	月出 | 季节与月亮
+5	天文学	2	0x00000004	astronomy_path_of_the_moon	the path of the moon	月亮的运行轨迹	2	the Moon's Path | the Path of the Moon	月亮的运行轨迹 | 月亮的运行轨迹
+5	天文学	3	0x00000008	astronomy_tides_and_the_moon	the relationship between the moon and the tides	月亮与潮汐的关系	3	the Tides | the Moon and Tides | Tides and the Moon	潮汐 | 月亮与潮汐 | 潮汐与月亮
+5	天文学	4	0x00000010	astronomy_height_of_tides_vs_moon_and_sun	the height of the tides, the moon and the sun	潮汐高度与月亮、太阳的关系	2	the Height of Tides | Tides and the Sun	潮汐高度 | 潮汐与太阳
+5	天文学	5	0x00000020	astronomy_summer_winter_sun	the rise of the sun according to the season	日出随季节的变化	2	the Rising of the Sun | Seasons and the Sun	日出 | 季节与太阳
+5	天文学	6	0x00000040	astronomy_relationship_between_lunar_solar_year	the relationship between the lunar and solar year	太阴年与太阳年的关系	2	the Sun and Moon | the Year	太阳与月亮 | 年
+5	天文学	7	0x00000080	astronomy_daylight_variation_with_solar_year	the variation of daylight with the season	日照时长随季节的变化	2	the Light of Day | Daylight and the Seasons	日光 | 日照与季节
+5	天文学	8	0x00000100	astronomy_geocentric_model	the theory that the sun moves around the world	太阳围绕世界运行的理论	2	the Center | the Moving Sun	中心 | 运动的太阳
+5	天文学	9	0x00000200	astronomy_heliocentric_model	the theory that the world moves around the sun	世界围绕太阳运行的理论	3	the Center | the Moving World | the Stationary Sun	中心 | 运动的世界 | 静止的太阳
+5	天文学	10	0x00000400	astronomy_dates_of_lunar_and_solar_eclipses	the dates of lunar and solar eclipses	月食与日食的日期	2	the Eclipse | Eclipses	日食与月食 | 日食与月食
+5	天文学	11	0x00000800	astronomy_star_charts	the creation of star charts	星图的绘制	2	Star Charts | the Stars	星图 | 星辰
+5	天文学	12	0x00001000	astronomy_star_catalogues_100	the compilation of information about stars	恒星资料的编纂	2	Star Catalogues | the Stars	星表 | 星辰
+5	天文学	13	0x00002000	astronomy_star_catalogues_1000	the precise compilation of information about stars	恒星资料的精确编纂	2	Star Catalogues | the Stars	星表 | 星辰
+5	天文学	14	0x00004000	astronomy_star_color_classification	the classification of stars according to color	按颜色对恒星分类	2	the Color of Stars | Star Color	恒星颜色 | 恒星颜色
+5	天文学	15	0x00008000	astronomy_star_magnitude_classification	the classification of stars according to brightness	按亮度对恒星分类	2	the Brightness of Stars | Star Brightness	恒星亮度 | 恒星亮度
+5	天文学	16	0x00010000	astronomy_shape_of_the_world	the shape of the world	世界的形状	2	the World's Shape | the Shape of the World	世界的形状 | 世界的形状
+5	天文学	17	0x00020000	astronomy_precession_of_equinoxes	the precession of the equinoxes over great periods of time	漫长时期内的岁差变化	2	the Equinoxes | Precession	分点与岁差 | 岁差
+5	天文学	18	0x00040000	astronomy_method_empirical_observation	methods of empirical observation in astronomy	天文学中的实证观测方法	1	Observation	观测
+5	天文学	19	0x00080000	astronomy_method_path_models	the method of forming precise models for the paths of astronomical objects	为天体运行轨迹建立精确模型的方法	2	the Path | Paths	路径 | 路径
+6	博物学	0	0x00000001	naturalist_method_dissection	the dissection of creatures	生物解剖	1	Dissection	生物解剖
+6	博物学	1	0x00000002	naturalist_observation_anatomy	the anatomical study of creatures	生物的解剖学研究	1	Anatomy	解剖学
+6	博物学	2	0x00000004	naturalist_theory_comparative_anatomy	the comparison of the anatomy of creatures	生物的比较解剖	1	Anatomies	解剖学
+6	博物学	3	0x00000008	naturalist_theory_classification_by_physical_features	the classification of creatures by their physical features	按身体特征对生物分类	3	the Creatures | the Animals | Classification	生物 | 动物 | 分类学
+6	博物学	4	0x00000010	naturalist_observation_migration_patterns	the migratory patterns of creatures	生物的迁徙规律	2	Migration | the Movement of Animals	迁徙 | 动物运动
+6	博物学	5	0x00000020	naturalist_observation_reproductive_behavior	the reproductive behavior of creatures	生物的繁殖行为	3	Mating | Reproduction | Animal Courtship	交配 | 繁殖 | 动物求偶
+6	博物学	6	0x00000040	naturalist_observation_foraging_behavior_and_diet	the foraging behavior and diet of creatures	生物的觅食行为与食性	2	Foraging Behavior | Animal Diets	觅食行为 | 动物食性
+6	博物学	7	0x00000080	naturalist_theory_food_chain	the links between the diets of different creatures	不同生物食性之间的联系	2	the Food Chain | Predator and Prey	食物链 | 捕食者与猎物
+6	博物学	8	0x00000100	naturalist_observation_social_behavior	the social behavior of creatures	生物的社会行为	2	Social Animals | Animal Societies	群居动物 | 动物群体
+6	博物学	9	0x00000200	naturalist_observation_diseases	the diseases of creatures	生物的疾病	2	Animal Diseases | the Diseases of Animals	动物疾病 | 动物疾病
+6	博物学	10	0x00000400	naturalist_theory_climactic_adaptation	the ways that creatures are suited to the climates in which they live	生物适应其栖息地气候的方式	1	Animals and the Climate	动物与气候
+6	博物学	11	0x00000800	naturalist_observation_embriological_development	the embriological development of creatures	生物的胚胎发育	2	Animal Embryos | Animal Development	动物胚胎 | 动物发育
+6	博物学	12	0x00001000	naturalist_theory_struggle_for_existence	the struggle for survival among creatures	生物之间的生存竞争	3	Animal Survival | the Struggle of Animals | the Survival of Animals	动物生存 | 动物的生存斗争 | 动物生存
+7	化学	0	0x00000001	chemistry_classification_combustibles	the classification of combustible materials	可燃材料分类	3	Burning | Combustion | Fire	燃烧 | 燃烧 | 火
+7	化学	1	0x00000002	chemistry_classification_ores	the classification of ores	矿石分类	2	Ores | Minerals	矿石 | 矿物
+7	化学	2	0x00000004	chemistry_metallurgy_alloys	the mixture of metals to produce alloys	混合金属以制成合金	2	Metals | Alloys	金属 | 合金
+7	化学	3	0x00000008	chemistry_classification_scratch_test	a method of classify the hardness of materials by scratching them against each other	通过相互刻划对材料硬度分级的方法	2	Hardness | the Scratch Test	硬度 | 划痕测试
+7	化学	4	0x00000010	chemistry_classification_elemental_theory	the classification of materials based on which elemental materials might form them	根据可能组成材料的元素材料对其分类	2	the Elements | Composition	元素 | 物质组成
+7	化学	5	0x00000020	chemistry_chemicals_adhesives	the preparation and use of adhesive materials	黏合材料的制备与使用	2	Adhesives | Glue	黏合材料 | 胶
+7	化学	6	0x00000040	chemistry_laboratory_blast_furnace	the construction and use of the blast furnace	高炉的建造与使用	2	the Furnace | the Blast Furnace	熔炉 | 高炉
+7	化学	7	0x00000080	chemistry_laboratory_alembic	the construction and use of the alembic	蒸馏器的制造与使用	2	the Alembic | Alembics	蒸馏器 | 蒸馏器
+7	化学	8	0x00000100	chemistry_laboratory_theory_of_liquid_liquid_extraction	the theory and methods involved in the extraction of a constituent liquid from one solution to another	将液体成分从一种溶液萃取到另一种溶液中的理论与方法	2	the Liquids | Solutions	液体 | 溶液
+7	化学	9	0x00000200	chemistry_laboratory_theory_of_distillation	the theory and methods involved in distillation	蒸馏的理论与方法	1	Distillation	蒸馏
+7	化学	10	0x00000400	chemistry_laboratory_theory_of_evaporation	the theory and methods involved in evaporation	蒸发的理论与方法	1	Evaporation	蒸发
+7	化学	11	0x00000800	chemistry_classification_alkali_and_acids	the classification of alkali and acids	碱与酸的分类	2	Alkalis and Acids | Acids and Alkalis	碱与酸 | 酸与碱
+7	化学	12	0x00001000	chemistry_laboratory_systematic_experiments	methods for performing experiments systematically in the laboratory	在实验室中系统进行实验的方法	2	Experiments | the Laboratory	实验 | 实验室
+7	化学	13	0x00002000	chemistry_laboratory_glass_flask	the construction and use of the flask	烧瓶的制造与使用	2	the Flask | Flasks	烧瓶 | 烧瓶
+7	化学	14	0x00004000	chemistry_laboratory_glass_beaker	the construction and use of the beaker	烧杯的制造与使用	2	the Beaker | Beakers	烧杯 | 烧杯
+7	化学	15	0x00008000	chemistry_laboratory_glass_vial	the construction and use of the vial	小药瓶的制造与使用	2	the Vial | Vials	小药瓶 | 小药瓶
+7	化学	16	0x00010000	chemistry_laboratory_glass_funnel	the construction and use of the funnel	漏斗的制造与使用	2	the Funnel | Funnels	漏斗 | 漏斗
+7	化学	17	0x00020000	chemistry_laboratory_crucible	the construction and use of the crucible	坩埚的制造与使用	2	the Crucible | Crucibles	坩埚 | 坩埚
+7	化学	18	0x00040000	chemistry_chemicals_nitric_acid	the preparation of spirit of niter	硝酸的制备	1	Spirit of Niter	硝酸
+7	化学	19	0x00080000	chemistry_chemicals_sulfuric_acid	the preparation of oil of vitriol	硫酸的制备	1	Oil of Vitriol	硫酸
+7	化学	20	0x00100000	chemistry_chemicals_aqua_regia	the preparation of aqua regia	王水的制备	1	Aqua Regia	王水
+7	化学	21	0x00200000	chemistry_laboratory_glass_ampoule	the construction and use of the ampoule	安瓿的制造与使用	2	the Ampoule | Ampoules	安瓿 | 安瓿
+7	化学	22	0x00400000	chemistry_laboratory_glass_retort	the construction and use of the retort	曲颈甑的制造与使用	2	the Retort | Retorts	曲颈甑 | 曲颈甑
+7	化学	23	0x00800000	chemistry_laboratory_lab_ovens	the construction and use of laboratory ovens	实验室烘炉的制造与使用	2	the Laboratory Oven | Laboratory Ovens	实验室烘炉 | 实验室烘炉
+8	地理学	0	0x00000001	geography_surveying_basic	the process of surveying land	土地测量过程	1	Surveying	测量
+8	地理学	1	0x00000002	geography_surveying_staff	the construction and use of the surveying staff	测量标尺的制造与使用	2	the Surveying Staff | the Staff	测量标尺 | 标尺
+8	地理学	2	0x00000004	geography_cartography_basic	the process involved in creating maps	地图绘制过程	4	the Map | Maps | Making Maps | Mapmaking	地图 | 地图 | 地图绘制 | 地图绘制
+8	地理学	3	0x00000008	geography_surveying_triangulation	surveying by triangulation	三角测量	2	Surveying | Triangulation	测量 | 三角测量
+8	地理学	4	0x00000010	geography_surveying_cartographical	surveying by triangulation for the purpose of creating maps	用于绘制地图的三角测量	5	Surveying | the Map | Maps | Making Maps | Mapmaking	测量 | 地图 | 地图 | 地图绘制 | 地图绘制
+8	地理学	5	0x00000020	geography_surveying_land	surveying by triangulation for the purpose of allocating land	用于分配土地的三角测量	3	Surveying | Plots | Allocation	测量 | 土地分区 | 土地分配
+8	地理学	6	0x00000040	geography_surveying_military	surveying by triangulation for military purposes	用于军事目的的三角测量	2	Surveying | Surveying and War	测量 | 测量与战争
+8	地理学	7	0x00000080	geography_surveying_engineering	surveying by triangulation for engineering projects	用于工程项目的三角测量	2	Surveying | the Straight Road	测量 | 直道
+8	地理学	8	0x00000100	geography_cartography_geological	the placement of geological information on maps	在地图上标注地质信息	2	Minerals and Maps | Minerals	矿物与地图 | 矿物
+8	地理学	9	0x00000200	geography_cartography_grid_system	the use of a grid system in the creation of maps	绘制地图时使用网格系统	2	the Grid | Map Grids	网格 | 地图网格
+8	地理学	10	0x00000400	geography_cartography_distance_scale	the use of a distance scale in the creation of maps	绘制地图时使用比例尺	2	the Distance Scale | Maps and Distances	比例尺 | 地图与距离
+8	地理学	11	0x00000800	geography_cartography_height_measurements	the measurement of the heights of land features	地形高度的测量	2	Height Measurement | Mountains and Valleys	高度测量 | 山脉与山谷
+8	地理学	12	0x00001000	geography_method_economic_data_collection	the process of economic data collection	经济数据的收集过程	2	the Economy | Trade	经济 | 贸易
+8	地理学	13	0x00002000	geography_cartography_economic	the placement of economic information on maps	在地图上标注经济信息	2	Maps and the Economy | Trade Maps	地图与经济 | 贸易地图
+8	地理学	14	0x00004000	geography_form_atlas	the collection of maps and other information into a single text	将地图与其他资料汇编为一部著作	2	the Atlas | Maps	地图集 | 地图
+8	地理学	15	0x00008000	geography_theory_delta_formation	the process of the formation of deltas at the mouths of rivers	河口三角洲的形成过程	2	the River Mouth | the Delta	河口 | 河口三角洲
+8	地理学	16	0x00010000	geography_theory_wind_patterns	the forces that govern wind patterns	决定风向与风力变化的作用力	3	the Wind | Wind Patterns | Wind Direction	风 | 风向与风力变化 | 风向
+8	地理学	17	0x00020000	geography_theory_origin_of_rainfall_from_evap_condense	the origin of rainfall through evaporation and condensation	降雨通过蒸发与凝结形成的过程	3	the Origin of Rainfall | Rainfall | Evaporation and Condensation	降雨的形成 | 降雨 | 蒸发与凝结
+8	地理学	18	0x00040000	geography_theory_water_cycle	a world-wide cycle involving precipitation, oceans, rivers and other forms of water	涉及降水、海洋、河流等水体的全球水循环	2	the Water Cycle | Rainfall and Rivers	水循环 | 降雨与河流
+8	地理学	19	0x00080000	geography_theory_latitude_climate_zones	the division of the world into climate zones	世界气候区的划分	2	Climate | Climate Zones	气候 | 气候区
+8	地理学	20	0x00100000	geography_cartography_accurate_maps	the creation of accurate maps	精确地图的绘制	4	the Map | Maps | Making Maps | Mapmaking	地图 | 地图 | 地图绘制 | 地图绘制
+8	地理学	21	0x00200000	geography_cartography_map_projections	methods of adjusting maps to account for the shape of the world	根据世界形状调整地图的方法	2	Maps and the World | Adjusting Maps	地图与世界 | 地图校正
+9	医学	0	0x00000001	medicine_theory_disease_and_fouled_water	the connection between disease and fouled water	疾病与污水的联系	2	Fouled Water | Disease and Water	污水 | 疾病与水
+9	医学	1	0x00000002	medicine_method_physical_examination	the method of physical examination in diagnosing illness	通过体格检查诊断疾病的方法	2	Examination of the Patient | the Examination	病患检查 | 检查
+9	医学	2	0x00000004	medicine_method_autopsy	the method of autopsy	尸体解剖方法	2	Autopsy | Examination of the Dead	尸体解剖 | 尸体检查
+9	医学	3	0x00000008	medicine_theory_prognosis	determining the likely outcome given a patient's current status	根据患者当前状况判断可能的转归	2	Prognosis | the Course of Disease	预后 | 病程
+9	医学	4	0x00000010	medicine_tool_herbal_remedies	herbal remedies	草药	2	Herbal Remedies | the Healing Plants	草药 | 药用植物
+9	医学	5	0x00000020	medicine_tool_animal_remedies	remedies prepared from animals	用动物制备的药物	1	Animal Remedies	动物药物
+9	医学	6	0x00000040	medicine_tool_mineral_remedies	mineral remedies	矿物药物	1	Mineral Remedies	矿物药物
+9	医学	7	0x00000080	medicine_tool_bandages	the method of bandaging wounds	包扎伤口的方法	2	Bandages | Wound Wrapping	绷带 | 伤口包扎
+9	医学	8	0x00000100	medicine_theory_disease_classification	the classification of disease	疾病分类	3	Diseases | Types of Diseases | Disease Classification	疾病 | 疾病类型 | 疾病分类
+9	医学	9	0x00000200	medicine_theory_toxicology	the classification of toxic substances	有毒物质的分类	2	Toxic Substances | Poisons	有毒物质 | 毒物
+9	医学	10	0x00000400	medicine_theory_acute_and_chronic_conditions	the distinction between acute and chronic conditions	急性与慢性病症的区别	1	Acute and Chronic Diseases	急性与慢性疾病
+9	医学	11	0x00000800	medicine_theory_endemic_disease	the theory of endemic disease	地方病理论	1	Endemic Diseases	地方病
+9	医学	12	0x00001000	medicine_theory_epidemic_disease	the theory of epidemic disease	流行病理论	4	Epidemic Diseases | the Plague | Plagues | Contagion	流行病 | 瘟疫 | 瘟疫 | 传染
+9	医学	13	0x00002000	medicine_theory_exacerbation	the notion of the exacerbation of a patient's condition	患者病情加重的概念	1	Exacerbation	病情加重
+9	医学	14	0x00004000	medicine_theory_paroxysm	the notion of paroxysm	阵发性发作的概念	2	Paroxysm | Sudden Attacks	阵发性发作 | 突然发作
+9	医学	15	0x00008000	medicine_theory_relapse	the notion of relapse	复发的概念	1	Relapse	复发
+9	医学	16	0x00010000	medicine_theory_convalescence	the theory of convalescence	康复理论	2	Convalescence | Rest	康复 | 休息
+9	医学	17	0x00020000	medicine_method_treatment_of_traumatic_injuries	the treatment of traumatic injuries	外伤治疗	4	Trauma | Injuries | the Injury | Treating Injuries	创伤 | 损伤 | 损伤 | 损伤治疗
+9	医学	18	0x00040000	medicine_method_fracture_treatment	the treatment of fractures	骨折治疗	3	Fractures | Breaks | Fracture Treatment	骨折 | 骨折 | 骨折治疗
+9	医学	19	0x00080000	medicine_theory_fracture_classification	the classification of fractures	骨折分类	2	the Fractures | Different Fractures	骨折 | 不同类型的骨折
+9	医学	20	0x00100000	medicine_tool_traction_bench	the construction and use of the traction bench	牵引台的制造与使用	2	Traction | the Traction Bench	牵引 | 牵引台
+9	医学	21	0x00200000	medicine_method_fracture_immobilization	the method of fracture immobilization	骨折固定方法	2	Immobilization | Fracture Treatment	固定 | 骨折治疗
+9	医学	22	0x00400000	medicine_tool_orthopedic_cast	the creation and use of the orthopedic cast	矫形石膏的制作与使用	1	the Cast	石膏固定
+9	医学	23	0x00800000	medicine_method_surgery_excision	the surgical method of excision	外科切除方法	2	Excision | Surgery	外科切除 | 外科手术
+9	医学	24	0x01000000	medicine_method_surgery_incision	the surgical method of incision	外科切开方法	2	Incision | Surgery	外科切开 | 外科手术
+9	医学	25	0x02000000	medicine_method_hernia_surgery	hernia surgery	疝修补手术	1	Hernia	疝
+9	医学	26	0x04000000	medicine_method_tracheotomy_surgery	the tracheotomy surgery	气管切开手术	1	Tracheotomy	气管切开术
+9	医学	27	0x08000000	medicine_method_lithotomy_surgery	the lithotomy surgery	取石手术	1	Removing Stones	取石
+9	医学	28	0x10000000	medicine_method_surgery_scraping	the surgical method of scraping	外科刮除方法	1	Scraping	外科刮除
+9	医学	29	0x20000000	medicine_method_surgery_draining	the surgical method of draining	外科引流方法	1	Draining	外科引流
+9	医学	30	0x40000000	medicine_method_surgery_probing	the surgical method of probing	外科探查方法	1	Probing	外科探查
+9	医学	31	0x80000000	medicine_method_surgery_suturing	the surgical method of suturing	外科缝合方法	2	Sutures | Suturing	缝合 | 缝合
+10	医学	0	0x00000001	medicine_method_surgery_ligature	the surgical method of ligature	外科结扎方法	1	Ligature	外科结扎
+10	医学	1	0x00000002	medicine_theory_surgical_models	the use of practice models in surgery	外科练习模型的使用	2	Practicing Surgery | Surgery Models	外科练习 | 外科练习模型
+10	医学	2	0x00000004	medicine_tool_mud_bags_as_surgical_models	the use of mud bags as surgical models	使用泥袋作为外科练习模型	2	Practicing Surgery | Surgery Models	外科练习 | 外科练习模型
+10	医学	3	0x00000008	medicine_tool_plants_as_surgical_models	the use of plants as surgical models	使用植物作为外科练习模型	2	Practicing Surgery | Surgery Models	外科练习 | 外科练习模型
+10	医学	4	0x00000010	medicine_tool_animals_as_surgical_models	the use of animals as surgical models	使用动物作为外科练习模型	2	Practicing Surgery | Surgery Models	外科练习 | 外科练习模型
+10	医学	5	0x00000020	medicine_theory_specialized_surgical_instruments	the use of specialized surgical instruments	专用外科器械的使用	2	Surgical Tools | Surgical Instruments	外科工具 | 外科器械
+10	医学	6	0x00000040	medicine_tool_forceps	the construction and use of forceps	手术钳的制造与使用	1	Forceps	手术钳
+10	医学	7	0x00000080	medicine_tool_scalpel	the construction and use of the scalpel	手术刀的制造与使用	2	the Scalpel | Scalpels	手术刀 | 手术刀
+10	医学	8	0x00000100	medicine_tool_surgical_scissors	the construction and use of surgical scissors	手术剪的制造与使用	1	Surgical Scissors	手术剪
+10	医学	9	0x00000200	medicine_tool_surgical_needles	the construction and use of surgical needles	手术针的制造与使用	2	the Surgical Needle | Surgical Needles	手术针 | 手术针
+10	医学	10	0x00000400	medicine_method_cataract_surgery	cataract surgery	白内障手术	2	Cataracts | Cataract Surgery	白内障 | 白内障手术
+10	医学	11	0x00000800	medicine_method_cauterization	cauterization	烧灼术	1	Cauterization	烧灼术
+10	医学	12	0x00001000	medicine_method_anesthesia	anesthesia	麻醉	1	Anesthesia	麻醉
+10	医学	13	0x00002000	medicine_theory_pulmonary_medicine	pulmonary medicine	肺病学	1	Breathing	呼吸
+10	医学	14	0x00004000	medicine_theory_anatomical_studies	anatomical studies for medical edification	用于医学教育的解剖学研究	1	Anatomy	解剖学
+10	医学	15	0x00008000	medicine_theory_classification_of_bodily_fluids	the classification of bodily fluids	体液分类	1	the Fluids	体液
+10	医学	16	0x00010000	medicine_theory_eye_anatomy	the anatomy of the eye	眼的解剖结构	2	the Eye | the Anatomy of the Eye	眼 | 眼的解剖结构
+10	医学	17	0x00020000	medicine_theory_motor_vs_sensory_nerves	the distinction between motor and sensory nerves	运动神经与感觉神经的区别	2	the Nerves | Types of Nerves	神经 | 神经类型
+10	医学	18	0x00040000	medicine_theory_nervous_system_function	the function of the nervous system	神经系统的功能	1	the Nerves	神经
+10	医学	19	0x00080000	medicine_theory_reaction_time	the study of reaction time	反应时间的研究	1	Reaction Time	反应时间
+10	医学	20	0x00100000	medicine_theory_blood_vessels	the distinction between veins and arteries	静脉与动脉的区别	2	Veins and Arteries | Blood Vessels	静脉与动脉 | 血管
+10	医学	21	0x00200000	medicine_theory_pulmonary_circulation	pulmonary circulation	肺循环	2	Circulation | Blood and Breath	血液循环 | 血液与呼吸
+10	医学	22	0x00400000	medicine_theory_comparative_anatomy	comparative anatomical studies for use in medicine	用于医学的比较解剖学研究	2	Anatomies | Comparative Anatomy	解剖学 | 比较解剖学
+10	医学	23	0x00800000	medicine_theory_the_voice	the source of the voice	声音的产生部位	1	the Voice	声音
+10	医学	24	0x01000000	medicine_theory_classification_of_muscles	the classification of muscles	肌肉分类	2	the Muscles | Types of Muscles	肌肉 | 肌肉类型
+10	医学	25	0x02000000	medicine_theory_classification_of_mental_illnesses	the classification of mental illnesses	精神疾病分类	2	the Mind | Mental Illness	心灵 | 精神疾病
+10	医学	26	0x04000000	medicine_theory_treatment_of_mental_illnesses	the treatment of mental illnesses	精神疾病的治疗	2	the Mind | Mental Illness	心灵 | 精神疾病
+10	医学	27	0x08000000	medicine_tool_dedicated_hospitals	the preparation and use of dedicated hospitals	专门医院的设立与使用	2	Hospitals | the Hospital	医院 | 医院
+10	医学	28	0x10000000	medicine_method_professional_hospital_staff	the use of professional hospital staff	医院专业人员的雇用	2	Hospitals | the Hospital	医院 | 医院
+10	医学	29	0x20000000	medicine_method_specialized_wards	the use of specialized wards in hospitals	医院专科病房的使用	2	Hospitals | the Hospital	医院 | 医院
+10	医学	30	0x40000000	medicine_method_hospital_lab	the use of a laboratory for preparation of remedies in a hospital	在医院中使用实验室配制药物	2	Hospitals | the Hospital	医院 | 医院
+10	医学	31	0x80000000	medicine_method_medical_school	schools of medicine	医学学派	2	Medical School | the School of Medicine	医学学派 | 医学学派
+11	医学	0	0x00000001	medicine_method_asylum_for_mentally_ill	the creation of asylums for the mentally ill	为精神疾病患者设立收容院	2	Asylum | Mental Illness	精神疾病收容院 | 精神疾病
+12	工程学	0	0x00000001	engineering_horology_shadow_clock	the use of shadows to tell direction and time	利用影子判断方向与时间	4	the Sundial | the Shadow Clock | Sundials | Shadow Clocks	日晷 | 日晷 | 日晷 | 日晷
+12	工程学	1	0x00000002	engineering_horology_water_clock	the use of water-based devices to tell time	使用水力装置计时	2	the Water Clock | Water Clocks	水钟 | 水钟
+12	工程学	2	0x00000004	engineering_horology_conical_water_clock	the use of conical shapes in water-based clocks to improve their accuracy	在水钟中使用锥形结构以提高精度	2	the Water Clock | Water Clocks	水钟 | 水钟
+12	工程学	3	0x00000008	engineering_horology_water_clock_reservoir	the use of reservoirs in water-based clocks to improve their accuracy	在水钟中使用蓄水池以提高精度	2	the Water Clock | Water Clocks	水钟 | 水钟
+12	工程学	4	0x00000010	engineering_horology_astrarium	the construction and use of the astrarium	天文钟的制造与使用	2	the Astrarium | Astrariums	天文钟 | 天文钟
+12	工程学	5	0x00000020	engineering_horology_hourglass	the construction and use of the hourglass	沙漏的制造与使用	2	the Hourglass | Hourglasses	沙漏 | 沙漏
+12	工程学	6	0x00000040	engineering_horology_mechanical_clock	the construction and use of mechanical clocks	机械钟的制造与使用	2	the Mechanical Clock | Mechanical Clocks	机械钟 | 机械钟
+12	工程学	7	0x00000080	engineering_machine_theory_of_pulley	the reasons why pulleys are effective	滑轮发挥作用的原理	2	the Pulley | Pulleys	滑轮 | 滑轮
+12	工程学	8	0x00000100	engineering_machine_pulley	the construction and use of the pulley	滑轮的制造与使用	2	the Pulley | Pulleys	滑轮 | 滑轮
+12	工程学	9	0x00000200	engineering_machine_theory_of_screw	the reasons why screws are effective	螺杆发挥作用的原理	2	the Screw | Screws	螺杆 | 螺杆
+12	工程学	10	0x00000400	engineering_machine_screw	the construction and use of the screw	螺杆的制造与使用	2	the Screw | Screws	螺杆 | 螺杆
+12	工程学	11	0x00000800	engineering_machine_theory_of_wheel_and_axle	the reasons why the wheel-and-axle construction is effective	轮轴结构发挥作用的原理	1	the Wheel-and-Axles	轮轴
+12	工程学	12	0x00001000	engineering_machine_windlass	the construction and use of the windlass	绞盘的制造与使用	1	the Windlass	绞盘
+12	工程学	13	0x00002000	engineering_machine_theory_of_wedge	the reasons why the wedge is effective	楔子发挥作用的原理	2	the Wedge | Wedges	楔子 | 楔子
+12	工程学	14	0x00004000	engineering_machine_theory_of_lever	the reasons why the lever is effective	杠杆发挥作用的原理	2	the Lever | Levers	杠杆 | 杠杆
+12	工程学	15	0x00008000	engineering_machine_lever	the construction and use of the lever	杠杆的制造与使用	2	the Lever | Levers	杠杆 | 杠杆
+12	工程学	16	0x00010000	engineering_machine_straight_beam_balance	the construction and use of the straight-beam balance	直梁天平的制造与使用	2	the Straight-Beam Balance | Straight-Beam Balances	直梁天平 | 直梁天平
+12	工程学	17	0x00020000	engineering_machine_theory_of_gears	the reasons why gears are effective	齿轮发挥作用的原理	2	the Gear | Gears	齿轮 | 齿轮
+12	工程学	18	0x00040000	engineering_machine_warded_lock	the construction and use of the warded lock	障碍式锁具的制造与使用	2	the Lock | Locks	锁 | 锁
+12	工程学	19	0x00080000	engineering_machine_tumbler_lock	the construction and use of the tumbler lock	制栓锁的制造与使用	2	the Lock | Locks	锁 | 锁
+12	工程学	20	0x00100000	engineering_machine_padlock	the construction and use of the padlock	挂锁的制造与使用	2	the Lock | Locks	锁 | 锁
+12	工程学	21	0x00200000	engineering_machine_camshaft	the construction and use of the camshaft	凸轮轴的制造与使用	2	the Camshaft | Camshafts	凸轮轴 | 凸轮轴
+12	工程学	22	0x00400000	engineering_machine_crankshaft	the construction and use of the crankshaft	曲轴的制造与使用	2	the Crankshaft | Crankshafts	曲轴 | 曲轴
+12	工程学	23	0x00800000	engineering_machine_water_powered_sawmill	the construction and use of the water-powered sawmill	水力锯木厂的建造与使用	2	the Sawmill | Sawmills	锯木厂 | 锯木厂
+12	工程学	24	0x01000000	engineering_machine_chariot_odometer	the construction and use of the chariot odometer	战车里程计的制造与使用	2	the Odometer | Odometers	里程计 | 里程计
+12	工程学	25	0x02000000	engineering_machine_chain_drive	the construction and use of chain drives	链传动装置的制造与使用	2	the Chain Drive | Chain Drives	链传动装置 | 链传动装置
+12	工程学	26	0x04000000	engineering_machine_mechanical_compass	the construction and use of the mechanical compass	机械指南装置的制造与使用	2	the Mechanical Compass | Mechanical Compasses	机械指南装置 | 机械指南装置
+12	工程学	27	0x08000000	engineering_machine_differential_gear	the construction and use of the differential gear	差速齿轮的制造与使用	2	the Gear | Gears	齿轮 | 齿轮
+12	工程学	28	0x10000000	engineering_machine_combination_lock	the construction and use of combination locks	密码锁的制造与使用	2	the Lock | Locks	锁 | 锁
+12	工程学	29	0x20000000	engineering_machine_verge_escapement	the construction and use of the verge escapement	冠轮擒纵机构的制造与使用	2	the Verge Escapement | Verge Escapements	冠轮擒纵机构 | 冠轮擒纵机构
+12	工程学	30	0x40000000	engineering_machine_balance_wheel	the construction and use of the balance wheel	摆轮的制造与使用	2	the Balance Wheel | Balance Wheels	摆轮 | 摆轮
+12	工程学	31	0x80000000	engineering_fluid_theory_of_siphon	the action of the siphon	虹吸作用	2	the Siphon | Siphons	虹吸 | 虹吸
+13	工程学	0	0x00000001	engineering_fluid_valves	the construction and use of valves	阀门的制造与使用	2	the Valve | Valves	阀门 | 阀门
+13	工程学	1	0x00000002	engineering_fluid_force_pump	the construction and use of the force pump	压力泵的制造与使用	2	the Force Pump | Force Pumps	压力泵 | 压力泵
+13	工程学	2	0x00000004	engineering_optics_crystal_lens	the construction and use of the crystal lens	水晶透镜的制造与使用	2	the Lens | Lenses	透镜 | 透镜
+13	工程学	3	0x00000008	engineering_optics_water_filled_spheres	the construction and use of water-filled sphere as a lens	注水球体透镜的制造与使用	2	the Lens | Lenses	透镜 | 透镜
+13	工程学	4	0x00000010	engineering_optics_glass_lens	the construction and use of the glass lens	玻璃透镜的制造与使用	2	the Lens | Lenses	透镜 | 透镜
+13	工程学	5	0x00000020	engineering_optics_camera_obscura	the construction and use of the camera obscura	暗箱的制造与使用	1	the Camera Obscura	暗箱
+13	工程学	6	0x00000040	engineering_optics_parabolic_mirror	the construction and use of the parabolic mirror	抛物面镜的制造与使用	4	the Parabolic Mirror | Parabolic Mirror | the Burning Glass | the Burning Mirror	抛物面镜 | 抛物面镜 | 聚光透镜 | 聚光镜
+13	工程学	7	0x00000080	engineering_optics_theory_of_color	the theory of light and color	光与颜色的理论	2	Color | Light and Color	颜色 | 光与颜色
+13	工程学	8	0x00000100	engineering_optics_theory_of_rainbows	the appearance of rainbows based on optical theories	基于光学理论解释彩虹的形成	2	Rainbows | the Origin of Rainbows	彩虹 | 彩虹的形成
+13	工程学	9	0x00000200	engineering_optics_law_of_refraction	the relation between refraction and the half chord	折射与半弦长的关系	2	Refraction | the Law of Refraction	折射 | 折射定律
+13	工程学	10	0x00000400	engineering_design_models_and_templates	the use of models and templates in engineering	工程中模型与模板的使用	5	Models | Templates | Models and Templates | the Model | the Template	模型 | 模板 | 模型与模板 | 模型 | 模板
+13	工程学	11	0x00000800	engineering_construction_wood_lamination	the use of lamination	层压技术的使用	1	Lamination	层压技术
+13	工程学	12	0x00001000	engineering_astronomy_dioptra	the construction and use of the dioptra	照准仪的制造与使用	2	the Dioptra | Dioptras	照准仪 | 照准仪
+13	工程学	13	0x00002000	engineering_astronomy_astrolabe	the construction and use of the astrolabe	星盘的制造与使用	2	the Astrolabe | Astrolabes	星盘 | 星盘
+13	工程学	14	0x00004000	engineering_astronomy_armillary_sphere	the construction and use of the armillary sphere	浑仪的制造与使用	2	the Armillary Sphere | Armillary Spheres	浑仪 | 浑仪
+13	工程学	15	0x00008000	engineering_astronomy_spherical_astrolabe	the construction and use of the spherical astrolabe	球形星盘的制造与使用	2	the Spherical Astrolabe | Spherical Astrolabes	球形星盘 | 球形星盘
+13	工程学	16	0x00010000	engineering_astronomy_mural_instrument	the construction and use of mural instruments	壁式天文观测仪器的制造与使用	2	the Mural Instrument | Mural Instruments	壁式天文观测仪器 | 壁式天文观测仪器
+13	工程学	17	0x00020000	engineering_astronomy_orrery	the construction and use of the orrery	太阳系运行仪的制造与使用	2	the Orrery | Orreries	太阳系运行仪 | 太阳系运行仪
+13	工程学	18	0x00040000	engineering_machine_water_powered_trip_hammer	the construction and use of the water-powered trip hammer	水力锻锤的制造与使用	2	the Trip Hammer | Trip Hammers	锻锤 | 锻锤
+13	工程学	19	0x00080000	engineering_machine_double_acting_piston_bellows	the construction and use of double-acting piston bellows	双作用活塞风箱的制造与使用	1	the Bellows	风箱
+13	工程学	20	0x00100000	engineering_fluid_archimedes_principle	a precise description of buoyancy and water displacement	浮力与排水量的精确描述	4	Floating Bodies | Buoyancy | Water Displacement | Flotation	浮体 | 浮力 | 排水量 | 漂浮
+13	工程学	21	0x00200000	engineering_optics_atmospheric_refraction	atmospheric refraction	大气折射	2	the Sky and Refraction | Refraction	天空与折射 | 折射
+13	工程学	22	0x00400000	engineering_optics_cause_of_twilight	a precise explanation of the cause of twilight involving atmospheric refraction	考虑大气折射的曙暮光成因的精确解释	2	Twilight | the Cause of Twilight	曙暮光 | 曙暮光的成因
+13	工程学	23	0x00800000	engineering_optics_height_of_atmosphere	the calculation of the height of the atmosphere based on atmospheric refraction	根据大气折射计算大气层高度	1	the Height of the Sky	天空高度
+13	工程学	24	0x01000000	engineering_machine_piston	the construction and use of the piston	活塞的制造与使用	2	the Piston | Pistons	活塞 | 活塞
+13	工程学	25	0x02000000	engineering_machine_crank	the construction and use of the crank	曲柄的制造与使用	2	the Crank | Cranks	曲柄 | 曲柄
+13	工程学	26	0x04000000	engineering_machine_bellows	the construction and use of the bellows	风箱的制造与使用	1	the Bellows	风箱
+13	工程学	27	0x08000000	engineering_machine_water_powered_piston_bellows	the construction and use of the water-powered piston bellows	水力活塞风箱的制造与使用	1	the Bellows	风箱
+13	工程学	28	0x10000000	engineering_machine_water_wheel	the construction and use of the water wheel	水轮的制造与使用	2	the Water Wheel | Water Wheels	水轮 | 水轮
+13	工程学	29	0x20000000	engineering_machine_trip_hammer	the construction and use of the trip hammer	锻锤的制造与使用	2	the Trip Hammer | Trip Hammers	锻锤 | 锻锤

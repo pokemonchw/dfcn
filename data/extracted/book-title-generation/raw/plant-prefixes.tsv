@@ -1,0 +1,421 @@
+plant	field	word	source
+SINGLE-GRAIN_WHEAT	NAME	single-grain wheat	vanilla_plants/objects/plant_crops.txt:6
+SINGLE-GRAIN_WHEAT	ADJ	single-grain wheat	vanilla_plants/objects/plant_crops.txt:6
+TWO-GRAIN_WHEAT	NAME	two-grain wheat	vanilla_plants/objects/plant_crops.txt:52
+TWO-GRAIN_WHEAT	ADJ	two-grain wheat	vanilla_plants/objects/plant_crops.txt:52
+SOFT_WHEAT	NAME	soft wheat	vanilla_plants/objects/plant_crops.txt:98
+SOFT_WHEAT	ADJ	soft wheat	vanilla_plants/objects/plant_crops.txt:98
+HARD_WHEAT	NAME	hard wheat	vanilla_plants/objects/plant_crops.txt:144
+HARD_WHEAT	ADJ	hard wheat	vanilla_plants/objects/plant_crops.txt:144
+SPELT	NAME	spelt	vanilla_plants/objects/plant_crops.txt:190
+SPELT	ADJ	spelt	vanilla_plants/objects/plant_crops.txt:190
+BARLEY	NAME	barley	vanilla_plants/objects/plant_crops.txt:236
+BARLEY	ADJ	barley	vanilla_plants/objects/plant_crops.txt:236
+BUCKWHEAT	NAME	buckwheat	vanilla_plants/objects/plant_crops.txt:282
+BUCKWHEAT	ADJ	buckwheat	vanilla_plants/objects/plant_crops.txt:282
+OATS	NAME	oat	vanilla_plants/objects/plant_crops.txt:337
+OATS	ADJ	oat	vanilla_plants/objects/plant_crops.txt:337
+ALFALFA	NAME	alfalfa	vanilla_plants/objects/plant_crops.txt:371
+ALFALFA	ADJ	alfalfa	vanilla_plants/objects/plant_crops.txt:371
+RYE	NAME	rye	vanilla_plants/objects/plant_crops.txt:409
+RYE	ADJ	rye	vanilla_plants/objects/plant_crops.txt:409
+SORGHUM	NAME	sorghum	vanilla_plants/objects/plant_crops.txt:455
+SORGHUM	ADJ	sorghum	vanilla_plants/objects/plant_crops.txt:455
+RICE	NAME	rice plant	vanilla_plants/objects/plant_crops.txt:519
+RICE	ADJ	rice plant	vanilla_plants/objects/plant_crops.txt:519
+MAIZE	NAME	maize plant	vanilla_plants/objects/plant_crops.txt:572
+MAIZE	ADJ	maize plant	vanilla_plants/objects/plant_crops.txt:572
+QUINOA	NAME	quinoa	vanilla_plants/objects/plant_crops.txt:620
+QUINOA	ADJ	quinoa	vanilla_plants/objects/plant_crops.txt:620
+KANIWA	NAME	kaniwa	vanilla_plants/objects/plant_crops.txt:675
+KANIWA	ADJ	kaniwa	vanilla_plants/objects/plant_crops.txt:675
+BITTER_VETCH	NAME	bitter vetch	vanilla_plants/objects/plant_crops.txt:730
+BITTER_VETCH	ADJ	bitter vetch	vanilla_plants/objects/plant_crops.txt:730
+PENDANT_AMARANTH	NAME	pendant amaranth	vanilla_plants/objects/plant_crops.txt:776
+PENDANT_AMARANTH	ADJ	pendant amaranth	vanilla_plants/objects/plant_crops.txt:776
+BLOOD_AMARANTH	NAME	blood amaranth	vanilla_plants/objects/plant_crops.txt:833
+BLOOD_AMARANTH	ADJ	blood amaranth	vanilla_plants/objects/plant_crops.txt:833
+PURPLE_AMARANTH	NAME	purple amaranth	vanilla_plants/objects/plant_crops.txt:893
+PURPLE_AMARANTH	ADJ	purple amaranth	vanilla_plants/objects/plant_crops.txt:893
+RED_SPINACH	NAME	red spinach	vanilla_plants/objects/plant_crops.txt:953
+RED_SPINACH	ADJ	red spinach	vanilla_plants/objects/plant_crops.txt:953
+ELEPHANT-HEAD_AMARANTH	NAME	elephant-head amaranth	vanilla_plants/objects/plant_crops.txt:998
+ELEPHANT-HEAD_AMARANTH	ADJ	elephant-head amaranth	vanilla_plants/objects/plant_crops.txt:998
+PEARL_MILLET	NAME	pearl millet plant	vanilla_plants/objects/plant_crops.txt:1037
+PEARL_MILLET	ADJ	pearl millet plant	vanilla_plants/objects/plant_crops.txt:1037
+WHITE_MILLET	NAME	white millet plant	vanilla_plants/objects/plant_crops.txt:1083
+WHITE_MILLET	ADJ	white millet plant	vanilla_plants/objects/plant_crops.txt:1083
+FINGER_MILLET	NAME	finger millet plant	vanilla_plants/objects/plant_crops.txt:1129
+FINGER_MILLET	ADJ	finger millet plant	vanilla_plants/objects/plant_crops.txt:1129
+FOXTAIL_MILLET	NAME	foxtail millet plant	vanilla_plants/objects/plant_crops.txt:1175
+FOXTAIL_MILLET	ADJ	foxtail millet plant	vanilla_plants/objects/plant_crops.txt:1175
+FONIO	NAME	fonio plant	vanilla_plants/objects/plant_crops.txt:1221
+FONIO	ADJ	fonio plant	vanilla_plants/objects/plant_crops.txt:1221
+TEFF	NAME	teff plant	vanilla_plants/objects/plant_crops.txt:1267
+TEFF	ADJ	teff plant	vanilla_plants/objects/plant_crops.txt:1267
+FLAX	NAME	flax plant	vanilla_plants/objects/plant_crops.txt:1313
+FLAX	ADJ	flax plant	vanilla_plants/objects/plant_crops.txt:1313
+JUTE	NAME	jute plant	vanilla_plants/objects/plant_crops.txt:1387
+JUTE	ADJ	jute plant	vanilla_plants/objects/plant_crops.txt:1387
+HEMP	NAME	hemp plant	vanilla_plants/objects/plant_crops.txt:1428
+HEMP	ADJ	hemp plant	vanilla_plants/objects/plant_crops.txt:1428
+COTTON	NAME	cotton plant	vanilla_plants/objects/plant_crops.txt:1493
+COTTON	ADJ	cotton plant	vanilla_plants/objects/plant_crops.txt:1493
+RAMIE	NAME	ramie plant	vanilla_plants/objects/plant_crops.txt:1558
+RAMIE	ADJ	ramie plant	vanilla_plants/objects/plant_crops.txt:1558
+KENAF	NAME	kenaf plant	vanilla_plants/objects/plant_crops.txt:1590
+KENAF	ADJ	kenaf plant	vanilla_plants/objects/plant_crops.txt:1590
+PAPYRUS_SEDGE	NAME	papyrus sedge	vanilla_plants/objects/plant_crops.txt:1655
+PAPYRUS_SEDGE	ADJ	papyrus sedge	vanilla_plants/objects/plant_crops.txt:1655
+ARTICHOKE	NAME	artichoke	vanilla_plants/objects/plant_garden.txt:6
+ARTICHOKE	ADJ	artichoke	vanilla_plants/objects/plant_garden.txt:6
+ASPARAGUS	NAME	asparagus	vanilla_plants/objects/plant_garden.txt:63
+ASPARAGUS	ADJ	asparagus	vanilla_plants/objects/plant_garden.txt:63
+BAMBARA_GROUNDNUT	NAME	bambara groundnut plant	vanilla_plants/objects/plant_garden.txt:110
+BAMBARA_GROUNDNUT	ADJ	bambara groundnut plant	vanilla_plants/objects/plant_garden.txt:110
+STRING_BEAN	NAME	string bean plant	vanilla_plants/objects/plant_garden.txt:153
+STRING_BEAN	ADJ	string bean plant	vanilla_plants/objects/plant_garden.txt:153
+BROAD_BEAN	NAME	broad bean plant	vanilla_plants/objects/plant_garden.txt:194
+BROAD_BEAN	ADJ	broad bean plant	vanilla_plants/objects/plant_garden.txt:194
+BEET	NAME	beet plant	vanilla_plants/objects/plant_garden.txt:235
+BEET	ADJ	beet plant	vanilla_plants/objects/plant_garden.txt:235
+BITTER_MELON	NAME	bitter melon vine	vanilla_plants/objects/plant_garden.txt:283
+BITTER_MELON	ADJ	bitter melon vine	vanilla_plants/objects/plant_garden.txt:283
+CABBAGE	NAME	cabbage	vanilla_plants/objects/plant_garden.txt:330
+CABBAGE	ADJ	cabbage	vanilla_plants/objects/plant_garden.txt:330
+CAPER	NAME	caper bush	vanilla_plants/objects/plant_garden.txt:373
+CAPER	ADJ	caper bush	vanilla_plants/objects/plant_garden.txt:373
+WILD_CARROT	NAME	wild carrot plant	vanilla_plants/objects/plant_garden.txt:432
+WILD_CARROT	ADJ	wild carrot plant	vanilla_plants/objects/plant_garden.txt:432
+CASSAVA	NAME	cassava	vanilla_plants/objects/plant_garden.txt:490
+CASSAVA	ADJ	cassava	vanilla_plants/objects/plant_garden.txt:490
+CELERY	NAME	celery	vanilla_plants/objects/plant_garden.txt:539
+CELERY	ADJ	celery	vanilla_plants/objects/plant_garden.txt:539
+CHICKPEA	NAME	chickpea plant	vanilla_plants/objects/plant_garden.txt:574
+CHICKPEA	ADJ	chickpea plant	vanilla_plants/objects/plant_garden.txt:574
+CHICORY	NAME	chicory	vanilla_plants/objects/plant_garden.txt:617
+CHICORY	ADJ	chicory	vanilla_plants/objects/plant_garden.txt:617
+COWPEA	NAME	cowpea plant	vanilla_plants/objects/plant_garden.txt:652
+COWPEA	ADJ	cowpea plant	vanilla_plants/objects/plant_garden.txt:652
+CUCUMBER	NAME	cucumber vine	vanilla_plants/objects/plant_garden.txt:695
+CUCUMBER	ADJ	cucumber vine	vanilla_plants/objects/plant_garden.txt:695
+EGGPLANT	NAME	eggplant	vanilla_plants/objects/plant_garden.txt:741
+EGGPLANT	ADJ	eggplant	vanilla_plants/objects/plant_garden.txt:741
+GARDEN_CRESS	NAME	garden cress	vanilla_plants/objects/plant_garden.txt:797
+GARDEN_CRESS	ADJ	garden cress	vanilla_plants/objects/plant_garden.txt:797
+GARLIC	NAME	garlic plant	vanilla_plants/objects/plant_garden.txt:836
+GARLIC	ADJ	garlic plant	vanilla_plants/objects/plant_garden.txt:836
+HORNED_MELON	NAME	horned melon vine	vanilla_plants/objects/plant_garden.txt:882
+HORNED_MELON	ADJ	horned melon vine	vanilla_plants/objects/plant_garden.txt:882
+LEEK	NAME	leek	vanilla_plants/objects/plant_garden.txt:928
+LEEK	ADJ	leek	vanilla_plants/objects/plant_garden.txt:928
+LENTIL	NAME	lentil plant	vanilla_plants/objects/plant_garden.txt:963
+LENTIL	ADJ	lentil plant	vanilla_plants/objects/plant_garden.txt:963
+LETTUCE	NAME	lettuce	vanilla_plants/objects/plant_garden.txt:1006
+LETTUCE	ADJ	lettuce	vanilla_plants/objects/plant_garden.txt:1006
+MUNG_BEAN	NAME	mung bean plant	vanilla_plants/objects/plant_garden.txt:1045
+MUNG_BEAN	ADJ	mung bean plant	vanilla_plants/objects/plant_garden.txt:1045
+MUSKMELON	NAME	muskmelon vine	vanilla_plants/objects/plant_garden.txt:1086
+MUSKMELON	ADJ	muskmelon vine	vanilla_plants/objects/plant_garden.txt:1086
+ONION	NAME	onion plant	vanilla_plants/objects/plant_garden.txt:1132
+ONION	ADJ	onion plant	vanilla_plants/objects/plant_garden.txt:1132
+PARSNIP	NAME	parsnip plant	vanilla_plants/objects/plant_garden.txt:1181
+PARSNIP	ADJ	parsnip plant	vanilla_plants/objects/plant_garden.txt:1181
+PEA	NAME	pea plant	vanilla_plants/objects/plant_garden.txt:1232
+PEA	ADJ	pea plant	vanilla_plants/objects/plant_garden.txt:1232
+PEANUT	NAME	peanut plant	vanilla_plants/objects/plant_garden.txt:1275
+PEANUT	ADJ	peanut plant	vanilla_plants/objects/plant_garden.txt:1275
+PEPPER	NAME	pepper plant	vanilla_plants/objects/plant_garden.txt:1325
+PEPPER	ADJ	pepper plant	vanilla_plants/objects/plant_garden.txt:1325
+POTATO	NAME	potato plant	vanilla_plants/objects/plant_garden.txt:1371
+POTATO	ADJ	potato plant	vanilla_plants/objects/plant_garden.txt:1371
+RADISH	NAME	radish plant	vanilla_plants/objects/plant_garden.txt:1426
+RADISH	ADJ	radish plant	vanilla_plants/objects/plant_garden.txt:1426
+RED_BEAN	NAME	red bean vine	vanilla_plants/objects/plant_garden.txt:1481
+RED_BEAN	ADJ	red bean vine	vanilla_plants/objects/plant_garden.txt:1481
+RHUBARB	NAME	rhubarb	vanilla_plants/objects/plant_garden.txt:1522
+RHUBARB	ADJ	rhubarb	vanilla_plants/objects/plant_garden.txt:1522
+SOYBEAN	NAME	soybean plant	vanilla_plants/objects/plant_garden.txt:1566
+SOYBEAN	ADJ	soybean plant	vanilla_plants/objects/plant_garden.txt:1566
+SPINACH	NAME	spinach	vanilla_plants/objects/plant_garden.txt:1608
+SPINACH	ADJ	spinach	vanilla_plants/objects/plant_garden.txt:1608
+SQUASH	NAME	squash vine	vanilla_plants/objects/plant_garden.txt:1650
+SQUASH	ADJ	squash vine	vanilla_plants/objects/plant_garden.txt:1650
+SWEET_POTATO	NAME	sweet potato plant	vanilla_plants/objects/plant_garden.txt:1696
+SWEET_POTATO	ADJ	sweet potato plant	vanilla_plants/objects/plant_garden.txt:1696
+TARO	NAME	taro	vanilla_plants/objects/plant_garden.txt:1751
+TARO	ADJ	taro	vanilla_plants/objects/plant_garden.txt:1751
+TOMATO	NAME	tomato plant	vanilla_plants/objects/plant_garden.txt:1784
+TOMATO	ADJ	tomato plant	vanilla_plants/objects/plant_garden.txt:1784
+TOMATILLO	NAME	tomatillo plant	vanilla_plants/objects/plant_garden.txt:1853
+TOMATILLO	ADJ	tomatillo plant	vanilla_plants/objects/plant_garden.txt:1853
+TURNIP	NAME	turnip plant	vanilla_plants/objects/plant_garden.txt:1915
+TURNIP	ADJ	turnip plant	vanilla_plants/objects/plant_garden.txt:1915
+URAD_BEAN	NAME	urad bean plant	vanilla_plants/objects/plant_garden.txt:1970
+URAD_BEAN	ADJ	urad bean plant	vanilla_plants/objects/plant_garden.txt:1970
+WATERMELON	NAME	watermelon vine	vanilla_plants/objects/plant_garden.txt:2011
+WATERMELON	ADJ	watermelon vine	vanilla_plants/objects/plant_garden.txt:2011
+WINTER_MELON	NAME	winter melon vine	vanilla_plants/objects/plant_garden.txt:2064
+WINTER_MELON	ADJ	winter melon vine	vanilla_plants/objects/plant_garden.txt:2064
+LESSER_YAM	NAME	lesser yam plant	vanilla_plants/objects/plant_garden.txt:2110
+LESSER_YAM	ADJ	lesser yam plant	vanilla_plants/objects/plant_garden.txt:2110
+LONG_YAM	NAME	long yam plant	vanilla_plants/objects/plant_garden.txt:2144
+LONG_YAM	ADJ	long yam plant	vanilla_plants/objects/plant_garden.txt:2144
+PURPLE_YAM	NAME	purple yam plant	vanilla_plants/objects/plant_garden.txt:2179
+PURPLE_YAM	ADJ	purple yam plant	vanilla_plants/objects/plant_garden.txt:2179
+WHITE_YAM	NAME	white yam plant	vanilla_plants/objects/plant_garden.txt:2213
+WHITE_YAM	ADJ	white yam plant	vanilla_plants/objects/plant_garden.txt:2213
+PASSION_FRUIT	NAME	passion fruit vine	vanilla_plants/objects/plant_garden.txt:2247
+PASSION_FRUIT	ADJ	passion fruit vine	vanilla_plants/objects/plant_garden.txt:2247
+GRAPE	NAME	grape vine	vanilla_plants/objects/plant_garden.txt:2306
+GRAPE	ADJ	grape vine	vanilla_plants/objects/plant_garden.txt:2306
+CRANBERRY	NAME	cranberry vine	vanilla_plants/objects/plant_garden.txt:2372
+CRANBERRY	ADJ	cranberry vine	vanilla_plants/objects/plant_garden.txt:2372
+BILBERRY	NAME	bilberry bush	vanilla_plants/objects/plant_garden.txt:2438
+BILBERRY	ADJ	bilberry bush	vanilla_plants/objects/plant_garden.txt:2438
+BLUEBERRY	NAME	blueberry bush	vanilla_plants/objects/plant_garden.txt:2504
+BLUEBERRY	ADJ	blueberry bush	vanilla_plants/objects/plant_garden.txt:2504
+BLACKBERRY	NAME	blackberry bush	vanilla_plants/objects/plant_garden.txt:2570
+BLACKBERRY	ADJ	blackberry bush	vanilla_plants/objects/plant_garden.txt:2570
+RASPBERRY	NAME	raspberry bush	vanilla_plants/objects/plant_garden.txt:2636
+RASPBERRY	ADJ	raspberry bush	vanilla_plants/objects/plant_garden.txt:2636
+PINEAPPLE	NAME	pineapple plant	vanilla_plants/objects/plant_garden.txt:2702
+PINEAPPLE	ADJ	pineapple plant	vanilla_plants/objects/plant_garden.txt:2702
+MEADOW-GRASS	ALL_NAMES	meadow-grass	vanilla_plants/objects/plant_grasses.txt:6
+HAIR GRASS	ALL_NAMES	hair grass	vanilla_plants/objects/plant_grasses.txt:23
+BENTGRASS	ALL_NAMES	bentgrass	vanilla_plants/objects/plant_grasses.txt:40
+RYEGRASS	ALL_NAMES	ryegrass	vanilla_plants/objects/plant_grasses.txt:57
+FESCUE GRASS	ALL_NAMES	fescue grass	vanilla_plants/objects/plant_grasses.txt:71
+REEDGRASS	ALL_NAMES	reedgrass	vanilla_plants/objects/plant_grasses.txt:88
+KNOTGRASS	ALL_NAMES	knotgrass	vanilla_plants/objects/plant_grasses.txt:102
+ZOYSIA	ALL_NAMES	zoysia	vanilla_plants/objects/plant_grasses.txt:116
+DOG'S TOOTH GRASS	ALL_NAMES	dog's tooth grass	vanilla_plants/objects/plant_grasses.txt:130
+DALLISGRASS	ALL_NAMES	dallisgrass	vanilla_plants/objects/plant_grasses.txt:144
+CARPETGRASS	ALL_NAMES	carpetgrass	vanilla_plants/objects/plant_grasses.txt:158
+SATINTAIL	ALL_NAMES	satintail	vanilla_plants/objects/plant_grasses.txt:172
+GRAMA	ALL_NAMES	grama	vanilla_plants/objects/plant_grasses.txt:186
+DROPSEED GRASS	ALL_NAMES	dropseed grass	vanilla_plants/objects/plant_grasses.txt:200
+NEEDLE GRASS	ALL_NAMES	needle grass	vanilla_plants/objects/plant_grasses.txt:214
+BABY TOES SUCCULENT	NAME	baby toes succulent	vanilla_plants/objects/plant_grasses.txt:228
+BABY TOES SUCCULENT	ADJ	baby toes succulent	vanilla_plants/objects/plant_grasses.txt:228
+PEBBLE PLANTS	NAME	pebble plant	vanilla_plants/objects/plant_grasses.txt:252
+PEBBLE PLANTS	ADJ	pebble plant	vanilla_plants/objects/plant_grasses.txt:252
+BLUE SEDGE	ALL_NAMES	blue sedge	vanilla_plants/objects/plant_grasses.txt:275
+FIELD SEDGE	ALL_NAMES	field sedge	vanilla_plants/objects/plant_grasses.txt:287
+PURPLE MOOR GRASS	ALL_NAMES	purple moor grass	vanilla_plants/objects/plant_grasses.txt:299
+VELVET GRASS	ALL_NAMES	velvet grass	vanilla_plants/objects/plant_grasses.txt:311
+MEADOWSWEET	ALL_NAMES	meadowsweet	vanilla_plants/objects/plant_grasses.txt:323
+RUSH	NAME	rush	vanilla_plants/objects/plant_grasses.txt:347
+RUSH	ADJ	rush	vanilla_plants/objects/plant_grasses.txt:347
+MARSH THISTLE	NAME	marsh thistle	vanilla_plants/objects/plant_grasses.txt:370
+MARSH THISTLE	ADJ	marsh thistle	vanilla_plants/objects/plant_grasses.txt:370
+COMMON REED	NAME	common reed	vanilla_plants/objects/plant_grasses.txt:393
+COMMON REED	ADJ	common reed	vanilla_plants/objects/plant_grasses.txt:393
+CATTAIL	NAME	cattail	vanilla_plants/objects/plant_grasses.txt:404
+CATTAIL	ADJ	cattail	vanilla_plants/objects/plant_grasses.txt:404
+SAWGRASS	ALL_NAMES	sawgrass	vanilla_plants/objects/plant_grasses.txt:415
+COTTONGRASS	ALL_NAMES	cottongrass	vanilla_plants/objects/plant_grasses.txt:426
+WHITE MOUNTAIN HEATHER	ALL_NAMES	white mountain heather	vanilla_plants/objects/plant_grasses.txt:450
+MOUNTAIN AVENS	ALL_NAMES	mountain avens	vanilla_plants/objects/plant_grasses.txt:463
+CLOUDBERRY	NAME	cloudberry	vanilla_plants/objects/plant_grasses.txt:488
+CLOUDBERRY	ADJ	cloudberry	vanilla_plants/objects/plant_grasses.txt:488
+WORMY TENDRILS	NAME	wormy tendril	vanilla_plants/objects/plant_grasses.txt:513
+WORMY TENDRILS	ADJ	wormy tendril	vanilla_plants/objects/plant_grasses.txt:513
+EYEBALL	NAME	staring eyeball	vanilla_plants/objects/plant_grasses.txt:529
+EYEBALL	ADJ	staring eyeball	vanilla_plants/objects/plant_grasses.txt:529
+BUBBLE BULBS	NAME	bubble bulb	vanilla_plants/objects/plant_grasses.txt:545
+BUBBLE BULBS	ADJ	bubble bulb	vanilla_plants/objects/plant_grasses.txt:545
+DOWNY GRASS	ALL_NAMES	downy grass	vanilla_plants/objects/plant_grasses.txt:559
+CAVE MOSS	ALL_NAMES	cave moss	vanilla_plants/objects/plant_grasses.txt:573
+FLOOR FUNGI	NAME	floor fungus	vanilla_plants/objects/plant_grasses.txt:585
+FLOOR FUNGI	ADJ	floor fungus	vanilla_plants/objects/plant_grasses.txt:585
+UNDERLICHEN	ALL_NAMES	underlichen	vanilla_plants/objects/plant_grasses.txt:597
+BAMBOO, ARROW	ALL_NAMES	arrow bamboo	vanilla_plants/objects/plant_grasses.txt:609
+BAMBOO, GOLDEN	ALL_NAMES	golden bamboo	vanilla_plants/objects/plant_grasses.txt:620
+BAMBOO, HEDGE	ALL_NAMES	hedge bamboo	vanilla_plants/objects/plant_grasses.txt:632
+ABACA	NAME	abaca tree	vanilla_plants/objects/plant_new_trees.txt:15
+ABACA	ADJ	abaca tree	vanilla_plants/objects/plant_new_trees.txt:15
+BANANA	NAME	banana tree	vanilla_plants/objects/plant_new_trees.txt:61
+BANANA	ADJ	banana tree	vanilla_plants/objects/plant_new_trees.txt:61
+CARAMBOLA	NAME	carambola tree	vanilla_plants/objects/plant_new_trees.txt:150
+CARAMBOLA	ADJ	carambola tree	vanilla_plants/objects/plant_new_trees.txt:150
+CASHEW	NAME	cashew tree	vanilla_plants/objects/plant_new_trees.txt:231
+CASHEW	ADJ	cashew tree	vanilla_plants/objects/plant_new_trees.txt:231
+COFFEE	NAME	coffee tree	vanilla_plants/objects/plant_new_trees.txt:300
+COFFEE	ADJ	coffee tree	vanilla_plants/objects/plant_new_trees.txt:300
+DURIAN	NAME	durian tree	vanilla_plants/objects/plant_new_trees.txt:375
+DURIAN	ADJ	durian tree	vanilla_plants/objects/plant_new_trees.txt:375
+GUAVA	NAME	guava tree	vanilla_plants/objects/plant_new_trees.txt:457
+GUAVA	ADJ	guava tree	vanilla_plants/objects/plant_new_trees.txt:457
+PAPAYA	NAME	papaya tree	vanilla_plants/objects/plant_new_trees.txt:553
+PAPAYA	ADJ	papaya tree	vanilla_plants/objects/plant_new_trees.txt:553
+PARADISE_NUT	NAME	paradise nut tree	vanilla_plants/objects/plant_new_trees.txt:633
+PARADISE_NUT	ADJ	paradise nut tree	vanilla_plants/objects/plant_new_trees.txt:633
+RAMBUTAN	NAME	rambutan tree	vanilla_plants/objects/plant_new_trees.txt:701
+RAMBUTAN	ADJ	rambutan tree	vanilla_plants/objects/plant_new_trees.txt:701
+TEA	NAME	tea tree	vanilla_plants/objects/plant_new_trees.txt:783
+TEA	ADJ	tea tree	vanilla_plants/objects/plant_new_trees.txt:783
+AVOCADO	NAME	avocado tree	vanilla_plants/objects/plant_new_trees.txt:856
+AVOCADO	ADJ	avocado tree	vanilla_plants/objects/plant_new_trees.txt:856
+LIME	NAME	lime tree	vanilla_plants/objects/plant_new_trees.txt:931
+LIME	ADJ	lime tree	vanilla_plants/objects/plant_new_trees.txt:931
+POMELO	NAME	pomelo tree	vanilla_plants/objects/plant_new_trees.txt:999
+POMELO	ADJ	pomelo tree	vanilla_plants/objects/plant_new_trees.txt:999
+CITRON	NAME	citron tree	vanilla_plants/objects/plant_new_trees.txt:1067
+CITRON	ADJ	citron tree	vanilla_plants/objects/plant_new_trees.txt:1067
+ORANGE	NAME	orange tree	vanilla_plants/objects/plant_new_trees.txt:1135
+ORANGE	ADJ	orange tree	vanilla_plants/objects/plant_new_trees.txt:1135
+BITTER_ORANGE	NAME	bitter orange tree	vanilla_plants/objects/plant_new_trees.txt:1203
+BITTER_ORANGE	ADJ	bitter orange tree	vanilla_plants/objects/plant_new_trees.txt:1203
+FINGER_LIME	NAME	finger lime tree	vanilla_plants/objects/plant_new_trees.txt:1271
+FINGER_LIME	ADJ	finger lime tree	vanilla_plants/objects/plant_new_trees.txt:1271
+ROUND_LIME	NAME	round lime tree	vanilla_plants/objects/plant_new_trees.txt:1339
+ROUND_LIME	ADJ	round lime tree	vanilla_plants/objects/plant_new_trees.txt:1339
+DESERT_LIME	NAME	desert lime tree	vanilla_plants/objects/plant_new_trees.txt:1407
+DESERT_LIME	ADJ	desert lime tree	vanilla_plants/objects/plant_new_trees.txt:1407
+KUMQUAT	NAME	kumquat tree	vanilla_plants/objects/plant_new_trees.txt:1475
+KUMQUAT	ADJ	kumquat tree	vanilla_plants/objects/plant_new_trees.txt:1475
+CUSTARD-APPLE	NAME	custard-apple tree	vanilla_plants/objects/plant_new_trees.txt:1543
+CUSTARD-APPLE	ADJ	custard-apple tree	vanilla_plants/objects/plant_new_trees.txt:1543
+DATE_PALM	NAME	date palm	vanilla_plants/objects/plant_new_trees.txt:1626
+DATE_PALM	ADJ	date palm	vanilla_plants/objects/plant_new_trees.txt:1626
+LYCHEE	NAME	lychee tree	vanilla_plants/objects/plant_new_trees.txt:1712
+LYCHEE	ADJ	lychee tree	vanilla_plants/objects/plant_new_trees.txt:1712
+MACADAMIA	NAME	macadamia tree	vanilla_plants/objects/plant_new_trees.txt:1793
+MACADAMIA	ADJ	macadamia tree	vanilla_plants/objects/plant_new_trees.txt:1793
+OLIVE	NAME	olive tree	vanilla_plants/objects/plant_new_trees.txt:1857
+OLIVE	ADJ	olive tree	vanilla_plants/objects/plant_new_trees.txt:1857
+POMEGRANATE	NAME	pomegranate tree	vanilla_plants/objects/plant_new_trees.txt:1958
+POMEGRANATE	ADJ	pomegranate tree	vanilla_plants/objects/plant_new_trees.txt:1958
+ALMOND	NAME	almond tree	vanilla_plants/objects/plant_new_trees.txt:2066
+ALMOND	ADJ	almond tree	vanilla_plants/objects/plant_new_trees.txt:2066
+APPLE	NAME	apple tree	vanilla_plants/objects/plant_new_trees.txt:2143
+APPLE	ADJ	apple tree	vanilla_plants/objects/plant_new_trees.txt:2143
+APRICOT	NAME	apricot tree	vanilla_plants/objects/plant_new_trees.txt:2244
+APRICOT	ADJ	apricot tree	vanilla_plants/objects/plant_new_trees.txt:2244
+BAYBERRY	NAME	bayberry tree	vanilla_plants/objects/plant_new_trees.txt:2337
+BAYBERRY	ADJ	bayberry tree	vanilla_plants/objects/plant_new_trees.txt:2337
+CHERRY	NAME	cherry tree	vanilla_plants/objects/plant_new_trees.txt:2439
+CHERRY	ADJ	cherry tree	vanilla_plants/objects/plant_new_trees.txt:2439
+GINKGO	NAME	ginkgo tree	vanilla_plants/objects/plant_new_trees.txt:2542
+GINKGO	ADJ	ginkgo tree	vanilla_plants/objects/plant_new_trees.txt:2542
+HAZEL	NAME	hazel tree	vanilla_plants/objects/plant_new_trees.txt:2613
+HAZEL	ADJ	hazel tree	vanilla_plants/objects/plant_new_trees.txt:2613
+PEACH	NAME	peach tree	vanilla_plants/objects/plant_new_trees.txt:2694
+PEACH	ADJ	peach tree	vanilla_plants/objects/plant_new_trees.txt:2694
+PEAR	NAME	pear tree	vanilla_plants/objects/plant_new_trees.txt:2787
+PEAR	ADJ	pear tree	vanilla_plants/objects/plant_new_trees.txt:2787
+PECAN	NAME	pecan tree	vanilla_plants/objects/plant_new_trees.txt:2888
+PECAN	ADJ	pecan tree	vanilla_plants/objects/plant_new_trees.txt:2888
+PERSIMMON	NAME	persimmon tree	vanilla_plants/objects/plant_new_trees.txt:2954
+PERSIMMON	ADJ	persimmon tree	vanilla_plants/objects/plant_new_trees.txt:2954
+PLUM	NAME	plum tree	vanilla_plants/objects/plant_new_trees.txt:3047
+PLUM	ADJ	plum tree	vanilla_plants/objects/plant_new_trees.txt:3047
+SAND_PEAR	NAME	sand pear tree	vanilla_plants/objects/plant_new_trees.txt:3140
+SAND_PEAR	ADJ	sand pear tree	vanilla_plants/objects/plant_new_trees.txt:3140
+WALNUT	NAME	walnut tree	vanilla_plants/objects/plant_new_trees.txt:3226
+WALNUT	ADJ	walnut tree	vanilla_plants/objects/plant_new_trees.txt:3226
+MUSHROOM_HELMET_PLUMP	NAME	plump helmet	vanilla_plants/objects/plant_standard.txt:6
+MUSHROOM_HELMET_PLUMP	ADJ	plump helmet	vanilla_plants/objects/plant_standard.txt:6
+GRASS_TAIL_PIG	NAME	pig tail	vanilla_plants/objects/plant_standard.txt:66
+GRASS_TAIL_PIG	ADJ	pig tail	vanilla_plants/objects/plant_standard.txt:66
+GRASS_WHEAT_CAVE	NAME	cave wheat	vanilla_plants/objects/plant_standard.txt:113
+GRASS_WHEAT_CAVE	ADJ	cave wheat	vanilla_plants/objects/plant_standard.txt:113
+POD_SWEET	NAME	sweet pod	vanilla_plants/objects/plant_standard.txt:160
+POD_SWEET	ADJ	sweet pod	vanilla_plants/objects/plant_standard.txt:160
+BUSH_QUARRY	NAME	quarry bush	vanilla_plants/objects/plant_standard.txt:219
+BUSH_QUARRY	ADJ	quarry bush	vanilla_plants/objects/plant_standard.txt:219
+ROOT_MUCK	NAME	muck root	vanilla_plants/objects/plant_standard.txt:276
+ROOT_MUCK	ADJ	muck root	vanilla_plants/objects/plant_standard.txt:276
+TUBER_BLOATED	NAME	bloated tuber	vanilla_plants/objects/plant_standard.txt:306
+TUBER_BLOATED	ADJ	bloated tuber	vanilla_plants/objects/plant_standard.txt:306
+BULB_KOBOLD	NAME	kobold bulb	vanilla_plants/objects/plant_standard.txt:337
+BULB_KOBOLD	ADJ	kobold bulb	vanilla_plants/objects/plant_standard.txt:337
+BERRIES_PRICKLE	NAME	prickle berry	vanilla_plants/objects/plant_standard.txt:369
+BERRIES_PRICKLE	ADJ	prickle berry	vanilla_plants/objects/plant_standard.txt:369
+BERRIES_STRAW	NAME	strawberry plant	vanilla_plants/objects/plant_standard.txt:402
+BERRIES_STRAW	ADJ	strawberry plant	vanilla_plants/objects/plant_standard.txt:402
+GRASS_LONGLAND	NAME	Longland grass	vanilla_plants/objects/plant_standard.txt:449
+GRASS_LONGLAND	ADJ	Longland grass	vanilla_plants/objects/plant_standard.txt:449
+HERB_VALLEY	NAME	valley herb	vanilla_plants/objects/plant_standard.txt:490
+HERB_VALLEY	ADJ	valley herb	vanilla_plants/objects/plant_standard.txt:490
+WEED_RAT	NAME	rat weed	vanilla_plants/objects/plant_standard.txt:514
+WEED_RAT	ADJ	rat weed	vanilla_plants/objects/plant_standard.txt:514
+BERRIES_FISHER	NAME	fisher berry	vanilla_plants/objects/plant_standard.txt:546
+BERRIES_FISHER	ADJ	fisher berry	vanilla_plants/objects/plant_standard.txt:546
+REED_ROPE	NAME	rope reed	vanilla_plants/objects/plant_standard.txt:579
+REED_ROPE	ADJ	rope reed	vanilla_plants/objects/plant_standard.txt:579
+MUSHROOM_CUP_DIMPLE	NAME	dimple cup	vanilla_plants/objects/plant_standard.txt:619
+MUSHROOM_CUP_DIMPLE	ADJ	dimple cup	vanilla_plants/objects/plant_standard.txt:619
+WEED_BLADE	NAME	blade weed	vanilla_plants/objects/plant_standard.txt:651
+WEED_BLADE	ADJ	blade weed	vanilla_plants/objects/plant_standard.txt:651
+ROOT_HIDE	NAME	hide root	vanilla_plants/objects/plant_standard.txt:676
+ROOT_HIDE	ADJ	hide root	vanilla_plants/objects/plant_standard.txt:676
+SLIVER_BARB	NAME	sliver barb	vanilla_plants/objects/plant_standard.txt:701
+SLIVER_BARB	ADJ	sliver barb	vanilla_plants/objects/plant_standard.txt:701
+BERRY_SUN	NAME	sun berry	vanilla_plants/objects/plant_standard.txt:738
+BERRY_SUN	ADJ	sun berry	vanilla_plants/objects/plant_standard.txt:738
+VINE_WHIP	NAME	whip vine	vanilla_plants/objects/plant_standard.txt:771
+VINE_WHIP	ADJ	whip vine	vanilla_plants/objects/plant_standard.txt:771
+MANGROVE	NAME	mangrove	vanilla_plants/objects/plant_standard.txt:811
+MANGROVE	ADJ	mangrove	vanilla_plants/objects/plant_standard.txt:811
+SAGUARO	NAME	saguaro	vanilla_plants/objects/plant_standard.txt:903
+SAGUARO	ADJ	saguaro	vanilla_plants/objects/plant_standard.txt:903
+PINE	NAME	pine	vanilla_plants/objects/plant_standard.txt:961
+PINE	ADJ	pine	vanilla_plants/objects/plant_standard.txt:961
+CEDAR	NAME	cedar	vanilla_plants/objects/plant_standard.txt:1028
+CEDAR	ADJ	cedar	vanilla_plants/objects/plant_standard.txt:1028
+OAK	NAME	oak	vanilla_plants/objects/plant_standard.txt:1084
+OAK	ADJ	oaken	vanilla_plants/objects/plant_standard.txt:1084
+MAHOGANY	NAME	mahogany	vanilla_plants/objects/plant_standard.txt:1163
+MAHOGANY	ADJ	mahogany	vanilla_plants/objects/plant_standard.txt:1163
+ACACIA	NAME	acacia	vanilla_plants/objects/plant_standard.txt:1231
+ACACIA	ADJ	acacia	vanilla_plants/objects/plant_standard.txt:1231
+KAPOK	NAME	kapok	vanilla_plants/objects/plant_standard.txt:1306
+KAPOK	ADJ	kapok	vanilla_plants/objects/plant_standard.txt:1306
+MAPLE	NAME	maple	vanilla_plants/objects/plant_standard.txt:1368
+MAPLE	ADJ	maple	vanilla_plants/objects/plant_standard.txt:1368
+WILLOW	NAME	willow	vanilla_plants/objects/plant_standard.txt:1442
+WILLOW	ADJ	willow	vanilla_plants/objects/plant_standard.txt:1442
+TOWER_CAP	NAME	tower-cap	vanilla_plants/objects/plant_standard.txt:1533
+TOWER_CAP	ADJ	tower-cap	vanilla_plants/objects/plant_standard.txt:1533
+BLACK_CAP	NAME	black-cap	vanilla_plants/objects/plant_standard.txt:1563
+BLACK_CAP	ADJ	black-cap	vanilla_plants/objects/plant_standard.txt:1563
+NETHER_CAP	NAME	nether-cap	vanilla_plants/objects/plant_standard.txt:1593
+NETHER_CAP	ADJ	nether-cap	vanilla_plants/objects/plant_standard.txt:1593
+GOBLIN_CAP	NAME	goblin-cap	vanilla_plants/objects/plant_standard.txt:1624
+GOBLIN_CAP	ADJ	goblin-cap	vanilla_plants/objects/plant_standard.txt:1624
+FUNGIWOOD	NAME	fungiwood	vanilla_plants/objects/plant_standard.txt:1654
+FUNGIWOOD	ADJ	fungiwood	vanilla_plants/objects/plant_standard.txt:1654
+TUNNEL_TUBE	NAME	tunnel tube	vanilla_plants/objects/plant_standard.txt:1685
+TUNNEL_TUBE	ADJ	tunnel tube	vanilla_plants/objects/plant_standard.txt:1685
+SPORE_TREE	NAME	spore tree	vanilla_plants/objects/plant_standard.txt:1715
+SPORE_TREE	ADJ	spore tree	vanilla_plants/objects/plant_standard.txt:1715
+BLOOD_THORN	NAME	blood thorn	vanilla_plants/objects/plant_standard.txt:1747
+BLOOD_THORN	ADJ	blood thorn	vanilla_plants/objects/plant_standard.txt:1747
+GLUMPRONG	NAME	glumprong	vanilla_plants/objects/plant_standard.txt:1782
+GLUMPRONG	ADJ	glumprong	vanilla_plants/objects/plant_standard.txt:1782
+FEATHER	NAME	feather tree	vanilla_plants/objects/plant_standard.txt:1811
+FEATHER	ADJ	feather tree	vanilla_plants/objects/plant_standard.txt:1811
+HIGHWOOD	NAME	highwood	vanilla_plants/objects/plant_standard.txt:1868
+HIGHWOOD	ADJ	highwood	vanilla_plants/objects/plant_standard.txt:1868
+LARCH	NAME	larch	vanilla_plants/objects/plant_standard.txt:1915
+LARCH	ADJ	larch	vanilla_plants/objects/plant_standard.txt:1915
+CHESTNUT	NAME	chestnut	vanilla_plants/objects/plant_standard.txt:1981
+CHESTNUT	ADJ	chestnut	vanilla_plants/objects/plant_standard.txt:1981
+ALDER	NAME	alder	vanilla_plants/objects/plant_standard.txt:2084
+ALDER	ADJ	alder	vanilla_plants/objects/plant_standard.txt:2084
+BIRCH	NAME	birch	vanilla_plants/objects/plant_standard.txt:2165
+BIRCH	ADJ	birchen	vanilla_plants/objects/plant_standard.txt:2165
+ASH	NAME	ash	vanilla_plants/objects/plant_standard.txt:2234
+ASH	ADJ	ashen	vanilla_plants/objects/plant_standard.txt:2234
+CANDLENUT	NAME	candlenut	vanilla_plants/objects/plant_standard.txt:2306
+CANDLENUT	ADJ	candlenut	vanilla_plants/objects/plant_standard.txt:2306
+MANGO	NAME	mango tree	vanilla_plants/objects/plant_standard.txt:2372
+MANGO	ADJ	mango tree	vanilla_plants/objects/plant_standard.txt:2372
+RUBBER	NAME	rubber tree	vanilla_plants/objects/plant_standard.txt:2455
+RUBBER	ADJ	rubber tree	vanilla_plants/objects/plant_standard.txt:2455
+CACAO	NAME	cacao tree	vanilla_plants/objects/plant_standard.txt:2496
+CACAO	ADJ	cacao tree	vanilla_plants/objects/plant_standard.txt:2496
+PALM	NAME	coconut palm	vanilla_plants/objects/plant_standard.txt:2561
+PALM	ADJ	coconut palm	vanilla_plants/objects/plant_standard.txt:2561

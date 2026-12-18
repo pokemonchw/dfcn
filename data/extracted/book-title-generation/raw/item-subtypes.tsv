@@ -1,0 +1,113 @@
+type	id	raw_name	raw_plural	adjective	material_placeholder	base_title_word	name_source	modifier_source
+AMMO	ITEM_AMMO_BOLTS	bolt	bolts			Bolt	vanilla_items/objects/item_ammo.txt:6	
+AMMO	ITEM_AMMO_ARROWS	arrow	arrows			Arrow	vanilla_items/objects/item_ammo.txt:13	
+AMMO	ITEM_AMMO_BLOWDARTS	blowdart	blowdarts			Blowdart	vanilla_items/objects/item_ammo.txt:20	
+ARMOR	ITEM_ARMOR_BREASTPLATE	breastplate	breastplates			Breastplate	vanilla_items/objects/item_armor.txt:6	
+ARMOR	ITEM_ARMOR_MAIL_SHIRT	mail shirt	mail shirts			Mail Shirt	vanilla_items/objects/item_armor.txt:20	
+ARMOR	ITEM_ARMOR_LEATHER	armor	armor		leather	Leather Armor	vanilla_items/objects/item_armor.txt:34	vanilla_items/objects/item_armor.txt:36
+ARMOR	ITEM_ARMOR_COAT	coat	coats			Coat	vanilla_items/objects/item_armor.txt:49	
+ARMOR	ITEM_ARMOR_SHIRT	shirt	shirts			Shirt	vanilla_items/objects/item_armor.txt:62	
+ARMOR	ITEM_ARMOR_CLOAK	cloak	cloaks			Cloak	vanilla_items/objects/item_armor.txt:75	
+ARMOR	ITEM_ARMOR_TUNIC	tunic	tunics			Tunic	vanilla_items/objects/item_armor.txt:88	
+ARMOR	ITEM_ARMOR_TOGA	toga	togas			Toga	vanilla_items/objects/item_armor.txt:101	
+ARMOR	ITEM_ARMOR_CAPE	cape	capes			Cape	vanilla_items/objects/item_armor.txt:114	
+ARMOR	ITEM_ARMOR_VEST	vest	vests			Vest	vanilla_items/objects/item_armor.txt:127	
+ARMOR	ITEM_ARMOR_DRESS	dress	dresses			Dress	vanilla_items/objects/item_armor.txt:140	
+ARMOR	ITEM_ARMOR_ROBE	robe	robes			Robe	vanilla_items/objects/item_armor.txt:153	
+FOOD	ITEM_FOOD_BISCUITS	biscuits				Prepared Meal	vanilla_items/objects/item_food.txt:6	
+FOOD	ITEM_FOOD_STEW	stew				Prepared Meal	vanilla_items/objects/item_food.txt:10	
+FOOD	ITEM_FOOD_ROAST	roast				Prepared Meal	vanilla_items/objects/item_food.txt:14	
+GLOVES	ITEM_GLOVES_GAUNTLETS	gauntlet	gauntlets			Gauntlet	vanilla_items/objects/item_gloves.txt:6	
+GLOVES	ITEM_GLOVES_GLOVES	glove	gloves			Glove	vanilla_items/objects/item_gloves.txt:21	
+GLOVES	ITEM_GLOVES_MITTENS	mitten	mittens			Mitten	vanilla_items/objects/item_gloves.txt:32	
+HELM	ITEM_HELM_HELM	helm	helms			Helm	vanilla_items/objects/item_helm.txt:6	
+HELM	ITEM_HELM_CAP	cap	caps			Cap	vanilla_items/objects/item_helm.txt:22	
+HELM	ITEM_HELM_HOOD	hood	hoods			Hood	vanilla_items/objects/item_helm.txt:37	
+HELM	ITEM_HELM_TURBAN	turban	turbans			Turban	vanilla_items/objects/item_helm.txt:48	
+HELM	ITEM_HELM_MASK	mask	masks			Mask	vanilla_items/objects/item_helm.txt:59	
+HELM	ITEM_HELM_VEIL_HEAD	head veil	head veils			Head Veil	vanilla_items/objects/item_helm.txt:75	
+HELM	ITEM_HELM_VEIL_FACE	face veil	face veils			Face Veil	vanilla_items/objects/item_helm.txt:86	
+HELM	ITEM_HELM_SCARF_HEAD	headscarf	headscarves			Headscarf	vanilla_items/objects/item_helm.txt:97	
+PANTS	ITEM_PANTS_PANTS	trousers	trousers			Trousers	vanilla_items/objects/item_pants.txt:7	
+PANTS	ITEM_PANTS_GREAVES	greaves	greaves			Greaves	vanilla_items/objects/item_pants.txt:20	
+PANTS	ITEM_PANTS_LEGGINGS	leggings	leggings			Leggings	vanilla_items/objects/item_pants.txt:34	
+PANTS	ITEM_PANTS_LOINCLOTH	loincloth	loincloths			Loincloth	vanilla_items/objects/item_pants.txt:52	
+PANTS	ITEM_PANTS_THONG	thong	thongs			Thong	vanilla_items/objects/item_pants.txt:63	
+PANTS	ITEM_PANTS_SKIRT	skirt	skirts			Skirt	vanilla_items/objects/item_pants.txt:74	
+PANTS	ITEM_PANTS_SKIRT_SHORT	skirt	skirts	short		Short Skirt	vanilla_items/objects/item_pants.txt:86	vanilla_items/objects/item_pants.txt:87
+PANTS	ITEM_PANTS_SKIRT_LONG	skirt	skirts	long		Long Skirt	vanilla_items/objects/item_pants.txt:98	vanilla_items/objects/item_pants.txt:99
+PANTS	ITEM_PANTS_BRAIES	braies	braies			Braies	vanilla_items/objects/item_pants.txt:112	
+SHIELD	ITEM_SHIELD_SHIELD	shield	shields			Shield	vanilla_items/objects/item_shield.txt:6	
+SHIELD	ITEM_SHIELD_BUCKLER	buckler	bucklers			Buckler	vanilla_items/objects/item_shield.txt:13	
+SHOES	ITEM_SHOES_SHOES	shoe	shoes			Shoe	vanilla_items/objects/item_shoes.txt:6	
+SHOES	ITEM_SHOES_BOOTS	high boot	high boots			High Boot	vanilla_items/objects/item_shoes.txt:17	
+SHOES	ITEM_SHOES_BOOTS_LOW	low boot	low boots			Low Boot	vanilla_items/objects/item_shoes.txt:31	
+SHOES	ITEM_SHOES_SANDAL	sandal	sandals			Sandal	vanilla_items/objects/item_shoes.txt:44	
+SHOES	ITEM_SHOES_CHAUSSE	chausse	chausses			Chausse	vanilla_items/objects/item_shoes.txt:55	
+SHOES	ITEM_SHOES_SOCKS	sock	socks			Sock	vanilla_items/objects/item_shoes.txt:67	
+SIEGEAMMO	ITEM_SIEGEAMMO_BALLISTA	ballista arrow	ballista arrows			Ballista Arrow	vanilla_items/objects/item_siegeammo.txt:6	
+TOOL	ITEM_TOOL_CAULDRON	cauldron	cauldrons			Cauldron	vanilla_items/objects/item_tool.txt:6	
+TOOL	ITEM_TOOL_LADLE	ladle	ladles			Ladle	vanilla_items/objects/item_tool.txt:16	
+TOOL	ITEM_TOOL_BOWL	bowl	bowls			Bowl	vanilla_items/objects/item_tool.txt:25	
+TOOL	ITEM_TOOL_MORTAR	mortar	mortars			Mortar	vanilla_items/objects/item_tool.txt:35	
+TOOL	ITEM_TOOL_PESTLE	pestle	pestles			Pestle	vanilla_items/objects/item_tool.txt:45	
+TOOL	ITEM_TOOL_KNIFE_CARVING	carving knife	carving knives			Carving Knife	vanilla_items/objects/item_tool.txt:54	
+TOOL	ITEM_TOOL_KNIFE_BONING	boning knife	boning knives			Boning Knife	vanilla_items/objects/item_tool.txt:72	
+TOOL	ITEM_TOOL_KNIFE_SLICING	slicing knife	slicing knives			Slicing Knife	vanilla_items/objects/item_tool.txt:90	
+TOOL	ITEM_TOOL_KNIFE_MEAT_CLEAVER	meat cleaver	meat cleavers			Meat Cleaver	vanilla_items/objects/item_tool.txt:108	
+TOOL	ITEM_TOOL_FORK_CARVING	carving fork	carving forks			Carving Fork	vanilla_items/objects/item_tool.txt:126	
+TOOL	ITEM_TOOL_NEST_BOX	nest box	nest boxes			Nest Box	vanilla_items/objects/item_tool.txt:142	
+TOOL	ITEM_TOOL_JUG	jug	jugs			Jug	vanilla_items/objects/item_tool.txt:152	
+TOOL	ITEM_TOOL_LARGE_POT	pot	pots	large		Large Pot	vanilla_items/objects/item_tool.txt:162	vanilla_items/objects/item_tool.txt:163
+TOOL	ITEM_TOOL_HIVE	hive	hives			Hive	vanilla_items/objects/item_tool.txt:173	
+TOOL	ITEM_TOOL_HONEYCOMB	honeycomb	honeycombs			Honeycomb	vanilla_items/objects/item_tool.txt:183	
+TOOL	ITEM_TOOL_POUCH	pouch	pouches			Pouch	vanilla_items/objects/item_tool.txt:191	
+TOOL	ITEM_TOOL_MINECART	minecart	minecarts			Minecart	vanilla_items/objects/item_tool.txt:201	
+TOOL	ITEM_TOOL_WHEELBARROW	wheelbarrow	wheelbarrows			Wheelbarrow	vanilla_items/objects/item_tool.txt:214	
+TOOL	ITEM_TOOL_STEPLADDER	stepladder	stepladders			Stepladder	vanilla_items/objects/item_tool.txt:226	
+TOOL	ITEM_TOOL_SCROLL_ROLLERS	scroll rollers	scroll rollers			Scroll Rollers	vanilla_items/objects/item_tool.txt:237	
+TOOL	ITEM_TOOL_BOOK_BINDING	book binding	book bindings			Book Binding	vanilla_items/objects/item_tool.txt:248	
+TOOL	ITEM_TOOL_SCROLL	scroll	scrolls			Scroll	vanilla_items/objects/item_tool.txt:259	
+TOOL	ITEM_TOOL_QUIRE	quire	quires			Quire	vanilla_items/objects/item_tool.txt:269	
+TOOL	ITEM_TOOL_BOOKCASE	bookcase	bookcases			Bookcase	vanilla_items/objects/item_tool.txt:281	
+TOOL	ITEM_TOOL_HELVE	helve	helves			Helve	vanilla_items/objects/item_tool.txt:293	
+TOOL	ITEM_TOOL_STONE_AXE	axe	axes			Axe	vanilla_items/objects/item_tool.txt:304	
+TOOL	ITEM_TOOL_PEDESTAL	pedestal	pedestals			Pedestal	vanilla_items/objects/item_tool.txt:322	
+TOOL	ITEM_TOOL_DISPLAY_CASE	display case	display cases			Display Case	vanilla_items/objects/item_tool.txt:332	
+TOOL	ITEM_TOOL_ALTAR	altar	altars			Altar	vanilla_items/objects/item_tool.txt:343	
+TOOL	ITEM_TOOL_DIE	die	dice			Die	vanilla_items/objects/item_tool.txt:353	
+TOY	ITEM_TOY_PUZZLEBOX	puzzlebox	puzzleboxes			Puzzlebox	vanilla_items/objects/item_toy.txt:6	
+TOY	ITEM_TOY_BOAT	toy boat	toy boats			Toy Boat	vanilla_items/objects/item_toy.txt:10	
+TOY	ITEM_TOY_HAMMER	toy hammer	toy hammers			Toy Hammer	vanilla_items/objects/item_toy.txt:14	
+TOY	ITEM_TOY_AXE	toy axe	toy axes			Toy Axe	vanilla_items/objects/item_toy.txt:18	
+TOY	ITEM_TOY_MINIFORGE	mini-forge	mini-forges			Mini-forge	vanilla_items/objects/item_toy.txt:22	
+TRAPCOMP	ITEM_TRAPCOMP_GIANTAXEBLADE	axe blade	axe blades	giant		Giant Axe Blade	vanilla_items/objects/item_trapcomp.txt:6	vanilla_items/objects/item_trapcomp.txt:7
+TRAPCOMP	ITEM_TRAPCOMP_ENORMOUSCORKSCREW	corkscrew	corkscrews	enormous		Enormous Corkscrew	vanilla_items/objects/item_trapcomp.txt:16	vanilla_items/objects/item_trapcomp.txt:17
+TRAPCOMP	ITEM_TRAPCOMP_SPIKEDBALL	ball	balls	spiked		Spiked Ball	vanilla_items/objects/item_trapcomp.txt:28	vanilla_items/objects/item_trapcomp.txt:29
+TRAPCOMP	ITEM_TRAPCOMP_LARGESERRATEDDISC	disc	discs	large, serrated		Large, Serrated Disc	vanilla_items/objects/item_trapcomp.txt:39	vanilla_items/objects/item_trapcomp.txt:40
+TRAPCOMP	ITEM_TRAPCOMP_MENACINGSPIKE	spike	spikes	menacing		Menacing Spike	vanilla_items/objects/item_trapcomp.txt:49	vanilla_items/objects/item_trapcomp.txt:50
+WEAPON	ITEM_WEAPON_WHIP	whip	whips			Whip	vanilla_items/objects/item_weapon.txt:6	
+WEAPON	ITEM_WEAPON_AXE_BATTLE	battle axe	battle axes			Battle Axe	vanilla_items/objects/item_weapon.txt:17	
+WEAPON	ITEM_WEAPON_HAMMER_WAR	war hammer	war hammers			War Hammer	vanilla_items/objects/item_weapon.txt:35	
+WEAPON	ITEM_WEAPON_SWORD_SHORT	short sword	short swords			Short Sword	vanilla_items/objects/item_weapon.txt:45	
+WEAPON	ITEM_WEAPON_SPEAR	spear	spears			Spear	vanilla_items/objects/item_weapon.txt:62	
+WEAPON	ITEM_WEAPON_MACE	mace	maces			Mace	vanilla_items/objects/item_weapon.txt:74	
+WEAPON	ITEM_WEAPON_CROSSBOW	crossbow	crossbows			Crossbow	vanilla_items/objects/item_weapon.txt:84	
+WEAPON	ITEM_WEAPON_PICK	pick	picks			Pick	vanilla_items/objects/item_weapon.txt:102	
+WEAPON	ITEM_WEAPON_BOW	bow	bows			Bow	vanilla_items/objects/item_weapon.txt:112	
+WEAPON	ITEM_WEAPON_BLOWGUN	blowgun	blowguns			Blowgun	vanilla_items/objects/item_weapon.txt:131	
+WEAPON	ITEM_WEAPON_PIKE	pike	pikes			Pike	vanilla_items/objects/item_weapon.txt:150	
+WEAPON	ITEM_WEAPON_HALBERD	halberd	halberds			Halberd	vanilla_items/objects/item_weapon.txt:162	
+WEAPON	ITEM_WEAPON_SWORD_2H	two-handed sword	two-handed swords			Two-handed Sword	vanilla_items/objects/item_weapon.txt:176	
+WEAPON	ITEM_WEAPON_SWORD_LONG	long sword	long swords			Long Sword	vanilla_items/objects/item_weapon.txt:192	
+WEAPON	ITEM_WEAPON_MAUL	maul	mauls			Maul	vanilla_items/objects/item_weapon.txt:208	
+WEAPON	ITEM_WEAPON_AXE_GREAT	great axe	great axes			Great Axe	vanilla_items/objects/item_weapon.txt:218	
+WEAPON	ITEM_WEAPON_DAGGER_LARGE	dagger	daggers	large		Large Dagger	vanilla_items/objects/item_weapon.txt:232	vanilla_items/objects/item_weapon.txt:233
+WEAPON	ITEM_WEAPON_SCOURGE	scourge	scourges			Scourge	vanilla_items/objects/item_weapon.txt:247	
+WEAPON	ITEM_WEAPON_FLAIL	flail	flails			Flail	vanilla_items/objects/item_weapon.txt:258	
+WEAPON	ITEM_WEAPON_MORNINGSTAR	morningstar	morningstars			Morningstar	vanilla_items/objects/item_weapon.txt:268	
+WEAPON	ITEM_WEAPON_SCIMITAR	scimitar	scimitars			Scimitar	vanilla_items/objects/item_weapon.txt:280	
+WEAPON	ITEM_WEAPON_AXE_TRAINING	training axe	training axes			Training Axe	vanilla_items/objects/item_weapon.txt:296	
+WEAPON	ITEM_WEAPON_SWORD_SHORT_TRAINING	training sword	training swords			Training Sword	vanilla_items/objects/item_weapon.txt:311	
+WEAPON	ITEM_WEAPON_SPEAR_TRAINING	training spear	training spears			Training Spear	vanilla_items/objects/item_weapon.txt:328	
+WEAPON	ITEM_WEAPON_PICK_GREAT	great pick	great picks			Great Pick	vanilla_items/objects/item_weapon.txt:341	

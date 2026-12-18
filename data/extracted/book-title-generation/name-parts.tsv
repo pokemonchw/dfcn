@@ -1,0 +1,10 @@
+pos_id	pos	form_offset	branch_va	nonempty_rows
+0	Noun	0x20	0x140d47d2e	1738
+1	NounPlural	0x40	0x140d47d38	1525
+2	Adjective	0x60	0x140d47d4c	849
+3	Prefix	0x80	0x140d47d42	16
+4	Verb	0xa0	0x140d47d56	698
+5	Verb3rdPerson	0xc0	0x140d47d63	698
+6	VerbPast	0xe0	0x140d47d70	698
+7	VerbPassive	0x100	0x140d47d7d	698
+8	VerbGerund	0x120	0x140d47d8a	698

@@ -49,7 +49,7 @@ static std::optional<std::string> translate_native_trade_item_material_qualifier
 std::optional<std::string> Overlay::translate_native_trade_item_caption(
         const NativeTradeItemCaption &caption) const {
     TranslationStateScope state;
-    if (is_bare_pike(caption.source)) {
+    if (!caption.book_title && is_bare_pike(caption.source)) {
         if (caption.typed_identity && caption.type == 24 && caption.definition_id == "ITEM_WEAPON_PIKE" &&
                 !(caption.flags & (0x40000u | 0x08000000u))) {
             std::vector<size_t> origins;
@@ -65,6 +65,9 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
     TranslationWorkScope work;
     try {
         TranslationWorkFrame frame("native trade item fields", caption.source);
+        if (caption.book_title)
+            return translate_written_item_caption(caption.source, true, true,
+                caption.work_id, caption.expected_title);
         if (const auto material = native_trade_builtin_material_caption(caption)) {
             const auto result = translate_native_job_item_material(*material);
             if (result.usable()) return result.target;
@@ -235,6 +238,7 @@ std::optional<std::string> Overlay::translate_native_trade_item_caption(
         return target ? target : fallback();
     } catch (const TranslationWorkLimit &) {
         if (!work.owns_budget()) throw;
+        if (caption.book_title) return std::nullopt;
         return fallback();
     }
 }
@@ -268,6 +272,9 @@ TranslationResult Overlay::translate_native_trade_item_caption_display(
             result.policy = TranslationPolicy::Display;
             return result;
         }
+        // A known work that failed to resolve must keep its whole caption.
+        // Do not offer its words to the equipment or generated-name parser.
+        if (caption.book_title) return result;
         if (!caption.semantic_name || !config_.compositional_rules)
             return translate_fortress_item_caption_display(caption.source);
         const char *family = nullptr;

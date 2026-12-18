@@ -194,7 +194,7 @@ static uint64_t native_dfhack_text_capture_key(const graphicst *gps) {
             scalar(item.id); scalar(item.type); scalar(item.subtype);
             scalar(item.material); scalar(item.material_index); scalar(item.flags); scalar(item.flags2);
             scalar(item.count); scalar(item.semantic_name); scalar(item.right); scalar(item.left);
-            scalar(item.book_title);
+            scalar(item.book_title); scalar(item.work_id); string(item.expected_title);
             string(item.definition_id); string(item.raw_name); string(item.raw_adjective);
             string(item.size_adjective); string(item.material_prefix); string(item.material_state);
         }
@@ -1301,34 +1301,6 @@ static std::optional<NativeDfhackOverlayText> native_dfhack_typed_list_text(
     return result;
 }
 
-// getBookTitle chooses an explicit book title, then the first nonempty
-// written_content title in the carrier's pages/writing improvements. Match
-// that field to the captured draw before treating a tool name as a title.
-static bool native_dfhack_display_book_title(uintptr_t object, int type, std::string_view painted) {
-    if (type != 89 && type != 86) return false;
-    std::string title;
-    if (type == 89 && native_history_copy_string(native_history_object_field(
-            object, "item_bookst", 0xe8, sizeof(NativeString)), title) && !title.empty())
-        return title == painted;
-    NativeBorrowedVector<uintptr_t> entries;
-    if (!native_history_read_vector(native_history_object_field(object, {}, 0xd0, 24), entries)) return false;
-    for (size_t i = 0; i < entries.size(); ++i) {
-        const auto entry = native_history_vector_at(entries, i);
-        int32_t kind = -1;
-        if (!entry || !native_history_item_scalar(entry, 0x28, kind) || (kind != 12 && kind != 9)) continue;
-        std::vector<int32_t> ids;
-        if (!native_history_written_values(native_history_object_field(entry, {}, kind == 12 ? 0x28 : 0x30), ids))
-            continue;
-        for (int32_t id : ids) {
-            uintptr_t work = 0;
-            if (native_history_material_find_id(native_history_global(0x24e7cb8), 0, id, work) && work &&
-                    native_history_copy_string(native_history_object_field(work, "written_content", 8,
-                        sizeof(NativeString)), title) && !title.empty()) return title == painted;
-        }
-    }
-    return false;
-}
-
 static std::optional<NativeDfhackChoiceTextOwner> native_dfhack_filtered_list_owner(NativeDfhackLuaState *state,
         const NativeDfhackLuaDebug &frame, std::string_view painted_full) {
     const auto &api = g_native_dfhack_sitemap_lua_api;
@@ -1741,8 +1713,7 @@ static void capture_native_dfhack_sitemap_text(NativeDfhackLuaState *state) noex
                         api.get_df_object(state, api.item_identity, -1, false));
                     auto caption = std::make_shared<NativeDfhackDisplayItem>();
                     if (item && populate_native_trade_item_fields(item, *caption)) {
-                        caption->book_title = native_dfhack_display_book_title(item, caption->type,
-                            std::string_view(full, full_length));
+                        capture_native_item_book_title(item, *caption, std::string_view(full, full_length));
                         display_item = std::move(caption);
                     }
                 }

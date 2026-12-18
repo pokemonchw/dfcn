@@ -531,6 +531,11 @@ std::optional<std::string> Overlay::translate_item_description_term(
                 if (symbol_empty_element_list(value.substr(9, stop - 9)))
                     return self(self, "image" + std::string(value.substr(stop)), false, depth + 1);
             }
+            // A whole work can also be the item in "This is ...". Do not
+            // hand a title to a material or creature dictionary, and do not
+            // treat individual material captures as independent book fields.
+            if (!predicate && !depth && possible_item_title(value) && !item_caption_has_art_subject(value))
+                if (auto title = translate_known_book_title(value)) return title;
             // The native item writer can name a wood item by its material
             // alone. Share the caption spelling before a plant-name literal
             // claims that complete noun in a This-is sentence.
@@ -585,7 +590,7 @@ std::optional<std::string> Overlay::translate_item_description_term(
             // before material/type description. Establish its book semantics
             // before a generic term can reinterpret title words as a creature
             // or material. The written resolver proves the entire title.
-            if (!predicate && value.ends_with(" (copy)"))
+            if (!predicate && value.ends_with(')') && value.find(" (") != std::string_view::npos)
                 if (auto title = translate_written_item_caption(value);
                     translation_complete_with_native_nicknames(title, value)) return title;
             // A written-work title may contain punctuation without quotes in
@@ -1007,6 +1012,12 @@ std::optional<std::string> Overlay::translate_item_description_source(
                 ? std::string_view(rule.source) : std::string_view(rule.template_literals.front());
             if (opening.empty() ||
                 !template_literal_at(value, 0, opening, rule.case_insensitive)) continue;
+            // Keep title and genre together even in the text-only item
+            // fallback. A form name (p) is distinct from a written title (b).
+            if (written_work_title_rule(rule)) {
+                if (auto work = translate_legends_nested(rule, value, 0)) return work;
+                continue;
+            }
             auto target = translate_complete_item_description_rule(rule, value,
                 [&](char kind, std::string_view part) -> std::optional<std::string> {
                     switch (kind) {
@@ -1022,8 +1033,7 @@ std::optional<std::string> Overlay::translate_item_description_source(
                     case 't': return translate_legends_anatomy(part);
                     case 'i': return translate_item_description_term(part);
                     case 'e': return translate_legends_event(part);
-                    case 'b': return written_work_title_rule(rule)
-                        ? translate_creative_title(part) : translate_legends_book(part);
+                    case 'b': return translate_legends_book(part);
                     case 'r': return translate_deity_spheres(part);
                     case 'd': return std::string(part);
                     case 'c':
@@ -1372,13 +1382,19 @@ TranslationResult Overlay::translate_item_description_source_display(
                             ? std::string_view(rule.source) : std::string_view(rule.template_literals.front());
                         if (opening.empty() || !template_literal_at(value, 0,
                                 opening, rule.case_insensitive)) continue;
+                        // The carrier prints the genre before the title. Retain
+                        // it when another field (e.g. the author) is unresolved.
+                        int32_t genre = -1;
                         auto target = translate_item_display_rule(rule, value,
                             [&](char kind, std::string_view part) -> TranslationResult {
                                 std::optional<std::string> translated;
                                 switch (kind) {
-                                case 's': translated = translate_legends_term(part, true); break;
+                                case 's':
+                                    if (written_work_title_rule(rule)) genre = written_work_type(part);
+                                    translated = translate_legends_term(part, true);
+                                    break;
                                 case 'n': translated = translate_written_author(part); break;
-                                case 'b': translated = translate_legends_book(part); break;
+                                case 'b': translated = translate_legends_book(part, 0, -1, genre); break;
                                 case 'd': translated = std::string(part); break;
                                 case 'c':
                                     if (const auto count = adventure_location_count(lower(std::string(part))))

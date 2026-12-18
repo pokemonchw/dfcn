@@ -1,0 +1,264 @@
+event_id	event_type	field	field_offset	field_storage	field_value	field_label	branch_rva	pick_index	alias_count	alias_weight_nominal	name	no_art_name	delegate_threshold_of_100	load_rva	string_rva_or_storage
+0	WAR_ATTACKED_SITE						0xf09345	0	2	1/2	the Attack	Attack	50	0xf09382	0x1764018
+0	WAR_ATTACKED_SITE						0xf09345	1	2	1/2	the Invasion	Invasion	50	0xf09376	0x1763fe0
+1	WAR_DESTROYED_SITE						0xf093cb	0	2	1/2	Destruction	Destruction	50	0xf09511	0x170a140
+1	WAR_DESTROYED_SITE						0xf093cb	1	2	1/2	the Razing	Razing	50	0xf09429	0x1763fc0
+2	CREATED_SITE						0xf09598	0	2	1/2	the Founders	Founders	50	0xf095d5	0x1763fd0
+2	CREATED_SITE						0xf09598	1	2	1/2	Construction	Construction	50	0xf095c9	0x16836e0
+3	HIST_FIGURE_DIED						0xf095e1	0	2	1/2	Death	Death	50	0xf0961e	0x1617f80
+3	HIST_FIGURE_DIED						0xf095e1	1	2	1/2	Loss	Loss	50	0xf09612	0x176409c
+4	ADD_HF_ENTITY_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+5	REMOVE_HF_ENTITY_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+6	FIRST_CONTACT						0xf09750	0	1	1	First Contact	First Contact	50	0xf09779	0x1764058
+7	FIRST_CONTACT_FAILED						0xf09750	0	1	1	First Contact	First Contact	50	0xf09779	0x1764058
+8	TOPICAGREEMENT_CONCLUDED						0xf0985f	0	2	1/2	the Agreement	Agreement	50	0xf09951	0x17640f0
+8	TOPICAGREEMENT_CONCLUDED						0xf0985f	1	2	1/2	the Deal	Deal	50	0xf098b7	imm64
+9	TOPICAGREEMENT_REJECTED						0xf0985f	0	2	1/2	the Agreement	Agreement	50	0xf09951	0x17640f0
+9	TOPICAGREEMENT_REJECTED						0xf0985f	1	2	1/2	the Deal	Deal	50	0xf098b7	imm64
+10	TOPICAGREEMENT_MADE						0xf0985f	0	2	1/2	the Agreement	Agreement	50	0xf09951	0x17640f0
+10	TOPICAGREEMENT_MADE						0xf0985f	1	2	1/2	the Deal	Deal	50	0xf098b7	imm64
+11	WAR_PEACE_ACCEPTED						0xf099d6	0	1	1	Peace	Peace	50	0xf099d6	0x1608c84
+12	WAR_PEACE_REJECTED						0xf0a8fa	0	1	1	War	War	50	0xf0a8fa	0x162486c
+13	DIPLOMAT_LOST						0xf099e2	0	2	1/2	the Diplomat	Diplomat	50	0xf09a1f	0x17640d0
+13	DIPLOMAT_LOST						0xf099e2	1	2	1/2	Tragedy	Tragedy	50	0xf09a13	0x17640b8
+14	AGREEMENTS_VOIDED						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+15	MERCHANT						0xf09a8c	0	3	1/3	Trade	Trade	50	0xf09ae1	0x1617f30
+15	MERCHANT						0xf09a8c	1	3	1/3	the Caravan	Caravan	50	0xf09ad5	0x1764160
+15	MERCHANT						0xf09a8c	2	3	1/3	the Merchants	Merchants	50	0xf09ac9	0x1764170
+16	ARTIFACT_HIDDEN						0xf09aed	0	2	1/2	Concealment	Concealment	50	0xf09b2a	0x1764140
+16	ARTIFACT_HIDDEN						0xf09aed	1	2	1/2	the Secret	Secret	50	0xf09b1e	0x1764150
+17	ARTIFACT_POSSESSED						0xf09bc8	0	2	1/2	Jealousy	Jealousy	50	0xf09c05	0x1639c50
+17	ARTIFACT_POSSESSED						0xf09bc8	1	2	1/2	Greed	Greed	50	0xf09bf9	0x1639d70
+18	ARTIFACT_CREATED						0xf09c11	0	2	1/2	Creation	Creation	50	0xf09c4e	0x1760e98
+18	ARTIFACT_CREATED						0xf09c11	1	2	1/2	Genius	Genius	50	0xf09c42	0x1763a74
+19	ARTIFACT_LOST						0xf09d04	0	2	1/2	Tragedy	Tragedy	50	0xf09a13	0x17640b8
+19	ARTIFACT_LOST						0xf09d04	1	2	1/2	Loss	Loss	50	0xf09612	0x176409c
+20	ARTIFACT_FOUND						0xf09d6d	0	2	1/2	the Discovery	Discovery	50	0xf09e6f	0x1763a28
+20	ARTIFACT_FOUND						0xf09d6d	1	2	1/2	the Treasure	Treasure	50	0xf09dcb	0x1763ec8
+21	ARTIFACT_RECOVERED						0xf09d6d	0	2	1/2	the Discovery	Discovery	50	0xf09e6f	0x1763a28
+21	ARTIFACT_RECOVERED						0xf09d6d	1	2	1/2	the Treasure	Treasure	50	0xf09dcb	0x1763ec8
+22	ARTIFACT_DROPPED						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+23	RECLAIM_SITE						0xf0a292	0	2	1/2	the Reclamation	Reclamation	50	0xf0a2cf	0x1763b68
+23	RECLAIM_SITE						0xf0a292	1	2	1/2	the Resettlement	Resettlement	50	0xf0a2c3	0x1763b78
+24	HF_DESTROYED_SITE						0xf093cb	0	2	1/2	Destruction	Destruction	50	0xf09511	0x170a140
+24	HF_DESTROYED_SITE						0xf093cb	1	2	1/2	the Razing	Razing	50	0xf09429	0x1763fc0
+25	SITE_DIED						0xf09d04	0	2	1/2	Tragedy	Tragedy	50	0xf09a13	0x17640b8
+25	SITE_DIED						0xf09d04	1	2	1/2	Loss	Loss	50	0xf09612	0x176409c
+26	SITE_RETIRED						0xf0a2db	0	1	1	the Enlightenment	Enlightenment	50	0xf0a2db	0x1763b40
+27	ENTITY_CREATED						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+28	ENTITY_ACTION						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+29	ENTITY_INCORPORATED						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+30	CREATED_BUILDING						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+31	REPLACED_BUILDING						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+32	ADD_HF_SITE_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+33	REMOVE_HF_SITE_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+34	ADD_HF_HF_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+35	REMOVE_HF_HF_LINK						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+36	ENTITY_RAZED_BUILDING						0xf093cb	0	2	1/2	Destruction	Destruction	50	0xf09511	0x170a140
+36	ENTITY_RAZED_BUILDING						0xf093cb	1	2	1/2	the Razing	Razing	50	0xf09429	0x1763fc0
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+38	MASTERPIECE_CREATED_ITEM						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+38	MASTERPIECE_CREATED_ITEM						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+39	MASTERPIECE_CREATED_DYE_ITEM						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+39	MASTERPIECE_CREATED_DYE_ITEM						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+41	MASTERPIECE_CREATED_FOOD						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+41	MASTERPIECE_CREATED_FOOD						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+42	MASTERPIECE_CREATED_ENGRAVING						0xf0a330	0	2	1/2	Masterpiece	Masterpiece	50	0xf0a430	0x1763b20
+42	MASTERPIECE_CREATED_ENGRAVING						0xf0a330	1	2	1/2	Genius	Genius	50	0xf0a38e	0x1763a74
+43	MASTERPIECE_LOST						0xf09d04	0	2	1/2	Tragedy	Tragedy	50	0xf09a13	0x17640b8
+43	MASTERPIECE_LOST						0xf09d04	1	2	1/2	Loss	Loss	50	0xf09612	0x176409c
+44	CHANGE_HF_STATE						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+45	CHANGE_HF_JOB						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+46	WAR_FIELD_BATTLE						0xf0a56f	0	3	1/3	the Battle	Battle	50	0xf0a5bc	0x1763ba0
+46	WAR_FIELD_BATTLE						0xf0a56f	1	3	1/3	War	War	50	0xf0a8fa	0x162486c
+46	WAR_FIELD_BATTLE						0xf0a56f	2	3	1/3	the Clash	Clash	50	0xf0a5b0	0x1763bb0
+47	WAR_PLUNDERED_SITE						0xf0a5c8	0	2	1/2	Pillage	Pillage	50	0xf0a605	0x1763b90
+47	WAR_PLUNDERED_SITE						0xf0a5c8	1	2	1/2	Plunder	Plunder	50	0xf0a5f9	0x1763b98
+48	WAR_SITE_NEW_LEADER						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+49	WAR_SITE_TRIBUTE_FORCED						0xf0a611	0	1	1	the Tribute	Tribute	50	0xf0a611	0x1763c58
+50	WAR_SITE_TAKEN_OVER						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+51	BODY_ABUSED						0xf0a655	0	1	1	the Desecration	Desecration	50	0xf0a655	0x1763c48
+52	HIST_FIGURE_ABDUCTED						0xf0a661	0	2	1/2	the Abduction	Abduction	50	0xf0a69e	0x1763c18
+52	HIST_FIGURE_ABDUCTED						0xf0a661	1	2	1/2	the Kidnapping	Kidnapping	50	0xf0a692	0x1763c28
+53	ITEM_STOLEN						0xf0a6aa	0	2	1/2	the Theft	Theft	50	0xf0a6e7	0x1763bf8
+53	ITEM_STOLEN						0xf0a6aa	1	2	1/2	the Thief	Thief	50	0xf0a6db	0x1763c08
+54	HF_RAZED_BUILDING						0xf093cb	0	2	1/2	Destruction	Destruction	50	0xf09511	0x170a140
+54	HF_RAZED_BUILDING						0xf093cb	1	2	1/2	the Razing	Razing	50	0xf09429	0x1763fc0
+55	CREATURE_DEVOURED						0xf0a6f3	0	2	1/2	the Devouring	Devouring	50	0xf0a730	0x1763ce0
+55	CREATURE_DEVOURED						0xf0a6f3	1	2	1/2	Hunger	Hunger	50	0xf0a724	0x1763cf0
+56	HIST_FIGURE_WOUNDED						0xf0a73c	0	3	1/3	the Wound	Wound	50	0xf0a791	0x1763cc0
+56	HIST_FIGURE_WOUNDED						0xf0a73c	1	3	1/3	the Wounding	Wounding	50	0xf0a785	0x1763cd0
+56	HIST_FIGURE_WOUNDED						0xf0a73c	2	3	1/3	the Maiming	Maiming	50	0xf0a779	0x1763ca0
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT						0xf0a79d	0	2	1/2	the Duel	Duel	50	0xf0a7da	0x1763cb0
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT						0xf0a79d	1	2	1/2	the Struggle	Struggle	50	0xf0a7ce	0x1763c78
+58	CREATED_WORLD_CONSTRUCTION						0xf0a7e6	0	1	1	the Construction	Construction	50	0xf0a7e6	0x1763c88
+59	HIST_FIGURE_REUNION						0xf0a7f2	0	2	1/2	the Reunion	Reunion	50	0xf0a82f	0x1763d48
+59	HIST_FIGURE_REUNION						0xf0a7f2	1	2	1/2	Joy	Joy	50	0xf0a823	0x1760ef8
+60	HIST_FIGURE_REACH_SUMMIT						0xf0a83b	0	2	1/2	the Summit	Summit	50	0xf0a878	0x1763d58
+60	HIST_FIGURE_REACH_SUMMIT						0xf0a83b	1	2	1/2	the Explorer	Explorer	50	0xf0a86c	0x1763d30
+61	HIST_FIGURE_TRAVEL						0xf0a9d3	0	2	1/2	the Traveler	Traveler	50	0xf0aa10	0x1763dc8
+61	HIST_FIGURE_TRAVEL						0xf0a9d3	1	2	1/2	the Journey	Journey	50	0xf0aa04	0x1763da8
+62	HIST_FIGURE_NEW_PET						0xf0aa1c	0	2	1/2	the Pet	Pet	50	0xf0aa59	0x1763db8
+62	HIST_FIGURE_NEW_PET						0xf0aa1c	1	2	1/2	the Companion	Companion	50	0xf0aa4d	0x1763d80
+63	ASSUME_IDENTITY						0xf0aa65	0	3	1/3	the Impersonation	Impersonation	50	0xf0aaba	0x1763d90
+63	ASSUME_IDENTITY						0xf0aa65	1	3	1/3	Trickery	Trickery	50	0xf0aaae	0x1763d68
+63	ASSUME_IDENTITY						0xf0aa65	2	3	1/3	Deceit	Deceit	50	0xf0aaa2	0x1763d74
+64	CREATE_ENTITY_POSITION						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+65	CHANGE_CREATURE_TYPE						0xf0aac6	0	1	1	Change	Change	50	0xf0aac6	0x1746b94
+66	HIST_FIGURE_REVIVED						0xf0aad2	0	2	1/2	the Resurrection	Resurrection	50	0xf0ab0f	0x1764590
+66	HIST_FIGURE_REVIVED						0xf0aad2	1	2	1/2	Rebirth	Rebirth	50	0xf0ab03	0x17645a8
+67	HF_LEARNS_SECRET						0xf0ab1b	0	2	1/2	the Secret	Secret	50	0xf09b1e	0x1764150
+67	HF_LEARNS_SECRET						0xf0ab1b	1	2	1/2	the Mystery	Mystery	50	0xf0ab50	0x1764570
+68	CHANGE_HF_BODY_STATE						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+69	HF_ACT_ON_BUILDING						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+70	HF_DOES_INTERACTION						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+71	HF_CONFRONTED						0xf0ab68	0	1	1	the Confrontation	Confrontation	50	0xf0ab68	0x1764548
+72	ENTITY_LAW						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+73	HF_GAINS_SECRET_GOAL						0xf0abbd	0	1	1	the Obsession	Obsession	50	0xf0abbd	0x1764530
+74	ARTIFACT_STORED						0xf0abc9	0	1	1	Storage	Storage	50	0xf0abc9	0x1764540
+75	AGREEMENT_FORMED						0xf0985f	0	2	1/2	the Agreement	Agreement	50	0xf09951	0x17640f0
+75	AGREEMENT_FORMED						0xf0985f	1	2	1/2	the Deal	Deal	50	0xf098b7	imm64
+76	SITE_DISPUTE						0xf097fe	0	3	1/3	the Dispute	Dispute	50	0xf09853	0x1764100
+76	SITE_DISPUTE						0xf097fe	1	3	1/3	Squabbling	Squabbling	50	0xf09847	0x1764110
+76	SITE_DISPUTE						0xf097fe	2	3	1/3	Neighbors	Neighbors	50	0xf0983b	0x17640e0
+77	AGREEMENT_CONCLUDED						0xf0985f	0	2	1/2	the Agreement	Agreement	50	0xf09951	0x17640f0
+77	AGREEMENT_CONCLUDED						0xf0985f	1	2	1/2	the Deal	Deal	50	0xf098b7	imm64
+78	INSURRECTION_STARTED						0xf0a1b3	0	5	1/5	the Insurrection	Insurrection	50	0xf0a22a	0x1763af0
+78	INSURRECTION_STARTED						0xf0a1b3	1	5	1/5	the Revolution	Revolution	50	0xf0a21e	0x1763ac0
+78	INSURRECTION_STARTED						0xf0a1b3	2	5	1/5	the Revolt	Revolt	50	0xf0a212	0x1763ad0
+78	INSURRECTION_STARTED						0xf0a1b3	3	5	1/5	the Rebellion	Rebellion	50	0xf0a206	0x1763aa0
+78	INSURRECTION_STARTED						0xf0a1b3	4	5	1/5	the Uprising	Uprising	50	0xf0a1fa	0x1763ab0
+79	INSURRECTION_ENDED	outcome	+0x30	i32	0	LeadershipOverthrown	0xf0a26f	0	2	1/2	the Revolution	Revolution	50	0xf0a21e	0x1763ac0
+79	INSURRECTION_ENDED	outcome	+0x30	i32	0	LeadershipOverthrown	0xf0a26f	1	2	1/2	the Overthrow	Overthrow	50	0xf0a286	0x1763a80
+79	INSURRECTION_ENDED	outcome	+0x30	i32	1	PopulationGone	0xf0a24c	0	2	1/2	the Revolt	Revolt	50	0xf0a212	0x1763ad0
+79	INSURRECTION_ENDED	outcome	+0x30	i32	1	PopulationGone	0xf0a24c	1	2	1/2	the Punishment	Punishment	50	0xf0a263	0x1763a90
+79	INSURRECTION_ENDED	outcome	+0x30	i32	2	Crushed	0xf0a24c	0	2	1/2	the Revolt	Revolt	50	0xf0a212	0x1763ad0
+79	INSURRECTION_ENDED	outcome	+0x30	i32	2	Crushed	0xf0a24c	1	2	1/2	the Punishment	Punishment	50	0xf0a263	0x1763a90
+79	INSURRECTION_ENDED	outcome	+0x30	i32	other		0xf0b1f5	0	1	1	the Time	Time	50	0xf091cb	imm64
+80	HF_ATTACKED_SITE						0xf0938e	0	2	1/2	the Attack	Attack	50	0xf09382	0x1764018
+80	HF_ATTACKED_SITE						0xf0938e	1	2	1/2	the Rampage	Rampage	50	0xf093bf	0x1763ff0
+81	PERFORMANCE						0xf09ef4	0	1	1	the Performance	Performance	50	0xf09f19	0x1763a38
+82	COMPETITION						0xf09faa	0	1	1	the Competition	Competition	50	0xf09fcf	0x1763a08
+83	PROCESSION						0xf0a060	0	1	1	the Procession	Procession	50	0xf0a089	0x1763a18
+84	CEREMONY						0xf0a10f	0	1	1	the Ceremony	Ceremony	50	0xf0a138	0x1763ae0
+85	KNOWLEDGE_DISCOVERED						0xf0ab74	0	2	1/2	the Discovery	Discovery	50	0xf0abb1	0x1763a28
+85	KNOWLEDGE_DISCOVERED						0xf0ab74	1	2	1/2	the Knowledge	Knowledge	50	0xf0aba5	0x1764560
+86	ARTIFACT_TRANSFORMED						0xf09c5a	0	2	1/2	Perfection	Perfection	50	0xf09c97	0x1763a48
+86	ARTIFACT_TRANSFORMED						0xf09c5a	1	2	1/2	Transformation	Transformation	50	0xf09c8b	0x16c41b0
+87	ARTIFACT_DESTROYED						0xf09d35	0	2	1/2	Destruction	Destruction	50	0xf09d61	0x170a140
+87	ARTIFACT_DESTROYED						0xf09d35	1	2	1/2	Tragedy	Tragedy	50	0xf09a13	0x17640b8
+88	HF_RELATIONSHIP_DENIED						0xf0ab5c	0	1	1	the Denial	Denial	50	0xf0ab5c	0x1764580
+89	REGIONPOP_INCORPORATED_INTO_ENTITY						0xf0a2e7	0	2	1/2	Nature	Nature	50	0xf0a324	0x1608c68
+89	REGIONPOP_INCORPORATED_INTO_ENTITY						0xf0a2e7	1	2	1/2	the Joining	Joining	50	0xf0a318	0x1763b58
+90	POETIC_FORM_CREATED						0xf0abd5	0	1	1	the Poetry	Poetry	50	0xf0abd5	0x1760d30
+91	MUSICAL_FORM_CREATED						0xf0abe1	0	1	1	the Music	Music	50	0xf0abe1	0x1760d40
+92	DANCE_FORM_CREATED						0xf0abed	0	1	1	the Dance	Dance	50	0xf0abed	0x1760d00
+93	WRITTEN_CONTENT_COMPOSED						0xf0abf9	0	2	1/2	the Composition	Composition	50	0xf0ac36	0x1764608
+93	WRITTEN_CONTENT_COMPOSED						0xf0abf9	1	2	1/2	the Author	Author	50	0xf0ac2a	0x1764618
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	0	Fey	0xf0a50f	0	1	1	Inspiration	Inspiration	50	0xf0a50f	0x1763b30
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	1	Secretive	0xf0a51b	0	1	1	Secrets	Secrets	50	0xf0a51b	0x1763b08
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	2	Possessed	0xf0a527	0	1	1	Possession	Possession	50	0xf0a527	0x1763b10
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	3	Macabre	0xf0a533	0	1	1	the Brooding	Brooding	50	0xf0a533	0x1763bd8
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	4	Fell	0xf0a53f	0	1	1	Murder	Murder	50	0xf0a53f	0x160e11c
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	5	Melancholy	0xf0a54b	0	1	1	Melancholy	Melancholy	50	0xf0a54b	0x1763be8
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	6	Raving	0xf0a557	0	1	1	Insanity	Insanity	50	0xf0a557	0x1763bc0
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	7	Berserk	0xf0a563	0	1	1	Rage	Rage	50	0xf0a563	0x1763bcc
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	8	Baby	0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	9	Traumatized	0xf09612	0	1	1	Loss	Loss	50	0xf09612	0x176409c
+94	CHANGE_HF_MOOD	mood	+0x2c	i16	other		0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+95	ARTIFACT_CLAIM_FORMED						0xf09b7f	0	2	1/2	Treasure	Treasure	50	0xf09bbc	0x1763e98
+95	ARTIFACT_CLAIM_FORMED						0xf09b7f	1	2	1/2	the Claim	Claim	50	0xf09bb0	0x1763a68
+96	ARTIFACT_GIVEN						0xf09b36	0	2	1/2	the Offering	Offering	50	0xf09b73	0x1764120
+96	ARTIFACT_GIVEN						0xf09b36	1	2	1/2	the Gift	Gift	50	0xf09b67	0x1764130
+97	HF_ACT_ON_ARTIFACT						0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY						0xf096ef	0	1	1	Initiation	Initiation	50	0xf096ef	0x1764090
+99	HFS_FORMED_REPUTATION_RELATIONSHIP						0xf096b2	0	2	1/2	Meeting	Meeting	50	0xf096a6	0x1764088
+99	HFS_FORMED_REPUTATION_RELATIONSHIP						0xf096b2	1	2	1/2	the Bond	Bond	50	0xf096e3	0x17627f8
+100	ARTIFACT_COPIED						0xf09ca3	0	3	1/3	Reproduction	Reproduction	50	0xf09cf8	0x1762340
+100	ARTIFACT_COPIED						0xf09ca3	1	3	1/3	Duplicate	Duplicate	50	0xf09cec	0x1763a58
+100	ARTIFACT_COPIED						0xf09ca3	2	3	1/3	Copy	Copy	50	0xf09ce0	0x1608a08
+101	SNEAK_INTO_SITE						0xf092fc	0	2	1/2	the Raid	Raid	50	0xf09339	0x1764038
+101	SNEAK_INTO_SITE						0xf092fc	1	2	1/2	the Infiltration	Infiltration	50	0xf0932d	0x1764000
+102	SPOTTED_LEAVING_SITE						0xf0b1f5	0	1	1	the Time	Time	50	0xf091cb	imm64
+103	ENTITY_SEARCHED_SITE						0xf092b3	0	2	1/2	the Search	Search	50	0xf092f0	0x1763f68
+103	ENTITY_SEARCHED_SITE						0xf092b3	1	2	1/2	the Seekers	Seekers	50	0xf092e4	0x1764028
+104	HF_FREED						0xf09221	0	2	1/2	Freedom	Freedom	50	0xf0925e	0x1763f78
+104	HF_FREED						0xf09221	1	2	1/2	the Rescue	Rescue	50	0xf09252	0x1763f80
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	0	carouse	0xf0a91f	0	2	1/2	the Party	Party	50	0xf0a942	0x1763d10
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	0	carouse	0xf0a91f	1	2	1/2	Debauchery	Debauchery	50	0xf0a936	0x1763d20
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	1	purchase_well_crafted_equipment	0xf0a94e	0	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	1	purchase_well_crafted_equipment	0xf0a94e	1	2	1/2	Equipment	Equipment	50	0xf0a969	0x1618158
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	2	purchase_finely_crafted_equipment	0xf0a94e	0	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	2	purchase_finely_crafted_equipment	0xf0a94e	1	2	1/2	Equipment	Equipment	50	0xf0a969	0x1618158
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	3	purchase_superior_equipment	0xf0a94e	0	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	3	purchase_superior_equipment	0xf0a94e	1	2	1/2	Equipment	Equipment	50	0xf0a969	0x1618158
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	4	purchase_exceptional_equipment	0xf0a94e	0	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	4	purchase_exceptional_equipment	0xf0a94e	1	2	1/2	Equipment	Equipment	50	0xf0a969	0x1618158
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	5	purchase_masterwork_equipment	0xf0a94e	0	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	5	purchase_masterwork_equipment	0xf0a94e	1	2	1/2	Equipment	Equipment	50	0xf0a969	0x1618158
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	6	performed_horrible_experiments	0xf0a975	0	2	1/2	Horror	Horror	50	0xf0a998	0x1763d08
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	6	performed_horrible_experiments	0xf0a975	1	2	1/2	Experiments	Experiments	50	0xf0a98c	0x1762ed0
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	7	diplomacy_failed_entity_not_at_location	0xf0a9a4	0	2	1/2	Failure	Failure	50	0xf0a9c7	0x1763dc0
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	7	diplomacy_failed_entity_not_at_location	0xf0a9a4	1	2	1/2	Absence	Absence	50	0xf0a9bb	0x1761868
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	8	diplomacy_failed_entity_no_hf_at_location	0xf0a9a4	0	2	1/2	Failure	Failure	50	0xf0a9c7	0x1763dc0
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	8	diplomacy_failed_entity_no_hf_at_location	0xf0a9a4	1	2	1/2	Absence	Absence	50	0xf0a9bb	0x1761868
+105	HIST_FIGURE_SIMPLE_ACTION	type	+0x40	i32	other		0xf0b1f5	0	1	1	the Time	Time	50	0xf091cb	imm64
+106	ENTITY_RAMPAGED_IN_SITE						0xf093cb	0	2	1/2	Destruction	Destruction	50	0xf09511	0x170a140
+106	ENTITY_RAMPAGED_IN_SITE						0xf093cb	1	2	1/2	the Razing	Razing	50	0xf09429	0x1763fc0
+107	ENTITY_FLED_SITE						0xf0926a	0	2	1/2	the Flight	Flight	50	0xf092a7	0x1763f58
+107	ENTITY_FLED_SITE						0xf0926a	1	2	1/2	Terror	Terror	50	0xf0929b	0x1624d08
+108	TACTICAL_SITUATION						0xf0a884	0	2	1/2	the Battle	Battle	50	0xf0a5bc	0x1763ba0
+108	TACTICAL_SITUATION						0xf0a884	1	2	1/2	Tactics	Tactics	50	0xf0a8b9	0x1763d40
+109	SQUAD_VS_SQUAD						0xf0a8c5	0	2	1/2	the Battle	Battle	50	0xf0a5bc	0x1763ba0
+109	SQUAD_VS_SQUAD						0xf0a8c5	1	2	1/2	War	War	50	0xf0a8fa	0x162486c
+110	SITE_SURRENDERED						0xf0a649	0	1	1	the Surrender	Surrender	50	0xf0a649	0x1763c38
+111	ENTITY_EXPELS_HF						0xf096fb	0	1	1	Expulsion	Expulsion	50	0xf096fb	0x1764068
+112	TRADE						0xf09a8c	0	3	1/3	Trade	Trade	50	0xf09ae1	0x1617f30
+112	TRADE						0xf09a8c	1	3	1/3	the Caravan	Caravan	50	0xf09ad5	0x1764160
+112	TRADE						0xf09a8c	2	3	1/3	the Merchants	Merchants	50	0xf09ac9	0x1764170
+113	ADD_ENTITY_SITE_PROFILE_FLAG	added_flags	+0x30	u32	0x10000	holy_city	0xf0a62b	0	1	1	the Holy City	Holy City	50	0xf0a63d	0x1763c68
+113	ADD_ENTITY_SITE_PROFILE_FLAG	added_flags	+0x30	u32	other		0xf0962a	0	1	1	the Time	Time	100	0xf091cb	imm64
+114	GAMBLE						0xf09a2b	0	3	1/3	Gambling	Gambling	50	0xf09a80	0x17640c0
+114	GAMBLE						0xf09a2b	1	3	1/3	the Gamble	Gamble	50	0xf09a74	0x1764180
+114	GAMBLE						0xf09a2b	2	3	1/3	Chance	Chance	50	0xf09a68	0x176418c
+115	ADD_HF_ENTITY_HONOR						0xf0ac42	0	3	1/3	the Honor	Honor	50	0xf0ac97	0x17645e8
+115	ADD_HF_ENTITY_HONOR						0xf0ac42	1	3	1/3	the Prestige	Prestige	50	0xf0ac8b	0x17645f8
+115	ADD_HF_ENTITY_HONOR						0xf0ac42	2	3	1/3	the Rank	Rank	50	0xf0ac7f	0x17645c8
+116	ENTITY_DISSOLVED						0xf0aca3	0	4	1/4	the Dissolution	Dissolution	50	0xf0ad02	0x17645d8
+116	ENTITY_DISSOLVED						0xf0aca3	1	4	1/4	the Fall	Fall	50	0xf0acf6	0x17645b0
+116	ENTITY_DISSOLVED						0xf0aca3	2	4	1/4	Ruin	Ruin	50	0xf0acea	0x17645bc
+116	ENTITY_DISSOLVED						0xf0aca3	3	4	1/4	the Failure	Failure	50	0xf0acde	0x1764690
+117	ENTITY_EQUIPMENT_PURCHASE						0xf0ad0e	0	2	1/2	Quality	Quality	50	0xf0ad4b	0x1760ee8
+117	ENTITY_EQUIPMENT_PURCHASE						0xf0ad0e	1	2	1/2	the Equipment	Equipment	50	0xf0ad3f	0x17646a0
+118	MODIFIED_BUILDING						0xf0ad57	0	2	1/2	the Building	Building	50	0xf0ad94	0x1764668
+118	MODIFIED_BUILDING						0xf0ad57	1	2	1/2	the Improvements	Improvements	50	0xf0ad88	0x1764678
+119	BUILDING_PROFILE_ACQUIRED						0xf0ada0	0	2	1/2	the Building	Building	50	0xf0ad94	0x1764668
+119	BUILDING_PROFILE_ACQUIRED						0xf0ada0	1	2	1/2	the Purchase	Purchase	50	0xf0add1	0x1763cf8
+120	HF_PREACH						0xf0addd	0	2	1/2	the Sermon	Sermon	50	0xf0ae1a	0x1764648
+120	HF_PREACH						0xf0addd	1	2	1/2	Preaching	Preaching	50	0xf0ae0e	0x165b2c8
+121	ENTITY_PERSECUTED						0xf0ae26	0	1	1	Persecution	Persecution	50	0xf0ae4f	0x1764658
+122	ENTITY_BREACH_FEATURE_LAYER						0xf0af20	0	2	1/2	the Breach	Breach	50	0xf0af5d	0x1764628
+122	ENTITY_BREACH_FEATURE_LAYER						0xf0af20	1	2	1/2	the Depths	Depths	50	0xf0af51	0x1764638
+123	ENTITY_ALLIANCE_FORMED						0xf0af69	0	2	1/2	the Alliance	Alliance	50	0xf0afa6	0x1764708
+123	ENTITY_ALLIANCE_FORMED						0xf0af69	1	2	1/2	the Treaty	Treaty	50	0xf0af9a	0x1764718
+124	HF_RANSOMED						0xf0afb2	0	2	1/2	the Ransom	Ransom	50	0xf0afef	0x17646e8
+124	HF_RANSOMED						0xf0afb2	1	2	1/2	the Price	Price	50	0xf0afe3	0x17646f8
+125	HF_ENSLAVED						0xf0affb	0	2	1/2	the Enslavement	Enslavement	50	0xf0b038	0x17646d0
+125	HF_ENSLAVED						0xf0affb	1	2	1/2	Bondage	Bondage	50	0xf0b02c	0x17646e0
+126	SABOTAGE						0xf0b044	0	1	1	Sabotage	Sabotage	50	0xf0b067	imm64
+127	ENTITY_OVERTHROWN						0xf09707	0	2	1/2	the Coup	Coup	50	0xf09744	0x1764078
+127	ENTITY_OVERTHROWN						0xf09707	1	2	1/2	the Betrayal	Betrayal	50	0xf09738	0x1764048
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP						0xf0967e	0	2	1/2	Meeting	Meeting	50	0xf096a6	0x1764088
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP						0xf0967e	1	2	1/2	Intrigue	Intrigue	50	0xf09666	0x160c4b0
+129	FAILED_INTRIGUE_CORRUPTION						0xf09635	0	2	1/2	Suspicion	Suspicion	50	0xf09672	0x17640a8
+129	FAILED_INTRIGUE_CORRUPTION						0xf09635	1	2	1/2	Intrigue	Intrigue	50	0xf09666	0x160c4b0
+130	HF_CONVICTED						0xf0b116	0	3	1/3	the Conviction	Conviction	50	0xf0b16b	0x17646b0
+130	HF_CONVICTED						0xf0b116	1	3	1/3	the Crime	Crime	50	0xf0b15f	0x17646c0
+130	HF_CONVICTED						0xf0b116	2	3	1/3	the Punishment	Punishment	50	0xf0b153	0x1763a90
+131	FAILED_FRAME_ATTEMPT						0xf0b174	0	2	1/2	the Failure	Failure	50	0xf0acde	0x1764690
+131	FAILED_FRAME_ATTEMPT						0xf0b174	1	2	1/2	the Lie	Lie	50	0xf0b1a5	0x1760da8
+132	HF_INTERROGATED						0xf0b1ae	0	2	1/2	the Questioning	Questioning	50	0xf0b1e4	0x1764788
+132	HF_INTERROGATED						0xf0b1ae	1	2	1/2	the Interrogation	Interrogation	50	0xf0b1db	0x1764798

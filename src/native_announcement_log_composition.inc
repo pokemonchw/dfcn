@@ -544,16 +544,16 @@ std::optional<std::string> Overlay::compose_native_announcement_log_record(
         if (!source.starts_with(prefix) || !source.ends_with(suffix) ||
                 source.size() <= prefix.size() + suffix.size()) return std::nullopt;
         const auto artifact = source.substr(prefix.size(), source.size() - prefix.size() - suffix.size());
-        std::optional<std::string> artifact_target;
+        auto artifact_target = translate_known_book_title(artifact);
         auto item = trim_view(artifact);
         const bool described_item = item.starts_with("the ");
-        if (described_item) {
+        if (!artifact_target && described_item) {
             item.remove_prefix(4);
             artifact_target = translate_item_caption_grammar(item);
             if (!artifact_target) artifact_target = translate_item_description_term(item);
         }
-        if (!artifact_target && trim_view(artifact).ends_with(" (copy)"))
-            artifact_target = translate_item_description_term(artifact);
+        if (!artifact_target && trim_view(artifact).ends_with(')'))
+            artifact_target = translate_written_item_caption(artifact);
         if (!artifact_target && !described_item) artifact_target = translate_corpsepiece_item_name(artifact);
         if (!artifact_target && !described_item) artifact_target = translate_legends_artifact_identity(artifact);
         if (!artifact_target && !described_item) artifact_target = translate_legends_book(artifact);

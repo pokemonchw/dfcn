@@ -240,13 +240,15 @@ void Overlay::append_fortress_object_rows(std::vector<std::string> &rows,
                 }
             }
             if (!title_target) title_target = memoize_identity_translation('a', complete, [&] {
+                if (auto book = translate_known_book_title(complete)) return book;
                 return translate_procedural_fragment(complete, false, false, {},
                     ProceduralFragmentContext::native_item_name);
             });
             claim(*title, right, title_target);
         }
         if (!quote_target && !gloss.empty()) {
-            auto target = title ? std::nullopt : translate_world_artifact_name(gloss);
+            auto target = translate_known_book_title(gloss);
+            if (!target && !title) target = translate_world_artifact_name(gloss);
             if (!target) target = memoize_identity_translation('B', gloss, [&] {
                 return translate_legends_book(gloss);
             });

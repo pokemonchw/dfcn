@@ -544,6 +544,25 @@ static bool valid_legends_capture(const Rule &rule, size_t field, std::string_vi
     return !written_work_genre_capture(rule, field) || is_written_work_genre(value);
 }
 
+// The work may precede its genre ("X is a poem") or follow the genre
+// ("a poem entitled X"). Only the sibling field belongs to this title.
+template <typename Text>
+static int32_t book_capture_genre(const Rule &rule, const std::vector<Text> &captures,
+        size_t title, std::string_view remaining = {}) {
+    for (size_t i = 0; i < captures.size(); ++i) {
+        if (!written_work_genre_capture(rule, i)) continue;
+        if (i < title || remaining.empty()) return written_work_type(captures[i]);
+        if (i != title + 1) return -1;
+        for (size_t end = 1; end <= remaining.size(); ++end) {
+            if (!template_literal_at(remaining, end, rule.template_literals[i + 1],
+                    rule.case_insensitive)) continue;
+            const auto type = written_work_type(remaining.substr(0, end));
+            if (type >= 0) return type;
+        }
+    }
+    return -1;
+}
+
 static bool written_work_description_capture(const Rule &rule, size_t field) {
     if (field >= rule.template_kinds.size() || rule.template_kinds[field] != 's')
         return false;
@@ -1045,7 +1064,7 @@ std::optional<std::string> Overlay::translate_legends_item(
 }
 
 std::optional<std::string> Overlay::translate_legends_nested(
-        const Rule &rule, std::string_view value, unsigned depth) const {
+        const Rule &rule, std::string_view value, unsigned depth, int32_t opening_work_id) const {
     return legends_translation_work([&]() -> std::optional<std::string> {
     TranslationWorkFrame work_frame("historical template", rule.source);
     if (depth >= 12 || value.empty() || value.size() > 2048) return std::nullopt;
@@ -1053,7 +1072,7 @@ std::optional<std::string> Overlay::translate_legends_nested(
         std::to_string(reinterpret_cast<std::uintptr_t>(this)) + ":" +
         std::to_string(native_identity_translation_context()) + ":" +
         std::to_string(reinterpret_cast<std::uintptr_t>(&rule)) + ":" +
-        std::string(value);
+        std::to_string(opening_work_id) + ":" + std::string(value);
     const std::string memo_key = active_key + '\0' + std::to_string(depth);
     return translation_work_memo(memo_key, [&]() -> std::optional<std::string> {
     const std::string_view original_value = value;
@@ -1068,7 +1087,8 @@ std::optional<std::string> Overlay::translate_legends_nested(
     // each typed capture its original byte span, including nickname spacing.
     std::string normalized_value;
     std::vector<size_t> source_origins;
-    if (value.find('`') != std::string_view::npos) {
+    if (value.find('`') != std::string_view::npos ||
+            (written_work_title_rule(rule) && value.find("  ") != std::string_view::npos)) {
         normalized_value = normalize_utterance(value, &source_origins);
         value = normalized_value;
     }
@@ -1202,10 +1222,16 @@ std::optional<std::string> Overlay::translate_legends_nested(
             if (part.empty() || part.size() >= original_value.size() ||
                     !valid_legends_capture(rule, field, part)) continue;
             const auto &mode = capture_modes[field];
+            const auto genre = mode == "b:work-title" ? book_capture_genre(
+                rule, captures, field, value.substr(stop + literal.size())) : -1;
+            // Only a title at the very start identifies this work. In
+            // particular, a reference to the lyrics can name another work.
+            const int32_t work_id = field == 0 && at == 0 && mode == "b:work-title"
+                ? opening_work_id : -1;
             const std::string capture_active_key = "legends capture:" +
                 std::to_string(reinterpret_cast<std::uintptr_t>(this)) + ":" +
                 std::to_string(native_identity_translation_context()) + ":" +
-                mode + ":" + std::string(part);
+                mode + ":" + std::to_string(genre) + ":" + std::to_string(work_id) + ":" + std::string(part);
             const char kind = rule.template_kinds[field];
             std::string capture_key = capture_active_key;
             if (kind == 'a' || kind == 'n' || kind == 'e' || kind == 'b') {
@@ -1321,8 +1347,7 @@ std::optional<std::string> Overlay::translate_legends_nested(
                 break;
             }
             case 'b':
-                target = mode == "b:work-title" ? translate_creative_title(part)
-                    : translate_legends_book(part, depth + 1);
+                target = translate_legends_book(part, depth + 1, work_id, genre);
                 break;
             case 'i': target = translate_legends_item(part); break;
             case 't': target = translate_legends_anatomy(part); break;
@@ -1664,164 +1689,27 @@ std::optional<std::string> Overlay::translate_legends_participant(
     });
 }
 
-std::optional<std::string> Overlay::translate_legends_book(
-        std::string_view value, unsigned depth) const {
-    return legends_translation_work([&]() -> std::optional<std::string> {
-    TranslationWorkFrame work_frame("historical book", value);
-    const std::string normalized = normalize_utterance(value);
-    value = normalized;
-    if (value.empty() || value.ends_with("...") || depth >= 8) return std::nullopt;
-    const std::string active_key = "legends book:" +
-        std::to_string(reinterpret_cast<std::uintptr_t>(this)) + ":" +
-        std::to_string(native_identity_translation_context()) + ":" +
-        std::string(value);
-    const std::string memo_key = active_key + '\0' + std::to_string(depth);
-    return translation_work_memo(memo_key, [&]() -> std::optional<std::string> {
-    // ANY_AGE contains a historical era title, including recurring ordinals
-    // and generated creature/figure names. Keep it on the shared era grammar
-    // before a generic book wrapper or personal-name fallback splits it.
-    if (const auto age = translate_world_age(value, depth)) return age;
-    std::string subject = lower(std::string(value));
-    // Native BOOK_INSTRUCTION: [NAME] In [ANY_AGE]. Try complete era suffixes
-    // from the right because NAME can contain its own In/And/Of fragments.
-    // Only the NAME slot recurses through the ordinary book subject grammar.
-    for (size_t at = subject.rfind(" in "); at != std::string::npos;
-            at = at == 0 ? std::string::npos : subject.rfind(" in ", at - 1)) {
-        if (at == 0 || at + 4 >= value.size()) continue;
-        const auto era_source = value.substr(at + 4);
-        if (!world_age_source_shape(era_source)) continue;
-        const auto age = translate_world_age(era_source, depth + 1);
-        if (!age) return std::nullopt;
-        if (const auto title = translate_legends_book(
-                trim_view(value.substr(0, at)), depth + 1))
-            return *age + "的" + *title;
-        return std::nullopt;
-    }
-    // A complete era may contain In inside its generated name, so try its
-    // native identity before the wrapper above. A book ending in Golden Age
-    // also has this broad shape; reject unresolved eras only after wrappers.
-    if (world_age_source_shape(value)) return std::nullopt;
-    // The Age is the native empty-history fallback, without a named era's
-    // shape. Its reviewed book template continues through the normal path.
-    // Instructional titles have printed subject aliases in addition to the
-    // short research topics. Resolve a whole subject before the generic
-    // conjunction/colon wrappers can split it into unrelated name words.
-    if (const auto found = legends_terms_ci_.find("book title phrase: " + subject);
-            found != legends_terms_ci_.end()) return found->second;
-    if (const auto found = legends_terms_ci_.find("book title subject: " + subject);
-            found != legends_terms_ci_.end()) return found->second;
-    if (subject.starts_with("the ")) subject.erase(0, 4);
-    if (const auto found = legends_terms_ci_.find("book title subject: " + subject);
-            found != legends_terms_ci_.end()) return found->second;
-    if (const auto topic = RULESETS.compose_bound_rule("::activities::topic", subject))
-        return topic;
-    // Resolve complete native book productions before testing their whole
-    // text as an ordinary history term, office, material or item. Their
-    // dedicated subjects above likewise take priority over general senses.
-    // Newly exposed rows on scrolling
-    // have no complete-title cache entry yet; only the production's actual
-    // subject should enter those noun namespaces.
-    // A subject can contain the wrapper's own conjunction or colon. The
-    // nested matcher retains all valid boundaries and complete suffixes.
-    for (int index : legends_book_rules_)
-        if (auto title = translate_legends_nested(
-                rules_[static_cast<size_t>(index)], value, depth)) return title;
-    if (const auto found = legends_terms_ci_.find(lower(std::string(value)));
-            found != legends_terms_ci_.end()) return found->second;
-    // Historical-figure subject references can supply a caste descriptor
-    // instead of a personal name; sphere references supply one exact sphere.
-    // Both native branches retain their existing semantic dictionaries.
-    const bool noun_subject = !item_term_contains_sentence_punctuation(value);
-    if (noun_subject)
-        if (const auto creature = translate_creature_reference(value)) return creature;
-    if (const auto sphere = deity_sphere_translations_.find(subject);
-            sphere != deity_sphere_translations_.end()) return sphere->second;
-    auto article_free = value;
-    if (template_literal_at(article_free, 0, "the ", true))
-        article_free.remove_prefix(4);
-    // Historical-figure references can replace a name with the selected
-    // gender-specific office title from entity RAWs. Resolve that complete
-    // singular office through its existing semantic namespace.
-    const std::string noun_source = lower(std::string(article_free));
-    if (const auto office = legends_terms_.find("Native history office: " + noun_source);
-            office != legends_terms_.end()) return office->second;
-    if (noun_subject) {
-        std::vector<size_t> office_origins;
-        if (const auto office = RULESETS.translate_with_origins(
-                native_text_to_utf8(noun_source), "::positions::singular", office_origins))
-            return office;
-        // Noun references still use their existing namespaces after complete
-        // book productions. Unrelated punctuated prose cannot expand them.
-        if (const auto material = translate_material_name(article_free)) return material;
-        if (const auto item = translate_legends_item(value)) return item;
-    }
-    // BOOK_ART NOUN selects a complete singular/plural WORD form, without
-    // compound-name flags. Its noun sense must not inherit a homonymous
-    // adjective or verb, and a multiword form must remain one source field.
-    if (const auto found = legends_terms_ci_.find("book title noun: " + noun_source);
-            found != legends_terms_ci_.end()) return found->second;
-    if (const auto forms = name_editor_word_forms_.find(noun_source);
-            forms != name_editor_word_forms_.end()) {
-        std::optional<std::string> noun;
-        bool ambiguous = false;
-        for (const auto &meaning : forms->second) {
-            if (meaning.part_of_speech != ProceduralNamePartOfSpeech::noun) continue;
-            if (noun && *noun != meaning.gloss) { ambiguous = true; break; }
-            noun = meaning.gloss;
-        }
-        if (noun && !ambiguous) return noun;
-    }
-    if (const auto place = translate_book_site_subject(value)) return place;
-    if (const auto person = translate_procedural_fragment(std::string(value), false,
-            false, {}, ProceduralFragmentContext::personal_name)) return person;
-    // BOOK_ART has both [ADJ] [NO_ART_NAME] and [NAME] [ADJ]. The same
-    // reviewed RAW adjective must precede its subject in Chinese in either
-    // production. Select its grammatical role, rather than transliterating
-    // a suffix or treating it as the noun at the end of a generated name.
-    const auto adjective = [&](std::string_view raw) -> std::optional<std::string> {
-        const std::string folded = lower(std::string(raw));
-        if (const auto found = legends_terms_ci_.find("book title adjective: " + folded);
-                found != legends_terms_ci_.end()) {
-            std::string modifier = found->second;
-            if (!modifier.ends_with("的")) modifier += "的";
-            return modifier;
-        }
-        const auto forms = name_editor_word_forms_.find(folded);
-        if (forms == name_editor_word_forms_.end()) return std::nullopt;
-        std::optional<std::string> gloss;
-        for (const auto &meaning : forms->second) {
-            if (meaning.part_of_speech != ProceduralNamePartOfSpeech::adjective) continue;
-            if (gloss && *gloss != meaning.gloss) return std::nullopt;
-            gloss = meaning.gloss;
-        }
-        if (gloss && !gloss->ends_with("的")) *gloss += "的";
-        return gloss;
-    };
-    auto base = value;
-    if (template_literal_at(base, 0, "the ", true)) base.remove_prefix(4);
-    for (size_t at = base.find(' '); at != std::string_view::npos;
-            at = base.find(' ', at + 1)) {
-        if (const auto modifier = adjective(base.substr(0, at)))
-            if (const auto title = translate_legends_book(base.substr(at + 1), depth + 1))
-                return *modifier + *title;
-    }
-    for (size_t at = value.rfind(' '); at != std::string_view::npos;
-            at = at == 0 ? std::string_view::npos : value.rfind(' ', at - 1)) {
-        if (const auto modifier = adjective(value.substr(at + 1)))
-            if (const auto title = translate_legends_book(value.substr(0, at), depth + 1))
-                return *modifier + *title;
-    }
-    return translate_procedural_fragment(std::string(value), false, false, {},
-        ProceduralFragmentContext::book_title);
-    }, active_key);
-    });
-}
+#include "book_title_translation.inc"
 
 std::optional<std::string> Overlay::translate_legends_text(
         std::string_view raw, bool link, bool person, bool figure_biography) const {
     return legends_translation_work([&]() -> std::optional<std::string> {
     TranslationWorkFrame work_frame;
     const std::string source = figure_biography ? normalize_art_utterance(raw) : normalize_utterance(raw);
+    // A complete link may itself be a title containing commas or parentheses.
+    // Look it up before the fallback splits off a relationship annotation.
+    if (link && !person && !figure_biography && !source.starts_with("Related ")) {
+        auto field = trim_view(raw);
+        if (auto title = translate_known_book_title(field)) return title;
+        if (split_repeated_title_identity(field))
+            if (auto title = translate_legends_artifact_identity(field)) return title;
+        // The rich-text parser can leave the sentence stop on the final
+        // clickable word. Try the full title first, including its own '?'.
+        if (field.ends_with('.') && !field.ends_with("...")) {
+            field.remove_suffix(1);
+            if (auto title = translate_known_book_title(field)) return *title + "。";
+        }
+    }
     if (!link && !figure_biography)
         if (const auto fact = translate_world_site_entity_fact(source)) return fact;
     const std::string key = std::string(figure_biography ? "F:" : link ? (person ? "P:" : "L:") : "T:") + source;
@@ -2007,7 +1895,8 @@ std::optional<std::string> Overlay::translate_legends_text(
                         if (!translation_complete_with_native_nicknames(
                                 translated[i], captures[i])) translated[i].reset();
                         break;
-                    case 'b': translated[i] = translate_legends_book(captures[i]); break;
+                    case 'b': translated[i] = translate_legends_book(captures[i], 0, -1,
+                        book_capture_genre(rule, captures, i)); break;
                     case 'r': translated[i] = translate_deity_spheres(captures[i]); break;
                     case 'd': translated[i] = captures[i]; break;
                     case 'c':
@@ -2322,6 +2211,7 @@ void Overlay::append_legends_detail_matches(std::vector<std::string> &rows,
                 translate_legends_unnamed_figure(candidate).has_value()) ||
             split_legends_figure_record(candidate).has_value() ||
             split_generated_name_identity(candidate).has_value() ||
+            split_repeated_title_identity(candidate).has_value() ||
             resolve_legends_written_heading(candidate).has_value();
     };
     // A single complete identity is pinned below the tabs on every detail
@@ -2355,13 +2245,13 @@ void Overlay::append_legends_detail_matches(std::vector<std::string> &rows,
         ? std::string(written_heading->source_title)
         : heading_quote == std::string::npos ? heading : heading.substr(0, heading_quote + 1);
     if (records == 1) {
-        if (!legends_tab_titles_.contains(caption)) {
+        if (written_heading || !legends_tab_titles_.contains(caption)) {
             if (auto title = written_heading ? std::optional<std::string>(written_heading->title)
                                             : translate_heading(heading)) {
                 // Remember complete captions, not guessed expansions of clipped
                 // words. A later inactive tab can then reuse its visited heading.
                 const size_t closing = title->find("”，");
-                if (closing != std::string::npos) title->resize(closing + 3);
+                if (!written_heading && closing != std::string::npos) title->resize(closing + 3);
                 if (legends_tab_titles_.size() >= 512) legends_tab_titles_.clear();
                 legends_tab_titles_.insert_or_assign(caption, *title);
             }
@@ -2502,7 +2392,7 @@ void Overlay::append_legends_detail_matches(std::vector<std::string> &rows,
                     target = written_heading->title;
                 } else target = translate_heading(source);
             }
-            if (target) {
+            if (target && !(written_heading && *target == written_heading->title)) {
                 // A tab needs the identity, not the heading's sex/species.
                 const size_t closing = target->find("”，");
                 if (closing != std::string::npos) target->resize(closing + 3);
@@ -3031,6 +2921,7 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
             const bool person = b >= r && b > g;
             if (person) remember(translate_legends_actor(value));
             else {
+                remember(translate_known_book_title(value));
                 remember(translate_legends_name(value, false));
                 remember(translate_legends_place(value));
             }
@@ -3113,7 +3004,7 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
             result.push_back(supported_piece(target.substr(cursor), *neutral, end));
         return result;
     };
-    using CaptureKey = std::tuple<char, size_t, size_t>;
+    using CaptureKey = std::tuple<char, size_t, size_t, int32_t>;
     std::map<CaptureKey, std::optional<Pieces>> cache;
     std::optional<std::vector<int>> matching_event_rules;
     const auto event_rules_for_source = [&]() -> const std::vector<int> & {
@@ -3192,13 +3083,13 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
                 std::string_view(source).substr(begin, end - begin))) return std::nullopt;
         return CaptureShape{begin, end, anchor, found_link, links};
     };
-    std::function<std::optional<Pieces>(char, size_t, size_t)> capture;
-    capture = [&](char kind, size_t begin, size_t end) -> std::optional<Pieces> {
+    std::function<std::optional<Pieces>(char, size_t, size_t, int32_t)> capture;
+    capture = [&](char kind, size_t begin, size_t end, int32_t genre) -> std::optional<Pieces> {
         TranslationWorkFrame work_frame;
         while (begin < end && source[begin] == ' ') ++begin;
         while (end > begin && source[end - 1] == ' ') --end;
         if (begin == end) return std::nullopt;
-        const CaptureKey key{kind, begin, end};
+        const CaptureKey key{kind, begin, end, genre};
         if (const auto it = cache.find(key); it != cache.end()) return it->second;
         cache.emplace(key, std::nullopt); // guard recursive participant grammars
         const auto shape = capture_shape(kind, begin, end);
@@ -3270,7 +3161,7 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
                             if (at == begin && stop == end) continue;
                             if (!legends_template_suffix_literals_fit(rule, source, field + 1,
                                     stop + literal.size(), end, true)) continue;
-                            auto part = capture(rule.template_kinds[field], at, stop);
+                            auto part = capture(rule.template_kinds[field], at, stop, -1);
                             if (!part) continue;
                             fields[field] = std::move(*part);
                             field_ends[field] = stop;
@@ -3317,7 +3208,7 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
                 target = translate_civilization_reference(value);
                 if (!target) target = translate_legends_name(value, false);
                 break;
-            case 'b': target = translate_legends_book(value); break;
+            case 'b': target = translate_legends_book(value, 0, -1, genre); break;
             case 'r': target = translate_deity_spheres(value); break;
             case 'c':
                 if (const auto number = adventure_location_count(lower(std::string(value))))
@@ -3418,6 +3309,10 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
                                       rule.case_insensitive) == std::string::npos) continue;
             std::vector<Pieces> captures(rule.template_kinds.size());
             std::vector<size_t> capture_ends(captures.size());
+            // Keep the English genre for the book resolver. The translated
+            // link pieces and their positions are still owned by this parser.
+            std::vector<std::string_view> work_fields(
+                written_work_title_rule(rule) ? captures.size() : 0);
             size_t end = cursor;
             if (rule.template_kinds.empty()) {
                 if (!template_literal_at(source, cursor, rule.source, rule.case_insensitive)) continue;
@@ -3524,7 +3419,14 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
                             !capture_shape(rule.template_kinds[i], at, *it)) continue;
                         if (!valid_legends_capture(rule, i, std::string_view(source).substr(at, *it - at)) ||
                             !suffix_possible(i + 1, *it + literal.size())) continue;
-                        const auto part = capture(rule.template_kinds[i], at, *it);
+                        int32_t genre = -1;
+                        if (!work_fields.empty()) {
+                            work_fields[i] = trim_view(std::string_view(source).substr(at, *it - at));
+                            if (rule.template_kinds[i] == 'b')
+                                genre = book_capture_genre(rule, work_fields, i,
+                                    std::string_view(source).substr(*it + literal.size()));
+                        }
+                        const auto part = capture(rule.template_kinds[i], at, *it, genre);
                         if (!part) continue;
                         captures[i] = *part;
                         capture_ends[i] = *it;
@@ -3566,7 +3468,7 @@ std::shared_ptr<LegendsTextFlow> Overlay::translate_legends_flow(
             const bool unlinked = std::none_of(atoms.begin() + cursor, atoms.begin() + *end,
                 [&](const Atom &atom) { return colored(atom.color); });
             if (unlinked)
-                if (auto term = capture('s', cursor, *end))
+                if (auto term = capture('s', cursor, *end, -1))
                     candidates.push_back({*end, std::move(*term)});
         }
         // A locally longest clause can consume a connective needed by the

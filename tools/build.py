@@ -246,7 +246,7 @@ def deploy_runtime_data(directory: Path) -> None:
                  "river-name-imagery.tsv", "river-name-constructions.tsv",
                  "river-name-generics.tsv", "river-name-decisions.tsv",
                  "volcano-name-heads.tsv", "tavern-name-heads.tsv",
-                 "library-name-terms.tsv",
+                 "library-name-terms.tsv", "book-title-patterns.tsv",
                  "civilization-name-terms.tsv",
                  "site-government-parent-suffixes.tsv", "site-government-name-terms.tsv",
                  "site-government-independent-suffixes.tsv",
@@ -272,6 +272,12 @@ def deploy_runtime_data(directory: Path) -> None:
                  "search-concepts.tsv", "search-lexemes.tsv", "search-relations.tsv",
                  "search-predicates.toml", "search-native-bindings.tsv"):
         install(runtime / name, (RUNTIME / name).read_bytes())
+    # Only the finite book vocabulary is needed at runtime. Keep the world
+    # exports, disassembly and research notes out of the game directory.
+    for name in ("word-forms.tsv", "knowledge.tsv", "values.tsv", "events.tsv", "events-aliases.tsv",
+                 "aliases.tsv", "spheres.tsv", "secret-death.tsv", "raw/languages.tsv"):
+        relative = Path("data/extracted/book-title-generation") / name
+        install(directory / relative, (ROOT / relative).read_bytes())
     for name in ("dfhack-help.LICENSE", "lua-output.LICENSE", "pinyin-data/LICENSE"):
         install(runtime / name, (ROOT / "third_party" / name).read_bytes())
     name = "native-addresses/pe-seed.bin" if sys.platform == "win32" else "native-addresses/elf-seed.bin"

@@ -1,0 +1,8 @@
+merge_order	source	label_zh	event_vtable_offset	collect_call_rva	general_ref_type	remap_index	dispatch_rva	subject_call_rva	subject_rtti	subject_rva
+1	historical_figure	历史人物	0x50	0xf0b245	54	6	0xf0b6ad	0xf0b6cb	general_ref_historical_figurest	0xf0be10
+2	site	地点	0x58	0xf0b2b7	51	3	0xf0b635	0xf0b653	general_ref_sitest	0xf0cd30
+3	abstract_building	地点与建筑配对	0x60	0xf0b32b	48	2	0xf0b601	0xf0b62a	general_ref_abstract_buildingst	0xf08ba0
+4	artifact	神器	0x68	0xf0b3ad	0	0	0xf0b5af	0xf0b5cd	general_ref_artifactst	0xf07cb0
+5	subregion	地表区域	0x70	0xf0b414	52	4	0xf0b65e	0xf0b67c	general_ref_subregionst	0xf0e240
+6	entity	组织	0x80	0xf0b478	42	1	0xf0b5d8	0xf0b5f6	general_ref_entityst	0xf107a0
+7	feature_layer	地下层	0x78	0xf0b4df	53	5	0xf0b687	0xf0b6a5	general_ref_feature_layerst	0xf0f890

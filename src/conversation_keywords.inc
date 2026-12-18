@@ -154,6 +154,17 @@ std::optional<std::string> Overlay::translate_conversation_choice(
     return complete_native(target) ? target : std::nullopt;
 }
 
+// The performance catalogue labels compositions with {b} and improvised
+// forms with {e}. Only these productions establish a work, even without
+// a matching world record. Learning a work does not identify its genre.
+static std::optional<int32_t> announcement_written_work_type(std::string_view pattern) {
+    if (pattern.ends_with(" reciting the poem {b}.")) return 7;
+    if (pattern.ends_with(" the musical composition {b}.")) return 12;
+    if (pattern.ends_with(" dancing {b}.")) return 13;
+    if (pattern == "You've learned {b}.") return -1;
+    return std::nullopt;
+}
+
 std::optional<std::string> Overlay::translate_adventure_action_choice(
         std::string_view source, const std::vector<int> &source_colors,
         std::vector<int> &target_colors, const NativePerformanceChoice *native_choice) const {
@@ -172,6 +183,14 @@ std::optional<std::string> Overlay::translate_adventure_action_choice(
         target_colors.assign(codepoints.size(), source_colors.front());
         return target;
     };
+    if (native_choice && (native_choice->type == 14 || native_choice->type == 16 ||
+            native_choice->type == 19 || native_choice->type == 39)) {
+        const int32_t genre = native_choice->type == 14 ? 7 : native_choice->type == 16 ? 12 :
+            native_choice->type == 19 ? 13 : -1;
+        if (auto work = translate_legends_book(source, 0, native_choice->id, genre))
+            return uniform_colors(std::move(work));
+        if (normalized != "Unknown") return std::nullopt;
+    }
     if (normalized == "Unknown") {
         // The performance producer uses this same spelling for unrelated
         // story subjects. Only its bound object may supply the missing kind.
@@ -246,8 +265,6 @@ std::optional<std::string> Overlay::translate_adventure_action_choice(
         case 13: case 15: case 18: // POETRY / MUSIC / DANCE_FORM.
         case 31: case 33: case 35: // COMPOSE_*_FORM_BY_INDEX.
             return uniform_colors(translate_legends_name(source, false));
-        case 14: case 16: case 19: case 39: // Memorized written compositions.
-            return uniform_colors(translate_legends_book(source));
         case 12: { // STORY_EVENT is the complete native history-event caption.
             if (native_choice->story_event) {
                 if (const auto pieces = translate_history_event(*native_choice->story_event, false)) {
@@ -267,7 +284,8 @@ std::optional<std::string> Overlay::translate_adventure_action_choice(
                     ? std::string_view(normalized) : trim_view(source), 0, false));
         }
         case 37: { // WRITE_TARGET: the actual writable item's designation.
-            auto target = translate_item_description_term(source);
+            auto target = translate_written_item_caption(source);
+            if (!target) target = translate_item_description_term(source);
             if (!target) target = translate_inventory_item_name(source, -1, -1);
             if (!target) target = translate_legends_item(source);
             return uniform_colors(std::move(target));
@@ -704,15 +722,15 @@ std::optional<std::string> Overlay::translate_conversation_keywords(
         // A bound caption can contain a native event or entity name. Keep
         // its translation only for this draw; fixed vocabulary stays cached.
         live_caption = true;
-        auto target = translate_conversation_choice(caption);
+        auto target = translate_conversation_choice(raw_caption);
         // A typed complete caption may preserve a player's native nickname.
         // Only its exact same-source quoted spelling grants that exemption;
         // fixed keyword edges still use the strict no-ASCII predicate.
-        if (!translation_complete_with_native_nicknames(target, caption) && gps_) {
-            std::vector<int> source_colors(caption.size(), 0xffffff), target_colors;
-            target = translate_help_paragraph(caption, source_colors, target_colors, true);
+        if (!translation_complete_with_native_nicknames(target, raw_caption) && gps_) {
+            std::vector<int> source_colors(raw_caption.size(), 0xffffff), target_colors;
+            target = translate_help_paragraph(raw_caption, source_colors, target_colors, true);
         }
-        if (!translation_complete_with_native_nicknames(target, caption)) continue;
+        if (!translation_complete_with_native_nicknames(target, raw_caption)) continue;
 
         // This is the actual native search fold followed by its a-z word
         // boundaries, including CP437 ligatures and accent collisions. The
@@ -810,7 +828,8 @@ std::optional<std::string> Overlay::translate_conversation_keywords(
     };
     if (snapshot) for (const auto &[raw_caption, keywords] : *snapshot) {
         if (lower(normalize_utterance(keywords)) != source) continue;
-        const std::string caption = normalize_utterance(raw_caption);
+        std::vector<size_t> caption_origins;
+        const std::string caption = normalize_utterance(raw_caption, &caption_origins);
         if (!selected_caption.empty() && caption != selected_caption) continue;
         const std::string compact = ConversationKeywordLexicon::compact_literal(caption);
         const auto probe = [&](size_t value) {
@@ -842,14 +861,24 @@ std::optional<std::string> Overlay::translate_conversation_keywords(
                 const char kind = rule.template_kinds[i];
                 if (kind != 'p' && kind != 'e' && kind != 'n' &&
                         kind != 'b' && kind != 'i' && kind != 'r') continue;
-                const std::string slot_key = std::string(1, kind) + captures[i];
+                const auto genre = kind == 'b' ? announcement_written_work_type(rule.source) : std::nullopt;
+                if (kind == 'b' && ranges[i].second > ranges[i].first) {
+                    const size_t first = caption_origins[ranges[i].first];
+                    const size_t last = caption_origins[ranges[i].second - 1] + 1;
+                    captures[i] = raw_caption.substr(first, last - first);
+                }
+                const std::string slot_key = std::string(1, kind) +
+                    (genre ? std::to_string(*genre) : "") + ":" + captures[i];
                 auto [slot, inserted] = caption_slots.try_emplace(slot_key);
                 if (inserted) {
                     if (kind == 'p') slot->second = translate_legends_name(captures[i], true);
                     else if (kind == 'e') slot->second = translate_legends_name(captures[i], false);
                     else if (kind == 'b') {
-                        slot->second = translate_legends_artifact_identity(captures[i]);
-                        if (!slot->second) slot->second = translate_legends_book(captures[i]);
+                        if (genre) slot->second = translate_legends_book(captures[i], 0, -1, *genre);
+                        else {
+                            slot->second = translate_legends_artifact_identity(captures[i]);
+                            if (!slot->second) slot->second = translate_legends_book(captures[i]);
+                        }
                     } else if (kind == 'i') slot->second = translate_announcement_items(captures[i]);
                     else if (kind == 'r') slot->second = translate_deity_spheres(captures[i]);
                     else slot->second = translate_ui_message_capture(captures[i], true);

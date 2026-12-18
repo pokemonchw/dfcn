@@ -6,13 +6,15 @@ std::optional<std::string> Overlay::translate_activity_detail_paragraph(
         std::string_view raw, bool heading) const {
     const std::string source = normalize_utterance(raw);
     if (heading) {
-        if (auto target = translate_announcement_combat(source, "activity-detail-heading")) return target;
+        if (auto target = translate_announcement_combat(raw, "activity-detail-heading")) return target;
+        if (source.starts_with("Read ") || source.starts_with("Copy "))
+            return translate_fortress_activity(std::string(trim_view(raw)), true);
         return translate_fortress_activity(source, true);
     }
     if (source.empty()) return std::nullopt;
-    if (auto target = translate_announcement_combat(source, "activity-detail-sentence"))
+    if (auto target = translate_announcement_combat(raw, "activity-detail-sentence"))
         return target;
-    if (auto target = translate_written_work_paragraph(source, true)) return target;
+    if (auto target = translate_written_work_paragraph(raw, true)) return target;
     if (auto target = translate_dance_form_paragraph(source)) return target;
     if (auto target = translate_musical_form_paragraph(source)) return target;
     // Read/copy appends the item's complete native description, including

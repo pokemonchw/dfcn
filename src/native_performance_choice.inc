@@ -2,6 +2,18 @@
 // the original list_name before print_name is shortened for the native view.
 static bool capture_native_history_subject_title_fields(const void *event,
     const void *context, NativeHistoryEventData &title);
+static uintptr_t native_performance_form_subject(uintptr_t base, uintptr_t perform,
+    int32_t type, int32_t id);
+
+static int32_t native_performance_work_id(int32_t type, int32_t id, uintptr_t subject) {
+    if (type == 14 || type == 16 || type == 19) return id;
+    // WRITE_WC_BY_INDEX carries a position in perform.write_wc. Only the
+    // pointed-to written_content can supply an ID for this choice.
+    int32_t work_id = -1;
+    if (type == 39 && subject && native_history_copy(native_history_object_member(
+            subject, "written_content", "id", sizeof(work_id)), work_id)) return work_id;
+    return -1;
+}
 
 static std::optional<NativePerformanceChoice> capture_native_performance_choice(
         uintptr_t caption_address) {
@@ -37,6 +49,11 @@ static std::optional<NativePerformanceChoice> capture_native_performance_choice(
             !native_history_copy_string(entry + 0x28, result.source) ||
             result.type < 0 || result.type > 39 || result.source.empty())
         return std::nullopt;
+    if (result.type == 39) {
+        const auto work = native_performance_form_subject(base, perform, result.type, result.id);
+        result.id = native_performance_work_id(result.type, result.id, work);
+        return result;
+    }
     if (result.type == 12) {
         // The actual menu event ID establishes title fields and selectors,
         // without splitting their generated names at prose connectors.

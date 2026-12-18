@@ -1,0 +1,432 @@
+event_id	event_type	merge_order	source	event_vtable_offset	collector_rva	input_fields	id_handling
+0	WAR_ATTACKED_SITE	1	historical_figure	0x50	0x101b90	+0x38, +0x3c	sorted_unique
+0	WAR_ATTACKED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+0	WAR_ATTACKED_SITE	6	entity	0x80	0x101b00	+0x28, +0x2c, +0x40, +0x44, +0x30	sorted_unique
+1	WAR_DESTROYED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+1	WAR_DESTROYED_SITE	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+2	CREATED_SITE	1	historical_figure	0x50	0x7e8a0	+0x38	sorted_unique
+2	CREATED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+2	CREATED_SITE	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+3	HIST_FIGURE_DIED	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+3	HIST_FIGURE_DIED	2	site	0x58	0x1035b0	+0x58	sorted_unique
+3	HIST_FIGURE_DIED	4	artifact	0x68	0xbe38a0	ART(+0x38), ART(+0x48)	sorted_unique
+3	HIST_FIGURE_DIED	5	subregion	0x70	0x1035d0	+0x5c	sorted_unique
+3	HIST_FIGURE_DIED	7	feature_layer	0x78	0x1035f0	+0x60	sorted_unique
+4	ADD_HF_ENTITY_LINK	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+4	ADD_HF_ENTITY_LINK	6	entity	0x80	0x7e570	+0x28	sorted_unique
+5	REMOVE_HF_ENTITY_LINK	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+5	REMOVE_HF_ENTITY_LINK	6	entity	0x80	0x7e570	+0x28	sorted_unique
+6	FIRST_CONTACT	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+6	FIRST_CONTACT	2	site	0x58	0x7edf0	+0x30	sorted_unique
+6	FIRST_CONTACT	6	entity	0x80	0x1040b0	+0x28, +0x2c, SUPPORT_ENTITY	sorted_unique
+7	FIRST_CONTACT_FAILED	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+7	FIRST_CONTACT_FAILED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+7	FIRST_CONTACT_FAILED	6	entity	0x80	0x1040b0	+0x28, +0x2c, SUPPORT_ENTITY	sorted_unique
+8	TOPICAGREEMENT_CONCLUDED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+8	TOPICAGREEMENT_CONCLUDED	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+9	TOPICAGREEMENT_REJECTED	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+9	TOPICAGREEMENT_REJECTED	2	site	0x58	0x101420	+0x34	sorted_unique
+9	TOPICAGREEMENT_REJECTED	6	entity	0x80	0x104410	+0x2c, +0x30, SUPPORT_ENTITY	sorted_unique
+10	TOPICAGREEMENT_MADE	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+10	TOPICAGREEMENT_MADE	2	site	0x58	0x101420	+0x34	sorted_unique
+10	TOPICAGREEMENT_MADE	6	entity	0x80	0x104410	+0x2c, +0x30, SUPPORT_ENTITY	sorted_unique
+11	WAR_PEACE_ACCEPTED	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+11	WAR_PEACE_ACCEPTED	2	site	0x58	0x101420	+0x34	sorted_unique
+11	WAR_PEACE_ACCEPTED	6	entity	0x80	0x104410	+0x2c, +0x30, SUPPORT_ENTITY	sorted_unique
+12	WAR_PEACE_REJECTED	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+12	WAR_PEACE_REJECTED	2	site	0x58	0x101420	+0x34	sorted_unique
+12	WAR_PEACE_REJECTED	6	entity	0x80	0x104410	+0x2c, +0x30, SUPPORT_ENTITY	sorted_unique
+13	DIPLOMAT_LOST	2	site	0x58	0x7edf0	+0x30	sorted_unique
+13	DIPLOMAT_LOST	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+14	AGREEMENTS_VOIDED	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+15	MERCHANT	2	site	0x58	0x7edf0	+0x30	sorted_unique
+15	MERCHANT	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+16	ARTIFACT_HIDDEN	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+16	ARTIFACT_HIDDEN	2	site	0x58	0x101420	+0x34	sorted_unique
+16	ARTIFACT_HIDDEN	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+17	ARTIFACT_POSSESSED	1	historical_figure	0x50	0x7e850	+0x30, REASON_HF(+0x40)	sorted_unique
+17	ARTIFACT_POSSESSED	2	site	0x58	0x101420	+0x34	sorted_unique
+17	ARTIFACT_POSSESSED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+17	ARTIFACT_POSSESSED	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+17	ARTIFACT_POSSESSED	6	entity	0x80	0x5ddcc0	REASON_ENTITY(+0x40)	sorted_unique
+17	ARTIFACT_POSSESSED	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+18	ARTIFACT_CREATED	1	historical_figure	0x50	0x7e850	+0x30, REASON_HF(+0x40)	sorted_unique
+18	ARTIFACT_CREATED	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+18	ARTIFACT_CREATED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+18	ARTIFACT_CREATED	6	entity	0x80	0x7e900	+0x34, REASON_ENTITY(+0x40)	sorted_unique
+19	ARTIFACT_LOST	2	site	0x58	0x101660	+0x2c	sorted_unique
+19	ARTIFACT_LOST	3	abstract_building	0x60	0xc4bfd0	SINGLE_PROFILE(+0x2c, +0x30)	unpaired_first_vector
+19	ARTIFACT_LOST	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+19	ARTIFACT_LOST	5	subregion	0x70	0x101420	+0x34	sorted_unique
+19	ARTIFACT_LOST	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+20	ARTIFACT_FOUND	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+20	ARTIFACT_FOUND	2	site	0x58	0x101420	+0x34	sorted_unique
+20	ARTIFACT_FOUND	3	abstract_building	0x60	0xc4c0b0	SINGLE_PROFILE(+0x34, +0x38)	unpaired_first_vector
+20	ARTIFACT_FOUND	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+20	ARTIFACT_FOUND	5	subregion	0x70	0x105d80	+0x3c	sorted_unique
+20	ARTIFACT_FOUND	7	feature_layer	0x78	0x105da0	+0x40	sorted_unique
+21	ARTIFACT_RECOVERED	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+21	ARTIFACT_RECOVERED	2	site	0x58	0x101420	+0x34	sorted_unique
+21	ARTIFACT_RECOVERED	3	abstract_building	0x60	0x102df0	PAIR(+0x34, +0x38)	unique_pair
+21	ARTIFACT_RECOVERED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+21	ARTIFACT_RECOVERED	5	subregion	0x70	0x105d80	+0x3c	sorted_unique
+21	ARTIFACT_RECOVERED	7	feature_layer	0x78	0x105da0	+0x40	sorted_unique
+22	ARTIFACT_DROPPED	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+22	ARTIFACT_DROPPED	2	site	0x58	0x101420	+0x34	sorted_unique
+22	ARTIFACT_DROPPED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+23	RECLAIM_SITE	2	site	0x58	0x7edf0	+0x30	sorted_unique
+23	RECLAIM_SITE	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+24	HF_DESTROYED_SITE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+24	HF_DESTROYED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+24	HF_DESTROYED_SITE	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+25	SITE_DIED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+25	SITE_DIED	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+26	SITE_RETIRED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+26	SITE_RETIRED	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+27	ENTITY_CREATED	1	historical_figure	0x50	0x101420	+0x34	sorted_unique
+27	ENTITY_CREATED	2	site	0x58	0x101660	+0x2c	sorted_unique
+27	ENTITY_CREATED	3	abstract_building	0x60	0x5ddf80	PAIR(+0x2c, +0x30)	unique_pair
+27	ENTITY_CREATED	6	entity	0x80	0x7e570	+0x28	sorted_unique
+28	ENTITY_ACTION	2	site	0x58	0x101660	+0x2c	sorted_unique
+28	ENTITY_ACTION	3	abstract_building	0x60	0x5ddf80	PAIR(+0x2c, +0x30)	unique_pair
+28	ENTITY_ACTION	6	entity	0x80	0x7e570	+0x28	sorted_unique
+29	ENTITY_INCORPORATED	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+29	ENTITY_INCORPORATED	2	site	0x58	0x101420	+0x34	sorted_unique
+29	ENTITY_INCORPORATED	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+30	CREATED_BUILDING	1	historical_figure	0x50	0x7e8a0	+0x38	sorted_unique
+30	CREATED_BUILDING	2	site	0x58	0x7edf0	+0x30	sorted_unique
+30	CREATED_BUILDING	3	abstract_building	0x60	0x5dd550	PAIR(+0x30, +0x34)	unique_pair
+30	CREATED_BUILDING	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+31	REPLACED_BUILDING	2	site	0x58	0x7edf0	+0x30	sorted_unique
+31	REPLACED_BUILDING	3	abstract_building	0x60	0x9101f0	PAIR(+0x30, +0x34), PAIR(+0x30, +0x38)	unique_pair
+31	REPLACED_BUILDING	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+32	ADD_HF_SITE_LINK	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+32	ADD_HF_SITE_LINK	2	site	0x58	0x7e570	+0x28	sorted_unique
+32	ADD_HF_SITE_LINK	3	abstract_building	0x60	0x5de560	PAIR(+0x28, +0x2c)	unique_pair
+32	ADD_HF_SITE_LINK	6	entity	0x80	0x101420	+0x34	sorted_unique
+33	REMOVE_HF_SITE_LINK	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+33	REMOVE_HF_SITE_LINK	2	site	0x58	0x7e570	+0x28	sorted_unique
+33	REMOVE_HF_SITE_LINK	3	abstract_building	0x60	0x5de560	PAIR(+0x28, +0x2c)	unique_pair
+33	REMOVE_HF_SITE_LINK	6	entity	0x80	0x101420	+0x34	sorted_unique
+34	ADD_HF_HF_LINK	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+35	REMOVE_HF_HF_LINK	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+36	ENTITY_RAZED_BUILDING	2	site	0x58	0x101660	+0x2c	sorted_unique
+36	ENTITY_RAZED_BUILDING	3	abstract_building	0x60	0x5ddf80	PAIR(+0x2c, +0x30)	unique_pair
+36	ENTITY_RAZED_BUILDING	6	entity	0x80	0x7e570	+0x28	sorted_unique
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT	2	site	0x58	0x7edf0	+0x30	sorted_unique
+37	MASTERPIECE_CREATED_ARCH_CONSTRUCT	6	entity	0x80	0x101660	+0x2c	sorted_unique
+38	MASTERPIECE_CREATED_ITEM	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+38	MASTERPIECE_CREATED_ITEM	2	site	0x58	0x7edf0	+0x30	sorted_unique
+38	MASTERPIECE_CREATED_ITEM	6	entity	0x80	0x101660	+0x2c	sorted_unique
+39	MASTERPIECE_CREATED_DYE_ITEM	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+39	MASTERPIECE_CREATED_DYE_ITEM	2	site	0x58	0x7edf0	+0x30	sorted_unique
+39	MASTERPIECE_CREATED_DYE_ITEM	6	entity	0x80	0x101660	+0x2c	sorted_unique
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT	2	site	0x58	0x7edf0	+0x30	sorted_unique
+40	MASTERPIECE_CREATED_ITEM_IMPROVEMENT	6	entity	0x80	0x101660	+0x2c	sorted_unique
+41	MASTERPIECE_CREATED_FOOD	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+41	MASTERPIECE_CREATED_FOOD	2	site	0x58	0x7edf0	+0x30	sorted_unique
+41	MASTERPIECE_CREATED_FOOD	6	entity	0x80	0x101660	+0x2c	sorted_unique
+42	MASTERPIECE_CREATED_ENGRAVING	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+42	MASTERPIECE_CREATED_ENGRAVING	2	site	0x58	0x7edf0	+0x30	sorted_unique
+42	MASTERPIECE_CREATED_ENGRAVING	6	entity	0x80	0x101660	+0x2c	sorted_unique
+43	MASTERPIECE_LOST	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+43	MASTERPIECE_LOST	2	site	0x58	0x7edf0	+0x30	sorted_unique
+44	CHANGE_HF_STATE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+44	CHANGE_HF_STATE	2	site	0x58	0x101420	+0x34	sorted_unique
+44	CHANGE_HF_STATE	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+44	CHANGE_HF_STATE	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+45	CHANGE_HF_JOB	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+45	CHANGE_HF_JOB	2	site	0x58	0x7edf0	+0x30	sorted_unique
+45	CHANGE_HF_JOB	5	subregion	0x70	0x101420	+0x34	sorted_unique
+45	CHANGE_HF_JOB	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+46	WAR_FIELD_BATTLE	1	historical_figure	0x50	0x290710	+0x3c, +0x40	sorted_unique
+46	WAR_FIELD_BATTLE	5	subregion	0x70	0x7edf0	+0x30	sorted_unique
+46	WAR_FIELD_BATTLE	6	entity	0x80	0x290690	+0x28, +0x2c, +0x44, +0x48	sorted_unique
+46	WAR_FIELD_BATTLE	7	feature_layer	0x78	0x101420	+0x34	sorted_unique
+47	WAR_PLUNDERED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+47	WAR_PLUNDERED_SITE	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+48	WAR_SITE_NEW_LEADER	1	historical_figure	0x50	0x290b80	+0x40[]	sorted_unique
+48	WAR_SITE_NEW_LEADER	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+48	WAR_SITE_NEW_LEADER	6	entity	0x80	0x102470	+0x28, +0x2c, +0x30, +0x34	sorted_unique
+49	WAR_SITE_TRIBUTE_FORCED	2	site	0x58	0x101420	+0x34	sorted_unique
+49	WAR_SITE_TRIBUTE_FORCED	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+50	WAR_SITE_TAKEN_OVER	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+50	WAR_SITE_TAKEN_OVER	6	entity	0x80	0x102470	+0x28, +0x2c, +0x30, +0x34	sorted_unique
+51	BODY_ABUSED	1	historical_figure	0x50	0x104d60	+0x28[], +0x48	sorted_unique
+51	BODY_ABUSED	2	site	0x58	0x104e20	+0x4c	sorted_unique
+51	BODY_ABUSED	5	subregion	0x70	0x103b50	+0x50	sorted_unique
+51	BODY_ABUSED	6	entity	0x80	0x104e40	+0x40, +0x44	sorted_unique
+51	BODY_ABUSED	7	feature_layer	0x78	0x103b70	+0x54	sorted_unique
+52	HIST_FIGURE_ABDUCTED	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+52	HIST_FIGURE_ABDUCTED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+52	HIST_FIGURE_ABDUCTED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+52	HIST_FIGURE_ABDUCTED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+53	ITEM_STOLEN	1	historical_figure	0x50	0x105550	+0x3c, REASON_HF(+0x58)	sorted_unique
+53	ITEM_STOLEN	2	site	0x58	0x1055a0	+0x40, +0x54	sorted_unique
+53	ITEM_STOLEN	3	abstract_building	0x60	0x1055e0	PAIR(+0x40, +0x44)	unique_pair
+53	ITEM_STOLEN	4	artifact	0x68	0xbe3b00	ART(+0x34)	sorted_unique
+53	ITEM_STOLEN	5	subregion	0x70	0x103ad0	+0x48	sorted_unique
+53	ITEM_STOLEN	6	entity	0x80	0x105670	REASON_ENTITY(+0x58)	sorted_unique
+53	ITEM_STOLEN	7	feature_layer	0x78	0x104e20	+0x4c	sorted_unique
+54	HF_RAZED_BUILDING	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+54	HF_RAZED_BUILDING	2	site	0x58	0x101660	+0x2c	sorted_unique
+54	HF_RAZED_BUILDING	3	abstract_building	0x60	0x5ddf80	PAIR(+0x2c, +0x30)	unique_pair
+55	CREATURE_DEVOURED	1	historical_figure	0x50	0xb68e40	+0x28, +0x34	sorted_unique
+55	CREATURE_DEVOURED	2	site	0x58	0x105d80	+0x3c	sorted_unique
+55	CREATURE_DEVOURED	5	subregion	0x70	0x105da0	+0x40	sorted_unique
+55	CREATURE_DEVOURED	6	entity	0x80	0x7e8a0	+0x38	sorted_unique
+55	CREATURE_DEVOURED	7	feature_layer	0x78	0x103af0	+0x44	sorted_unique
+56	HIST_FIGURE_WOUNDED	1	historical_figure	0x50	0x103060	+0x2c, +0x28	sorted_unique
+56	HIST_FIGURE_WOUNDED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+56	HIST_FIGURE_WOUNDED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+56	HIST_FIGURE_WOUNDED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT	1	historical_figure	0x50	0x1034a0	+0x28[], +0x40[]	sorted_unique
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT	2	site	0x58	0x1035b0	+0x58	sorted_unique
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT	5	subregion	0x70	0x1035d0	+0x5c	sorted_unique
+57	HIST_FIGURE_SIMPLE_BATTLE_EVENT	7	feature_layer	0x78	0x1035f0	+0x60	sorted_unique
+58	CREATED_WORLD_CONSTRUCTION	2	site	0x58	0x101b90	+0x38, +0x3c	sorted_unique
+58	CREATED_WORLD_CONSTRUCTION	6	entity	0x80	0x7eda0	+0x28, +0x2c	sorted_unique
+59	HIST_FIGURE_REUNION	1	historical_figure	0x50	0xb69330	+0x28[], +0x40[], +0x58	sorted_unique
+59	HIST_FIGURE_REUNION	2	site	0x58	0x1035d0	+0x5c	sorted_unique
+59	HIST_FIGURE_REUNION	5	subregion	0x70	0x1035f0	+0x60	sorted_unique
+59	HIST_FIGURE_REUNION	7	feature_layer	0x78	0xb69460	+0x64	sorted_unique
+60	HIST_FIGURE_REACH_SUMMIT	1	historical_figure	0x50	0x103a40	+0x28[]	sorted_unique
+60	HIST_FIGURE_REACH_SUMMIT	5	subregion	0x70	0x105da0	+0x40	sorted_unique
+60	HIST_FIGURE_REACH_SUMMIT	7	feature_layer	0x78	0x103af0	+0x44	sorted_unique
+61	HIST_FIGURE_TRAVEL	1	historical_figure	0x50	0x103a40	+0x28[]	sorted_unique
+61	HIST_FIGURE_TRAVEL	2	site	0x58	0x105da0	+0x40	sorted_unique
+61	HIST_FIGURE_TRAVEL	5	subregion	0x70	0x103af0	+0x44	sorted_unique
+61	HIST_FIGURE_TRAVEL	7	feature_layer	0x78	0x103ad0	+0x48	sorted_unique
+62	HIST_FIGURE_NEW_PET	1	historical_figure	0x50	0x103a40	+0x28[]	sorted_unique
+62	HIST_FIGURE_NEW_PET	2	site	0x58	0x1035b0	+0x58	sorted_unique
+62	HIST_FIGURE_NEW_PET	5	subregion	0x70	0x1035d0	+0x5c	sorted_unique
+62	HIST_FIGURE_NEW_PET	7	feature_layer	0x78	0x1035f0	+0x60	sorted_unique
+63	ASSUME_IDENTITY	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+63	ASSUME_IDENTITY	6	entity	0x80	0x7edf0	+0x30	sorted_unique
+64	CREATE_ENTITY_POSITION	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+64	CREATE_ENTITY_POSITION	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+65	CHANGE_CREATURE_TYPE	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+66	HIST_FIGURE_REVIVED	1	historical_figure	0x50	0x5dd6c0	+0x28, +0x40	sorted_unique
+66	HIST_FIGURE_REVIVED	2	site	0x58	0x101660	+0x2c	sorted_unique
+66	HIST_FIGURE_REVIVED	5	subregion	0x70	0x7edf0	+0x30	sorted_unique
+66	HIST_FIGURE_REVIVED	7	feature_layer	0x78	0x101420	+0x34	sorted_unique
+67	HF_LEARNS_SECRET	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+67	HF_LEARNS_SECRET	4	artifact	0x68	0x7edf0	+0x30	sorted_unique
+68	CHANGE_HF_BODY_STATE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+68	CHANGE_HF_BODY_STATE	2	site	0x58	0x7edf0	+0x30	sorted_unique
+68	CHANGE_HF_BODY_STATE	3	abstract_building	0x60	0x5dd550	PAIR(+0x30, +0x34)	unique_pair
+68	CHANGE_HF_BODY_STATE	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+68	CHANGE_HF_BODY_STATE	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+69	HF_ACT_ON_BUILDING	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+69	HF_ACT_ON_BUILDING	2	site	0x58	0x7edf0	+0x30	sorted_unique
+69	HF_ACT_ON_BUILDING	3	abstract_building	0x60	0x5dd550	PAIR(+0x30, +0x34)	unique_pair
+70	HF_DOES_INTERACTION	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+70	HF_DOES_INTERACTION	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+70	HF_DOES_INTERACTION	5	subregion	0x70	0x105d80	+0x3c	sorted_unique
+70	HF_DOES_INTERACTION	7	feature_layer	0x78	0x105da0	+0x40	sorted_unique
+71	HF_CONFRONTED	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+71	HF_CONFRONTED	2	site	0x58	0x103ad0	+0x48	sorted_unique
+71	HF_CONFRONTED	5	subregion	0x70	0x104e20	+0x4c	sorted_unique
+71	HF_CONFRONTED	7	feature_layer	0x78	0x103b50	+0x50	sorted_unique
+72	ENTITY_LAW	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+72	ENTITY_LAW	6	entity	0x80	0x7e570	+0x28	sorted_unique
+73	HF_GAINS_SECRET_GOAL	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+74	ARTIFACT_STORED	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+74	ARTIFACT_STORED	2	site	0x58	0x101420	+0x34	sorted_unique
+74	ARTIFACT_STORED	3	abstract_building	0x60	0x102df0	PAIR(+0x34, +0x38)	unique_pair
+74	ARTIFACT_STORED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+75	AGREEMENT_FORMED	1	historical_figure	0x50	0xc33bd0	AGREEMENT_HF(+0x28), SUPPORT_HF	sorted_unique
+75	AGREEMENT_FORMED	2	site	0x58	0xc33cd0	AGREEMENT_SITE(+0x28)	sorted_unique
+75	AGREEMENT_FORMED	4	artifact	0x68	0xc33db0	AGREEMENT_ARTIFACT(+0x28)	sorted_unique
+75	AGREEMENT_FORMED	6	entity	0x80	0xc33e90	AGREEMENT_ENTITY(+0x28), SUPPORT_ENTITY	sorted_unique
+76	SITE_DISPUTE	2	site	0x58	0x910c20	+0x34, +0x38	sorted_unique
+76	SITE_DISPUTE	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+77	AGREEMENT_CONCLUDED	1	historical_figure	0x50	0xc343e0	AGREEMENT_HF(+0x28)	sorted_unique
+77	AGREEMENT_CONCLUDED	2	site	0x58	0xc33cd0	AGREEMENT_SITE(+0x28)	sorted_unique
+77	AGREEMENT_CONCLUDED	4	artifact	0x68	0xc33db0	AGREEMENT_ARTIFACT(+0x28)	sorted_unique
+77	AGREEMENT_CONCLUDED	6	entity	0x80	0xc344c0	AGREEMENT_ENTITY(+0x28)	sorted_unique
+78	INSURRECTION_STARTED	2	site	0x58	0x101660	+0x2c	sorted_unique
+78	INSURRECTION_STARTED	6	entity	0x80	0x7e570	+0x28	sorted_unique
+79	INSURRECTION_ENDED	2	site	0x58	0x101660	+0x2c	sorted_unique
+79	INSURRECTION_ENDED	6	entity	0x80	0x7e570	+0x28	sorted_unique
+80	HF_ATTACKED_SITE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+80	HF_ATTACKED_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+80	HF_ATTACKED_SITE	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+81	PERFORMANCE	2	site	0x58	0x101420	+0x34	sorted_unique
+81	PERFORMANCE	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+81	PERFORMANCE	6	entity	0x80	0x7e570	+0x28	sorted_unique
+81	PERFORMANCE	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+82	COMPETITION	1	historical_figure	0x50	0xb6c280	+0x40[], +0x58[]	sorted_unique
+82	COMPETITION	2	site	0x58	0x101420	+0x34	sorted_unique
+82	COMPETITION	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+82	COMPETITION	6	entity	0x80	0x7e570	+0x28	sorted_unique
+82	COMPETITION	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+83	PROCESSION	2	site	0x58	0x101420	+0x34	sorted_unique
+83	PROCESSION	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+83	PROCESSION	6	entity	0x80	0x7e570	+0x28	sorted_unique
+83	PROCESSION	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+84	CEREMONY	2	site	0x58	0x101420	+0x34	sorted_unique
+84	CEREMONY	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+84	CEREMONY	6	entity	0x80	0x7e570	+0x28	sorted_unique
+84	CEREMONY	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+85	KNOWLEDGE_DISCOVERED	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+86	ARTIFACT_TRANSFORMED	1	historical_figure	0x50	0x104e20	+0x4c	sorted_unique
+86	ARTIFACT_TRANSFORMED	2	site	0x58	0x103b50	+0x50	sorted_unique
+86	ARTIFACT_TRANSFORMED	4	artifact	0x68	0xb6af70	+0x28, +0x30[]	sorted_unique
+87	ARTIFACT_DESTROYED	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+87	ARTIFACT_DESTROYED	2	site	0x58	0x101660	+0x2c	sorted_unique
+87	ARTIFACT_DESTROYED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+87	ARTIFACT_DESTROYED	6	entity	0x80	0x101420	+0x34	sorted_unique
+88	HF_RELATIONSHIP_DENIED	1	historical_figure	0x50	0xb6a350	+0x28, +0x2c, +0x38 if +0x34 in {40,49,50,51,69,70}	sorted_unique
+88	HF_RELATIONSHIP_DENIED	2	site	0x58	0x105d80	+0x3c	sorted_unique
+88	HF_RELATIONSHIP_DENIED	5	subregion	0x70	0x105da0	+0x40	sorted_unique
+88	HF_RELATIONSHIP_DENIED	6	entity	0x80	0xb6a460	+0x38 if +0x34=77	sorted_unique
+88	HF_RELATIONSHIP_DENIED	7	feature_layer	0x78	0x103af0	+0x44	sorted_unique
+89	REGIONPOP_INCORPORATED_INTO_ENTITY	2	site	0x58	0x105d80	+0x3c	sorted_unique
+89	REGIONPOP_INCORPORATED_INTO_ENTITY	5	subregion	0x70	0x7edf0	+0x30	sorted_unique
+89	REGIONPOP_INCORPORATED_INTO_ENTITY	6	entity	0x80	0x7e8a0	+0x38	sorted_unique
+89	REGIONPOP_INCORPORATED_INTO_ENTITY	7	feature_layer	0x78	0x101420	+0x34	sorted_unique
+90	POETIC_FORM_CREATED	1	historical_figure	0x50	0x911500	+0x28, REASON_HF(+0x3c)	sorted_unique
+90	POETIC_FORM_CREATED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+90	POETIC_FORM_CREATED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+90	POETIC_FORM_CREATED	6	entity	0x80	0x911590	REASON_ENTITY(+0x3c)	sorted_unique
+90	POETIC_FORM_CREATED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+91	MUSICAL_FORM_CREATED	1	historical_figure	0x50	0x911500	+0x28, REASON_HF(+0x3c)	sorted_unique
+91	MUSICAL_FORM_CREATED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+91	MUSICAL_FORM_CREATED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+91	MUSICAL_FORM_CREATED	6	entity	0x80	0x911590	REASON_ENTITY(+0x3c)	sorted_unique
+91	MUSICAL_FORM_CREATED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+92	DANCE_FORM_CREATED	1	historical_figure	0x50	0x911500	+0x28, REASON_HF(+0x3c)	sorted_unique
+92	DANCE_FORM_CREATED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+92	DANCE_FORM_CREATED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+92	DANCE_FORM_CREATED	6	entity	0x80	0x911590	REASON_ENTITY(+0x3c)	sorted_unique
+92	DANCE_FORM_CREATED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+93	WRITTEN_CONTENT_COMPOSED	1	historical_figure	0x50	0x911500	+0x28, REASON_HF(+0x3c)	sorted_unique
+93	WRITTEN_CONTENT_COMPOSED	2	site	0x58	0x7edf0	+0x30	sorted_unique
+93	WRITTEN_CONTENT_COMPOSED	5	subregion	0x70	0x101420	+0x34	sorted_unique
+93	WRITTEN_CONTENT_COMPOSED	6	entity	0x80	0x911590	REASON_ENTITY(+0x3c)	sorted_unique
+93	WRITTEN_CONTENT_COMPOSED	7	feature_layer	0x78	0x7e8a0	+0x38	sorted_unique
+94	CHANGE_HF_MOOD	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+94	CHANGE_HF_MOOD	2	site	0x58	0x101420	+0x34	sorted_unique
+94	CHANGE_HF_MOOD	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+94	CHANGE_HF_MOOD	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+95	ARTIFACT_CLAIM_FORMED	1	historical_figure	0x50	0x2aabd0	+0x2c, REASON_HF(+0x3c)	sorted_unique
+95	ARTIFACT_CLAIM_FORMED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+95	ARTIFACT_CLAIM_FORMED	6	entity	0x80	0x2aac20	+0x30, REASON_ENTITY(+0x3c)	sorted_unique
+96	ARTIFACT_GIVEN	1	historical_figure	0x50	0x106120	+0x2c, +0x34, REASON_HF(+0x3c)	sorted_unique
+96	ARTIFACT_GIVEN	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+96	ARTIFACT_GIVEN	6	entity	0x80	0x106180	+0x30, +0x38, REASON_ENTITY(+0x3c)	sorted_unique
+97	HF_ACT_ON_ARTIFACT	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+97	HF_ACT_ON_ARTIFACT	2	site	0x58	0x101420	+0x34	sorted_unique
+97	HF_ACT_ON_ARTIFACT	3	abstract_building	0x60	0x102df0	PAIR(+0x34, +0x38)	unique_pair
+97	HF_ACT_ON_ARTIFACT	4	artifact	0x68	0x101660	+0x2c	sorted_unique
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	2	site	0x58	0x101420	+0x34	sorted_unique
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	5	subregion	0x70	0x7e8a0	+0x38	sorted_unique
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	6	entity	0x80	0x7e570	+0x28	sorted_unique
+98	HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	7	feature_layer	0x78	0x105d80	+0x3c	sorted_unique
+99	HFS_FORMED_REPUTATION_RELATIONSHIP	1	historical_figure	0x50	0x5ddb60	+0x28, +0x30	sorted_unique
+99	HFS_FORMED_REPUTATION_RELATIONSHIP	2	site	0x58	0x105da0	+0x40	sorted_unique
+99	HFS_FORMED_REPUTATION_RELATIONSHIP	5	subregion	0x70	0x103af0	+0x44	sorted_unique
+99	HFS_FORMED_REPUTATION_RELATIONSHIP	7	feature_layer	0x78	0x103ad0	+0x48	sorted_unique
+100	ARTIFACT_COPIED	2	site	0x58	0x910c20	+0x34, +0x38	sorted_unique
+100	ARTIFACT_COPIED	3	abstract_building	0x60	0x911130	PAIR(+0x34, +0x3c), PAIR(+0x38, +0x40)	unique_pair
+100	ARTIFACT_COPIED	4	artifact	0x68	0x7e570	+0x28	sorted_unique
+100	ARTIFACT_COPIED	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+101	SNEAK_INTO_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+101	SNEAK_INTO_SITE	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+102	SPOTTED_LEAVING_SITE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+102	SPOTTED_LEAVING_SITE	2	site	0x58	0x101420	+0x34	sorted_unique
+102	SPOTTED_LEAVING_SITE	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+103	ENTITY_SEARCHED_SITE	2	site	0x58	0x101660	+0x2c	sorted_unique
+103	ENTITY_SEARCHED_SITE	6	entity	0x80	0x7e570	+0x28	sorted_unique
+104	HF_FREED	1	historical_figure	0x50	0x102730	+0x2c!, +0x40[]	sorted_unique
+104	HF_FREED	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+104	HF_FREED	6	entity	0x80	0x1027d0	+0x28, +0x30, +0x34	sorted_unique
+105	HIST_FIGURE_SIMPLE_ACTION	1	historical_figure	0x50	0x103a40	+0x28[]	sorted_unique
+105	HIST_FIGURE_SIMPLE_ACTION	2	site	0x58	0x103ad0	+0x48	sorted_unique
+105	HIST_FIGURE_SIMPLE_ACTION	3	abstract_building	0x60	0x103b10	PAIR(+0x48, +0x4c)	unique_pair
+105	HIST_FIGURE_SIMPLE_ACTION	5	subregion	0x70	0x103b50	+0x50	sorted_unique
+105	HIST_FIGURE_SIMPLE_ACTION	6	entity	0x80	0x103af0	+0x44	sorted_unique
+105	HIST_FIGURE_SIMPLE_ACTION	7	feature_layer	0x78	0x103b70	+0x54	sorted_unique
+106	ENTITY_RAMPAGED_IN_SITE	2	site	0x58	0x101660	+0x2c	sorted_unique
+106	ENTITY_RAMPAGED_IN_SITE	6	entity	0x80	0x7e570	+0x28	sorted_unique
+107	ENTITY_FLED_SITE	2	site	0x58	0x101660	+0x2c	sorted_unique
+107	ENTITY_FLED_SITE	6	entity	0x80	0x7e570	+0x28	sorted_unique
+108	TACTICAL_SITUATION	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+108	TACTICAL_SITUATION	2	site	0x58	0x105d80	+0x3c	sorted_unique
+108	TACTICAL_SITUATION	3	abstract_building	0x60	0x106570	PAIR(+0x3c, +0x40)	unique_pair
+108	TACTICAL_SITUATION	5	subregion	0x70	0x103af0	+0x44	sorted_unique
+108	TACTICAL_SITUATION	7	feature_layer	0x78	0x103ad0	+0x48	sorted_unique
+109	SQUAD_VS_SQUAD	1	historical_figure	0x50	0x106610	+0x30[], +0x68[]	sorted_unique
+109	SQUAD_VS_SQUAD	2	site	0x58	0x106720	+0x98	sorted_unique
+109	SQUAD_VS_SQUAD	3	abstract_building	0x60	0x106740	PAIR(+0x98, +0x9c)	unique_pair
+109	SQUAD_VS_SQUAD	5	subregion	0x70	0x106790	+0xa0	sorted_unique
+109	SQUAD_VS_SQUAD	7	feature_layer	0x78	0x1067b0	+0xa4	sorted_unique
+110	SITE_SURRENDERED	2	site	0x58	0x101420	+0x34	sorted_unique
+110	SITE_SURRENDERED	6	entity	0x80	0x101440	+0x28, +0x2c, +0x30	sorted_unique
+111	ENTITY_EXPELS_HF	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+111	ENTITY_EXPELS_HF	2	site	0x58	0x7edf0	+0x30	sorted_unique
+111	ENTITY_EXPELS_HF	6	entity	0x80	0x7e570	+0x28	sorted_unique
+112	TRADE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+112	TRADE	2	site	0x58	0x910df0	+0x30, +0x34	sorted_unique
+112	TRADE	6	entity	0x80	0x101660	+0x2c	sorted_unique
+113	ADD_ENTITY_SITE_PROFILE_FLAG	2	site	0x58	0x101660	+0x2c	sorted_unique
+113	ADD_ENTITY_SITE_PROFILE_FLAG	6	entity	0x80	0x7e570	+0x28	sorted_unique
+114	GAMBLE	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+114	GAMBLE	2	site	0x58	0x101660	+0x2c	sorted_unique
+114	GAMBLE	3	abstract_building	0x60	0x5ddf80	PAIR(+0x2c, +0x30)	unique_pair
+115	ADD_HF_ENTITY_HONOR	1	historical_figure	0x50	0x101660	+0x2c	sorted_unique
+115	ADD_HF_ENTITY_HONOR	6	entity	0x80	0x7e570	+0x28	sorted_unique
+116	ENTITY_DISSOLVED	1	historical_figure	0x50	0x911990	REASON_HF(+0x2c)	sorted_unique
+116	ENTITY_DISSOLVED	6	entity	0x80	0x9119c0	+0x28, REASON_ENTITY(+0x2c)	sorted_unique
+117	ENTITY_EQUIPMENT_PURCHASE	1	historical_figure	0x50	0x911bd0	+0x30[]	sorted_unique
+117	ENTITY_EQUIPMENT_PURCHASE	6	entity	0x80	0x7e570	+0x28	sorted_unique
+118	MODIFIED_BUILDING	1	historical_figure	0x50	0x7edf0	+0x30	sorted_unique
+118	MODIFIED_BUILDING	2	site	0x58	0x7e570	+0x28	sorted_unique
+118	MODIFIED_BUILDING	3	abstract_building	0x60	0x5de560	PAIR(+0x28, +0x2c)	unique_pair
+119	BUILDING_PROFILE_ACQUIRED	1	historical_figure	0x50	0x5de6c0	+0x30, +0x3c	sorted_unique
+119	BUILDING_PROFILE_ACQUIRED	2	site	0x58	0x7e570	+0x28	sorted_unique
+119	BUILDING_PROFILE_ACQUIRED	3	abstract_building	0x60	0xc4c190	PAIR_PROFILE(+0x28, +0x2c)	unique_pair
+119	BUILDING_PROFILE_ACQUIRED	6	entity	0x80	0x5de710	+0x34, +0x40	sorted_unique
+120	HF_PREACH	1	historical_figure	0x50	0x7e570	+0x28	sorted_unique
+120	HF_PREACH	2	site	0x58	0x101660	+0x2c	sorted_unique
+120	HF_PREACH	6	entity	0x80	0x911ef0	(+0x34!, +0x38!) if i16(+0x30) in {11,12}	sorted_unique
+121	ENTITY_PERSECUTED	1	historical_figure	0x50	0x912110	+0x28, +0x38[], +0x70[]	sorted_unique
+121	ENTITY_PERSECUTED	2	site	0x58	0x101420	+0x34	sorted_unique
+121	ENTITY_PERSECUTED	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+122	ENTITY_BREACH_FEATURE_LAYER	2	site	0x58	0x7e570	+0x28	sorted_unique
+122	ENTITY_BREACH_FEATURE_LAYER	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+122	ENTITY_BREACH_FEATURE_LAYER	7	feature_layer	0x78	0x101420	+0x34	sorted_unique
+123	ENTITY_ALLIANCE_FORMED	1	historical_figure	0x50	0x104060	SUPPORT_HF	sorted_unique
+123	ENTITY_ALLIANCE_FORMED	6	entity	0x80	0x106f70	+0x28, +0x30[], SUPPORT_ENTITY	sorted_unique
+124	HF_RANSOMED	1	historical_figure	0x50	0x5de770	+0x28, +0x2c, +0x34	sorted_unique
+124	HF_RANSOMED	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+124	HF_RANSOMED	6	entity	0x80	0x7edf0	+0x30	sorted_unique
+125	HF_ENSLAVED	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+125	HF_ENSLAVED	2	site	0x58	0x101420	+0x34	sorted_unique
+125	HF_ENSLAVED	6	entity	0x80	0x7edf0	+0x30	sorted_unique
+126	SABOTAGE	1	historical_figure	0x50	0x7eda0	+0x28, +0x2c	sorted_unique
+126	SABOTAGE	2	site	0x58	0x101420	+0x34	sorted_unique
+126	SABOTAGE	6	entity	0x80	0x7edf0	+0x30	sorted_unique
+127	ENTITY_OVERTHROWN	1	historical_figure	0x50	0x5de920	+0x28, +0x2c, +0x30, +0x40[]	sorted_unique
+127	ENTITY_OVERTHROWN	2	site	0x58	0x1035b0	+0x58	sorted_unique
+127	ENTITY_OVERTHROWN	6	entity	0x80	0x101420	+0x34	sorted_unique
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	1	historical_figure	0x50	0x290f50	+0x28, +0x30, SUPPORT_HF	sorted_unique
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	2	site	0x58	0x105da0	+0x40	sorted_unique
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	5	subregion	0x70	0x103af0	+0x44	sorted_unique
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	6	entity	0x80	0x291000	SUPPORT_ENTITY	sorted_unique
+128	HFS_FORMED_INTRIGUE_RELATIONSHIP	7	feature_layer	0x78	0x103ad0	+0x48	sorted_unique
+129	FAILED_INTRIGUE_CORRUPTION	1	historical_figure	0x50	0x290f50	+0x28, +0x30, SUPPORT_HF	sorted_unique
+129	FAILED_INTRIGUE_CORRUPTION	2	site	0x58	0x7e8a0	+0x38	sorted_unique
+129	FAILED_INTRIGUE_CORRUPTION	5	subregion	0x70	0x105d80	+0x3c	sorted_unique
+129	FAILED_INTRIGUE_CORRUPTION	6	entity	0x80	0x291000	SUPPORT_ENTITY	sorted_unique
+129	FAILED_INTRIGUE_CORRUPTION	7	feature_layer	0x78	0x105da0	+0x40	sorted_unique
+130	HF_CONVICTED	1	historical_figure	0x50	0x479610	+0x28, +0x50, +0x34, +0x54, +0x58, +0x5c, +0x60, +0x64, +0x68, +0x38[]	sorted_unique
+130	HF_CONVICTED	6	entity	0x80	0x102b90	+0x2c, +0x30	sorted_unique
+131	FAILED_FRAME_ATTEMPT	1	historical_figure	0x50	0x5decd0	+0x28, +0x30, +0x34, +0x38	sorted_unique
+131	FAILED_FRAME_ATTEMPT	6	entity	0x80	0x101660	+0x2c	sorted_unique
+132	HF_INTERROGATED	1	historical_figure	0x50	0x5ded60	+0x28, +0x30, +0x38[]	sorted_unique
+132	HF_INTERROGATED	6	entity	0x80	0x101660	+0x2c	sorted_unique

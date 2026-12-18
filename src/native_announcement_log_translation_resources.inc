@@ -57,6 +57,7 @@ NativeAnnouncementLogTranslator Overlay::make_native_announcement_log_translator
     ANNOUNCEMENT_COPY_RESOURCE(adventure_prose_rules_);
     ANNOUNCEMENT_COPY_RESOURCE(legends_prose_rules_);
     ANNOUNCEMENT_COPY_RESOURCE(legends_book_rules_);
+    ANNOUNCEMENT_COPY_RESOURCE(book_titles_);
     ANNOUNCEMENT_COPY_RESOURCE(legends_event_anchors_);
     ANNOUNCEMENT_COPY_RESOURCE(legends_participant_rules_);
     ANNOUNCEMENT_COPY_RESOURCE(legends_identity_rules_);

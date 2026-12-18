@@ -134,7 +134,16 @@ static bool native_history_copy_bytes(uintptr_t address, void *destination, size
 template<typename T>
 static bool native_history_copy(uintptr_t address, T &value);
 static bool native_history_copy_string(uintptr_t address, std::string &value);
-static std::optional<std::string> native_book_title_ascii_original(std::string_view source);
+struct BookTitleContext {
+    int32_t work_id = -1, type = -1, id = -1, subid = -1, event_type = -1, kind = -1;
+    std::string title, provider = "unknown", label;
+    NativeHistoryName object_name;
+};
+static std::vector<BookTitleContext> native_book_title_contexts(
+    std::string_view source, int32_t work_id, bool ascii, int32_t type = -1);
+static void capitalize_native_history_original_name(std::string &value);
+static bool written_item_title_matches(std::string_view value, std::string_view expected_title);
+static std::string marked_written_item_title(std::string_view title, std::string_view source);
 static uintptr_t native_history_object_member(uintptr_t object, std::string_view type,
     std::string_view member, size_t width);
 static uintptr_t native_history_object_field(uintptr_t, std::string_view, size_t, size_t);
@@ -3919,6 +3928,7 @@ struct NativeKnowledgeDocument {
     std::vector<NativeKnowledgeBoxBoundary> box_boundaries;
     std::shared_ptr<const NativeHistoryDocument> story_event;
     int32_t performance_choice_type = -1;
+    int32_t performance_work_id = -1;
 };
 
 static void prepare_native_performance_story_document(const char *drawn_row);
@@ -3987,6 +3997,8 @@ static void clear_native_knowledge() {
 struct NativeKnowledgeLayout {
     std::string source;
     std::shared_ptr<const TranslationResult> translation_result;
+    int32_t opening_work_id = -1;
+    bool opens_with_work_title = false;
     uint64_t source_context = 0;
     uint64_t resource_revision = 0;
     bool reusable = true;
@@ -4120,6 +4132,8 @@ static std::string compact_translated_search_text(std::string_view text) {
 }
 
 #include "pinyin_search.inc"
+#include "book_title_catalog.inc"
+#include "book_title_patterns.inc"
 
 class Overlay {
 public:
@@ -4130,6 +4144,9 @@ public:
     bool native_announcement_log_viewport_complete();
     std::optional<std::string> native_announcement_log_capture_name_reference(
         const NativeAnnouncementLogReferenceRequest &request) const {
+        if (request.kind == NativeAnnouncementLogReferenceRequest::Kind::Book)
+            return resolve_book_title(request.source, 0, request.work_id, request.work_type,
+                request.book_ascii, request.known_book_only);
         if (request.kind == NativeAnnouncementLogReferenceRequest::Kind::Artifact)
             return translate_world_artifact_name(request.source);
         if (request.kind == NativeAnnouncementLogReferenceRequest::Kind::EntityId)
@@ -4518,6 +4535,7 @@ private:
     std::vector<int> adventure_prose_rules_;
     std::vector<int> legends_prose_rules_;
     std::vector<int> legends_book_rules_;
+    std::shared_ptr<const BookTitleCatalog> book_titles_;
     LiteralAnchorIndex legends_event_anchors_;
     std::vector<int> legends_participant_rules_;
     std::vector<int> legends_identity_rules_;
@@ -4732,7 +4750,8 @@ private:
     std::optional<std::string> translate_named_art_item(
         std::string_view source) const;
     std::optional<std::string> translate_written_item_caption(
-        std::string_view source, bool book_context = false, bool title_marks = false) const;
+        std::string_view source, bool book_context = false, bool title_marks = false,
+        int32_t work_id = -1, std::string_view expected_title = {}) const;
     std::optional<std::string> translate_fortress_item_caption(
         std::string_view source, bool relationship = false,
         bool building_material = false) const;
@@ -5996,7 +6015,8 @@ private:
     const std::vector<Match> &prepare_immediate_base_matches();
     const NativeKnowledgeLayout &prepare_native_knowledge_layout(
         const std::string &source, int width, bool personality = false,
-        bool health = false, bool thoughts = false, bool overview_footer = false) const;
+        bool health = false, bool thoughts = false, bool overview_footer = false,
+        int32_t opening_work_id = -1, bool opens_with_work_title = false) const;
     std::optional<std::string> translate_character_thought_paragraph(
         std::string_view source, std::vector<size_t> *origins = nullptr) const;
     TranslationResult translate_character_thought_paragraph_result(std::string_view source) const;
@@ -6165,7 +6185,7 @@ private:
         const unsigned char *raw) const;
     void rebuild_announcement_combat_rules();
     std::optional<std::string> translate_announcement_combat(std::string_view source,
-        std::string_view initial_scope = "sentence") const;
+        std::string_view initial_scope = "sentence", int32_t opening_work_id = -1) const;
     TranslationResult translate_announcement_combat_result(std::string_view source,
         std::string_view initial_scope = "sentence") const;
     std::optional<std::string> translate_announcement_music_passages(std::string_view source) const;
@@ -6254,9 +6274,17 @@ private:
     std::optional<std::string> translate_legends_event(std::string_view value,
         unsigned depth = 0, bool named_fallback = true) const;
     std::optional<std::string> translate_legends_nested(
-        const Rule &rule, std::string_view value, unsigned depth) const;
+        const Rule &rule, std::string_view value, unsigned depth, int32_t opening_work_id = -1) const;
     std::optional<std::string> translate_legends_book(
-        std::string_view value, unsigned depth = 0) const;
+        std::string_view value, unsigned depth = 0, int32_t work_id = -1,
+        int32_t type = -1, bool ascii = false) const;
+    std::optional<std::string> translate_known_book_title(
+        std::string_view value, bool ascii = false) const;
+    std::optional<std::string> resolve_book_title(std::string_view value, unsigned depth,
+        int32_t work_id, int32_t type, bool ascii, bool known_only) const;
+    std::optional<std::string> translate_book_record(
+        const BookTitleContext &record, unsigned depth) const;
+    bool has_book_title_frame(std::string_view value) const;
     std::optional<std::string> translate_legends_actor(
         std::string_view value, unsigned depth = 0, bool identity_context = false) const;
     std::optional<std::string> translate_legends_participant(
@@ -6272,6 +6300,8 @@ private:
     std::optional<LegendsWrittenHeading> resolve_legends_written_heading(
         std::string_view source) const;
     std::optional<std::string> translate_legends_artifact_identity(std::string_view value) const;
+    std::optional<std::string> translate_legends_catalog_title(
+        std::string_view source, bool written) const;
     std::optional<std::string> translate_legends_detail_heading(std::string_view value) const;
     bool append_legends_typed_list_matches(std::vector<std::string> &rows,
         const std::vector<std::string> &context, std::vector<Match> &matches,
@@ -6298,7 +6328,7 @@ private:
     std::optional<std::string> translate_poetic_form_description_uncached(
         std::string_view description) const;
     std::optional<std::string> translate_written_work_paragraph(
-        std::string_view paragraph, bool opens_with_work_title = false) const;
+        std::string_view paragraph, bool opens_with_work_title = false, int32_t opening_work_id = -1) const;
     std::optional<std::string> translate_activity_detail_paragraph(
         std::string_view paragraph, bool heading = false) const;
     void append_activity_detail_matches(std::vector<std::string> &rows,
@@ -7476,9 +7506,11 @@ bool Overlay::load_compositional_rules() {
             // English title grammar used by typed artifact prose. Require
             // real same-language roots; ordinary title-cased material labels
             // must not become phonetic names.
-            if (kind == "native_item_name")
+            if (kind == "native_item_name") {
+                if (auto title = translate_known_book_title(*native)) return title;
                 return translate_procedural_fragment(*native, false, false, {},
                     ProceduralFragmentContext::native_item_name);
+            }
             const auto complete = [](std::optional<std::string> target)
                     -> std::optional<std::string> {
                 // These callbacks resolve a complete typed field. Authored
@@ -7572,15 +7604,8 @@ bool Overlay::load_compositional_rules() {
                         "::activities::topic", lower(normalize_utterance(*native)))))
                     return target;
             }
-            if (kind == "book") {
-                if (auto title = complete(translate_creative_title(*native))) return title;
-                // The book narrator folds DF's accented title to ASCII in its
-                // body. Recover only an unambiguous actual work's full title;
-                // ordinary names keep their native spelling requirements.
-                if (const auto original = native_book_title_ascii_original(source))
-                    return complete(translate_creative_title(*original));
-                return std::nullopt;
-            }
+            if (kind == "book")
+                return complete(translate_legends_book(*native, 0, -1, -1, true));
             if (kind == "form") return complete(translate_creative_title(*native));
             if (auto target = complete(exact_literal_translation(*native))) return target;
             if (kind == "topic") {
@@ -8029,6 +8054,9 @@ bool Overlay::load_procedural_terms() {
         log_line("ERROR", "Cannot load tavern food head meanings");
     if (!load_library_name_terms())
         log_line("ERROR", "Cannot load library-name-terms.tsv");
+    auto titles = std::make_shared<BookTitleCatalog>();
+    titles->load();
+    book_titles_ = std::move(titles);
     if (!load_river_names())
         log_line("ERROR", "Cannot load river naming resources: " + river_names_.error());
     if (!volcano_names_.load(runtime::data_path()))
@@ -8991,9 +9019,9 @@ static bool is_character_knowledge_subject(std::string_view source) {
     return std::find(forms.begin(), forms.end(), folded) != forms.end();
 }
 
-static bool is_written_work_genre(std::string_view source) {
+static int32_t written_work_type(std::string_view source) {
     static constexpr auto kinds = std::to_array<std::string_view>({
-        "guide", "manual", "chronicle", "short story", "novel", "biography",
+        "manual", "guide", "chronicle", "short story", "novel", "biography",
         "autobiography", "poem", "play", "letter", "essay", "dialog",
         "musical composition", "choreography", "comparative biography",
         "biographical dictionary", "genealogy", "encyclopedia", "cultural history",
@@ -9001,7 +9029,12 @@ static bool is_written_work_genre(std::string_view source) {
         "dictionary", "star chart", "star catalogue", "atlas",
     });
     const std::string folded = lower(std::string(source));
-    return std::find(kinds.begin(), kinds.end(), folded) != kinds.end();
+    const auto found = std::find(kinds.begin(), kinds.end(), folded);
+    return found == kinds.end() ? -1 : static_cast<int32_t>(found - kinds.begin());
+}
+
+static bool is_written_work_genre(std::string_view source) {
+    return written_work_type(source) >= 0;
 }
 
 static bool is_character_knowledge_kind(std::string_view source) {
@@ -9335,6 +9368,15 @@ static std::optional<AmmunitionNameParts> split_ammunition_item_name(
     std::string_view source);
 static std::optional<std::string> translate_ammunition_item_name(
     std::string_view source);
+
+// Native random titles capitalize words. Avoid asking for a world lookup
+// on every ordinary lowercase material in a job, item or combat description.
+// Explicit works and copy/binding fields do not need this mixed-field hint.
+static bool possible_item_title(std::string_view value) {
+    return std::any_of(value.begin(), value.end(), [](unsigned char ch) {
+        return (ch >= 'A' && ch <= 'Z') || (ch >= 0x80 && is_cp437_latin_letter_byte(ch));
+    });
+}
 
 static bool generated_title_shape(std::string_view body) {
     if (body.ends_with("...")) body.remove_suffix(3);
@@ -14340,6 +14382,12 @@ std::optional<std::string> Overlay::translate_ui_message_capture(
         }
         if (const auto &units = suffixes.at(0)) return units;
     }
+    // Only complete, already stored titles can precede a whole UI literal.
+    // Preserve the original spaces before normalizing an action's prose.
+    if (!unit_label && possible_item_title(raw_source)) {
+        if (const auto book = translate_known_book_title(raw_source); complete(book))
+            return marked_written_item_title(*book, raw_source);
+    }
     target = exact_literal_translation(source);
     if (complete(target)) return target;
     std::string caption(source);
@@ -16469,6 +16517,8 @@ static std::optional<std::string_view> character_preference_likes_body(
 std::optional<std::string> Overlay::translate_creative_title(std::string_view raw) const {
     raw = trim_view(raw);
     if (raw.empty()) return std::nullopt;
+    // Resolve the stored spelling before any unrelated UI literal or name.
+    if (auto work = translate_known_book_title(raw)) return work;
     std::string title(raw);
     // 53.17 list and structure headings apply 546b30 after formatting.
     // Run the same initial-capital rule on embedded and standalone titles.
@@ -16775,6 +16825,8 @@ std::optional<std::string> Overlay::translate_character_preference_term(
             if (!source.starts_with(prefix) || source.size() <= prefix.size())
                 continue;
             const auto field = std::string_view(source).substr(prefix.size());
+            if (auto title = translate_known_book_title(field))
+                return "《" + *title + "》" + std::string(suffix);
             // In a preference list the following "and ..." may begin the
             // next preference. Keep the existing title boundary constraint.
             if (const auto parsed = translate_cultural_title(field)) {
@@ -17071,14 +17123,16 @@ Overlay::translate_character_preference_paragraph(
 // Chapter ordinals and their complete historical references share the scoped
 // work-sentence grammar used by written-item descriptions.
 std::optional<std::string> Overlay::translate_written_work_paragraph(
-        std::string_view raw_paragraph, bool opens_with_work_title) const {
+        std::string_view raw_paragraph, bool opens_with_work_title, int32_t opening_work_id) const {
     std::vector<size_t> origins;
-    const bool has_nickname = raw_paragraph.find('`') != std::string_view::npos;
-    const std::string source = normalize_utterance(raw_paragraph, has_nickname ? &origins : nullptr);
+    const bool preserve_spacing = raw_paragraph.find('`') != std::string_view::npos ||
+        raw_paragraph.find("  ") != std::string_view::npos;
+    const std::string source = normalize_utterance(raw_paragraph, preserve_spacing ? &origins : nullptr);
     if (!is_written_work_description(source)) return std::nullopt;
     const uint64_t source_context = native_identity_translation_context();
-    const std::string cache_key = std::to_string(source_context) +
-        (opens_with_work_title ? "T\x1f" : "\x1f") + (has_nickname ? std::string(raw_paragraph) : source);
+    const std::string cache_key = std::to_string(source_context) + ":" +
+        std::to_string(opening_work_id) + (opens_with_work_title ? "T\x1f" : "\x1f") +
+        (preserve_spacing ? std::string(raw_paragraph) : source);
     const auto cached = std::find_if(written_work_paragraph_cache_.begin(),
         written_work_paragraph_cache_.end(), [&](const auto &entry) {
             return entry.first == cache_key;
@@ -17125,7 +17179,7 @@ std::optional<std::string> Overlay::translate_written_work_paragraph(
                 const bool form_pronoun = form_example && sentence.starts_with(work_form_pronoun) &&
                     !(cursor == 0 && opens_with_work_title);
                 if (cursor == 0 && form_example && !form_pronoun) {
-                    target = translate_announcement_combat(original, "work-form-opening");
+                    target = translate_announcement_combat(original, "work-form-opening", opening_work_id);
                 } else if (written_work_content_sentence_start(sentence)) {
                     // general_ref +0x90 can supply lists, events, art forms
                     // or empty fields. Resolve it before generic name rules.
@@ -17135,7 +17189,7 @@ std::optional<std::string> Overlay::translate_written_work_paragraph(
                         const Rule &rule = rules_[static_cast<size_t>(index)];
                         if (!rule.source.ends_with('.')) continue;
                         if (form_pronoun != rule.source.starts_with(work_form_pronoun)) continue;
-                        target = translate_legends_nested(rule, original, 0);
+                        target = translate_legends_nested(rule, original, 0, cursor == 0 ? opening_work_id : -1);
                         if (target) break;
                     }
                     if (!target) target = translate_announcement_combat(original, "work-sentence");
@@ -17239,7 +17293,7 @@ static TranslationResult cache_native_display_translation(Cache &cache, size_t &
 
 const NativeKnowledgeLayout &Overlay::prepare_native_knowledge_layout(
         const std::string &source, int width, bool personality, bool health, bool thoughts,
-        bool overview_footer) const {
+        bool overview_footer, int32_t opening_work_id, bool opens_with_work_title) const {
     // Documents share the native UI size with buttons, labels and popups.
     // Grow the line box around the ink; never resize the font to fit a page.
     const int nominal_font_pixels = unified_font_pixels();
@@ -17257,6 +17311,8 @@ const NativeKnowledgeLayout &Overlay::prepare_native_knowledge_layout(
                 layout.width == width && layout.personality == personality &&
                 layout.health == health && layout.thoughts == thoughts &&
                 layout.overview_footer == overview_footer &&
+                layout.opening_work_id == opening_work_id &&
+                layout.opens_with_work_title == opens_with_work_title &&
                 layout.tile_x == gps_->tile_pixel_x && layout.tile_y == gps_->tile_pixel_y &&
                 layout.padding == config_.horizontal_padding &&
                 layout.nominal_font_pixels == nominal_font_pixels && layout.source == source;
@@ -17276,6 +17332,8 @@ const NativeKnowledgeLayout &Overlay::prepare_native_knowledge_layout(
         next.health = health;
         next.thoughts = thoughts;
         next.overview_footer = overview_footer;
+        next.opening_work_id = opening_work_id;
+        next.opens_with_work_title = opens_with_work_title;
         next.tile_x = gps_->tile_pixel_x;
         next.tile_y = gps_->tile_pixel_y;
         next.padding = config_.horizontal_padding;
@@ -17585,15 +17643,30 @@ const NativeKnowledgeLayout &Overlay::prepare_native_knowledge_layout(
                 // falls back only to the native [B] chapter boundaries.
                 // A work can mention a poetic form through general_ref;
                 // only the form's own rule clauses establish this document.
+                // A selected recitation puts the bound work before [B].
+                // Keep all of the form's own subsequent chapters together.
+                size_t first_chapter = 0, source_offset = 0;
+                if (opening_work_id >= 0 && paragraphs.size() > 1) {
+                    const auto &opening = paragraphs.front();
+                    if (auto target = translate_written_work_paragraph(
+                            opening, opens_with_work_title, opening_work_id)) {
+                        targets.push_back(*target);
+                        document_result->append(TranslationResult::translated(
+                            opening, *target, "written work"));
+                        source_offset = opening.size() + 1;
+                        first_chapter = 1;
+                    }
+                }
                 std::string chapters;
-                for (const auto &part : paragraphs) {
+                for (size_t chapter = first_chapter; chapter < paragraphs.size(); ++chapter) {
                     if (!chapters.empty()) chapters += "[B]";
-                    chapters += part;
+                    chapters += paragraphs[chapter];
                 }
                 auto translated = translate_poetic_form_description_result(chapters);
-                if (!translated.usable()) translated = preserve_native_translation(whole, "poetry");
+                if (!translated.usable()) translated = preserve_native_translation(
+                    whole.substr(source_offset), "poetry");
                 targets.push_back(translated.target);
-                document_result->append(translated);
+                document_result->append(translated, source_offset);
             } else {
                 TranslationWorkScope work;
                 size_t source_offset = 0;
@@ -17604,7 +17677,9 @@ const NativeKnowledgeLayout &Overlay::prepare_native_knowledge_layout(
                     try {
                         if (music_document)
                             translated = translate_musical_form_paragraph_result(part);
-                        else if (auto target = translate_written_work_paragraph(part))
+                        else if (auto target = translate_written_work_paragraph(part,
+                                source_offset == 0 && opens_with_work_title,
+                                source_offset == 0 ? opening_work_id : -1))
                             translated = TranslationResult::translated(part, *target, "written work");
                         if (!translated.usable()) {
                             auto dance = translate_dance_form_paragraph_result(part, false);
@@ -18234,7 +18309,9 @@ std::vector<Match> Overlay::resolve_native_knowledge_matches(
     }
     const auto &layout = prepare_native_knowledge_layout(
         *layout_source, width, document.personality, document.health, document.thoughts,
-        document.overview_footer);
+        document.overview_footer, document.performance_work_id,
+        document.performance_choice_type == 14 || document.performance_choice_type == 16 ||
+        document.performance_choice_type == 19);
     if (layout.lines.empty()) return result;
 
     int display_height = height;
@@ -28874,12 +28951,13 @@ bool Overlay::prepare_immediate_row(bool top_layer, int y) {
                             static_cast<int32_t>(item.flags2),
                             static_cast<int32_t>(item.left),
                             static_cast<int32_t>(item.right),
+                            static_cast<int32_t>(item.book_title), item.work_id,
                             static_cast<int32_t>(item.semantic_name),
                             static_cast<int32_t>(item.typed_identity)}) {
                         hash ^= static_cast<uint32_t>(value);
                         hash *= 1099511628211ULL;
                     }
-                    for (const auto *part : {&item.source, &item.raw_name,
+                    for (const auto *part : {&item.source, &item.expected_title, &item.raw_name,
                             &item.definition_id, &item.raw_adjective, &item.size_adjective, &item.material_id, &item.material_prefix,
                             &item.material_state}) {
                         for (const unsigned char ch : *part) {

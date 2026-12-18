@@ -1,0 +1,174 @@
+set	index	template	slots_in_text_order	no_reference_intermediate	nominal	weight_of_2pow32	source	line
+BOOK_INSTRUCTION	0	[NAME]	NAME	[NOUN]	1/155	27709470	text_book_instruction.txt	7
+BOOK_INSTRUCTION	1	A Course on [NAME]	NAME	A Course on [NOUN]	1/155	27709468	text_book_instruction.txt	8
+BOOK_INSTRUCTION	2	A Humble Offering to [NAME]	NAME	A Humble Offering to [NOUN]	1/155	27709468	text_book_instruction.txt	9
+BOOK_INSTRUCTION	3	A Meditation on [NAME]	NAME	A Meditation on [NOUN]	1/155	27709468	text_book_instruction.txt	10
+BOOK_INSTRUCTION	4	A Record of [NAME]	NAME	A Record of [NOUN]	1/155	27709468	text_book_instruction.txt	11
+BOOK_INSTRUCTION	5	A Treatise on [NAME]	NAME	A Treatise on [NOUN]	1/155	27709468	text_book_instruction.txt	12
+BOOK_INSTRUCTION	6	A World of [NAME]	NAME	A World of [NOUN]	1/155	27709468	text_book_instruction.txt	13
+BOOK_INSTRUCTION	7	About [NAME]	NAME	About [NOUN]	1/155	27709468	text_book_instruction.txt	14
+BOOK_INSTRUCTION	8	After [NAME]	NAME	After [NOUN]	1/155	27709468	text_book_instruction.txt	15
+BOOK_INSTRUCTION	9	Against [NAME]	NAME	Against [NOUN]	1/155	27709468	text_book_instruction.txt	16
+BOOK_INSTRUCTION	10	An Exploration of [NAME]	NAME	An Exploration of [NOUN]	1/155	27709468	text_book_instruction.txt	17
+BOOK_INSTRUCTION	11	An Introduction to [NAME]	NAME	An Introduction to [NOUN]	1/155	27709468	text_book_instruction.txt	18
+BOOK_INSTRUCTION	12	An Offering to [NAME]	NAME	An Offering to [NOUN]	1/155	27709468	text_book_instruction.txt	19
+BOOK_INSTRUCTION	13	At One With [NAME]	NAME	At One With [NOUN]	1/155	27709468	text_book_instruction.txt	20
+BOOK_INSTRUCTION	14	Before [NAME]	NAME	Before [NOUN]	1/155	27709468	text_book_instruction.txt	21
+BOOK_INSTRUCTION	15	Better [NO_ART_NAME]	NO_ART_NAME	Better [NOUN]	1/155	27709468	text_book_instruction.txt	22
+BOOK_INSTRUCTION	16	Beyond [NAME]	NAME	Beyond [NOUN]	1/155	27709468	text_book_instruction.txt	23
+BOOK_INSTRUCTION	17	Book of [NAME]	NAME	Book of [NOUN]	1/155	27709468	text_book_instruction.txt	24
+BOOK_INSTRUCTION	18	Captivated by [NAME]	NAME	Captivated by [NOUN]	1/155	27709468	text_book_instruction.txt	25
+BOOK_INSTRUCTION	19	Choose [NAME]	NAME	Choose [NOUN]	1/155	27709468	text_book_instruction.txt	26
+BOOK_INSTRUCTION	20	Classic [NO_ART_NAME]	NO_ART_NAME	Classic [NOUN]	1/155	27709468	text_book_instruction.txt	27
+BOOK_INSTRUCTION	21	Commentary on [NAME]	NAME	Commentary on [NOUN]	1/155	27709468	text_book_instruction.txt	28
+BOOK_INSTRUCTION	22	Common Sense [NO_ART_NAME]	NO_ART_NAME	Common Sense [NOUN]	1/155	27709468	text_book_instruction.txt	29
+BOOK_INSTRUCTION	23	Concerning [NAME]	NAME	Concerning [NOUN]	1/155	27709468	text_book_instruction.txt	30
+BOOK_INSTRUCTION	24	Discourse on [NAME]	NAME	Discourse on [NOUN]	1/155	27709468	text_book_instruction.txt	31
+BOOK_INSTRUCTION	25	Discovering [NAME]	NAME	Discovering [NOUN]	1/155	27709468	text_book_instruction.txt	32
+BOOK_INSTRUCTION	26	Doubts About [NAME]	NAME	Doubts About [NOUN]	1/155	27709468	text_book_instruction.txt	33
+BOOK_INSTRUCTION	27	Dreams of [NAME]	NAME	Dreams of [NOUN]	1/155	27709468	text_book_instruction.txt	34
+BOOK_INSTRUCTION	28	Elements of [NAME]	NAME	Elements of [NOUN]	1/155	27709468	text_book_instruction.txt	35
+BOOK_INSTRUCTION	29	Errors In [NAME]	NAME	Errors In [NOUN]	1/155	27709468	text_book_instruction.txt	36
+BOOK_INSTRUCTION	30	Exploring [NAME]	NAME	Exploring [NOUN]	1/155	27709468	text_book_instruction.txt	37
+BOOK_INSTRUCTION	31	Explorations of [NAME]	NAME	Explorations of [NOUN]	1/155	27709468	text_book_instruction.txt	38
+BOOK_INSTRUCTION	32	Factual [NO_ART_NAME]	NO_ART_NAME	Factual [NOUN]	1/155	27709468	text_book_instruction.txt	39
+BOOK_INSTRUCTION	33	For the Love of [NAME]	NAME	For the Love of [NOUN]	1/155	27709468	text_book_instruction.txt	40
+BOOK_INSTRUCTION	34	Foundations of [NAME]	NAME	Foundations of [NOUN]	1/155	27709468	text_book_instruction.txt	41
+BOOK_INSTRUCTION	35	Give Me [NAME]	NAME	Give Me [NOUN]	1/155	27709468	text_book_instruction.txt	42
+BOOK_INSTRUCTION	36	Great [NO_ART_NAME]	NO_ART_NAME	Great [NOUN]	1/155	27709468	text_book_instruction.txt	43
+BOOK_INSTRUCTION	37	In Pursuit of [NAME]	NAME	In Pursuit of [NOUN]	1/155	27709468	text_book_instruction.txt	44
+BOOK_INSTRUCTION	38	Inquiries on [NAME]	NAME	Inquiries on [NOUN]	1/155	27709468	text_book_instruction.txt	45
+BOOK_INSTRUCTION	39	Interpretations of [NAME]	NAME	Interpretations of [NOUN]	1/155	27709468	text_book_instruction.txt	46
+BOOK_INSTRUCTION	40	Introduction to [NAME]	NAME	Introduction to [NOUN]	1/155	27709468	text_book_instruction.txt	47
+BOOK_INSTRUCTION	41	It All Begins With [NAME]	NAME	It All Begins With [NOUN]	1/155	27709468	text_book_instruction.txt	48
+BOOK_INSTRUCTION	42	It Is [NAME]	NAME	It Is [NOUN]	1/155	27709468	text_book_instruction.txt	49
+BOOK_INSTRUCTION	43	Journey to [NAME]	NAME	Journey to [NOUN]	1/155	27709468	text_book_instruction.txt	50
+BOOK_INSTRUCTION	44	Life With [NAME]	NAME	Life With [NOUN]	1/155	27709468	text_book_instruction.txt	51
+BOOK_INSTRUCTION	45	Master of [NAME]	NAME	Master of [NOUN]	1/155	27709468	text_book_instruction.txt	52
+BOOK_INSTRUCTION	46	Mastering [NAME]	NAME	Mastering [NOUN]	1/155	27709468	text_book_instruction.txt	53
+BOOK_INSTRUCTION	47	Meditations on [NAME]	NAME	Meditations on [NOUN]	1/155	27709468	text_book_instruction.txt	54
+BOOK_INSTRUCTION	48	Misconceptions About [NAME]	NAME	Misconceptions About [NOUN]	1/155	27709468	text_book_instruction.txt	55
+BOOK_INSTRUCTION	49	More [NO_ART_NAME]	NO_ART_NAME	More [NOUN]	1/155	27709468	text_book_instruction.txt	56
+BOOK_INSTRUCTION	50	Musings on [NAME]	NAME	Musings on [NOUN]	1/155	27709468	text_book_instruction.txt	57
+BOOK_INSTRUCTION	51	My Thoughts on [NAME]	NAME	My Thoughts on [NOUN]	1/155	27709468	text_book_instruction.txt	58
+BOOK_INSTRUCTION	52	Mysteries of [NAME]	NAME	Mysteries of [NOUN]	1/155	27709468	text_book_instruction.txt	59
+BOOK_INSTRUCTION	53	Never Underestimate [NAME]	NAME	Never Underestimate [NOUN]	1/155	27709468	text_book_instruction.txt	60
+BOOK_INSTRUCTION	54	New [NO_ART_NAME]	NO_ART_NAME	New [NOUN]	1/155	27709468	text_book_instruction.txt	61
+BOOK_INSTRUCTION	55	Of [NAME]	NAME	Of [NOUN]	1/155	27709468	text_book_instruction.txt	62
+BOOK_INSTRUCTION	56	On [NAME]	NAME	On [NOUN]	1/155	27709468	text_book_instruction.txt	63
+BOOK_INSTRUCTION	57	Pathways to [NAME]	NAME	Pathways to [NOUN]	1/155	27709468	text_book_instruction.txt	64
+BOOK_INSTRUCTION	58	Principles of [NAME]	NAME	Principles of [NOUN]	1/155	27709468	text_book_instruction.txt	65
+BOOK_INSTRUCTION	59	Question [NAME]	NAME	Question [NOUN]	1/155	27709468	text_book_instruction.txt	66
+BOOK_INSTRUCTION	60	Questions About [NAME]	NAME	Questions About [NOUN]	1/155	27709468	text_book_instruction.txt	67
+BOOK_INSTRUCTION	61	Records of [NAME]	NAME	Records of [NOUN]	1/155	27709468	text_book_instruction.txt	68
+BOOK_INSTRUCTION	62	Reflections on [NAME]	NAME	Reflections on [NOUN]	1/155	27709468	text_book_instruction.txt	69
+BOOK_INSTRUCTION	63	Secret [NO_ART_NAME]	NO_ART_NAME	Secret [NOUN]	1/155	27709468	text_book_instruction.txt	70
+BOOK_INSTRUCTION	64	Start Your Day With [NAME]	NAME	Start Your Day With [NOUN]	1/155	27709468	text_book_instruction.txt	71
+BOOK_INSTRUCTION	65	Strange [NO_ART_NAME]	NO_ART_NAME	Strange [NOUN]	1/155	27709468	text_book_instruction.txt	72
+BOOK_INSTRUCTION	66	The Art of [NAME]	NAME	The Art of [NOUN]	1/155	27709468	text_book_instruction.txt	73
+BOOK_INSTRUCTION	67	The Book of [NAME]	NAME	The Book of [NOUN]	1/155	27709468	text_book_instruction.txt	74
+BOOK_INSTRUCTION	68	The Future of [NAME]	NAME	The Future of [NOUN]	1/155	27709468	text_book_instruction.txt	75
+BOOK_INSTRUCTION	69	The Great [NO_ART_NAME]	NO_ART_NAME	The Great [NOUN]	1/155	27709468	text_book_instruction.txt	76
+BOOK_INSTRUCTION	70	The Hidden Meaning of [NAME]	NAME	The Hidden Meaning of [NOUN]	1/155	27709468	text_book_instruction.txt	77
+BOOK_INSTRUCTION	71	The History of [NAME]	NAME	The History of [NOUN]	1/155	27709468	text_book_instruction.txt	78
+BOOK_INSTRUCTION	72	The Interpretation of [NAME]	NAME	The Interpretation of [NOUN]	1/155	27709468	text_book_instruction.txt	79
+BOOK_INSTRUCTION	73	The Journey into [NAME]	NAME	The Journey into [NOUN]	1/155	27709468	text_book_instruction.txt	80
+BOOK_INSTRUCTION	74	The Knowledge of [NAME]	NAME	The Knowledge of [NOUN]	1/155	27709468	text_book_instruction.txt	81
+BOOK_INSTRUCTION	75	The Meaning of [NAME]	NAME	The Meaning of [NOUN]	1/155	27709468	text_book_instruction.txt	82
+BOOK_INSTRUCTION	76	The Mysteries of [NAME]	NAME	The Mysteries of [NOUN]	1/155	27709468	text_book_instruction.txt	83
+BOOK_INSTRUCTION	77	The Mystery of [NAME]	NAME	The Mystery of [NOUN]	1/155	27709468	text_book_instruction.txt	84
+BOOK_INSTRUCTION	78	The Nuanced [NO_ART_NAME]	NO_ART_NAME	The Nuanced [NOUN]	1/155	27709468	text_book_instruction.txt	85
+BOOK_INSTRUCTION	79	The Possibilities of [NAME]	NAME	The Possibilities of [NOUN]	1/155	27709468	text_book_instruction.txt	86
+BOOK_INSTRUCTION	80	The Pursuit of [NAME]	NAME	The Pursuit of [NOUN]	1/155	27709468	text_book_instruction.txt	87
+BOOK_INSTRUCTION	81	The Secret of [NAME]	NAME	The Secret of [NOUN]	1/155	27709468	text_book_instruction.txt	88
+BOOK_INSTRUCTION	82	The Student's [NO_ART_NAME]	NO_ART_NAME	The Student's [NOUN]	1/155	27709468	text_book_instruction.txt	89
+BOOK_INSTRUCTION	83	The Study of [NAME]	NAME	The Study of [NOUN]	1/155	27709468	text_book_instruction.txt	90
+BOOK_INSTRUCTION	84	The True [NO_ART_NAME]	NO_ART_NAME	The True [NOUN]	1/155	27709468	text_book_instruction.txt	91
+BOOK_INSTRUCTION	85	The Truth About [NAME]	NAME	The Truth About [NOUN]	1/155	27709468	text_book_instruction.txt	92
+BOOK_INSTRUCTION	86	The Unabridged [NO_ART_NAME]	NO_ART_NAME	The Unabridged [NOUN]	1/155	27709468	text_book_instruction.txt	93
+BOOK_INSTRUCTION	87	The Way With [NAME]	NAME	The Way With [NOUN]	1/155	27709468	text_book_instruction.txt	94
+BOOK_INSTRUCTION	88	The Wizard's Guide to [NAME]	NAME	The Wizard's Guide to [NOUN]	1/155	27709468	text_book_instruction.txt	95
+BOOK_INSTRUCTION	89	The World of [NAME]	NAME	The World of [NOUN]	1/155	27709468	text_book_instruction.txt	96
+BOOK_INSTRUCTION	90	The World Without [NAME]	NAME	The World Without [NOUN]	1/155	27709468	text_book_instruction.txt	97
+BOOK_INSTRUCTION	91	Thoughts on [NAME]	NAME	Thoughts on [NOUN]	1/155	27709468	text_book_instruction.txt	98
+BOOK_INSTRUCTION	92	Time Spent With [NAME]	NAME	Time Spent With [NOUN]	1/155	27709468	text_book_instruction.txt	99
+BOOK_INSTRUCTION	93	Traditional [NO_ART_NAME]	NO_ART_NAME	Traditional [NOUN]	1/155	27709468	text_book_instruction.txt	100
+BOOK_INSTRUCTION	94	Treatise on [NAME]	NAME	Treatise on [NOUN]	1/155	27709468	text_book_instruction.txt	101
+BOOK_INSTRUCTION	95	True [NO_ART_NAME]	NO_ART_NAME	True [NOUN]	1/155	27709468	text_book_instruction.txt	102
+BOOK_INSTRUCTION	96	Uncanny [NO_ART_NAME]	NO_ART_NAME	Uncanny [NOUN]	1/155	27709468	text_book_instruction.txt	103
+BOOK_INSTRUCTION	97	Uncovering [NAME]	NAME	Uncovering [NOUN]	1/155	27709468	text_book_instruction.txt	104
+BOOK_INSTRUCTION	98	Understanding [NAME]	NAME	Understanding [NOUN]	1/155	27709468	text_book_instruction.txt	105
+BOOK_INSTRUCTION	99	Unknown [NO_ART_NAME]	NO_ART_NAME	Unknown [NOUN]	1/155	27709468	text_book_instruction.txt	106
+BOOK_INSTRUCTION	100	Unusual [NO_ART_NAME]	NO_ART_NAME	Unusual [NOUN]	1/155	27709468	text_book_instruction.txt	107
+BOOK_INSTRUCTION	101	Useful [NO_ART_NAME]	NO_ART_NAME	Useful [NOUN]	1/155	27709468	text_book_instruction.txt	108
+BOOK_INSTRUCTION	102	Victory By [NAME]	NAME	Victory By [NOUN]	1/155	27709468	text_book_instruction.txt	109
+BOOK_INSTRUCTION	103	[NAME] After The End	NAME	[NOUN] After The End	1/155	27709468	text_book_instruction.txt	110
+BOOK_INSTRUCTION	104	[NAME] and Beyond	NAME	[NOUN] and Beyond	1/155	27709468	text_book_instruction.txt	111
+BOOK_INSTRUCTION	105	[NAME] and More	NAME	[NOUN] and More	1/155	27709468	text_book_instruction.txt	112
+BOOK_INSTRUCTION	106	[NAME] and Other Topics	NAME	[NOUN] and Other Topics	1/155	27709468	text_book_instruction.txt	113
+BOOK_INSTRUCTION	107	[NAME] and Other Travesties	NAME	[NOUN] and Other Travesties	1/155	27709468	text_book_instruction.txt	114
+BOOK_INSTRUCTION	108	[NAME] and The Coming Troubles	NAME	[NOUN] and The Coming Troubles	1/155	27709468	text_book_instruction.txt	115
+BOOK_INSTRUCTION	109	[NAME] and The Universe	NAME	[NOUN] and The Universe	1/155	27709468	text_book_instruction.txt	116
+BOOK_INSTRUCTION	110	[NAME] Came Full Circle	NAME	[NOUN] Came Full Circle	1/155	27709468	text_book_instruction.txt	117
+BOOK_INSTRUCTION	111	[NAME] Explained	NAME	[NOUN] Explained	1/155	27709468	text_book_instruction.txt	118
+BOOK_INSTRUCTION	112	[NAME] Exposed	NAME	[NOUN] Exposed	1/155	27709468	text_book_instruction.txt	119
+BOOK_INSTRUCTION	113	[NAME] For Everyone	NAME	[NOUN] For Everyone	1/155	27709468	text_book_instruction.txt	120
+BOOK_INSTRUCTION	114	[NAME] For Students	NAME	[NOUN] For Students	1/155	27709468	text_book_instruction.txt	121
+BOOK_INSTRUCTION	115	[NAME] For The Beginning Practitioner	NAME	[NOUN] For The Beginning Practitioner	1/155	27709468	text_book_instruction.txt	122
+BOOK_INSTRUCTION	116	[NAME] In Practice	NAME	[NOUN] In Practice	1/155	27709468	text_book_instruction.txt	123
+BOOK_INSTRUCTION	117	[NAME] In The Modern Era	NAME	[NOUN] In The Modern Era	1/155	27709468	text_book_instruction.txt	124
+BOOK_INSTRUCTION	118	[NAME] In The Time of My Ancestors	NAME	[NOUN] In The Time of My Ancestors	1/155	27709468	text_book_instruction.txt	125
+BOOK_INSTRUCTION	119	[NAME] In Theory	NAME	[NOUN] In Theory	1/155	27709468	text_book_instruction.txt	126
+BOOK_INSTRUCTION	120	[NAME] In [ANY_AGE]	NAME|ANY_AGE	[NOUN] In [ANY_AGE]	1/155	27709468	text_book_instruction.txt	127
+BOOK_INSTRUCTION	121	[NAME] Interpreted	NAME	[NOUN] Interpreted	1/155	27709468	text_book_instruction.txt	128
+BOOK_INSTRUCTION	122	[NAME] Might Help	NAME	[NOUN] Might Help	1/155	27709468	text_book_instruction.txt	129
+BOOK_INSTRUCTION	123	[NAME] Questioned	NAME	[NOUN] Questioned	1/155	27709468	text_book_instruction.txt	130
+BOOK_INSTRUCTION	124	[NAME] The Easy Way	NAME	[NOUN] The Easy Way	1/155	27709468	text_book_instruction.txt	131
+BOOK_INSTRUCTION	125	[NAME] Uncovered	NAME	[NOUN] Uncovered	1/155	27709468	text_book_instruction.txt	132
+BOOK_INSTRUCTION	126	[NAME] Understood	NAME	[NOUN] Understood	1/155	27709468	text_book_instruction.txt	133
+BOOK_INSTRUCTION	127	[NAME] When It Counts	NAME	[NOUN] When It Counts	1/155	27709468	text_book_instruction.txt	134
+BOOK_INSTRUCTION	128	[NAME] Within Reason	NAME	[NOUN] Within Reason	1/155	27709468	text_book_instruction.txt	135
+BOOK_INSTRUCTION	129	[NAME] Without Limits	NAME	[NOUN] Without Limits	1/155	27709468	text_book_instruction.txt	136
+BOOK_INSTRUCTION	130	[NAME], Abridged	NAME	[NOUN], Abridged	1/155	27709468	text_book_instruction.txt	137
+BOOK_INSTRUCTION	131	[NAME], My Life	NAME	[NOUN], My Life	1/155	27709468	text_book_instruction.txt	138
+BOOK_INSTRUCTION	132	[NAME], My Love	NAME	[NOUN], My Love	1/155	27709468	text_book_instruction.txt	139
+BOOK_INSTRUCTION	133	[NAME]: A Brief History	NAME	[NOUN]: A Brief History	1/155	27709468	text_book_instruction.txt	140
+BOOK_INSTRUCTION	134	[NAME]: A Brief Introduction	NAME	[NOUN]: A Brief Introduction	1/155	27709468	text_book_instruction.txt	141
+BOOK_INSTRUCTION	135	[NAME]: A New Approach	NAME	[NOUN]: A New Approach	1/155	27709468	text_book_instruction.txt	142
+BOOK_INSTRUCTION	136	[NAME]: A Quandary	NAME	[NOUN]: A Quandary	1/155	27709468	text_book_instruction.txt	143
+BOOK_INSTRUCTION	137	[NAME]: Before and After	NAME	[NOUN]: Before and After	1/155	27709468	text_book_instruction.txt	144
+BOOK_INSTRUCTION	138	[NAME]: Common Practice	NAME	[NOUN]: Common Practice	1/155	27709468	text_book_instruction.txt	145
+BOOK_INSTRUCTION	139	[NAME]: Fact or Fiction?	NAME	[NOUN]: Fact or Fiction?	1/155	27709468	text_book_instruction.txt	146
+BOOK_INSTRUCTION	140	[NAME]: Further Musings	NAME	[NOUN]: Further Musings	1/155	27709468	text_book_instruction.txt	147
+BOOK_INSTRUCTION	141	[NAME]: My Only Mistake	NAME	[NOUN]: My Only Mistake	1/155	27709468	text_book_instruction.txt	148
+BOOK_INSTRUCTION	142	[NAME]: Natural or Supernatural?	NAME	[NOUN]: Natural or Supernatural?	1/155	27709468	text_book_instruction.txt	149
+BOOK_INSTRUCTION	143	[NAME]: Principles and Practice	NAME	[NOUN]: Principles and Practice	1/155	27709468	text_book_instruction.txt	150
+BOOK_INSTRUCTION	144	[NAME]: Problems And Solutions	NAME	[NOUN]: Problems And Solutions	1/155	27709468	text_book_instruction.txt	151
+BOOK_INSTRUCTION	145	[NAME]: The Definitive Guide	NAME	[NOUN]: The Definitive Guide	1/155	27709468	text_book_instruction.txt	152
+BOOK_INSTRUCTION	146	[NAME]: The Truth	NAME	[NOUN]: The Truth	1/155	27709468	text_book_instruction.txt	153
+BOOK_INSTRUCTION	147	Can [NAME] Save The World?	NAME	Can [NOUN] Save The World?	1/155	27709468	text_book_instruction.txt	154
+BOOK_INSTRUCTION	148	Could It Be [NAME]?	NAME	Could It Be [NOUN]?	1/155	27709468	text_book_instruction.txt	155
+BOOK_INSTRUCTION	149	Did [NAME] Falter?	NAME	Did [NOUN] Falter?	1/155	27709468	text_book_instruction.txt	156
+BOOK_INSTRUCTION	150	Do We Understand [NAME]?	NAME	Do We Understand [NOUN]?	1/155	27709468	text_book_instruction.txt	157
+BOOK_INSTRUCTION	151	Do You Know [NAME]?	NAME	Do You Know [NOUN]?	1/155	27709468	text_book_instruction.txt	158
+BOOK_INSTRUCTION	152	First [NAME], Then The World!	NAME	First [NOUN], Then The World!	1/155	27709468	text_book_instruction.txt	159
+BOOK_INSTRUCTION	153	The [NO_ART_NAME] Book	NO_ART_NAME	The [NOUN] Book	1/155	27709468	text_book_instruction.txt	160
+BOOK_INSTRUCTION	154	To [NAME] and Glory!	NAME	To [NOUN] and Glory!	1/155	27709222	text_book_instruction.txt	161
+BOOK_ART	0	[NAME]	NAME	[NOUN]	1/18	238609298	text_book_art.txt	7
+BOOK_ART	1	[PHRASE]	PHRASE	[PHRASE]	1/18	238609296	text_book_art.txt	8
+BOOK_ART	2	[ADJ] [NO_ART_NAME]	ADJ|NO_ART_NAME	[ADJ] [NOUN]	1/18	238609296	text_book_art.txt	9
+BOOK_ART	3	The [ADJ] [NO_ART_NAME]	ADJ|NO_ART_NAME	The [ADJ] [NOUN]	1/18	238609296	text_book_art.txt	10
+BOOK_ART	4	[NAME] [ADJ]	NAME|ADJ	[NOUN] [ADJ]	1/18	238609296	text_book_art.txt	11
+BOOK_ART	5	[NAME] and the [NOUN]	NAME|NOUN	[NOUN] and the [NOUN]	1/18	238609296	text_book_art.txt	12
+BOOK_ART	6	[NAME] and the [ADJ] [NOUN]	NAME|ADJ|NOUN	[NOUN] and the [ADJ] [NOUN]	1/18	238609296	text_book_art.txt	13
+BOOK_ART	7	The [NOUN] and [NAME]	NOUN|NAME	The [NOUN] and [NOUN]	1/18	238609296	text_book_art.txt	14
+BOOK_ART	8	The [ADJ] [NOUN] and [NAME]	ADJ|NOUN|NAME	The [ADJ] [NOUN] and [NOUN]	1/18	238609296	text_book_art.txt	15
+BOOK_ART	9	[NAME]: [PHRASE]	NAME|PHRASE	[NOUN]: [PHRASE]	1/18	238609296	text_book_art.txt	16
+BOOK_ART	10	It Must Have Been [NAME]	NAME	It Must Have Been [NOUN]	1/18	238609296	text_book_art.txt	17
+BOOK_ART	11	My Friend [NAME]	NAME	My Friend [NOUN]	1/18	238609296	text_book_art.txt	18
+BOOK_ART	12	The Birth of [NAME]	NAME	The Birth of [NOUN]	1/18	238609296	text_book_art.txt	19
+BOOK_ART	13	The Sun Sets on [NAME]	NAME	The Sun Sets on [NOUN]	1/18	238609296	text_book_art.txt	20
+BOOK_ART	14	We See [NAME]	NAME	We See [NOUN]	1/18	238609296	text_book_art.txt	21
+BOOK_ART	15	[NAME] Ever Onward	NAME	[NOUN] Ever Onward	1/18	238609296	text_book_art.txt	22
+BOOK_ART	16	[NAME] and Nothing More	NAME	[NOUN] and Nothing More	1/18	238609296	text_book_art.txt	23
+BOOK_ART	17	And [ANY_PRONOUN] Sang '[NAME]!'	ANY_PRONOUN|NAME	And [ANY_PRONOUN] Sang '[NOUN]!'	1/18	238609262	text_book_art.txt	24

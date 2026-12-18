@@ -1,0 +1,532 @@
+0x140772740: movsx  rax,cx
+0x140772744: mov    r9,rdx
+0x140772747: cmp    eax,0x81
+0x14077274c: ja     0x14077320f
+0x140772752: lea    rdx,[rip+0xffffffffff88d8a7]        # 0x140000000
+0x140772759: mov    ecx,DWORD PTR [rdx+rax*4+0x773224]
+0x140772760: add    rcx,rdx
+0x140772763: jmp    rcx
+0x140772765: lea    rdx,[rip+0xf54e24]        # 0x1416c7590 ; agriculture
+0x14077276c: mov    r8d,0xb
+0x140772772: mov    rcx,r9
+0x140772775: jmp    0x140070e90
+0x14077277a: lea    rdx,[rip+0xf545d7]        # 0x1416c6d58 ; animals
+0x140772781: mov    r8d,0x7
+0x140772787: mov    rcx,r9
+0x14077278a: jmp    0x140070e90
+0x14077278f: lea    rdx,[rip+0xf545be]        # 0x1416c6d54 ; art
+0x140772796: mov    r8d,0x3
+0x14077279c: mov    rcx,r9
+0x14077279f: jmp    0x140070e90
+0x1407727a4: lea    rdx,[rip+0xf545bd]        # 0x1416c6d68 ; balance
+0x1407727ab: mov    r8d,0x7
+0x1407727b1: mov    rcx,r9
+0x1407727b4: jmp    0x140070e90
+0x1407727b9: lea    rdx,[rip+0xf545a0]        # 0x1416c6d60 ; beauty
+0x1407727c0: mov    r8d,0x6
+0x1407727c6: mov    rcx,r9
+0x1407727c9: jmp    0x140070e90
+0x1407727ce: lea    rdx,[rip+0xf545a3]        # 0x1416c6d78 ; birth
+0x1407727d5: mov    r8d,0x5
+0x1407727db: mov    rcx,r9
+0x1407727de: jmp    0x140070e90
+0x1407727e3: lea    rdx,[rip+0xf54586]        # 0x1416c6d70 ; blight
+0x1407727ea: mov    r8d,0x6
+0x1407727f0: mov    rcx,r9
+0x1407727f3: jmp    0x140070e90
+0x1407727f8: lea    rdx,[rip+0xf54489]        # 0x1416c6c88 ; boundaries
+0x1407727ff: mov    r8d,0xa
+0x140772805: mov    rcx,r9
+0x140772808: jmp    0x140070e90
+0x14077280d: lea    rdx,[rip+0xf5446c]        # 0x1416c6c80 ; caverns
+0x140772814: mov    r8d,0x7
+0x14077281a: mov    rcx,r9
+0x14077281d: jmp    0x140070e90
+0x140772822: lea    rdx,[rip+0xf54477]        # 0x1416c6ca0 ; chaos
+0x140772829: mov    r8d,0x5
+0x14077282f: mov    rcx,r9
+0x140772832: jmp    0x140070e90
+0x140772837: lea    rdx,[rip+0xf5445a]        # 0x1416c6c98 ; charity
+0x14077283e: mov    r8d,0x7
+0x140772844: mov    rcx,r9
+0x140772847: jmp    0x140070e90
+0x14077284c: lea    rdx,[rip+0xf5445d]        # 0x1416c6cb0 ; children
+0x140772853: mov    r8d,0x8
+0x140772859: mov    rcx,r9
+0x14077285c: jmp    0x140070e90
+0x140772861: lea    rdx,[rip+0xf54440]        # 0x1416c6ca8 ; coasts
+0x140772868: mov    r8d,0x6
+0x14077286e: mov    rcx,r9
+0x140772871: jmp    0x140070e90
+0x140772876: lea    rdx,[rip+0xf5444b]        # 0x1416c6cc8 ; consolation
+0x14077287d: mov    r8d,0xb
+0x140772883: mov    rcx,r9
+0x140772886: jmp    0x140070e90
+0x14077288b: lea    rdx,[rip+0xf5442e]        # 0x1416c6cc0 ; courage
+0x140772892: mov    r8d,0x7
+0x140772898: mov    rcx,r9
+0x14077289b: jmp    0x140070e90
+0x1407728a0: lea    rdx,[rip+0xf5443d]        # 0x1416c6ce4 ; crafts
+0x1407728a7: mov    r8d,0x6
+0x1407728ad: mov    rcx,r9
+0x1407728b0: jmp    0x140070e90
+0x1407728b5: lea    rdx,[rip+0xf5441c]        # 0x1416c6cd8 ; creation
+0x1407728bc: mov    r8d,0x8
+0x1407728c2: mov    rcx,r9
+0x1407728c5: jmp    0x140070e90
+0x1407728ca: lea    rdx,[rip+0xe9b997]        # 0x14160e268 ; dance
+0x1407728d1: mov    r8d,0x5
+0x1407728d7: mov    rcx,r9
+0x1407728da: jmp    0x140070e90
+0x1407728df: lea    rdx,[rip+0xf5441a]        # 0x1416c6d00 ; darkness
+0x1407728e6: mov    r8d,0x8
+0x1407728ec: mov    rcx,r9
+0x1407728ef: jmp    0x140070e90
+0x1407728f4: lea    rdx,[rip+0xf2d531]        # 0x14169fe2c ; dawn
+0x1407728fb: mov    r8d,0x4
+0x140772901: mov    rcx,r9
+0x140772904: jmp    0x140070e90
+0x140772909: lea    rdx,[rip+0xf2d524]        # 0x14169fe34 ; day
+0x140772910: mov    r8d,0x3
+0x140772916: mov    rcx,r9
+0x140772919: jmp    0x140070e90
+0x14077291e: lea    rdx,[rip+0xe9b6fb]        # 0x14160e020 ; death
+0x140772925: mov    r8d,0x5
+0x14077292b: mov    rcx,r9
+0x14077292e: jmp    0x140070e90
+0x140772933: lea    rdx,[rip+0xf543b6]        # 0x1416c6cf0 ; deformity
+0x14077293a: mov    r8d,0x9
+0x140772940: mov    rcx,r9
+0x140772943: jmp    0x140070e90
+0x140772948: lea    rdx,[rip+0xf543d1]        # 0x1416c6d20 ; depravity
+0x14077294f: mov    r8d,0x9
+0x140772955: mov    rcx,r9
+0x140772958: jmp    0x140070e90
+0x14077295d: lea    rdx,[rip+0xf543ac]        # 0x1416c6d10 ; discipline
+0x140772964: mov    r8d,0xa
+0x14077296a: mov    rcx,r9
+0x14077296d: jmp    0x140070e90
+0x140772972: lea    rdx,[rip+0xf543bf]        # 0x1416c6d38 ; disease
+0x140772979: mov    r8d,0x7
+0x14077297f: mov    rcx,r9
+0x140772982: jmp    0x140070e90
+0x140772987: lea    rdx,[rip+0xf5439e]        # 0x1416c6d2c ; dreams
+0x14077298e: mov    r8d,0x6
+0x140772994: mov    rcx,r9
+0x140772997: jmp    0x140070e90
+0x14077299c: lea    rdx,[rip+0xf545f9]        # 0x1416c6f9c ; dusk
+0x1407729a3: mov    r8d,0x4
+0x1407729a9: mov    rcx,r9
+0x1407729ac: jmp    0x140070e90
+0x1407729b1: lea    rdx,[rip+0xf19318]        # 0x14168bcd0 ; duty
+0x1407729b8: mov    r8d,0x4
+0x1407729be: mov    rcx,r9
+0x1407729c1: jmp    0x140070e90
+0x1407729c6: lea    rdx,[rip+0xf545c7]        # 0x1416c6f94 ; earth
+0x1407729cd: mov    r8d,0x5
+0x1407729d3: mov    rcx,r9
+0x1407729d6: jmp    0x140070e90
+0x1407729db: lea    rdx,[rip+0xef03de]        # 0x141662dc0 ; family
+0x1407729e2: mov    r8d,0x6
+0x1407729e8: mov    rcx,r9
+0x1407729eb: jmp    0x140070e90
+0x1407729f0: lea    rdx,[rip+0xf545b5]        # 0x1416c6fac ; fame
+0x1407729f7: mov    r8d,0x4
+0x1407729fd: mov    rcx,r9
+0x140772a00: jmp    0x140070e90
+0x140772a05: lea    rdx,[rip+0xf54598]        # 0x1416c6fa4 ; fate
+0x140772a0c: mov    r8d,0x4
+0x140772a12: mov    rcx,r9
+0x140772a15: jmp    0x140070e90
+0x140772a1a: lea    rdx,[rip+0xf545a7]        # 0x1416c6fc8 ; fertility
+0x140772a21: mov    r8d,0x9
+0x140772a27: mov    rcx,r9
+0x140772a2a: jmp    0x140070e90
+0x140772a2f: lea    rdx,[rip+0xf54582]        # 0x1416c6fb8 ; festivals
+0x140772a36: mov    r8d,0x9
+0x140772a3c: mov    rcx,r9
+0x140772a3f: jmp    0x140070e90
+0x140772a44: lea    rdx,[rip+0xf54595]        # 0x1416c6fe0 ; fire
+0x140772a4b: mov    r8d,0x4
+0x140772a51: mov    rcx,r9
+0x140772a54: jmp    0x140070e90
+0x140772a59: lea    rdx,[rip+0xf541f8]        # 0x1416c6c58 ; fish
+0x140772a60: mov    r8d,0x4
+0x140772a66: mov    rcx,r9
+0x140772a69: jmp    0x140070e90
+0x140772a6e: lea    rdx,[rip+0xf54563]        # 0x1416c6fd8 ; fishing
+0x140772a75: mov    r8d,0x7
+0x140772a7b: mov    rcx,r9
+0x140772a7e: jmp    0x140070e90
+0x140772a83: lea    rdx,[rip+0xf5456a]        # 0x1416c6ff4 ; food
+0x140772a8a: mov    r8d,0x4
+0x140772a90: mov    rcx,r9
+0x140772a93: jmp    0x140070e90
+0x140772a98: lea    rdx,[rip+0xf54549]        # 0x1416c6fe8 ; forgiveness
+0x140772a9f: mov    r8d,0xb
+0x140772aa5: mov    rcx,r9
+0x140772aa8: jmp    0x140070e90
+0x140772aad: lea    rdx,[rip+0xf54554]        # 0x1416c7008 ; fortresses
+0x140772ab4: mov    r8d,0xa
+0x140772aba: mov    rcx,r9
+0x140772abd: jmp    0x140070e90
+0x140772ac2: lea    rdx,[rip+0xf54537]        # 0x1416c7000 ; freedom
+0x140772ac9: mov    r8d,0x7
+0x140772acf: mov    rcx,r9
+0x140772ad2: jmp    0x140070e90
+0x140772ad7: lea    rdx,[rip+0xf54182]        # 0x1416c6c60 ; gambling
+0x140772ade: mov    r8d,0x8
+0x140772ae4: mov    rcx,r9
+0x140772ae7: jmp    0x140070e90
+0x140772aec: lea    rdx,[rip+0xf54531]        # 0x1416c7024 ; games
+0x140772af3: mov    r8d,0x5
+0x140772af9: mov    rcx,r9
+0x140772afc: jmp    0x140070e90
+0x140772b01: lea    rdx,[rip+0xf54510]        # 0x1416c7018 ; generosity
+0x140772b08: mov    r8d,0xa
+0x140772b0e: mov    rcx,r9
+0x140772b11: jmp    0x140070e90
+0x140772b16: lea    rdx,[rip+0xf2d693]        # 0x1416a01b0 ; happiness
+0x140772b1d: mov    r8d,0x9
+0x140772b23: mov    rcx,r9
+0x140772b26: jmp    0x140070e90
+0x140772b2b: lea    rdx,[rip+0xf54106]        # 0x1416c6c38 ; healing
+0x140772b32: mov    r8d,0x7
+0x140772b38: mov    rcx,r9
+0x140772b3b: jmp    0x140070e90
+0x140772b40: lea    rdx,[rip+0xf544f9]        # 0x1416c7040 ; hospitality
+0x140772b47: mov    r8d,0xb
+0x140772b4d: mov    rcx,r9
+0x140772b50: jmp    0x140070e90
+0x140772b55: lea    rdx,[rip+0xf540e4]        # 0x1416c6c40 ; hunting
+0x140772b5c: mov    r8d,0x7
+0x140772b62: mov    rcx,r9
+0x140772b65: jmp    0x140070e90
+0x140772b6a: lea    rdx,[rip+0xf544bf]        # 0x1416c7030 ; inspiration
+0x140772b71: mov    r8d,0xb
+0x140772b77: mov    rcx,r9
+0x140772b7a: jmp    0x140070e90
+0x140772b7f: lea    rdx,[rip+0xf54372]        # 0x1416c6ef8 ; jealousy
+0x140772b86: mov    r8d,0x8
+0x140772b8c: mov    rcx,r9
+0x140772b8f: jmp    0x140070e90
+0x140772b94: lea    rdx,[rip+0xf54351]        # 0x1416c6eec ; jewels
+0x140772b9b: mov    r8d,0x6
+0x140772ba1: mov    rcx,r9
+0x140772ba4: jmp    0x140070e90
+0x140772ba9: lea    rdx,[rip+0xf54360]        # 0x1416c6f10 ; justice
+0x140772bb0: mov    r8d,0x7
+0x140772bb6: mov    rcx,r9
+0x140772bb9: jmp    0x140070e90
+0x140772bbe: lea    rdx,[rip+0xe9b50f]        # 0x14160e0d4 ; labor
+0x140772bc5: mov    r8d,0x5
+0x140772bcb: mov    rcx,r9
+0x140772bce: jmp    0x140070e90
+0x140772bd3: lea    rdx,[rip+0xf5432a]        # 0x1416c6f04 ; lakes
+0x140772bda: mov    r8d,0x5
+0x140772be0: mov    rcx,r9
+0x140772be3: jmp    0x140070e90
+0x140772be8: lea    rdx,[rip+0xf54331]        # 0x1416c6f20 ; laws
+0x140772bef: mov    r8d,0x4
+0x140772bf5: mov    rcx,r9
+0x140772bf8: jmp    0x140070e90
+0x140772bfd: lea    rdx,[rip+0xf54314]        # 0x1416c6f18 ; lies
+0x140772c04: mov    r8d,0x4
+0x140772c0a: mov    rcx,r9
+0x140772c0d: jmp    0x140070e90
+0x140772c12: lea    rdx,[rip+0xf1a577]        # 0x14168d190 ; light
+0x140772c19: mov    r8d,0x5
+0x140772c1f: mov    rcx,r9
+0x140772c22: jmp    0x140070e90
+0x140772c27: lea    rdx,[rip+0xf5430a]        # 0x1416c6f38 ; lightning
+0x140772c2e: mov    r8d,0x9
+0x140772c34: mov    rcx,r9
+0x140772c37: jmp    0x140070e90
+0x140772c3c: lea    rdx,[rip+0xf542e5]        # 0x1416c6f28 ; longevity
+0x140772c43: mov    r8d,0x9
+0x140772c49: mov    rcx,r9
+0x140772c4c: jmp    0x140070e90
+0x140772c51: lea    rdx,[rip+0xeb08ac]        # 0x141623504 ; love
+0x140772c58: mov    r8d,0x4
+0x140772c5e: mov    rcx,r9
+0x140772c61: jmp    0x140070e90
+0x140772c66: lea    rdx,[rip+0xef014b]        # 0x141662db8 ; loyalty
+0x140772c6d: mov    r8d,0x7
+0x140772c73: mov    rcx,r9
+0x140772c76: jmp    0x140070e90
+0x140772c7b: lea    rdx,[rip+0xf542d2]        # 0x1416c6f54 ; luck
+0x140772c82: mov    r8d,0x4
+0x140772c88: mov    rcx,r9
+0x140772c8b: jmp    0x140070e90
+0x140772c90: lea    rdx,[rip+0xf2da6d]        # 0x1416a0704 ; lust
+0x140772c97: mov    r8d,0x4
+0x140772c9d: mov    rcx,r9
+0x140772ca0: jmp    0x140070e90
+0x140772ca5: lea    rdx,[rip+0xf5429c]        # 0x1416c6f48 ; marriage
+0x140772cac: mov    r8d,0x8
+0x140772cb2: mov    rcx,r9
+0x140772cb5: jmp    0x140070e90
+0x140772cba: lea    rdx,[rip+0xf542a3]        # 0x1416c6f64 ; mercy
+0x140772cc1: mov    r8d,0x5
+0x140772cc7: mov    rcx,r9
+0x140772cca: jmp    0x140070e90
+0x140772ccf: lea    rdx,[rip+0xf54286]        # 0x1416c6f5c ; metals
+0x140772cd6: mov    r8d,0x6
+0x140772cdc: mov    rcx,r9
+0x140772cdf: jmp    0x140070e90
+0x140772ce4: lea    rdx,[rip+0xf5428d]        # 0x1416c6f78 ; minerals
+0x140772ceb: mov    r8d,0x8
+0x140772cf1: mov    rcx,r9
+0x140772cf4: jmp    0x140070e90
+0x140772cf9: lea    rdx,[rip+0xf2d9dc]        # 0x1416a06dc ; misery
+0x140772d00: mov    r8d,0x6
+0x140772d06: mov    rcx,r9
+0x140772d09: jmp    0x140070e90
+0x140772d0e: lea    rdx,[rip+0xf54257]        # 0x1416c6f6c ; mist
+0x140772d15: mov    r8d,0x4
+0x140772d1b: mov    rcx,r9
+0x140772d1e: jmp    0x140070e90
+0x140772d23: lea    rdx,[rip+0xf54262]        # 0x1416c6f8c ; moon
+0x140772d2a: mov    r8d,0x4
+0x140772d30: mov    rcx,r9
+0x140772d33: jmp    0x140070e90
+0x140772d38: lea    rdx,[rip+0xf00f21]        # 0x141673c60 ; mountains
+0x140772d3f: mov    r8d,0x9
+0x140772d45: mov    rcx,r9
+0x140772d48: jmp    0x140070e90
+0x140772d4d: lea    rdx,[rip+0xf54230]        # 0x1416c6f84 ; muck
+0x140772d54: mov    r8d,0x4
+0x140772d5a: mov    rcx,r9
+0x140772d5d: jmp    0x140070e90
+0x140772d62: lea    rdx,[rip+0xe9b3bb]        # 0x14160e124 ; murder
+0x140772d69: mov    r8d,0x6
+0x140772d6f: mov    rcx,r9
+0x140772d72: jmp    0x140070e90
+0x140772d77: lea    rdx,[rip+0xe98a2e]        # 0x14160b7ac ; music
+0x140772d7e: mov    r8d,0x5
+0x140772d84: mov    rcx,r9
+0x140772d87: jmp    0x140070e90
+0x140772d8c: lea    rdx,[rip+0xeefec5]        # 0x141662c58 ; nature
+0x140772d93: mov    r8d,0x6
+0x140772d99: mov    rcx,r9
+0x140772d9c: jmp    0x140070e90
+0x140772da1: lea    rdx,[rip+0xf2d0ac]        # 0x14169fe54 ; night
+0x140772da8: mov    r8d,0x5
+0x140772dae: mov    rcx,r9
+0x140772db1: jmp    0x140070e90
+0x140772db6: lea    rdx,[rip+0xf54083]        # 0x1416c6e40 ; nightmares
+0x140772dbd: mov    r8d,0xa
+0x140772dc3: mov    rcx,r9
+0x140772dc6: jmp    0x140070e90
+0x140772dcb: lea    rdx,[rip+0xf54066]        # 0x1416c6e38 ; oaths
+0x140772dd2: mov    r8d,0x5
+0x140772dd8: mov    rcx,r9
+0x140772ddb: jmp    0x140070e90
+0x140772de0: lea    rdx,[rip+0xf54075]        # 0x1416c6e5c ; oceans
+0x140772de7: mov    r8d,0x6
+0x140772ded: mov    rcx,r9
+0x140772df0: jmp    0x140070e90
+0x140772df5: lea    rdx,[rip+0xe9b2a0]        # 0x14160e09c ; order
+0x140772dfc: mov    r8d,0x5
+0x140772e02: mov    rcx,r9
+0x140772e05: jmp    0x140070e90
+0x140772e0a: lea    rdx,[rip+0xf5403f]        # 0x1416c6e50 ; painting
+0x140772e11: mov    r8d,0x8
+0x140772e17: mov    rcx,r9
+0x140772e1a: jmp    0x140070e90
+0x140772e1f: lea    rdx,[rip+0xe9b51e]        # 0x14160e344 ; peace
+0x140772e26: mov    r8d,0x5
+0x140772e2c: mov    rcx,r9
+0x140772e2f: jmp    0x140070e90
+0x140772e34: lea    rdx,[rip+0xf54035]        # 0x1416c6e70 ; persuasion
+0x140772e3b: mov    r8d,0xa
+0x140772e41: mov    rcx,r9
+0x140772e44: jmp    0x140070e90
+0x140772e49: lea    rdx,[rip+0xf54014]        # 0x1416c6e64 ; plants
+0x140772e50: mov    r8d,0x6
+0x140772e56: mov    rcx,r9
+0x140772e59: jmp    0x140070e90
+0x140772e5e: lea    rdx,[rip+0xec9707]        # 0x14163c56c ; poetry
+0x140772e65: mov    r8d,0x6
+0x140772e6b: mov    rcx,r9
+0x140772e6e: jmp    0x140070e90
+0x140772e73: lea    rdx,[rip+0xf54016]        # 0x1416c6e90 ; pregnancy
+0x140772e7a: mov    r8d,0x9
+0x140772e80: mov    rcx,r9
+0x140772e83: jmp    0x140070e90
+0x140772e88: lea    rdx,[rip+0xf009c1]        # 0x141673850 ; rain
+0x140772e8f: mov    r8d,0x4
+0x140772e95: mov    rcx,r9
+0x140772e98: jmp    0x140070e90
+0x140772e9d: lea    rdx,[rip+0xf53fdc]        # 0x1416c6e80 ; rainbows
+0x140772ea4: mov    r8d,0x8
+0x140772eaa: mov    rcx,r9
+0x140772ead: jmp    0x140070e90
+0x140772eb2: lea    rdx,[rip+0xf53fef]        # 0x1416c6ea8 ; rebirth
+0x140772eb9: mov    r8d,0x7
+0x140772ebf: mov    rcx,r9
+0x140772ec2: jmp    0x140070e90
+0x140772ec7: lea    rdx,[rip+0xf53fd2]        # 0x1416c6ea0 ; revelry
+0x140772ece: mov    r8d,0x7
+0x140772ed4: mov    rcx,r9
+0x140772ed7: jmp    0x140070e90
+0x140772edc: lea    rdx,[rip+0xf53fd5]        # 0x1416c6eb8 ; revenge
+0x140772ee3: mov    r8d,0x7
+0x140772ee9: mov    rcx,r9
+0x140772eec: jmp    0x140070e90
+0x140772ef1: lea    rdx,[rip+0xf53fb8]        # 0x1416c6eb0 ; rivers
+0x140772ef8: mov    r8d,0x6
+0x140772efe: mov    rcx,r9
+0x140772f01: jmp    0x140070e90
+0x140772f06: lea    rdx,[rip+0xf53fbb]        # 0x1416c6ec8 ; rulership
+0x140772f0d: mov    r8d,0x9
+0x140772f13: mov    rcx,r9
+0x140772f16: jmp    0x140070e90
+0x140772f1b: lea    rdx,[rip+0xf53f9e]        # 0x1416c6ec0 ; rumors
+0x140772f22: mov    r8d,0x6
+0x140772f28: mov    rcx,r9
+0x140772f2b: jmp    0x140070e90
+0x140772f30: lea    rdx,[rip+0xeefd39]        # 0x141662c70 ; sacrifice
+0x140772f37: mov    r8d,0x9
+0x140772f3d: mov    rcx,r9
+0x140772f40: jmp    0x140070e90
+0x140772f45: lea    rdx,[rip+0xf53f98]        # 0x1416c6ee4 ; salt
+0x140772f4c: mov    r8d,0x4
+0x140772f52: mov    rcx,r9
+0x140772f55: jmp    0x140070e90
+0x140772f5a: lea    rdx,[rip+0xf53f77]        # 0x1416c6ed8 ; scholarship
+0x140772f61: mov    r8d,0xb
+0x140772f67: mov    rcx,r9
+0x140772f6a: jmp    0x140070e90
+0x140772f6f: lea    rdx,[rip+0xf53e2a]        # 0x1416c6da0 ; seasons
+0x140772f76: mov    r8d,0x7
+0x140772f7c: mov    rcx,r9
+0x140772f7f: jmp    0x140070e90
+0x140772f84: lea    rdx,[rip+0xf53e0d]        # 0x1416c6d98 ; silence
+0x140772f8b: mov    r8d,0x7
+0x140772f91: mov    rcx,r9
+0x140772f94: jmp    0x140070e90
+0x140772f99: lea    rdx,[rip+0xf00ce4]        # 0x141673c84 ; sky
+0x140772fa0: mov    r8d,0x3
+0x140772fa6: mov    rcx,r9
+0x140772fa9: jmp    0x140070e90
+0x140772fae: lea    rdx,[rip+0xe967eb]        # 0x1416097a0 ; song
+0x140772fb5: mov    r8d,0x4
+0x140772fbb: mov    rcx,r9
+0x140772fbe: jmp    0x140070e90
+0x140772fc3: lea    rdx,[rip+0xf53de6]        # 0x1416c6db0 ; speech
+0x140772fca: mov    r8d,0x6
+0x140772fd0: mov    rcx,r9
+0x140772fd3: jmp    0x140070e90
+0x140772fd8: lea    rdx,[rip+0xf53dc9]        # 0x1416c6da8 ; stars
+0x140772fdf: mov    r8d,0x5
+0x140772fe5: mov    rcx,r9
+0x140772fe8: jmp    0x140070e90
+0x140772fed: lea    rdx,[rip+0xf53dcc]        # 0x1416c6dc0 ; storms
+0x140772ff4: mov    r8d,0x6
+0x140772ffa: mov    rcx,r9
+0x140772ffd: jmp    0x140070e90
+0x140773002: lea    rdx,[rip+0xf151a7]        # 0x1416881b0 ; strength
+0x140773009: mov    r8d,0x8
+0x14077300f: mov    rcx,r9
+0x140773012: jmp    0x140070e90
+0x140773017: lea    rdx,[rip+0xf53d9a]        # 0x1416c6db8 ; suicide
+0x14077301e: mov    r8d,0x7
+0x140773024: mov    rcx,r9
+0x140773027: jmp    0x140070e90
+0x14077302c: lea    rdx,[rip+0xf53da1]        # 0x1416c6dd4 ; sun
+0x140773033: mov    r8d,0x3
+0x140773039: mov    rcx,r9
+0x14077303c: jmp    0x140070e90
+0x140773041: lea    rdx,[rip+0xe9b11c]        # 0x14160e164 ; theft
+0x140773048: mov    r8d,0x5
+0x14077304e: mov    rcx,r9
+0x140773051: jmp    0x140070e90
+0x140773056: lea    rdx,[rip+0xf53d6b]        # 0x1416c6dc8 ; thralldom
+0x14077305d: mov    r8d,0x9
+0x140773063: mov    rcx,r9
+0x140773066: jmp    0x140070e90
+0x14077306b: lea    rdx,[rip+0xf53d76]        # 0x1416c6de8 ; thunder
+0x140773072: mov    r8d,0x7
+0x140773078: mov    rcx,r9
+0x14077307b: jmp    0x140070e90
+0x140773080: lea    rdx,[rip+0xef11b1]        # 0x141664238 ; torture
+0x140773087: mov    r8d,0x7
+0x14077308d: mov    rcx,r9
+0x140773090: jmp    0x140070e90
+0x140773095: lea    rdx,[rip+0xf02a20]        # 0x141675abc ; trade
+0x14077309c: mov    r8d,0x5
+0x1407730a2: mov    rcx,r9
+0x1407730a5: jmp    0x140070e90
+0x1407730aa: lea    rdx,[rip+0xf53d27]        # 0x1416c6dd8 ; travelers
+0x1407730b1: mov    r8d,0x9
+0x1407730b7: mov    rcx,r9
+0x1407730ba: jmp    0x140070e90
+0x1407730bf: lea    rdx,[rip+0xf53d32]        # 0x1416c6df8 ; treachery
+0x1407730c6: mov    r8d,0x9
+0x1407730cc: mov    rcx,r9
+0x1407730cf: jmp    0x140070e90
+0x1407730d4: lea    rdx,[rip+0xf53d15]        # 0x1416c6df0 ; trees
+0x1407730db: mov    r8d,0x5
+0x1407730e1: mov    rcx,r9
+0x1407730e4: jmp    0x140070e90
+0x1407730e9: lea    rdx,[rip+0xf53d20]        # 0x1416c6e10 ; trickery
+0x1407730f0: mov    r8d,0x8
+0x1407730f6: mov    rcx,r9
+0x1407730f9: jmp    0x140070e90
+0x1407730fe: lea    rdx,[rip+0xeefc93]        # 0x141662d98 ; truth
+0x140773105: mov    r8d,0x5
+0x14077310b: mov    rcx,r9
+0x14077310e: jmp    0x140070e90
+0x140773113: lea    rdx,[rip+0xf53c6e]        # 0x1416c6d88 ; twilight
+0x14077311a: mov    r8d,0x8
+0x140773120: mov    rcx,r9
+0x140773123: jmp    0x140070e90
+0x140773128: lea    rdx,[rip+0xf53cd5]        # 0x1416c6e04 ; valor
+0x14077312f: mov    r8d,0x5
+0x140773135: mov    rcx,r9
+0x140773138: jmp    0x140070e90
+0x14077313d: lea    rdx,[rip+0xf53cec]        # 0x1416c6e30 ; victory
+0x140773144: mov    r8d,0x7
+0x14077314a: mov    rcx,r9
+0x14077314d: jmp    0x140070e90
+0x140773152: lea    rdx,[rip+0xf53cc7]        # 0x1416c6e20 ; volcanos
+0x140773159: mov    r8d,0x8
+0x14077315f: mov    rcx,r9
+0x140773162: jmp    0x140070e90
+0x140773167: lea    rdx,[rip+0xef7cbe]        # 0x14166ae2c ; war
+0x14077316e: mov    r8d,0x3
+0x140773174: mov    rcx,r9
+0x140773177: jmp    0x140070e90
+0x14077317c: lea    rdx,[rip+0xeffe6d]        # 0x141672ff0 ; water
+0x140773183: mov    r8d,0x5
+0x140773189: mov    rcx,r9
+0x14077318c: jmp    0x140070e90
+0x140773191: lea    rdx,[rip+0xf543c4]        # 0x1416c755c ; wealth
+0x140773198: mov    r8d,0x6
+0x14077319e: mov    rcx,r9
+0x1407731a1: jmp    0x140070e90
+0x1407731a6: lea    rdx,[rip+0xf18e43]        # 0x14168bff0 ; weather
+0x1407731ad: mov    r8d,0x7
+0x1407731b3: mov    rcx,r9
+0x1407731b6: jmp    0x140070e90
+0x1407731bb: lea    rdx,[rip+0xf54392]        # 0x1416c7554 ; wind
+0x1407731c2: mov    r8d,0x4
+0x1407731c8: mov    rcx,r9
+0x1407731cb: jmp    0x140070e90
+0x1407731d0: lea    rdx,[rip+0xf54395]        # 0x1416c756c ; wisdom
+0x1407731d7: mov    r8d,0x6
+0x1407731dd: mov    rcx,r9
+0x1407731e0: jmp    0x140070e90
+0x1407731e5: lea    rdx,[rip+0xe9adac]        # 0x14160df98 ; writing
+0x1407731ec: mov    r8d,0x7
+0x1407731f2: mov    rcx,r9
+0x1407731f5: jmp    0x140070e90
+0x1407731fa: lea    rdx,[rip+0xf54363]        # 0x1416c7564 ; youth
+0x140773201: mov    r8d,0x5
+0x140773207: mov    rcx,r9
+0x14077320a: jmp    0x140070e90
+0x14077320f: lea    rdx,[rip+0xf53b32]        # 0x1416c6d48 ; no sphere
+0x140773216: mov    r8d,0x9
+0x14077321c: mov    rcx,r9
+0x14077321f: jmp    0x140070e90

@@ -104,7 +104,7 @@
                 } else if (token == "{book}") {
                     // An explicitly declared title shares the written-work
                     // grammar used by the book's contents and item sheet.
-                    if (const auto translated = translate_legends_book(value))
+                    if (const auto translated = translate_legends_book(value, 0, -1, -1, true))
                         replacement = *translated;
                 } else if (token == "{suspension}") {
                     if (const auto translated = exact_literal_translation(
@@ -262,25 +262,31 @@
                     for (unsigned char ch : translated)
                         if ((ch & 0xc0) != 0x80) colors.push_back(color);
                 };
-                // codex-legends combines the work's title and DFHack's
-                // readable author name. Require both complete fields before
-                // accepting a separator also allowed inside a book title.
-                for (size_t at = heading.rfind(separator); at != std::string_view::npos;
-                        at = at ? heading.rfind(separator, at - 1) : std::string_view::npos) {
-                    const auto title = translate_legends_book(heading.substr(0, at));
-                    const auto author = translate_dfhack_readable_unit_name(
-                        heading.substr(at + separator.size()));
-                    if (title && author) {
+                // The author separator can occur inside a title. Prefer the
+                // full stored work, then the longest verified title prefix.
+                // An unrecognized author need not hide that title.
+                target = translate_known_book_title(heading, true);
+                if (!target && heading.find(separator) == std::string_view::npos)
+                    target = translate_legends_book(heading, 0, -1, -1, true);
+                if (target) append_color(*target, 0, heading.size());
+                for (bool require_record : {true, false}) {
+                    if (target) break;
+                    for (size_t at = heading.rfind(separator); at != std::string_view::npos;
+                            at = at ? heading.rfind(separator, at - 1) : std::string_view::npos) {
+                        const auto raw_author = heading.substr(at + separator.size());
+                        if (raw_author.empty()) continue;
+                        auto title = require_record ? translate_known_book_title(heading.substr(0, at), true)
+                            : translate_legends_book(heading.substr(0, at), 0, -1, -1, true);
+                        if (!title) continue;
+                        auto author = translate_dfhack_readable_unit_name(raw_author);
+                        if (!author && require_record) author = native_text_to_utf8(raw_author);
+                        if (!author) continue;
                         target = *title + "  ——  " + *author;
                         append_color(*title, 0, at);
                         append_color("  ——  ", at, at + separator.size());
                         append_color(*author, at + separator.size(), heading.size());
                         break;
                     }
-                }
-                if (!target && heading.find(separator) == std::string_view::npos) {
-                    target = translate_legends_book(heading);
-                    if (target) append_color(*target, 0, heading.size());
                 }
                 if (!colors.empty()) {
                     int fallback = text.visible_foregrounds.empty()
@@ -294,7 +300,8 @@
                     *target, text.x + static_cast<int>(text.visible.size()), true, colors);
             } else if (text.role == NativeDfhackOverlayTextRole::ArtifactName) {
                 if (!catalog->extension_prose.contains("Real Book||body")) continue;
-                auto target = exact_literal_translation(
+                auto target = translate_known_book_title(text.full, true);
+                if (!target) target = exact_literal_translation(
                     "DFHack GUI Real Book artifact: " + text.full);
                 if (!target) target = translate_legends_artifact_identity(text.full);
                 if (target) emit(text.x, text.y, static_cast<int>(text.visible.size()),
@@ -306,6 +313,9 @@
                 // marks together instead of matching their visible words.
                 auto target = exact_literal_translation(
                     "DFHack GUI Buildingplan mechanism: " + text.full);
+                if (!target && possible_item_title(text.full))
+                    target = translate_known_book_title(text.full, true);
+                if (!target && text.full.ends_with(')')) target = translate_written_item_caption(text.full);
                 if (!target) target = translate_dfhack_caption("item", text.full);
                 if (!target) continue;
                 const int end = text.x + static_cast<int>(text.visible.size());

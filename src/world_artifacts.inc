@@ -191,6 +191,8 @@ bool Overlay::append_world_artifact_rows(std::vector<std::string> &rows,
                             // Both are complete title-supplier literals; the
                             // item parser strips the article from the latter.
                             target = translate_legends_term(source);
+                        } else if (auto book = translate_known_book_title(source)) {
+                            target = std::move(book);
                         } else if (const size_t species_at = source.rfind(" the ");
                                    species_at != std::string::npos && species_at > 0 &&
                                    translate_creature_descriptor(
@@ -207,18 +209,7 @@ bool Overlay::append_world_artifact_rows(std::vector<std::string> &rows,
                             // noun together (pike = the weapon, not the fish).
                             target = translate_legends_item(source);
                         } else {
-                            if (split_generated_name_identity(source) || split_repeated_title_identity(source))
-                                target = translate_legends_artifact_identity(source);
-                            else target = translate_world_artifact_name(source);
-                            // This list mixes ordinary artifacts with written works.
-                            // Resolve the shared BOOK_ART/BOOK_INSTRUCTION grammar
-                            // before the proper-name fallback, just like Codices and
-                            // written-item descriptions. Otherwise Question and
-                            // Explorations Of become phonetic name components, while
-                            // a complete title ending in '?' is rejected altogether.
-                            // The book resolver already falls back to the same typed
-                            // generated-name parser for ordinary artifact names.
-                            if (!target) target = translate_legends_book(source);
+                            target = translate_legends_catalog_title(source, false);
                             if (!target) target = translate_legends_item(source);
                         }
                         if (target && (target->empty() || target->find("[C:") != std::string::npos ||

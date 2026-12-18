@@ -1,0 +1,22 @@
+type	era_type	meaning_zh	selector	name_condition	base_name	select_rva	switch_target_rva	variant_rva
+0	ThreePowers	三权时代	B<=3 & G=3	fixed	Age of Three Powers	0xbd22aa	0xbd2947	0xbd2947
+1	TwoPowers	双权时代或两名强者的物种	B<=3 & G=2 & id1,id2 valid	ID or race missing	Age of Two Powers	0xbd22d1	0xbd2959	0xbd2d59
+1	TwoPowers	双权时代或两名强者的物种	B<=3 & G=2 & id1,id2 valid	same race and same sex	Age of Two {plural(race1,caste1)}	0xbd22d1	0xbd2959	0xbd2a83
+1	TwoPowers	双权时代或两名强者的物种	B<=3 & G=2 & id1,id2 valid	same race and different sex	Age of Two {race.plural}	0xbd22d1	0xbd2959	0xbd2af2
+1	TwoPowers	双权时代或两名强者的物种	B<=3 & G=2 & id1,id2 valid	different race	Age of {singular(race1,sex1)} and {singular(race2,sex2)}	0xbd22d1	0xbd2959	0xbd2b90
+2	OnePower	一权时代或一名强者的姓名或物种	B<=3 & G=1 & id1 valid	ID or race missing	Age of One Power	0xbd22f8	0xbd2d74	0xbd2dcc
+2	OnePower	一权时代或一名强者的姓名或物种	B<=3 & G=1 & id1 valid	roll3=0	Age of {personal name}	0xbd22f8	0xbd2d74	0xbd303d
+2	OnePower	一权时代或一名强者的姓名或物种	B<=3 & G=1 & id1 valid	roll3=1	Age of the {singular(race,sex)}	0xbd22f8	0xbd2d74	0xbd2ec4
+2	OnePower	一权时代或一名强者的姓名或物种	B<=3 & G=1 & id1 valid	roll3=2	{adjective(race,caste)} Age	0xbd22f8	0xbd2d74	0xbd2e3d
+3	Myth	神话时代	(B<=3 & G>3) | (B>3 & G>=floor(2B/3))	fixed	Age of Myth	0xbd2324	0xbd3309	0xbd3309
+4	Legends	传说时代	B>3 & floor(B/3)<=G<floor(2B/3)	fixed	Age of Legends	0xbd2348	0xbd331b	0xbd331b
+5	Twilight	暮光时代	population & 50<=M<90	fixed	Twilight Age	0xbd23f4	0xbd332d	0xbd332d
+6	FairyTales	童话时代	population & M>=90 & !(G+S=0 & mundane=total)	fixed	Age of Fairy Tales	0xbd242a	0xbd333f	0xbd333f
+7	Race	主导种族时代	population & M<50 & R>=50	roll3=0	Age of the {race.singular}	0xbd2451	0xbd3351	0xbd34f9
+7	Race	主导种族时代	population & M<50 & R>=50	roll3=1	Age of {race.plural}	0xbd2451	0xbd3351	0xbd344a
+7	Race	主导种族时代	population & M<50 & R>=50	roll3=2	{race.adjective} Age	0xbd2451	0xbd3351	0xbd339b
+8	Heroes	英雄时代	B>3 & 0<G<floor(B/3)	fixed	Age of Heroes	0xbd235e	0xbd35a5	0xbd35a5
+9	Golden	辉煌时代	(population & M<50 & R<50) | update_below_60	fixed	Golden Age	0xbd246e	0xbd35b4	0xbd35b4
+10	Death	死亡时代	no_population & prior_population_era	fixed	Age of Death	0xbd24e2	0xbd35c3	0xbd35c3
+11	Civilization	文明时代	population & mundane=total & G+S=0	fixed	Age of Civilization	0xbd2419	0xbd35d2	0xbd35d2
+12	Emptiness	空虚时代	no_population & !prior_population_era	fixed	Age of Emptiness	0xbd24c7	0xbd35e1	0xbd35e1

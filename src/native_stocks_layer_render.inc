@@ -107,8 +107,14 @@ static std::optional<NativeTradeItemCaption> capture_native_stocks_item_caption(
         const auto &pending = native_trade_item_pending();
         if (!group && pending.string_owner == string_owner && pending.caption.owner == caption.owner &&
                 pending.epoch == g_embark_item_capture_epoch.load(std::memory_order_acquire) &&
-                native_trade_item_draw_source(pending.caption.source, caption.source))
+                native_trade_item_draw_source(pending.caption.source, caption.source)) {
             caption.source = pending.caption.source;
+            caption.book_title = pending.caption.book_title;
+            caption.work_id = pending.caption.work_id;
+            caption.expected_title = pending.caption.expected_title;
+        } else if (!group) {
+            capture_native_item_book_title(caption.owner, caption);
+        }
         return caption;
     } catch (...) { return std::nullopt; }
 }

@@ -1,0 +1,110 @@
+pool	context	singular	plural	adjective	lua_condition	source
+titan	SWAMP	swamp titan	swamp titans	swamp-titan		vanilla_procedural/scripts/generators/creatures.lua:24
+titan	SWAMP	marsh titan	marsh titans	marsh-titan		vanilla_procedural/scripts/generators/creatures.lua:24
+titan	DESERT	sand titan	sand titans	sand-titan		vanilla_procedural/scripts/generators/creatures.lua:35
+titan	DESERT	desert titan	desert titans	desert-titan		vanilla_procedural/scripts/generators/creatures.lua:35
+titan	FOREST	taiga titan	taiga titans	taiga-titan		vanilla_procedural/scripts/generators/creatures.lua:53
+titan	FOREST	jungle titan	jungle titans	jungle-titan		vanilla_procedural/scripts/generators/creatures.lua:60
+titan	FOREST	forest titan	forest titans	forest-titan		vanilla_procedural/scripts/generators/creatures.lua:62
+titan	MOUNTAINS	mountain titan	mountain titans	mountain-titan		vanilla_procedural/scripts/generators/creatures.lua:75
+titan	OCEAN	ocean titan	ocean titans	ocean-titan		vanilla_procedural/scripts/generators/creatures.lua:85
+titan	LAKE	lake titan	lake titans	lake-titan		vanilla_procedural/scripts/generators/creatures.lua:96
+titan	GLACIER	glacier titan	glacier titans	glacier-titan		vanilla_procedural/scripts/generators/creatures.lua:103
+titan	TUNDRA	tundra titan	tundra titans	tundra-titan		vanilla_procedural/scripts/generators/creatures.lua:110
+titan	GRASSLAND	brush titan	brush titans	brush-titan		vanilla_procedural/scripts/generators/creatures.lua:126
+titan	GRASSLAND	savanna titan	savanna titans	savanna-titan		vanilla_procedural/scripts/generators/creatures.lua:133
+titan	GRASSLAND	plains titan	plains titans	plains-titan		vanilla_procedural/scripts/generators/creatures.lua:135
+titan	HILLS	hill titan	hill titans	hill-titan		vanilla_procedural/scripts/generators/creatures.lua:146
+titan	NONE	buggy titan	buggy titans	buggy-titan		vanilla_procedural/scripts/generators/creatures.lua:150
+fixed		forgotten beast	forgotten beasts	forgotten beast		vanilla_procedural/scripts/generators/creatures.lua:166
+demon_names		demon	demons	demonic	true	vanilla_procedural/scripts/generators/creatures.lua:256
+demon_names		devil	devils	devilish	true	vanilla_procedural/scripts/generators/creatures.lua:257
+demon_names		fiend	fiends	fiendish	true	vanilla_procedural/scripts/generators/creatures.lua:258
+demon_names		brute	brutes	brutish	adj_exploitable_check(options.fadj)	vanilla_procedural/scripts/generators/creatures.lua:259
+demon_names		monster	monsters	monster	true	vanilla_procedural/scripts/generators/creatures.lua:260
+demon_names		spirit	spirits	spirit	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:261
+demon_names		ghost	ghosts	ghost	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:262
+demon_names		banshee	banshees	banshee	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:263
+demon_names		haunt	haunts	haunt	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:264
+demon_names		phantom	phantoms	phantom	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:265
+demon_names		specter	specters	specter	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:266
+demon_names		wraith	wraiths	wraith	options.intangible	vanilla_procedural/scripts/generators/creatures.lua:267
+fixed	fallback	glitch demon	glitch demons	glitch demon		vanilla_procedural/scripts/generators/creatures.lua:509
+night_troll_names		troll	trolls	troll	true	vanilla_procedural/scripts/generators/creatures.lua:541
+night_troll_names		man	men	man	adj_exploitable_check(options.fadj) and options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:542
+night_troll_names		woman	women	woman	adj_exploitable_check(options.fadj) and not options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:543
+night_troll_names		brute	brutes	brutish	options.is_male_version and options.night_creature_strength_pref and adj_exploitable_check(options.fadj)	vanilla_procedural/scripts/generators/creatures.lua:544
+night_troll_names		hag	hags	hag	not options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:545
+night_troll_names		crone	crones	crone	not options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:546
+night_troll_names		monster	monsters	monster	true	vanilla_procedural/scripts/generators/creatures.lua:547
+night_troll_names		creature	creatures	creature	true	vanilla_procedural/scripts/generators/creatures.lua:548
+night_troll_names		ogre	ogres	ogre	options.night_creature_strength_pref and options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:549
+night_troll_names		ogress	ogresses	ogress	options.night_creature_strength_pref and not options.is_male_version	vanilla_procedural/scripts/generators/creatures.lua:550
+night_troll_names		freak	freak	freak	adj_exploitable_check(options.fadj)	vanilla_procedural/scripts/generators/creatures.lua:551
+night_troll_names		horror	horrors	horror	true	vanilla_procedural/scripts/generators/creatures.lua:552
+night_troll_wife_names		spouse	spouses			vanilla_procedural/scripts/generators/creatures.lua:821
+night_troll_wife_names		mate	mates			vanilla_procedural/scripts/generators/creatures.lua:822
+night_troll_wife_names		consort	consorts			vanilla_procedural/scripts/generators/creatures.lua:823
+night_troll_wife_names		wife	wives			vanilla_procedural/scripts/generators/creatures.lua:824
+night_troll_wife_names		bride	brides			vanilla_procedural/scripts/generators/creatures.lua:825
+night_troll_husband_names		spouse	spouses			vanilla_procedural/scripts/generators/creatures.lua:828
+night_troll_husband_names		mate	mates			vanilla_procedural/scripts/generators/creatures.lua:829
+night_troll_husband_names		consort	consorts			vanilla_procedural/scripts/generators/creatures.lua:830
+night_troll_husband_names		husband	husbands			vanilla_procedural/scripts/generators/creatures.lua:831
+night_troll_husband_names		bridegroom	bridegrooms			vanilla_procedural/scripts/generators/creatures.lua:832
+night_troll_husband_names		groom	grooms			vanilla_procedural/scripts/generators/creatures.lua:833
+fixed		bogeyman	bogeymen	bogeyman		vanilla_procedural/scripts/generators/creatures.lua:952
+fixed		nightmare	nightmares	nightmare		vanilla_procedural/scripts/generators/creatures.lua:1040
+experiment_nouns	humanoid	hand	hands			vanilla_procedural/scripts/generators/creatures.lua:1383
+experiment_nouns	humanoid	demon	demons			vanilla_procedural/scripts/generators/creatures.lua:1384
+experiment_nouns	humanoid	warrior	warriors			vanilla_procedural/scripts/generators/creatures.lua:1385
+experiment_nouns	humanoid	soldier	soldiers			vanilla_procedural/scripts/generators/creatures.lua:1386
+experiment_nouns	humanoid	fist	fists			vanilla_procedural/scripts/generators/creatures.lua:1387
+experiment_nouns	humanoid	eye	eyes			vanilla_procedural/scripts/generators/creatures.lua:1388
+experiment_nouns	humanoid_giant	giant	giants			vanilla_procedural/scripts/generators/creatures.lua:1391
+experiment_nouns	humanoid_giant	hulk	hulks			vanilla_procedural/scripts/generators/creatures.lua:1392
+experiment_nouns	humanoid_giant	tower	towers			vanilla_procedural/scripts/generators/creatures.lua:1393
+experiment_nouns	humanoid_giant	mountain	mountains			vanilla_procedural/scripts/generators/creatures.lua:1394
+experiment_nouns	beast_small	dog	dogs			vanilla_procedural/scripts/generators/creatures.lua:1397
+experiment_nouns	beast_small	hound	hounds			vanilla_procedural/scripts/generators/creatures.lua:1398
+experiment_nouns	beast_small	wolf	wolves			vanilla_procedural/scripts/generators/creatures.lua:1399
+experiment_nouns	beast_large	beast	beasts			vanilla_procedural/scripts/generators/creatures.lua:1402
+experiment_nouns	beast_large	monster	monsters			vanilla_procedural/scripts/generators/creatures.lua:1403
+experiment_nouns	beast_large	creature	creatures			vanilla_procedural/scripts/generators/creatures.lua:1404
+experiment_nouns	failed_small	mistake	mistakes			vanilla_procedural/scripts/generators/creatures.lua:1407
+experiment_nouns	failed_small	folly	follies			vanilla_procedural/scripts/generators/creatures.lua:1408
+experiment_nouns	failed_small	experiment	experiments			vanilla_procedural/scripts/generators/creatures.lua:1409
+experiment_nouns	failed_large	nightmare	nightmares			vanilla_procedural/scripts/generators/creatures.lua:1412
+experiment_nouns	failed_large	catastrophe	catastrophes			vanilla_procedural/scripts/generators/creatures.lua:1413
+experiment_nouns	failed_large	disaster	disasters			vanilla_procedural/scripts/generators/creatures.lua:1414
+angel_names_humanoid_warrior		Angel	Angels	angelic		vanilla_procedural/scripts/generators/creatures.lua:1964
+angel_names_humanoid_warrior		Soldier	Soldiers	soldier		vanilla_procedural/scripts/generators/creatures.lua:1965
+angel_names_humanoid_warrior		Warrior	Warriors	warrior		vanilla_procedural/scripts/generators/creatures.lua:1966
+angel_names_humanoid_warrior		Champion	Champions	champion		vanilla_procedural/scripts/generators/creatures.lua:1967
+angel_names_humanoid_warrior		Fighter	Fighters	fighter		vanilla_procedural/scripts/generators/creatures.lua:1968
+angel_names_humanoid_warrior		Guardian	Guardians	guardian		vanilla_procedural/scripts/generators/creatures.lua:1969
+angel_names_humanoid_warrior		Spirit	Spirits	spirit		vanilla_procedural/scripts/generators/creatures.lua:1970
+angel_names_humanoid_warrior		Messenger	Messengers	messenger		vanilla_procedural/scripts/generators/creatures.lua:1971
+angel_names_humanoid_warrior		Slayer	Slayers	slayer		vanilla_procedural/scripts/generators/creatures.lua:1972
+angel_names_humanoid_warrior		Enforcer	Enforcers	enforcer		vanilla_procedural/scripts/generators/creatures.lua:1973
+angel_names_great_beast		Beast	Beasts	beast		vanilla_procedural/scripts/generators/creatures.lua:1977
+angel_names_great_beast		Behemoth	Behemoths	behemoth		vanilla_procedural/scripts/generators/creatures.lua:1978
+angel_names_great_beast		Harbinger	Harbingers	harbinger		vanilla_procedural/scripts/generators/creatures.lua:1979
+angel_names_great_beast		Monster	Monsters	monster		vanilla_procedural/scripts/generators/creatures.lua:1980
+angel_names_great_beast		Destroyer	Destroyers	destroyer		vanilla_procedural/scripts/generators/creatures.lua:1981
+angel_names_great_beast		Doom	Dooms	doom		vanilla_procedural/scripts/generators/creatures.lua:1982
+angel_names_great_beast		Bane	Banes	bane		vanilla_procedural/scripts/generators/creatures.lua:1983
+angel_names_great_beast		Catastrophe	Catastrophes	catastrophe		vanilla_procedural/scripts/generators/creatures.lua:1984
+angel_names_great_beast		Ruination	Ruinations	ruination		vanilla_procedural/scripts/generators/creatures.lua:1985
+angel_names_great_beast		Judgment	Judgments	judgment		vanilla_procedural/scripts/generators/creatures.lua:1986
+angel_names_humanoid_generic		Servant	Servants	servant		vanilla_procedural/scripts/generators/creatures.lua:1990
+angel_names_humanoid_generic		Assistant	Assistants	assistant		vanilla_procedural/scripts/generators/creatures.lua:1991
+angel_names_humanoid_generic		Attendant	Attendants	attendant		vanilla_procedural/scripts/generators/creatures.lua:1992
+angel_names_humanoid_generic		Minion	Minions	minion		vanilla_procedural/scripts/generators/creatures.lua:1993
+angel_names_humanoid_generic		Helper	Helpers	helper		vanilla_procedural/scripts/generators/creatures.lua:1994
+angel_names_humanoid_generic		Worker	Workers	worker		vanilla_procedural/scripts/generators/creatures.lua:1995
+angel_names_humanoid_generic		Hand	Hands	hand		vanilla_procedural/scripts/generators/creatures.lua:1996
+angel_names_humanoid_generic		Being	Beings	being		vanilla_procedural/scripts/generators/creatures.lua:1997
+angel_names_humanoid_generic		Puppet	Puppets	puppet		vanilla_procedural/scripts/generators/creatures.lua:1998
+angel_names_humanoid_generic		Pawn	Pawns	pawn		vanilla_procedural/scripts/generators/creatures.lua:1999
+angel_names_humanoid_generic		Retainer	Retainers	retainer		vanilla_procedural/scripts/generators/creatures.lua:2000

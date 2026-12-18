@@ -178,9 +178,10 @@ const auto written_content = [&](const std::string &prefix, int carrier) -> std:
         } else key = titled ? "Written on the item is a {s}" : "Written on the item is an untitled {s}";
         fields.push_back(*form);
         if (titled) {
-            const auto title = translate_creative_title(text(prefix + ".title"));
-            if (!title) return std::nullopt;
-            fields.push_back(Pieces{piece(*title, neutral)}); key += " entitled {b}";
+            const auto &raw = text(prefix + ".title");
+            const auto title = translate_legends_book(raw, 0, number(prefix + ".id"), type);
+            fields.push_back(Pieces{piece(title ? *title : preserve_field(raw, "work-title"), neutral)});
+            key += " entitled {b}";
         }
         if (authored && text(prefix + ".author_name").empty()) {
             key += ", authored by ";

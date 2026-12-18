@@ -255,8 +255,9 @@ std::optional<std::string> Overlay::translate_fortress_activity(
         if (!folded.starts_with(lower(prefix)) || source.size() <= prefix.size()) continue;
         const auto action = exact_literal_translation("Fortress activity: " + std::string(verb));
         const std::string_view object = std::string_view(source).substr(prefix.size());
-        auto item = translate_fortress_item_caption(object);
         const bool written_event = verb == "Read" || verb == "Copy";
+        auto item = written_event ? translate_known_book_title(object) : std::optional<std::string>{};
+        if (!item) item = translate_fortress_item_caption(object);
         if (!item && written_event)
             item = translate_written_item_caption(object, true);
         if (action && item) return *action + *item;

@@ -1,0 +1,1031 @@
+NAME	NO_ART_NAME	project_zh	sources	lookup_keys	references
+Evil		邪恶	aliases	aliases region  evil	aliases.tsv:116
+Goodness		善良	aliases	aliases region  good	aliases.tsv:119
+Peace		和平	aliases	aliases region  good	aliases.tsv:120
+the Darkness		黑暗	aliases	aliases region  evil	aliases.tsv:117
+the Horror		恐怖	aliases	aliases region  evil	aliases.tsv:118
+the Joy		喜悦	aliases	aliases region  good	aliases.tsv:121
+the Region		地域	aliases	aliases region  generic	aliases.tsv:123
+the Universe		宇宙	aliases	aliases region  generic	aliases.tsv:124
+the World		世界	aliases	aliases region  generic	aliases.tsv:122
+the Abduction	Abduction	绑架	events-aliases	events-aliases 52 HIST_FIGURE_ABDUCTED	events-aliases.tsv:84
+Absence	Absence	无	knowledge | events-aliases	knowledge 2/0x00000002 a symbol for nothingness | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 7 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 8	knowledge.tsv:118 | events-aliases.tsv:205 | events-aliases.tsv:207
+Acids and Alkalis	Acids and Alkalis	酸与碱	knowledge	knowledge 7/0x00000800 the classification of alkali and acids	knowledge.tsv:382
+Acute and Chronic Diseases	Acute and Chronic Diseases	急性与慢性疾病	knowledge	knowledge 9/0x00000400 the distinction between acute and chronic conditions	knowledge.tsv:476
+Adhesives	Adhesives	黏合材料	knowledge	knowledge 7/0x00000020 the preparation and use of adhesive materials	knowledge.tsv:371
+Adjusting Maps	Adjusting Maps	地图校正	knowledge	knowledge 8/0x00200000 methods of adjusting maps to account for the shape of the world	knowledge.tsv:456
+Adventure	Adventure	冒险	knowledge	knowledge 4/0x00000800 the method of writing a biography of oneself, particularly as it concerns a military campaign or adventure	knowledge.tsv:269
+the Afterlife	Afterlife	来世	secret-death	secret-death SECRET_DEATH 18	secret-death.tsv:20
+the Agreement	Agreement	协议	events-aliases	events-aliases 8 TOPICAGREEMENT_CONCLUDED | events-aliases 9 TOPICAGREEMENT_REJECTED | events-aliases 10 TOPICAGREEMENT_MADE | events-aliases 75 AGREEMENT_FORMED | events-aliases 77 AGREEMENT_CONCLUDED	events-aliases.tsv:14 | events-aliases.tsv:16 | events-aliases.tsv:18 | events-aliases.tsv:122 | events-aliases.tsv:127
+Agriculture	Agriculture		spheres	spheres 0 AGRICULTURE	spheres.tsv:2
+the Alembic	Alembic	蒸馏器	knowledge	knowledge 7/0x00000080 the construction and use of the alembic	knowledge.tsv:375
+Alembics	Alembics	蒸馏器	knowledge	knowledge 7/0x00000080 the construction and use of the alembic	knowledge.tsv:376
+the Algorithm	Algorithm	算法	knowledge	knowledge 2/0x00040000 an algorithm for computing the greatest common divisor of two numbers | knowledge 2/0x00800000 an algorithm for dividing one number into another, possibly yielding a remainder | knowledge 2/0x20000000 an algorithm for computing a number which has given remainders when divided by several given primes | knowledge 2/0x80000000 an algorithm for calculating prime numbers	knowledge.tsv:173 | knowledge.tsv:184 | knowledge.tsv:200 | knowledge.tsv:204
+Alkalis and Acids	Alkalis and Acids	碱与酸	knowledge	knowledge 7/0x00000800 the classification of alkali and acids	knowledge.tsv:381
+the Alliance	Alliance	联盟	events-aliases	events-aliases 123 ENTITY_ALLIANCE_FORMED	events-aliases.tsv:245
+Allocation	Allocation	土地分配	knowledge	knowledge 8/0x00000020 surveying by triangulation for the purpose of allocating land	knowledge.tsv:420
+Alloys	Alloys	合金	knowledge	knowledge 7/0x00000004 the mixture of metals to produce alloys	knowledge.tsv:366
+Alternatives	Alternatives	其他可能	knowledge	knowledge 4/0x00020000 the exploration of how history would be different if some key past events had transpired differently	knowledge.tsv:283
+the Altitude	Altitude	高	knowledge	knowledge 2/0x00000100 the relationship between the length of the altitude of a right triangle and the lengths of the segments into which it divides the hypotenuse	knowledge.tsv:139
+Altruism	Altruism	利他主义	values	values SACRIFICE any	values.tsv:70
+the Ampoule	Ampoule	安瓿	knowledge	knowledge 7/0x00200000 the construction and use of the ampoule	knowledge.tsv:398
+Ampoules	Ampoules	安瓿	knowledge	knowledge 7/0x00200000 the construction and use of the ampoule	knowledge.tsv:399
+Analogy	Analogy	类比	knowledge	knowledge 0/0x00000040 analogical inference	knowledge.tsv:29
+Anatomies	Anatomies	解剖学	knowledge	knowledge 6/0x00000004 the comparison of the anatomy of creatures | knowledge 10/0x00400000 comparative anatomical studies for use in medicine	knowledge.tsv:337 | knowledge.tsv:548
+Anatomy	Anatomy	解剖学	knowledge	knowledge 6/0x00000002 the anatomical study of creatures | knowledge 10/0x00004000 anatomical studies for medical edification	knowledge.tsv:336 | knowledge.tsv:536
+the Anatomy of the Eye	Anatomy of Eye	眼的解剖结构	knowledge	knowledge 10/0x00010000 the anatomy of the eye	knowledge.tsv:539
+Anesthesia	Anesthesia	麻醉	knowledge	knowledge 10/0x00001000 anesthesia	knowledge.tsv:534
+Angle Sums	Angle Sums	角度和	knowledge	knowledge 3/0x00000800 trigonometric identities relating to the sums and differences of angles	knowledge.tsv:232
+the Angles	Angles	角	knowledge	knowledge 2/0x00000200 the equality of the base angle of isosceles triangles	knowledge.tsv:142
+Animal Courtship	Animal Courtship	动物求偶	knowledge	knowledge 6/0x00000020 the reproductive behavior of creatures	knowledge.tsv:345
+Animal Development	Animal Development	动物发育	knowledge	knowledge 6/0x00000800 the embriological development of creatures	knowledge.tsv:356
+Animal Diets	Animal Diets	动物食性	knowledge	knowledge 6/0x00000040 the foraging behavior and diet of creatures	knowledge.tsv:347
+Animal Diseases	Animal Diseases	动物疾病	knowledge	knowledge 6/0x00000200 the diseases of creatures	knowledge.tsv:352
+Animal Embryos	Animal Embryos	动物胚胎	knowledge	knowledge 6/0x00000800 the embriological development of creatures	knowledge.tsv:355
+Animal Remedies	Animal Remedies	动物药物	knowledge	knowledge 9/0x00000020 remedies prepared from animals	knowledge.tsv:467
+Animal Societies	Animal Societies	动物群体	knowledge	knowledge 6/0x00000100 the social behavior of creatures	knowledge.tsv:351
+Animal Survival	Animal Survival	动物生存	knowledge	knowledge 6/0x00001000 the struggle for survival among creatures	knowledge.tsv:357
+Animals	Animals	动物	spheres	spheres 1 ANIMALS	spheres.tsv:3
+the Animals	Animals	动物	knowledge	knowledge 6/0x00000008 the classification of creatures by their physical features	knowledge.tsv:339
+Animals and the Climate	Animals and the Climate	动物与气候	knowledge	knowledge 6/0x00000400 the ways that creatures are suited to the climates in which they live	knowledge.tsv:354
+Annihilation	Annihilation	毁灭	secret-death	secret-death SECRET_DEATH 0	secret-death.tsv:2
+Another History	Another History	另一种历史	knowledge	knowledge 4/0x00020000 the exploration of how history would be different if some key past events had transpired differently	knowledge.tsv:284
+Approximation	Approximation	近似计算	knowledge	knowledge 2/0x00000040 the method of exhaustion	knowledge.tsv:133
+Aqua Regia	Aqua Regia	王水	knowledge	knowledge 7/0x00100000 the preparation of aqua regia	knowledge.tsv:397
+the Area	Area	面积	knowledge	knowledge 2/0x02000000 the computation of the area of a triangle from its three side lengths alone | knowledge 2/0x04000000 the relationship between the area of a circle and its radius, involving the ratio of the circumference of the circle to its diameter | knowledge 2/0x40000000 the area enclosed by a parabola and a line	knowledge.tsv:188 | knowledge.tsv:192 | knowledge.tsv:203
+Area and Circumference	Area and Circumference	面积与周长	knowledge	knowledge 2/0x04000000 the relationship between the area of a circle and its radius, involving the ratio of the circumference of the circle to its diameter	knowledge.tsv:194
+Area and Sides	Area and Sides	面积与边长	knowledge	knowledge 2/0x02000000 the computation of the area of a triangle from its three side lengths alone	knowledge.tsv:190
+the Area of Circles	Area of Circles	圆的面积	knowledge	knowledge 2/0x04000000 the relationship between the area of a circle and its radius, involving the ratio of the circumference of the circle to its diameter	knowledge.tsv:191
+the Armillary Sphere	Armillary Sphere	浑仪	knowledge	knowledge 13/0x00004000 the construction and use of the armillary sphere	knowledge.tsv:664
+Armillary Spheres	Armillary Spheres	浑仪	knowledge	knowledge 13/0x00004000 the construction and use of the armillary sphere	knowledge.tsv:665
+Art	Art	艺术	knowledge | values | spheres	knowledge 1/0x00000008 discourse on the value of art | values ARTWORK any | spheres 2 ART	knowledge.tsv:108 | values.tsv:36 | spheres.tsv:4
+the Art	Art	艺术	aliases	aliases art-image  fixed	aliases.tsv:21
+the Artifact	Artifact	造物	aliases	aliases artifact  generic	aliases.tsv:20
+Artifacts	Artifacts	造物	knowledge	knowledge 4/0x00040000 the method of collecting and evaluating artifacts to learn about history and culture	knowledge.tsv:286
+the Artisans	Artisans	工匠	aliases	aliases entity Guild type	aliases.tsv:52
+Artwork	Artwork	艺术作品	values	values ARTWORK any	values.tsv:37
+the Assumption	Assumption	假设	knowledge	knowledge 2/0x00000001 the method of proof by contradiction	knowledge.tsv:115
+Assumptions	Assumptions	假设	knowledge	knowledge 2/0x00010000 axiomatic reasoning	knowledge.tsv:168
+the Astrarium	Astrarium	天文钟	knowledge	knowledge 12/0x00000010 the construction and use of the astrarium	knowledge.tsv:579
+Astrariums	Astrariums	天文钟	knowledge	knowledge 12/0x00000010 the construction and use of the astrarium	knowledge.tsv:580
+the Astrolabe	Astrolabe	星盘	knowledge	knowledge 13/0x00002000 the construction and use of the astrolabe	knowledge.tsv:662
+Astrolabes	Astrolabes	星盘	knowledge	knowledge 13/0x00002000 the construction and use of the astrolabe	knowledge.tsv:663
+Asylum	Asylum	精神疾病收容院	knowledge	knowledge 11/0x00000001 the creation of asylums for the mentally ill	knowledge.tsv:567
+the Atlas	Atlas	地图集	knowledge	knowledge 8/0x00004000 the collection of maps and other information into a single text	knowledge.tsv:437
+the Attack	Attack	攻击	events-aliases	events-aliases 0 WAR_ATTACKED_SITE | events-aliases 80 HF_ATTACKED_SITE	events-aliases.tsv:2 | events-aliases.tsv:141
+the Author	Author	作者	events-aliases	events-aliases 93 WRITTEN_CONTENT_COMPOSED	events-aliases.tsv:160
+Autopsy	Autopsy	尸体解剖	knowledge	knowledge 9/0x00000004 the method of autopsy	knowledge.tsv:461
+the Axioms	Axioms	公理	knowledge	knowledge 2/0x00010000 axiomatic reasoning	knowledge.tsv:167
+Balance	Balance		spheres	spheres 3 BALANCE	spheres.tsv:5
+the Balance Wheel	Balance Wheel	摆轮	knowledge	knowledge 12/0x40000000 the construction and use of the balance wheel	knowledge.tsv:629
+Balance Wheels	Balance Wheels	摆轮	knowledge	knowledge 12/0x40000000 the construction and use of the balance wheel	knowledge.tsv:630
+Balancing	Balancing	平衡	knowledge	knowledge 3/0x00000040 the techniques of balancing and completion for solving equations	knowledge.tsv:218
+Balancing and Completion	Balancing and Completion	平衡与配方	knowledge	knowledge 3/0x00000040 the techniques of balancing and completion for solving equations	knowledge.tsv:221
+Bandages	Bandages	绷带	knowledge	knowledge 9/0x00000080 the method of bandaging wounds	knowledge.tsv:469
+Battle	Battle	战斗	values	values MARTIAL_PROWESS any	values.tsv:61
+the Battle	Battle	战斗	events-aliases	events-aliases 46 WAR_FIELD_BATTLE | events-aliases 108 TACTICAL_SITUATION | events-aliases 109 SQUAD_VS_SQUAD	events-aliases.tsv:75 | events-aliases.tsv:213 | events-aliases.tsv:215
+the Beaker	Beaker	烧杯	knowledge	knowledge 7/0x00004000 the construction and use of the beaker	knowledge.tsv:387
+Beakers	Beakers	烧杯	knowledge	knowledge 7/0x00004000 the construction and use of the beaker	knowledge.tsv:388
+Beauty	Beauty	美	knowledge | spheres	knowledge 1/0x00000004 discourse on the nature of beauty | spheres 4 BEAUTY	knowledge.tsv:107 | spheres.tsv:6
+Belief	Belief	信念	knowledge	knowledge 0/0x00002000 discourse on the nature of belief	knowledge.tsv:45
+Beliefs	Beliefs	信仰	knowledge | aliases	knowledge 0/0x00002000 discourse on the nature of belief | aliases entity Religion type	knowledge.tsv:46 | aliases.tsv:39
+the Believer	Believer	信徒	knowledge	knowledge 0/0x00002000 discourse on the nature of belief	knowledge.tsv:44
+the Bellows	Bellows	风箱	knowledge	knowledge 13/0x00080000 the construction and use of double-acting piston bellows | knowledge 13/0x04000000 the construction and use of the bellows | knowledge 13/0x08000000 the construction and use of the water-powered piston bellows	knowledge.tsv:674 | knowledge.tsv:688 | knowledge.tsv:689
+Bereavement	Bereavement	丧亲	secret-death	secret-death SECRET_DEATH 1	secret-death.tsv:3
+Betrayal	Betrayal	背叛	values	values LOYALTY any	values.tsv:7
+the Betrayal	Betrayal	背叛	events-aliases	events-aliases 127 ENTITY_OVERTHROWN	events-aliases.tsv:253
+Bias	Bias	偏见	knowledge	knowledge 4/0x00000002 the role of systemic bias in sources | knowledge 4/0x00000004 the role of state bias and propaganda in sources	knowledge.tsv:248 | knowledge.tsv:250
+Biographies	Biographies	传记	knowledge	knowledge 4/0x00000200 the method of compiling several biographies to compare and contrast the subjects' character and to gain insight into history | knowledge 4/0x00000400 the compilation of brief biographies into one large collection	knowledge.tsv:265 | knowledge.tsv:267
+Biography	Biography	传记	knowledge	knowledge 4/0x00000100 the method of writing the history of a single individual	knowledge.tsv:263
+Birth	Birth		spheres	spheres 5 BIRTH	spheres.tsv:7
+the Blast Furnace	Blast Furnace	高炉	knowledge	knowledge 7/0x00000040 the construction and use of the blast furnace	knowledge.tsv:374
+Blight	Blight		spheres	spheres 6 BLIGHT	spheres.tsv:8
+Blood and Breath	Blood and Breath	血液与呼吸	knowledge	knowledge 10/0x00200000 pulmonary circulation	knowledge.tsv:547
+Blood Vessels	Blood Vessels	血管	knowledge	knowledge 10/0x00100000 the distinction between veins and arteries	knowledge.tsv:545
+the Body	Body	身体	knowledge	knowledge 0/0x00010000 discourse on the nature of mind and body	knowledge.tsv:51
+the Bog	Bog	泥沼	aliases	aliases region Swamp type	aliases.tsv:128
+the Bond	Bond	纽带	knowledge | events-aliases	knowledge 4/0x00000040 the notion of bonds between members of a community | events-aliases 99 HFS_FORMED_REPUTATION_RELATIONSHIP	knowledge.tsv:260 | events-aliases.tsv:179
+Bondage	Bondage	奴役	events-aliases	events-aliases 125 HF_ENSLAVED	events-aliases.tsv:250
+Bonds	Bonds	纽带	knowledge	knowledge 4/0x00000040 the notion of bonds between members of a community	knowledge.tsv:259
+Boundaries	Boundaries		spheres	spheres 7 BOUNDARIES	spheres.tsv:9
+the Breach	Breach	突破	events-aliases	events-aliases 122 ENTITY_BREACH_FEATURE_LAYER	events-aliases.tsv:243
+Breaks	Breaks	骨折	knowledge	knowledge 9/0x00040000 the treatment of fractures	knowledge.tsv:493
+Breathing	Breathing	呼吸	knowledge	knowledge 10/0x00002000 pulmonary medicine	knowledge.tsv:535
+the Brightness of Stars	Brightness of Stars	恒星亮度	knowledge	knowledge 5/0x00008000 the classification of stars according to brightness	knowledge.tsv:326
+the Brooding	Brooding	忧思	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 3	events-aliases.tsv:164
+the Building	Building	建筑	events-aliases	events-aliases 118 MODIFIED_BUILDING | events-aliases 119 BUILDING_PROFILE_ACQUIRED	events-aliases.tsv:236 | events-aliases.tsv:238
+Buoyancy	Buoyancy	浮力	knowledge	knowledge 13/0x00100000 a precise description of buoyancy and water displacement	knowledge.tsv:676
+the Burial	Burial	埋葬	aliases	aliases site Monument monument=0	aliases.tsv:109
+Burning	Burning	燃烧	knowledge	knowledge 7/0x00000001 the classification of combustible materials	knowledge.tsv:360
+the Burning Glass	Burning Glass	聚光透镜	knowledge	knowledge 13/0x00000040 the construction and use of the parabolic mirror	knowledge.tsv:646
+the Burning Mirror	Burning Mirror	聚光镜	knowledge	knowledge 13/0x00000040 the construction and use of the parabolic mirror	knowledge.tsv:647
+the Burrow	Burrow	地洞	aliases	aliases site LairShrine lair=other	aliases.tsv:100
+the Camera Obscura	Camera Obscura	暗箱	knowledge	knowledge 13/0x00000020 the construction and use of the camera obscura	knowledge.tsv:643
+the Camp	Camp	营地	aliases	aliases site Camp type	aliases.tsv:107
+the Camshaft	Camshaft	凸轮轴	knowledge	knowledge 12/0x00200000 the construction and use of the camshaft	knowledge.tsv:611
+Camshafts	Camshafts	凸轮轴	knowledge	knowledge 12/0x00200000 the construction and use of the camshaft	knowledge.tsv:612
+the Canopy	Canopy	林冠	aliases	aliases region Forest type	aliases.tsv:136
+the Caravan	Caravan	商队	events-aliases	events-aliases 15 MERCHANT | events-aliases 112 TRADE	events-aliases.tsv:26 | events-aliases.tsv:220
+Caravans	Caravans	商队	values	values COMMERCE any	values.tsv:79
+the Cast	Cast	石膏固定	knowledge	knowledge 9/0x00400000 the creation and use of the orthopedic cast	knowledge.tsv:501
+the Castle	Castle	城堡	aliases	aliases site Fortress fortress=other	aliases.tsv:105
+the Catacombs	Catacombs	地下墓穴	aliases	aliases building DUNGEON dungeon=2	aliases.tsv:61
+Cataract Surgery	Cataract Surgery	白内障手术	knowledge	knowledge 10/0x00000400 cataract surgery	knowledge.tsv:532
+Cataracts	Cataracts	白内障	knowledge	knowledge 10/0x00000400 cataract surgery	knowledge.tsv:531
+Causation	Causation	因果关系	knowledge	knowledge 4/0x00000010 discourse on the causes of historical events	knowledge.tsv:255
+the Cause	Cause	原因	knowledge	knowledge 0/0x00200000 discourse on the nature of causation	knowledge.tsv:65
+Cause and Effect	Cause and Effect	因果关系	knowledge	knowledge 0/0x00200000 discourse on the nature of causation | knowledge 4/0x00000010 discourse on the causes of historical events	knowledge.tsv:69 | knowledge.tsv:254
+the Cause of Twilight	Cause of Twilight	曙暮光的成因	knowledge	knowledge 13/0x00400000 a precise explanation of the cause of twilight involving atmospheric refraction	knowledge.tsv:682
+Causes	Causes	原因	knowledge	knowledge 0/0x00200000 discourse on the nature of causation	knowledge.tsv:67
+Cauterization	Cauterization	烧灼术	knowledge	knowledge 10/0x00000800 cauterization	knowledge.tsv:533
+the Cave	Cave	洞穴	aliases	aliases site Cave type	aliases.tsv:76
+the Cavern	Cavern	洞穴	aliases	aliases site Cave type	aliases.tsv:81
+Caverns	Caverns	洞窟	spheres	spheres 8 CAVERNS	spheres.tsv:10
+the Caverns	Caverns	洞窟	aliases	aliases layer SUBTERRANEAN type	aliases.tsv:159
+the Center	Center	中心	knowledge	knowledge 5/0x00000100 the theory that the sun moves around the world | knowledge 5/0x00000200 the theory that the world moves around the sun	knowledge.tsv:311 | knowledge.tsv:313
+the Ceremony	Ceremony	仪式	events-aliases	events-aliases 84 CEREMONY	events-aliases.tsv:146
+the Chain Drive	Chain Drive	链传动装置	knowledge	knowledge 12/0x02000000 the construction and use of chain drives	knowledge.tsv:619
+Chain Drives	Chain Drives	链传动装置	knowledge	knowledge 12/0x02000000 the construction and use of chain drives	knowledge.tsv:620
+Chance	Chance	机遇	events-aliases	events-aliases 114 GAMBLE	events-aliases.tsv:226
+Change	Change	变化	events-aliases	events-aliases 65 CHANGE_CREATURE_TYPE	events-aliases.tsv:110
+Chaos	Chaos		spheres	spheres 9 CHAOS	spheres.tsv:11
+Charity	Charity		spheres	spheres 10 CHARITY	spheres.tsv:12
+Children	Children		spheres	spheres 11 CHILDREN	spheres.tsv:13
+the Chord	Chord	弦	knowledge	knowledge 3/0x00010000 the properties of chords	knowledge.tsv:244
+Chord and Diameter	Chord and Diameter	弦与直径	knowledge	knowledge 3/0x00000400 the relationship between the half chords of a triangle's angles, the opposite side lengths, and the diameter of the triangle's circumscribed circle	knowledge.tsv:230
+Chords	Chords	弦	knowledge	knowledge 2/0x01000000 a table of chord lengths indexed by angle	knowledge.tsv:187
+the Chords	Chords	弦	knowledge	knowledge 3/0x00000800 trigonometric identities relating to the sums and differences of angles	knowledge.tsv:234
+Chords and Sides	Chords and Sides	弦与边	knowledge	knowledge 3/0x00000400 the relationship between the half chords of a triangle's angles, the opposite side lengths, and the diameter of the triangle's circumscribed circle	knowledge.tsv:229
+the Circle	Circle	圆	knowledge	knowledge 2/0x04000000 the relationship between the area of a circle and its radius, involving the ratio of the circumference of the circle to its diameter	knowledge.tsv:193
+Circle and Angle	Circle and Angle	圆与角	knowledge	knowledge 3/0x00010000 the properties of chords	knowledge.tsv:245
+Circles	Circles	圆	knowledge	knowledge 2/0x00400000 an approximate value of the ratio of the circumference of a circle to its diameter, using the circumference of polygons and the method of exhaustion | knowledge 2/0x08000000 an approximation of the ratio of the circumference of a circle to its diameter, using the area of polygons and the method of exhaustion	knowledge.tsv:183 | knowledge.tsv:197
+Circulation	Circulation	血液循环	knowledge	knowledge 10/0x00200000 pulmonary circulation	knowledge.tsv:546
+the Circumference	Circumference	周长	knowledge	knowledge 2/0x00400000 an approximate value of the ratio of the circumference of a circle to its diameter, using the circumference of polygons and the method of exhaustion | knowledge 2/0x08000000 an approximation of the ratio of the circumference of a circle to its diameter, using the area of polygons and the method of exhaustion	knowledge.tsv:181 | knowledge.tsv:195
+the City	City	城市	aliases	aliases site Town flag3=1	aliases.tsv:88
+Civilization	Civilization	政权	knowledge | aliases	knowledge 4/0x00004000 the method of accurately and comprehensively describing cultures and civilizations | aliases entity Civilization type	knowledge.tsv:276 | aliases.tsv:26
+the Claim	Claim	宣称	events-aliases	events-aliases 95 ARTIFACT_CLAIM_FORMED	events-aliases.tsv:173
+the Clash	Clash	交锋	events-aliases	events-aliases 46 WAR_FIELD_BATTLE	events-aliases.tsv:77
+Classification	Classification	分类学	knowledge	knowledge 6/0x00000008 the classification of creatures by their physical features	knowledge.tsv:340
+Climate	Climate	气候	knowledge	knowledge 8/0x00080000 the division of the world into climate zones	knowledge.tsv:449
+Climate Zones	Climate Zones	气候区	knowledge	knowledge 8/0x00080000 the division of the world into climate zones	knowledge.tsv:450
+Coasts	Coasts		spheres	spheres 12 COASTS	spheres.tsv:14
+Coefficients	Coefficients	系数	knowledge	knowledge 3/0x00001000 a triangular configuration of numbers relating to the successive powers of any sum	knowledge.tsv:237
+the Coins	Coins	钱币	aliases	aliases coins  fixed	aliases.tsv:22
+the Collection	Collection	汇编	knowledge	knowledge 4/0x00002000 the compilation of many summaries into a single text	knowledge.tsv:273
+Color	Color	颜色	knowledge	knowledge 13/0x00000080 the theory of light and color	knowledge.tsv:648
+the Color of Stars	Color of Stars	恒星颜色	knowledge	knowledge 5/0x00004000 the classification of stars according to color	knowledge.tsv:324
+Combat	Combat	战斗	values	values MARTIAL_PROWESS any	values.tsv:62
+Combustion	Combustion	燃烧	knowledge	knowledge 7/0x00000001 the classification of combustible materials	knowledge.tsv:361
+Commerce	Commerce	商业	values	values COMMERCE any	values.tsv:78
+the Companion	Companion	伙伴	events-aliases	events-aliases 62 HIST_FIGURE_NEW_PET	events-aliases.tsv:105
+the Company	Company	商团	aliases	aliases entity MilitaryUnit type | aliases entity MerchantCompany type	aliases.tsv:41 | aliases.tsv:49
+Comparative Anatomy	Comparative Anatomy	比较解剖学	knowledge	knowledge 10/0x00400000 comparative anatomical studies for use in medicine	knowledge.tsv:549
+Comparison	Comparison	比较	knowledge	knowledge 4/0x00000200 the method of compiling several biographies to compare and contrast the subjects' character and to gain insight into history | knowledge 4/0x00008000 the method of comparing and contrasting different cultures	knowledge.tsv:266 | knowledge.tsv:278
+Competition	Competition	竞争	values	values COMPETITION any	values.tsv:71
+the Competition	Competition	竞争	events-aliases	events-aliases 82 COMPETITION	events-aliases.tsv:144
+the Competitor	Competitor	竞争者	values	values COMPETITION any	values.tsv:72
+Complaints	Complaints	抱怨	values	values STOICISM any	values.tsv:45
+Completing the Square	Completing the Square	配方法	knowledge	knowledge 3/0x00000080 the solving of quadratic equations by completion of the square	knowledge.tsv:223
+Completion	Completion	配方	knowledge	knowledge 3/0x00000040 the techniques of balancing and completion for solving equations	knowledge.tsv:219
+Composition	Composition	物质组成	knowledge	knowledge 7/0x00000010 the classification of materials based on which elemental materials might form them	knowledge.tsv:370
+the Composition	Composition	创作	events-aliases	events-aliases 93 WRITTEN_CONTENT_COMPOSED	events-aliases.tsv:159
+Concealment	Concealment	隐匿	events-aliases	events-aliases 16 ARTIFACT_HIDDEN	events-aliases.tsv:28
+the Cone	Cone	圆锥	knowledge	knowledge 2/0x00100000 the computation of the volume of a cone | knowledge 2/0x10000000 the categorization and properties of conic sections	knowledge.tsv:177 | knowledge.tsv:198
+Conflict	Conflict	冲突	knowledge	knowledge 4/0x00000080 the notion of conflict between members of a community	knowledge.tsv:262
+the Confrontation	Confrontation	对抗	events-aliases	events-aliases 71 HF_CONFRONTED	events-aliases.tsv:118
+Congruence	Congruence	全等	knowledge	knowledge 2/0x00000080 the properties of similar and congruent triangles	knowledge.tsv:137
+Conic Sections	Conic Sections	圆锥曲线	knowledge	knowledge 2/0x10000000 the categorization and properties of conic sections	knowledge.tsv:199
+Consolation	Consolation		spheres	spheres 13 CONSOLATION	spheres.tsv:15
+Construction	Construction	建造	events-aliases	events-aliases 2 CREATED_SITE	events-aliases.tsv:7
+the Construction	Construction	建造	events-aliases	events-aliases 58 CREATED_WORLD_CONSTRUCTION	events-aliases.tsv:97
+Contagion	Contagion	传染	knowledge	knowledge 9/0x00001000 the theory of epidemic disease	knowledge.tsv:481
+the Contradiction	Contradiction	矛盾	knowledge	knowledge 2/0x00000001 the method of proof by contradiction	knowledge.tsv:112
+Convalescence	Convalescence	康复	knowledge	knowledge 9/0x00010000 the theory of convalescence	knowledge.tsv:486
+Conversations	Conversations	交谈	knowledge	knowledge 4/0x00000008 using personal interviews as sources	knowledge.tsv:253
+the Conviction	Conviction	定罪	events-aliases	events-aliases 130 HF_CONVICTED	events-aliases.tsv:258
+Cooperation	Cooperation	合作	values	values COOPERATION any	values.tsv:40
+Copy	Copy	复制	events-aliases	events-aliases 100 ARTIFACT_COPIED	events-aliases.tsv:182
+the Corpse	Corpse	尸体	aliases	aliases figure  undead_name	aliases.tsv:17
+the Counting House	Counting House	商行	aliases	aliases building COUNTING_HOUSE type	aliases.tsv:65
+the Coup	Coup	政变	events-aliases	events-aliases 127 ENTITY_OVERTHROWN	events-aliases.tsv:252
+Courage	Courage		spheres	spheres 14 COURAGE	spheres.tsv:16
+the Course of Disease	Course of Disease	病程	knowledge	knowledge 9/0x00000008 determining the likely outcome given a patient's current status	knowledge.tsv:464
+Crafts	Crafts	工艺	values | spheres	values CRAFTSMANSHIP any | spheres 15 CRAFTS	values.tsv:58 | spheres.tsv:17
+the Crank	Crank	曲柄	knowledge	knowledge 13/0x02000000 the construction and use of the crank	knowledge.tsv:686
+Cranks	Cranks	曲柄	knowledge	knowledge 13/0x02000000 the construction and use of the crank	knowledge.tsv:687
+the Crankshaft	Crankshaft	曲轴	knowledge	knowledge 12/0x00400000 the construction and use of the crankshaft	knowledge.tsv:613
+Crankshafts	Crankshafts	曲轴	knowledge	knowledge 12/0x00400000 the construction and use of the crankshaft	knowledge.tsv:614
+Creation	Creation	创造	values | events-aliases | aliases | spheres	values ARTWORK any | events-aliases 18 ARTIFACT_CREATED | aliases site Monument monument=2 | spheres 16 CREATION	values.tsv:38 | events-aliases.tsv:32 | aliases.tsv:113 | spheres.tsv:18
+Creativity	Creativity	创造力	values	values ARTWORK any	values.tsv:39
+the Creature	Creature	生物	aliases	aliases creature  fixed	aliases.tsv:23
+the Creatures	Creatures	生物	knowledge | aliases	knowledge 6/0x00000008 the classification of creatures by their physical features | aliases population  fixed	knowledge.tsv:338 | aliases.tsv:24
+the Crime	Crime	犯罪	events-aliases	events-aliases 130 HF_CONVICTED	events-aliases.tsv:259
+the Criminals	Criminals	罪犯	aliases	aliases entity Outcast type	aliases.tsv:43
+the Crucible	Crucible	坩埚	knowledge	knowledge 7/0x00020000 the construction and use of the crucible	knowledge.tsv:393
+Crucibles	Crucibles	坩埚	knowledge	knowledge 7/0x00020000 the construction and use of the crucible	knowledge.tsv:394
+Cultural Differences	Cultural Differences	文化差异	knowledge	knowledge 4/0x00008000 the method of comparing and contrasting different cultures | knowledge 4/0x00010000 the role of cultural differences in source reliability and interpretation	knowledge.tsv:279 | knowledge.tsv:282
+Cultures	Cultures	文化	knowledge	knowledge 4/0x00004000 the method of accurately and comprehensively describing cultures and civilizations | knowledge 4/0x00008000 the method of comparing and contrasting different cultures | knowledge 4/0x00010000 the role of cultural differences in source reliability and interpretation	knowledge.tsv:275 | knowledge.tsv:277 | knowledge.tsv:281
+Cunning	Cunning	计谋	values	values CUNNING any	values.tsv:22
+Customs	Customs	习俗	values	values LAW any	values.tsv:3
+Cycles	Cycles	历史、政体与社会的循环	knowledge	knowledge 4/0x00000020 the notion of historical, governmental and social cycles	knowledge.tsv:256
+Dance	Dance	舞蹈	spheres	spheres 17 DANCE	spheres.tsv:19
+the Dance	Dance	舞蹈	events-aliases | aliases	events-aliases 92 DANCE_FORM_CREATED | aliases dance  form-alias	events-aliases.tsv:158 | aliases.tsv:10
+the Dark	Dark	黑暗	aliases	aliases site Cave type	aliases.tsv:78
+the Dark Fortress	Dark Fortress	黑暗要塞	aliases	aliases site DarkFortress flag3=1	aliases.tsv:72
+Darkness	Darkness	黑暗	spheres	spheres 18 DARKNESS	spheres.tsv:20
+the Darkness	Darkness	黑暗	aliases	aliases site Cave type | aliases layer SUBTERRANEAN type	aliases.tsv:79 | aliases.tsv:158
+Dawn	Dawn		spheres	spheres 19 DAWN	spheres.tsv:21
+Day	Day		spheres	spheres 20 DAY	spheres.tsv:22
+Daylight and the Seasons	Daylight and the Seasons	日照与季节	knowledge	knowledge 5/0x00000080 the variation of daylight with the season	knowledge.tsv:310
+the Dead	Dead	死者	aliases	aliases figure  ghost | aliases figure  undead_name	aliases.tsv:15 | aliases.tsv:18
+the Deal	Deal	交易	events-aliases	events-aliases 8 TOPICAGREEMENT_CONCLUDED | events-aliases 9 TOPICAGREEMENT_REJECTED | events-aliases 10 TOPICAGREEMENT_MADE | events-aliases 75 AGREEMENT_FORMED | events-aliases 77 AGREEMENT_CONCLUDED	events-aliases.tsv:15 | events-aliases.tsv:17 | events-aliases.tsv:19 | events-aliases.tsv:123 | events-aliases.tsv:128
+Dealings	Dealings	交往	knowledge	knowledge 0/0x00800000 discourse on ethics as applied to interpersonal conduct	knowledge.tsv:79
+Death	Death	死亡	events-aliases | spheres | secret-death	events-aliases 3 HIST_FIGURE_DIED | spheres 21 DEATH | secret-death SECRET_DEATH 2	events-aliases.tsv:8 | spheres.tsv:23 | secret-death.tsv:4
+Debauchery	Debauchery	放荡	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 0	events-aliases.tsv:191
+Deceit	Deceit	欺骗	events-aliases	events-aliases 63 ASSUME_IDENTITY	events-aliases.tsv:108
+Decorum	Decorum	礼仪	values	values DECORUM any	values.tsv:31
+the Deep	Deep	深处	aliases	aliases region Ocean type	aliases.tsv:143
+Deformity	Deformity		spheres	spheres 22 DEFORMITY	spheres.tsv:24
+the Delta	Delta	河口三角洲	knowledge	knowledge 8/0x00008000 the process of the formation of deltas at the mouths of rivers	knowledge.tsv:440
+Demise	Demise	亡故	secret-death	secret-death SECRET_DEATH 3	secret-death.tsv:5
+the Denial	Denial	否认	events-aliases	events-aliases 88 HF_RELATIONSHIP_DENIED	events-aliases.tsv:153
+Departure	Departure	离别	secret-death	secret-death SECRET_DEATH 4	secret-death.tsv:6
+Depravity	Depravity		spheres	spheres 23 DEPRAVITY	spheres.tsv:25
+the Depths	Depths	深处	events-aliases | aliases	events-aliases 122 ENTITY_BREACH_FEATURE_LAYER | aliases layer SUBTERRANEAN type	events-aliases.tsv:244 | aliases.tsv:156
+the Desecration	Desecration	亵渎	events-aliases	events-aliases 51 BODY_ABUSED	events-aliases.tsv:83
+the Desert	Desert	沙漠	aliases	aliases region Desert type	aliases.tsv:131
+Destruction	Destruction	毁灭	events-aliases	events-aliases 1 WAR_DESTROYED_SITE | events-aliases 24 HF_DESTROYED_SITE | events-aliases 36 ENTITY_RAZED_BUILDING | events-aliases 54 HF_RAZED_BUILDING | events-aliases 87 ARTIFACT_DESTROYED | events-aliases 106 ENTITY_RAMPAGED_IN_SITE	events-aliases.tsv:4 | events-aliases.tsv:43 | events-aliases.tsv:57 | events-aliases.tsv:88 | events-aliases.tsv:151 | events-aliases.tsv:209
+the Devouring	Devouring	吞噬	events-aliases	events-aliases 55 CREATURE_DEVOURED	events-aliases.tsv:90
+the Diagonal	Diagonal	对角线	knowledge	knowledge 3/0x00000001 an approximation for the length of the diagonal of a square | knowledge 3/0x00000004 a proof that the length of the diagonal of a square is incommensurable with its edge	knowledge.tsv:206 | knowledge.tsv:209
+Dialogue	Dialogue	对话	knowledge	knowledge 0/0x00000020 dialectic reasoning	knowledge.tsv:27
+Dictionary	Dictionary	词典	knowledge	knowledge 1/0x00000010 dictionaries	knowledge.tsv:109
+Different Fractures	Different Fractures	不同类型的骨折	knowledge	knowledge 9/0x00080000 the classification of fractures	knowledge.tsv:496
+the Dioptra	Dioptra	照准仪	knowledge	knowledge 13/0x00001000 the construction and use of the dioptra	knowledge.tsv:660
+Dioptras	Dioptras	照准仪	knowledge	knowledge 13/0x00001000 the construction and use of the dioptra	knowledge.tsv:661
+Diplomacy	Diplomacy	外交	knowledge	knowledge 0/0x10000000 discourse on diplomacy	knowledge.tsv:92
+the Diplomat	Diplomat	外交官	events-aliases	events-aliases 13 DIPLOMAT_LOST	events-aliases.tsv:22
+Discipline	Discipline		spheres	spheres 24 DISCIPLINE	spheres.tsv:26
+the Discovery	Discovery	发现	events-aliases	events-aliases 20 ARTIFACT_FOUND | events-aliases 21 ARTIFACT_RECOVERED | events-aliases 85 KNOWLEDGE_DISCOVERED	events-aliases.tsv:36 | events-aliases.tsv:38 | events-aliases.tsv:147
+Disease	Disease		spheres	spheres 25 DISEASE	spheres.tsv:27
+Disease and Water	Disease and Water	疾病与水	knowledge	knowledge 9/0x00000001 the connection between disease and fouled water	knowledge.tsv:458
+Disease Classification	Disease Classification	疾病分类	knowledge	knowledge 9/0x00000100 the classification of disease	knowledge.tsv:473
+Diseases	Diseases	疾病	knowledge	knowledge 9/0x00000100 the classification of disease	knowledge.tsv:471
+the Diseases of Animals	Diseases of Animals	动物疾病	knowledge	knowledge 6/0x00000200 the diseases of creatures	knowledge.tsv:353
+the Dispute	Dispute	争端	events-aliases	events-aliases 76 SITE_DISPUTE	events-aliases.tsv:124
+Disputes	Disputes	争端	knowledge	knowledge 4/0x00000080 the notion of conflict between members of a community	knowledge.tsv:261
+Dissection	Dissection	生物解剖	knowledge	knowledge 6/0x00000001 the dissection of creatures	knowledge.tsv:335
+the Dissolution	Dissolution	解散	events-aliases	events-aliases 116 ENTITY_DISSOLVED	events-aliases.tsv:230
+the Distance Scale	Distance Scale	比例尺	knowledge	knowledge 8/0x00000400 the use of a distance scale in the creation of maps	knowledge.tsv:429
+Distillation	Distillation	蒸馏	knowledge	knowledge 7/0x00000200 the theory and methods involved in distillation	knowledge.tsv:379
+Division	Division	除法	knowledge	knowledge 2/0x00800000 an algorithm for dividing one number into another, possibly yielding a remainder	knowledge.tsv:185
+Doom	Doom	厄运	secret-death	secret-death SECRET_DEATH 5	secret-death.tsv:7
+Draining	Draining	外科引流	knowledge	knowledge 9/0x20000000 the surgical method of draining	knowledge.tsv:510
+Dreams	Dreams		spheres	spheres 26 DREAMS	spheres.tsv:28
+the Duel	Duel	决斗	events-aliases	events-aliases 57 HIST_FIGURE_SIMPLE_BATTLE_EVENT	events-aliases.tsv:95
+the Dungeon	Dungeon	地牢	aliases	aliases building DUNGEON dungeon=0	aliases.tsv:59
+Duplicate	Duplicate	复本	events-aliases	events-aliases 100 ARTIFACT_COPIED	events-aliases.tsv:181
+Dusk	Dusk		spheres	spheres 27 DUSK	spheres.tsv:29
+Duty	Duty		spheres	spheres 28 DUTY	spheres.tsv:30
+the Dwarf Language	Dwarf Language	矮人语	languages	languages DWARF	raw/languages.tsv:2
+Dying	Dying	濒死	secret-death	secret-death SECRET_DEATH 6	secret-death.tsv:8
+Earth	Earth		spheres	spheres 29 EARTH	spheres.tsv:31
+the Eclipse	Eclipse	日食与月食	knowledge	knowledge 5/0x00000400 the dates of lunar and solar eclipses	knowledge.tsv:316
+Eclipses	Eclipses	日食与月食	knowledge	knowledge 5/0x00000400 the dates of lunar and solar eclipses	knowledge.tsv:317
+Economic Policy	Economic Policy	经济政策	knowledge	knowledge 0/0x40000000 discourse on economic policy	knowledge.tsv:97
+Economics	Economics	经济学	knowledge	knowledge 0/0x40000000 discourse on economic policy	knowledge.tsv:96
+the Economy	Economy	经济	knowledge | values	knowledge 8/0x00001000 the process of economic data collection | values COMMERCE any	knowledge.tsv:433 | values.tsv:80
+Education	Education	教育	knowledge	knowledge 0/0x02000000 discourse on education	knowledge.tsv:86
+the Effect	Effect	结果	knowledge	knowledge 0/0x00200000 discourse on the nature of causation	knowledge.tsv:66
+Effect from Cause	Effect from Cause	由因及果	knowledge	knowledge 0/0x00200000 discourse on the nature of causation	knowledge.tsv:70
+Effects	Effects	结果	knowledge	knowledge 0/0x00200000 discourse on the nature of causation	knowledge.tsv:68
+the Elements	Elements	元素	knowledge	knowledge 7/0x00000010 the classification of materials based on which elemental materials might form them	knowledge.tsv:369
+the Elf Language	Elf Language	精灵语	languages	languages ELF	raw/languages.tsv:3
+Eloquence	Eloquence	口才	values	values ELOQUENCE any	values.tsv:26
+Emotions	Emotions	情绪	values	values STOICISM any	values.tsv:44
+the End	End	终结	secret-death	secret-death SECRET_DEATH 19	secret-death.tsv:21
+Endemic Diseases	Endemic Diseases	地方病	knowledge	knowledge 9/0x00000800 the theory of endemic disease	knowledge.tsv:477
+the Enlightenment	Enlightenment	启蒙	events-aliases	events-aliases 26 SITE_RETIRED	events-aliases.tsv:47
+the Enslavement	Enslavement	奴役	events-aliases	events-aliases 125 HF_ENSLAVED	events-aliases.tsv:249
+Entertainment	Entertainment	娱乐	aliases	aliases entity PerformanceTroupe type	aliases.tsv:46
+Epidemic Diseases	Epidemic Diseases	流行病	knowledge	knowledge 9/0x00001000 the theory of epidemic disease	knowledge.tsv:478
+Equality	Equality	平等	values	values FAIRNESS any	values.tsv:30
+the Equation	Equation	方程	knowledge	knowledge 3/0x00000040 the techniques of balancing and completion for solving equations | knowledge 3/0x00000200 notation for abbreviating the unknown and other elements of an equation in a systematic and useful fashion | knowledge 3/0x00004000 the idea of using symbolic notation for addition	knowledge.tsv:220 | knowledge.tsv:228 | knowledge.tsv:241
+the Equinoxes	Equinoxes	分点与岁差	knowledge	knowledge 5/0x00020000 the precession of the equinoxes over great periods of time	knowledge.tsv:330
+Equipment	Equipment	装备	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 1 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 2 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 3 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 4 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 5	events-aliases.tsv:193 | events-aliases.tsv:195 | events-aliases.tsv:197 | events-aliases.tsv:199 | events-aliases.tsv:201
+the Equipment	Equipment	装备	events-aliases	events-aliases 117 ENTITY_EQUIPMENT_PURCHASE	events-aliases.tsv:235
+Eternal Rest	Eternal Rest	长眠	secret-death	secret-death SECRET_DEATH 7	secret-death.tsv:9
+Evaporation	Evaporation	蒸发	knowledge	knowledge 7/0x00000400 the theory and methods involved in evaporation	knowledge.tsv:380
+Evaporation and Condensation	Evaporation and Condensation	蒸发与凝结	knowledge	knowledge 8/0x00020000 the origin of rainfall through evaporation and condensation	knowledge.tsv:446
+the Event	Event	事件	knowledge	knowledge 0/0x00080000 discourse on the nature of events	knowledge.tsv:59
+Events	Events	事件	knowledge	knowledge 0/0x00080000 discourse on the nature of events	knowledge.tsv:60
+Everything	Everything	万物	knowledge	knowledge 0/0x00004000 discourse on the nature of existence	knowledge.tsv:48
+Exacerbation	Exacerbation	病情加重	knowledge	knowledge 9/0x00002000 the notion of the exacerbation of a patient's condition	knowledge.tsv:482
+the Examination	Examination	检查	knowledge	knowledge 9/0x00000002 the method of physical examination in diagnosing illness	knowledge.tsv:460
+Examination of the Dead	Examination of the Dead	尸体检查	knowledge	knowledge 9/0x00000004 the method of autopsy	knowledge.tsv:462
+Examination of the Patient	Examination of the Patient	病患检查	knowledge	knowledge 9/0x00000002 the method of physical examination in diagnosing illness	knowledge.tsv:459
+Excision	Excision	外科切除	knowledge	knowledge 9/0x00800000 the surgical method of excision	knowledge.tsv:502
+Exhaustion	Exhaustion	穷竭法	knowledge	knowledge 2/0x00000040 the method of exhaustion	knowledge.tsv:131
+Existence	Existence	存在	knowledge	knowledge 0/0x00004000 discourse on the nature of existence	knowledge.tsv:47
+Experiments	Experiments	实验	knowledge | events-aliases	knowledge 7/0x00001000 methods for performing experiments systematically in the laboratory | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 6	knowledge.tsv:383 | events-aliases.tsv:203
+Expiration	Expiration	逝去	secret-death	secret-death SECRET_DEATH 8	secret-death.tsv:10
+the Explorer	Explorer	探索者	events-aliases	events-aliases 60 HIST_FIGURE_REACH_SUMMIT	events-aliases.tsv:101
+Expulsion	Expulsion	驱逐	events-aliases	events-aliases 111 ENTITY_EXPELS_HF	events-aliases.tsv:218
+Extinction	Extinction	灭绝	secret-death	secret-death SECRET_DEATH 9	secret-death.tsv:11
+the Eye	Eye	眼	knowledge	knowledge 10/0x00010000 the anatomy of the eye	knowledge.tsv:538
+the Facts	Facts	事实	knowledge	knowledge 0/0x00000400 discourse on the nature of truth	knowledge.tsv:40
+Failure	Failure	失败	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 7 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 8	events-aliases.tsv:204 | events-aliases.tsv:206
+the Failure	Failure	失败	events-aliases	events-aliases 116 ENTITY_DISSOLVED | events-aliases 131 FAILED_FRAME_ATTEMPT	events-aliases.tsv:233 | events-aliases.tsv:261
+Fairness	Fairness	公平	values	values FAIRNESS any	values.tsv:29
+the Faith	Faith	信仰	aliases	aliases entity Religion type	aliases.tsv:38
+the Fall	Fall	衰亡	events-aliases	events-aliases 116 ENTITY_DISSOLVED	events-aliases.tsv:231
+Fame	Fame		spheres	spheres 31 FAME	spheres.tsv:33
+Family	Family	家庭	knowledge | values | spheres	knowledge 4/0x00001000 the compilation of family lineages and methods of displaying them artfully | values FAMILY any | spheres 30 FAMILY	knowledge.tsv:272 | values.tsv:9 | spheres.tsv:32
+the Farm	Farm	农场	aliases	aliases site Town flag3=0	aliases.tsv:91
+Fate	Fate		spheres	spheres 32 FATE	spheres.tsv:34
+Fertility	Fertility		spheres	spheres 33 FERTILITY	spheres.tsv:35
+the Festival	Festival	节庆	values	values MERRIMENT any	values.tsv:57
+Festivals	Festivals		spheres	spheres 34 FESTIVALS	spheres.tsv:36
+Fidelity	Fidelity	忠贞	values	values LOYALTY any	values.tsv:8
+the Fiery Depths	Fiery Depths	烈焰深处	aliases	aliases layer MAGMA_CORE type	aliases.tsv:163
+the Fighters	Fighters	战士	aliases	aliases entity MilitaryUnit type	aliases.tsv:40
+Fire	Fire	火	knowledge | spheres	knowledge 7/0x00000001 the classification of combustible materials | spheres 35 FIRE	knowledge.tsv:362 | spheres.tsv:37
+the Fire	Fire	火	aliases	aliases layer MAGMA_CORE type	aliases.tsv:160
+First Contact	First Contact	初次接触	events-aliases	events-aliases 6 FIRST_CONTACT | events-aliases 7 FIRST_CONTACT_FAILED	events-aliases.tsv:12 | events-aliases.tsv:13
+Fish	Fish		spheres	spheres 36 FISH	spheres.tsv:38
+Fishing	Fishing		spheres	spheres 37 FISHING	spheres.tsv:39
+the Flames	Flames	火焰	aliases	aliases layer MAGMA_CORE type	aliases.tsv:161
+the Flask	Flask	烧瓶	knowledge	knowledge 7/0x00002000 the construction and use of the flask	knowledge.tsv:385
+Flasks	Flasks	烧瓶	knowledge	knowledge 7/0x00002000 the construction and use of the flask	knowledge.tsv:386
+the Flight	Flight	逃离	events-aliases	events-aliases 107 ENTITY_FLED_SITE	events-aliases.tsv:211
+Floating Bodies	Floating Bodies	浮体	knowledge	knowledge 13/0x00100000 a precise description of buoyancy and water displacement	knowledge.tsv:675
+Flotation	Flotation	漂浮	knowledge	knowledge 13/0x00100000 a precise description of buoyancy and water displacement	knowledge.tsv:678
+the Fluids	Fluids	体液	knowledge	knowledge 10/0x00008000 the classification of bodily fluids	knowledge.tsv:537
+Food	Food		spheres	spheres 38 FOOD	spheres.tsv:40
+the Food Chain	Food Chain	食物链	knowledge	knowledge 6/0x00000080 the links between the diets of different creatures	knowledge.tsv:348
+Foraging Behavior	Foraging Behavior	觅食行为	knowledge	knowledge 6/0x00000040 the foraging behavior and diet of creatures	knowledge.tsv:346
+the Force Pump	Force Pump	压力泵	knowledge	knowledge 13/0x00000002 the construction and use of the force pump	knowledge.tsv:635
+Force Pumps	Force Pumps	压力泵	knowledge	knowledge 13/0x00000002 the construction and use of the force pump	knowledge.tsv:636
+Forceps	Forceps	手术钳	knowledge	knowledge 10/0x00000040 the construction and use of forceps	knowledge.tsv:525
+the Forest	Forest	森林	aliases	aliases site ForestRetreat type | aliases region Forest type	aliases.tsv:86 | aliases.tsv:134
+the Forest Retreat	Forest Retreat	森林聚落	aliases	aliases site ForestRetreat type	aliases.tsv:87
+Forgiveness	Forgiveness		spheres	spheres 39 FORGIVENESS	spheres.tsv:41
+the Formula	Formula	公式	knowledge	knowledge 3/0x00000010 simple formulas for certain arbitrarily large sums	knowledge.tsv:213
+the Fort	Fort	堡垒	aliases	aliases site Fortress fortress=3	aliases.tsv:103
+the Fortress	Fortress	要塞	aliases	aliases site DarkFortress flag3=1 | aliases site Fortress fortress=other	aliases.tsv:71 | aliases.tsv:104
+Fortresses	Fortresses		spheres	spheres 40 FORTRESSES	spheres.tsv:42
+Fouled Water	Fouled Water	污水	knowledge	knowledge 9/0x00000001 the connection between disease and fouled water	knowledge.tsv:457
+the Founders	Founders	创始者	events-aliases	events-aliases 2 CREATED_SITE	events-aliases.tsv:6
+Fracture Treatment	Fracture Treatment	骨折治疗	knowledge	knowledge 9/0x00040000 the treatment of fractures | knowledge 9/0x00200000 the method of fracture immobilization	knowledge.tsv:494 | knowledge.tsv:500
+Fractures	Fractures	骨折	knowledge	knowledge 9/0x00040000 the treatment of fractures	knowledge.tsv:492
+the Fractures	Fractures	骨折	knowledge	knowledge 9/0x00080000 the classification of fractures	knowledge.tsv:495
+Freedom	Freedom	自由	events-aliases | spheres	events-aliases 104 HF_FREED | spheres 41 FREEDOM	events-aliases.tsv:188 | spheres.tsv:43
+Friends	Friends	朋友	values	values FRIENDSHIP any	values.tsv:12
+Friendship	Friendship	友情	values	values FRIENDSHIP any	values.tsv:11
+the Frozen Wastes	Frozen Wastes	冰封荒原	aliases	aliases region Tundra type	aliases.tsv:150
+the Funnel	Funnel	漏斗	knowledge	knowledge 7/0x00010000 the construction and use of the funnel	knowledge.tsv:391
+Funnels	Funnels	漏斗	knowledge	knowledge 7/0x00010000 the construction and use of the funnel	knowledge.tsv:392
+the Furnace	Furnace	熔炉	knowledge	knowledge 7/0x00000040 the construction and use of the blast furnace	knowledge.tsv:373
+Gaiety	Gaiety	欢乐	values	values MERRIMENT any	values.tsv:55
+the Gamble	Gamble	赌博	events-aliases	events-aliases 114 GAMBLE	events-aliases.tsv:225
+Gambling	Gambling	赌博	events-aliases | spheres	events-aliases 114 GAMBLE | spheres 42 GAMBLING	events-aliases.tsv:224 | spheres.tsv:44
+Games	Games		spheres	spheres 43 GAMES	spheres.tsv:45
+the Gear	Gear	齿轮	knowledge	knowledge 12/0x00020000 the reasons why gears are effective | knowledge 12/0x08000000 the construction and use of the differential gear	knowledge.tsv:603 | knowledge.tsv:623
+Gears	Gears	齿轮	knowledge	knowledge 12/0x00020000 the reasons why gears are effective | knowledge 12/0x08000000 the construction and use of the differential gear	knowledge.tsv:604 | knowledge.tsv:624
+the Gen_divine Language	Gen_divine Language	神语	languages	languages GEN_DIVINE	raw/languages.tsv:6
+Generalization	Generalization	概括	knowledge	knowledge 1/0x00000001 inductive reasoning | knowledge 1/0x00000002 direct inference	knowledge.tsv:103 | knowledge.tsv:106
+Generosity	Generosity		spheres	spheres 44 GENEROSITY	spheres.tsv:46
+Genius	Genius	天才	events-aliases	events-aliases 18 ARTIFACT_CREATED | events-aliases 37 MASTERPIECE_CREATED_ARCH_CONSTRUCT | events-aliases 38 MASTERPIECE_CREATED_ITEM | events-aliases 39 MASTERPIECE_CREATED_DYE_ITEM | events-aliases 40 MASTERPIECE_CREATED_ITEM_IMPROVEMENT | events-aliases 41 MASTERPIECE_CREATED_FOOD | events-aliases 42 MASTERPIECE_CREATED_ENGRAVING	events-aliases.tsv:33 | events-aliases.tsv:60 | events-aliases.tsv:62 | events-aliases.tsv:64 | events-aliases.tsv:66 | events-aliases.tsv:68 | events-aliases.tsv:70
+the Ghost	Ghost	幽灵	aliases	aliases figure  ghost	aliases.tsv:16
+the Gift	Gift	礼物	events-aliases	events-aliases 96 ARTIFACT_GIVEN	events-aliases.tsv:175
+the Glacier	Glacier	冰川	aliases	aliases region Glacier type	aliases.tsv:147
+Glue	Glue	胶	knowledge	knowledge 7/0x00000020 the preparation and use of adhesive materials	knowledge.tsv:372
+the Goblin Language	Goblin Language	地精语	languages	languages GOBLIN	raw/languages.tsv:4
+Government	Government	政府	knowledge	knowledge 0/0x20000000 discourse on government	knowledge.tsv:94
+Grains of Sand	Grains of Sand	沙粒	knowledge	knowledge 2/0x00000008 notation for very large numbers	knowledge.tsv:124
+Grammar	Grammar	语法	knowledge	knowledge 0/0x04000000 discourse on grammar	knowledge.tsv:88
+the Grassland	Grassland	草原	aliases	aliases region Grassland type	aliases.tsv:151
+the Grave	Grave	坟墓	secret-death	secret-death SECRET_DEATH 20	secret-death.tsv:22
+the Greatest Common Divisor	Greatest Common Divisor	最大公约数	knowledge	knowledge 2/0x00040000 an algorithm for computing the greatest common divisor of two numbers	knowledge.tsv:174
+Greed	Greed	贪婪	events-aliases	events-aliases 17 ARTIFACT_POSSESSED	events-aliases.tsv:31
+the Grid	Grid	网格	knowledge	knowledge 8/0x00000200 the use of a grid system in the creation of maps	knowledge.tsv:427
+the Group	Group	群体	aliases	aliases entity SiteGovernment type	aliases.tsv:28
+the Guild	Guild	行会	aliases	aliases entity Guild type	aliases.tsv:51
+the Guildhall	Guildhall	行会大厅	aliases	aliases building GUILDHALL type	aliases.tsv:66
+the Gutter	Gutter	排水沟	aliases	aliases site DarkFortress flag3=0	aliases.tsv:75
+the Hamlet	Hamlet	村庄	aliases	aliases site Town flag3=0	aliases.tsv:93
+Happenings	Happenings	事件	knowledge	knowledge 0/0x00080000 discourse on the nature of events	knowledge.tsv:61
+Happiness	Happiness	幸福	knowledge | spheres	knowledge 0/0x00000100 discourse on the meaning of individual happiness | spheres 45 HAPPINESS	knowledge.tsv:35 | spheres.tsv:47
+Hard Work	Hard Work	勤劳	values	values HARD_WORK any	values.tsv:67
+Hardness	Hardness	硬度	knowledge	knowledge 7/0x00000008 a method of classify the hardness of materials by scratching them against each other	knowledge.tsv:367
+Harm	Harm	伤害	knowledge	knowledge 0/0x00000080 discourse on medical ethics	knowledge.tsv:32
+Harmony	Harmony	和谐	values	values HARMONY any	values.tsv:52
+Healing	Healing	医治	knowledge | spheres	knowledge 0/0x00000080 discourse on medical ethics | spheres 46 HEALING	knowledge.tsv:33 | spheres.tsv:48
+the Healing Plants	Healing Plants	药用植物	knowledge	knowledge 9/0x00000010 herbal remedies	knowledge.tsv:466
+Height Measurement	Height Measurement	高度测量	knowledge	knowledge 8/0x00000800 the measurement of the heights of land features	knowledge.tsv:431
+the Height of the Sky	Height of Sky	天空高度	knowledge	knowledge 13/0x00800000 the calculation of the height of the atmosphere based on atmospheric refraction	knowledge.tsv:683
+the Height of Tides	Height of Tides	潮汐高度	knowledge	knowledge 5/0x00000010 the height of the tides, the moon and the sun	knowledge.tsv:303
+Hell	Hell	地狱	aliases	aliases layer UNDERWORLD type	aliases.tsv:165
+Herbal Remedies	Herbal Remedies	草药	knowledge	knowledge 9/0x00000010 herbal remedies	knowledge.tsv:465
+Hernia	Hernia	疝	knowledge	knowledge 9/0x02000000 hernia surgery	knowledge.tsv:506
+the Hills	Hills	丘陵	aliases	aliases region Hills type	aliases.tsv:155
+Historical Cycles	Historical Cycles	历史周期	knowledge	knowledge 4/0x00000020 the notion of historical, governmental and social cycles	knowledge.tsv:258
+the Hole	Hole	洞	aliases	aliases site Cave type	aliases.tsv:80
+the Holy City	Holy City	圣城	events-aliases	events-aliases 113 ADD_ENTITY_SITE_PROFILE_FLAG added_flags 0x10000	events-aliases.tsv:222
+Honesty	Honesty	诚实	values	values TRUTH any	values.tsv:19
+the Honor	Honor	荣誉	events-aliases	events-aliases 115 ADD_HF_ENTITY_HONOR	events-aliases.tsv:227
+Horror	Horror	恐怖	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 6	events-aliases.tsv:202
+the Hospital	Hospital	医院	knowledge | aliases	knowledge 10/0x08000000 the preparation and use of dedicated hospitals | knowledge 10/0x10000000 the use of professional hospital staff | knowledge 10/0x20000000 the use of specialized wards in hospitals | knowledge 10/0x40000000 the use of a laboratory for preparation of remedies in a hospital | aliases building HOSPITAL type	knowledge.tsv:558 | knowledge.tsv:560 | knowledge.tsv:562 | knowledge.tsv:564 | aliases.tsv:68
+Hospitality	Hospitality		spheres	spheres 47 HOSPITALITY	spheres.tsv:49
+Hospitals	Hospitals	医院	knowledge	knowledge 10/0x08000000 the preparation and use of dedicated hospitals | knowledge 10/0x10000000 the use of professional hospital staff | knowledge 10/0x20000000 the use of specialized wards in hospitals | knowledge 10/0x40000000 the use of a laboratory for preparation of remedies in a hospital	knowledge.tsv:557 | knowledge.tsv:559 | knowledge.tsv:561 | knowledge.tsv:563
+the Hourglass	Hourglass	沙漏	knowledge	knowledge 12/0x00000020 the construction and use of the hourglass	knowledge.tsv:581
+Hourglasses	Hourglasses	沙漏	knowledge	knowledge 12/0x00000020 the construction and use of the hourglass	knowledge.tsv:582
+the Human Language	Human Language	人类语	languages	languages HUMAN	raw/languages.tsv:5
+Hunger	Hunger	饥饿	events-aliases	events-aliases 55 CREATURE_DEVOURED	events-aliases.tsv:91
+Hunting	Hunting		spheres	spheres 48 HUNTING	spheres.tsv:50
+the Hypotenuse	Hypotenuse	斜边	knowledge	knowledge 2/0x00000800 the relationship between the lengths of the hypotenuse of a right triangle and the other two sides | knowledge 2/0x00001000 examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00002000 examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00004000 examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	knowledge.tsv:147 | knowledge.tsv:152 | knowledge.tsv:157 | knowledge.tsv:162
+the Ice	Ice	冰	aliases	aliases region Glacier type	aliases.tsv:148
+Ignorance	Ignorance	无知	values	values KNOWLEDGE any	values.tsv:88
+Immobilization	Immobilization	固定	knowledge	knowledge 9/0x00200000 the method of fracture immobilization	knowledge.tsv:499
+Immortality	Immortality	不朽	secret-death	secret-death SECRET_DEATH 11	secret-death.tsv:13
+the Impersonation	Impersonation	冒充	events-aliases	events-aliases 63 ASSUME_IDENTITY	events-aliases.tsv:106
+the Improvements	Improvements	改进	events-aliases	events-aliases 118 MODIFIED_BUILDING	events-aliases.tsv:237
+Incision	Incision	外科切开	knowledge	knowledge 9/0x01000000 the surgical method of incision	knowledge.tsv:504
+the Incommensurable	Incommensurable	不可公度量	knowledge	knowledge 3/0x00000004 a proof that the length of the diagonal of a square is incommensurable with its edge	knowledge.tsv:210
+Incommensurable Ratios	Incommensurable Ratios	不可公度比	knowledge	knowledge 2/0x00008000 the existence of incommensurable ratios	knowledge.tsv:166
+Independence	Independence	独立	values	values INDEPENDENCE any	values.tsv:42
+the Individual	Individual	个人	knowledge | values	knowledge 0/0x00000100 discourse on the meaning of individual happiness | values INDEPENDENCE any	knowledge.tsv:34 | values.tsv:43
+Inference	Inference	推理	knowledge	knowledge 0/0x00000040 analogical inference | knowledge 1/0x00000001 inductive reasoning | knowledge 1/0x00000002 direct inference	knowledge.tsv:30 | knowledge.tsv:101 | knowledge.tsv:104
+the Infiltration	Infiltration	渗透	events-aliases	events-aliases 101 SNEAK_INTO_SITE	events-aliases.tsv:184
+the Infinite	Infinite	无限	knowledge	knowledge 3/0x00000002 a proof that there are infinitely many prime numbers | knowledge 3/0x00008000 the divergence of the harmonic series	knowledge.tsv:207 | knowledge.tsv:242
+Initiation	Initiation	入会	events-aliases	events-aliases 98 HF_RECRUITED_UNIT_TYPE_FOR_ENTITY	events-aliases.tsv:177
+Injuries	Injuries	损伤	knowledge	knowledge 9/0x00020000 the treatment of traumatic injuries	knowledge.tsv:489
+the Injury	Injury	损伤	knowledge	knowledge 9/0x00020000 the treatment of traumatic injuries	knowledge.tsv:490
+Insanity	Insanity	疯狂	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 6	events-aliases.tsv:167
+the Inscribed Triangle	Inscribed Triangle	内接三角形	knowledge	knowledge 2/0x00000400 the angles of triangles inscribed in a circle with one edge on the diameter	knowledge.tsv:144
+Inspiration	Inspiration	灵感	events-aliases | spheres	events-aliases 94 CHANGE_HF_MOOD mood 0 | spheres 49 INSPIRATION	events-aliases.tsv:161 | spheres.tsv:51
+the Insurrection	Insurrection	起义	events-aliases	events-aliases 78 INSURRECTION_STARTED	events-aliases.tsv:129
+Interpersonal Conduct	Interpersonal Conduct	人际行为	knowledge	knowledge 0/0x00800000 discourse on ethics as applied to interpersonal conduct	knowledge.tsv:77
+the Interrogation	Interrogation	审讯	events-aliases	events-aliases 132 HF_INTERROGATED	events-aliases.tsv:264
+Interviews	Interviews	访谈	knowledge	knowledge 4/0x00000008 using personal interviews as sources	knowledge.tsv:252
+Intrigue	Intrigue	阴谋	events-aliases	events-aliases 128 HFS_FORMED_INTRIGUE_RELATIONSHIP | events-aliases 129 FAILED_INTRIGUE_CORRUPTION	events-aliases.tsv:255 | events-aliases.tsv:257
+Introspection	Introspection	自省	values	values INTROSPECTION any	values.tsv:46
+the Invasion	Invasion	入侵	events-aliases	events-aliases 0 WAR_ATTACKED_SITE	events-aliases.tsv:3
+Isoceles Triangles	Isoceles Triangles	等腰三角形	knowledge	knowledge 2/0x00000200 the equality of the base angle of isosceles triangles	knowledge.tsv:143
+Jealousy	Jealousy	嫉妒	events-aliases | spheres	events-aliases 17 ARTIFACT_POSSESSED | spheres 50 JEALOUSY	events-aliases.tsv:30 | spheres.tsv:52
+Jewels	Jewels		spheres	spheres 51 JEWELS	spheres.tsv:53
+the Joining	Joining	结合	events-aliases	events-aliases 89 REGIONPOP_INCORPORATED_INTO_ENTITY	events-aliases.tsv:155
+the Journey	Journey	旅途	events-aliases | aliases	events-aliases 61 HIST_FIGURE_TRAVEL | aliases entity MigratingGroup type | aliases entity NomadicGroup type	events-aliases.tsv:103 | aliases.tsv:32 | aliases.tsv:35
+Joy	Joy	喜悦	values | events-aliases	values MERRIMENT any | events-aliases 59 HIST_FIGURE_REUNION	values.tsv:56 | events-aliases.tsv:99
+Justice	Justice		spheres	spheres 52 JUSTICE	spheres.tsv:54
+Justification	Justification	证成	knowledge	knowledge 0/0x00001000 discourse on the nature of justification	knowledge.tsv:42
+the Keep	Keep	城堡主楼	aliases	aliases building KEEP type | aliases site Fortress fortress=other	aliases.tsv:54 | aliases.tsv:106
+the Kidnapping	Kidnapping	绑架	events-aliases	events-aliases 52 HIST_FIGURE_ABDUCTED	events-aliases.tsv:85
+Kin	Kin	亲族	values	values FAMILY any	values.tsv:10
+Knowledge	Knowledge	知识	knowledge | values	knowledge 3/0x00000100 a formula which solves quadratic equations | values KNOWLEDGE any | knowledge fallback	knowledge.tsv:226 | values.tsv:87 | pe/knowledge.asm
+the Knowledge	Knowledge	知识	events-aliases	events-aliases 85 KNOWLEDGE_DISCOVERED	events-aliases.tsv:148
+Labor	Labor		spheres	spheres 53 LABOR	spheres.tsv:55
+the Laboratory	Laboratory	实验室	knowledge	knowledge 7/0x00001000 methods for performing experiments systematically in the laboratory	knowledge.tsv:384
+the Laboratory Oven	Laboratory Oven	实验室烘炉	knowledge	knowledge 7/0x00800000 the construction and use of laboratory ovens	knowledge.tsv:402
+Laboratory Ovens	Laboratory Ovens	实验室烘炉	knowledge	knowledge 7/0x00800000 the construction and use of laboratory ovens	knowledge.tsv:403
+the Labyrinth	Labyrinth	迷宫	aliases	aliases site LairShrine lair=2	aliases.tsv:95
+the Lair	Lair	巢穴	aliases	aliases site LairShrine lair=other	aliases.tsv:99
+the Lake	Lake	湖泊	aliases	aliases region Lake type	aliases.tsv:145
+Lakes	Lakes		spheres	spheres 54 LAKES	spheres.tsv:56
+Lamination	Lamination	层压技术	knowledge	knowledge 13/0x00000800 the use of lamination	knowledge.tsv:659
+Large Numbers	Large Numbers	大数	knowledge	knowledge 2/0x00000008 notation for very large numbers	knowledge.tsv:122
+Law	Law	法律	values	values LAW any	values.tsv:4
+the Law	Law	法律	knowledge	knowledge 0/0x01000000 discourse on law	knowledge.tsv:80
+the Law of Refraction	Law of Refraction	折射定律	knowledge	knowledge 13/0x00000200 the relation between refraction and the half chord	knowledge.tsv:653
+Lawlessness	Lawlessness	无法无天	values	values LAW any	values.tsv:5
+Laws	Laws	法律	knowledge | spheres	knowledge 0/0x01000000 discourse on law | spheres 55 LAWS	knowledge.tsv:82 | spheres.tsv:57
+Leisure	Leisure	闲暇	values	values LEISURE_TIME any	values.tsv:75
+the Lens	Lens	透镜	knowledge	knowledge 13/0x00000004 the construction and use of the crystal lens | knowledge 13/0x00000008 the construction and use of water-filled sphere as a lens | knowledge 13/0x00000010 the construction and use of the glass lens	knowledge.tsv:637 | knowledge.tsv:639 | knowledge.tsv:641
+Lenses	Lenses	透镜	knowledge	knowledge 13/0x00000004 the construction and use of the crystal lens | knowledge 13/0x00000008 the construction and use of water-filled sphere as a lens | knowledge 13/0x00000010 the construction and use of the glass lens	knowledge.tsv:638 | knowledge.tsv:640 | knowledge.tsv:642
+the Lever	Lever	杠杆	knowledge	knowledge 12/0x00004000 the reasons why the lever is effective | knowledge 12/0x00008000 the construction and use of the lever	knowledge.tsv:597 | knowledge.tsv:599
+Levers	Levers	杠杆	knowledge	knowledge 12/0x00004000 the reasons why the lever is effective | knowledge 12/0x00008000 the construction and use of the lever	knowledge.tsv:598 | knowledge.tsv:600
+the Library	Library	图书馆	aliases	aliases building LIBRARY type	aliases.tsv:64
+the Lie	Lie	谎言	values | events-aliases	values TRUTH any | events-aliases 131 FAILED_FRAME_ATTEMPT	values.tsv:21 | events-aliases.tsv:262
+Lies	Lies	谎言	values | spheres	values TRUTH any | spheres 56 LIES	values.tsv:20 | spheres.tsv:58
+Ligature	Ligature	外科结扎	knowledge	knowledge 10/0x00000001 the surgical method of ligature	knowledge.tsv:514
+Light	Light		spheres	spheres 57 LIGHT	spheres.tsv:59
+Light and Color	Light and Color	光与颜色	knowledge	knowledge 13/0x00000080 the theory of light and color	knowledge.tsv:649
+the Light of Day	Light of Day	日光	knowledge	knowledge 5/0x00000080 the variation of daylight with the season	knowledge.tsv:309
+Lightning	Lightning		spheres	spheres 58 LIGHTNING	spheres.tsv:60
+the Line	Line	直线	knowledge	knowledge 2/0x00000020 geometric objects: points, lines, circles, triangles, and so on	knowledge.tsv:127
+Lineage	Lineage	家系	knowledge	knowledge 4/0x00001000 the compilation of family lineages and methods of displaying them artfully	knowledge.tsv:271
+Linear Equations	Linear Equations	线性方程	knowledge	knowledge 3/0x00000020 methods for solving systems of equations	knowledge.tsv:217
+the Liquids	Liquids	液体	knowledge	knowledge 7/0x00000100 the theory and methods involved in the extraction of a constituent liquid from one solution to another	knowledge.tsv:377
+the Lock	Lock	锁	knowledge	knowledge 12/0x00040000 the construction and use of the warded lock | knowledge 12/0x00080000 the construction and use of the tumbler lock | knowledge 12/0x00100000 the construction and use of the padlock | knowledge 12/0x10000000 the construction and use of combination locks	knowledge.tsv:605 | knowledge.tsv:607 | knowledge.tsv:609 | knowledge.tsv:625
+Locks	Locks	锁	knowledge	knowledge 12/0x00040000 the construction and use of the warded lock | knowledge 12/0x00080000 the construction and use of the tumbler lock | knowledge 12/0x00100000 the construction and use of the padlock | knowledge 12/0x10000000 the construction and use of combination locks	knowledge.tsv:606 | knowledge.tsv:608 | knowledge.tsv:610 | knowledge.tsv:626
+Logic	Logic	逻辑	knowledge	knowledge 0/0x00000001 formal reasoning | knowledge 0/0x00000002 deductive reasoning | knowledge 0/0x00000004 syllogistic logic | knowledge 0/0x00000008 hypothetical syllogisms | knowledge 0/0x00000010 propositional logic	knowledge.tsv:4 | knowledge.tsv:9 | knowledge.tsv:14 | knowledge.tsv:19 | knowledge.tsv:24
+Longevity	Longevity		spheres	spheres 59 LONGEVITY	spheres.tsv:61
+Loss	Loss	失去	events-aliases | secret-death	events-aliases 3 HIST_FIGURE_DIED | events-aliases 19 ARTIFACT_LOST | events-aliases 25 SITE_DIED | events-aliases 43 MASTERPIECE_LOST | events-aliases 94 CHANGE_HF_MOOD mood 9 | secret-death SECRET_DEATH 12	events-aliases.tsv:9 | events-aliases.tsv:35 | events-aliases.tsv:46 | events-aliases.tsv:72 | events-aliases.tsv:170 | secret-death.tsv:14
+Love	Love	爱	values | spheres	values ROMANCE any | spheres 60 LOVE	values.tsv:82 | spheres.tsv:62
+Loyalty	Loyalty	忠诚	values | spheres	values LOYALTY any | spheres 61 LOYALTY	values.tsv:6 | spheres.tsv:63
+Luck	Luck		spheres	spheres 62 LUCK	spheres.tsv:64
+Lunar Phases	Lunar Phases	月相	knowledge	knowledge 5/0x00000001 the phases of the moon	knowledge.tsv:294
+Lust	Lust		spheres	spheres 63 LUST	spheres.tsv:65
+the Magma	Magma	岩浆	aliases	aliases layer MAGMA_CORE type	aliases.tsv:162
+the Maiming	Maiming	致残	events-aliases	events-aliases 56 HIST_FIGURE_WOUNDED	events-aliases.tsv:94
+Making Maps	Making Maps	地图绘制	knowledge	knowledge 8/0x00000004 the process involved in creating maps | knowledge 8/0x00000010 surveying by triangulation for the purpose of creating maps | knowledge 8/0x00100000 the creation of accurate maps	knowledge.tsv:409 | knowledge.tsv:416 | knowledge.tsv:453
+Manners	Manners	礼貌	values	values DECORUM any	values.tsv:32
+the Map	Map	地图	knowledge	knowledge 8/0x00000004 the process involved in creating maps | knowledge 8/0x00000010 surveying by triangulation for the purpose of creating maps | knowledge 8/0x00100000 the creation of accurate maps	knowledge.tsv:407 | knowledge.tsv:414 | knowledge.tsv:451
+Map Grids	Map Grids	地图网格	knowledge	knowledge 8/0x00000200 the use of a grid system in the creation of maps	knowledge.tsv:428
+Mapmaking	Mapmaking	地图绘制	knowledge	knowledge 8/0x00000004 the process involved in creating maps | knowledge 8/0x00000010 surveying by triangulation for the purpose of creating maps | knowledge 8/0x00100000 the creation of accurate maps	knowledge.tsv:410 | knowledge.tsv:417 | knowledge.tsv:454
+Maps	Maps	地图	knowledge	knowledge 8/0x00000004 the process involved in creating maps | knowledge 8/0x00000010 surveying by triangulation for the purpose of creating maps | knowledge 8/0x00004000 the collection of maps and other information into a single text | knowledge 8/0x00100000 the creation of accurate maps	knowledge.tsv:408 | knowledge.tsv:415 | knowledge.tsv:438 | knowledge.tsv:452
+Maps and Distances	Maps and Distances	地图与距离	knowledge	knowledge 8/0x00000400 the use of a distance scale in the creation of maps	knowledge.tsv:430
+Maps and the Economy	Maps and the Economy	地图与经济	knowledge	knowledge 8/0x00002000 the placement of economic information on maps	knowledge.tsv:435
+Maps and the World	Maps and the World	地图与世界	knowledge	knowledge 8/0x00200000 methods of adjusting maps to account for the shape of the world	knowledge.tsv:455
+the Market	Market	市场	aliases	aliases building MARKET type | aliases site Town flag3=1	aliases.tsv:57 | aliases.tsv:90
+Marriage	Marriage		spheres	spheres 64 MARRIAGE	spheres.tsv:66
+the Marsh	Marsh	沼泽	aliases	aliases region Swamp type	aliases.tsv:126
+Martial Prowess	Martial Prowess	武艺	values	values MARTIAL_PROWESS any	values.tsv:60
+Masterpiece	Masterpiece	杰作	events-aliases	events-aliases 37 MASTERPIECE_CREATED_ARCH_CONSTRUCT | events-aliases 38 MASTERPIECE_CREATED_ITEM | events-aliases 39 MASTERPIECE_CREATED_DYE_ITEM | events-aliases 40 MASTERPIECE_CREATED_ITEM_IMPROVEMENT | events-aliases 41 MASTERPIECE_CREATED_FOOD | events-aliases 42 MASTERPIECE_CREATED_ENGRAVING	events-aliases.tsv:59 | events-aliases.tsv:61 | events-aliases.tsv:63 | events-aliases.tsv:65 | events-aliases.tsv:67 | events-aliases.tsv:69
+Mastery	Mastery	精通	values	values POWER >= -10	values.tsv:16
+Mating	Mating	交配	knowledge	knowledge 6/0x00000020 the reproductive behavior of creatures	knowledge.tsv:343
+the Mausoleum	Mausoleum	陵寝	aliases	aliases site Monument monument=0	aliases.tsv:110
+the Maze	Maze	迷宫	aliases	aliases site LairShrine lair=2	aliases.tsv:96
+the Mead Hall	Mead Hall	宴饮厅	aliases	aliases building MEAD_HALL type	aliases.tsv:53
+the Meaning	Meaning	意义	knowledge	knowledge 0/0x08000000 the notion of etymology	knowledge.tsv:91
+the Mechanical Clock	Mechanical Clock	机械钟	knowledge	knowledge 12/0x00000040 the construction and use of mechanical clocks	knowledge.tsv:583
+Mechanical Clocks	Mechanical Clocks	机械钟	knowledge	knowledge 12/0x00000040 the construction and use of mechanical clocks	knowledge.tsv:584
+the Mechanical Compass	Mechanical Compass	机械指南装置	knowledge	knowledge 12/0x04000000 the construction and use of the mechanical compass	knowledge.tsv:621
+Mechanical Compasses	Mechanical Compasses	机械指南装置	knowledge	knowledge 12/0x04000000 the construction and use of the mechanical compass	knowledge.tsv:622
+Medical Ethics	Medical Ethics	医学伦理	knowledge	knowledge 0/0x00000080 discourse on medical ethics	knowledge.tsv:31
+Medical School	Medical School	医学学派	knowledge	knowledge 10/0x80000000 schools of medicine	knowledge.tsv:565
+Meeting	Meeting	会面	events-aliases	events-aliases 99 HFS_FORMED_REPUTATION_RELATIONSHIP | events-aliases 128 HFS_FORMED_INTRIGUE_RELATIONSHIP	events-aliases.tsv:178 | events-aliases.tsv:254
+Melancholy	Melancholy	忧郁	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 5	events-aliases.tsv:166
+Mental Illness	Mental Illness	精神疾病	knowledge	knowledge 10/0x02000000 the classification of mental illnesses | knowledge 10/0x04000000 the treatment of mental illnesses | knowledge 11/0x00000001 the creation of asylums for the mentally ill	knowledge.tsv:554 | knowledge.tsv:556 | knowledge.tsv:568
+the Merchants	Merchants	商人	events-aliases | aliases	events-aliases 15 MERCHANT | events-aliases 112 TRADE | aliases entity MerchantCompany type	events-aliases.tsv:27 | events-aliases.tsv:221 | aliases.tsv:48
+Mercy	Mercy		spheres	spheres 65 MERCY	spheres.tsv:67
+Merriment	Merriment	欢乐	values	values MERRIMENT any	values.tsv:54
+Metals	Metals	金属	knowledge | spheres	knowledge 7/0x00000004 the mixture of metals to produce alloys | spheres 66 METALS	knowledge.tsv:365 | spheres.tsv:68
+Method	Method	方法	knowledge	knowledge 0/0x00000001 formal reasoning | knowledge 0/0x00000002 deductive reasoning | knowledge 0/0x00000004 syllogistic logic | knowledge 0/0x00000008 hypothetical syllogisms | knowledge 0/0x00000010 propositional logic	knowledge.tsv:6 | knowledge.tsv:11 | knowledge.tsv:16 | knowledge.tsv:21 | knowledge.tsv:26
+the Method	Method	方法	knowledge	knowledge 2/0x00000040 the method of exhaustion	knowledge.tsv:134
+Methods	Methods	方法	knowledge	knowledge 4/0x00080000 the method of examining artifacts to determine how techniques have changed over time	knowledge.tsv:290
+Might	Might	力量	values	values POWER any	values.tsv:14
+Migration	Migration	迁徙	knowledge	knowledge 6/0x00000010 the migratory patterns of creatures	knowledge.tsv:341
+the Migration	Migration	迁徙	aliases	aliases entity MigratingGroup type	aliases.tsv:33
+the Military	Military	军事	knowledge	knowledge 0/0x00400000 discourse on ethics as applied to war	knowledge.tsv:71
+the Mind	Mind	心灵	knowledge	knowledge 0/0x00010000 discourse on the nature of mind and body | knowledge 10/0x02000000 the classification of mental illnesses | knowledge 10/0x04000000 the treatment of mental illnesses	knowledge.tsv:50 | knowledge.tsv:553 | knowledge.tsv:555
+Mineral Remedies	Mineral Remedies	矿物药物	knowledge	knowledge 9/0x00000040 mineral remedies	knowledge.tsv:468
+Minerals	Minerals	矿物	knowledge | spheres	knowledge 7/0x00000002 the classification of ores | knowledge 8/0x00000100 the placement of geological information on maps | spheres 67 MINERALS	knowledge.tsv:364 | knowledge.tsv:426 | spheres.tsv:69
+Minerals and Maps	Minerals and Maps	矿物与地图	knowledge	knowledge 8/0x00000100 the placement of geological information on maps	knowledge.tsv:425
+the Mire	Mire	泥沼	aliases	aliases region Swamp type	aliases.tsv:129
+Misery	Misery		spheres	spheres 68 MISERY	spheres.tsv:70
+Mist	Mist		spheres	spheres 69 MIST	spheres.tsv:71
+the Model	Model	模型	knowledge	knowledge 13/0x00000400 the use of models and templates in engineering	knowledge.tsv:657
+Models	Models	模型	knowledge	knowledge 13/0x00000400 the use of models and templates in engineering	knowledge.tsv:654
+Models and Templates	Models and Templates	模型与模板	knowledge	knowledge 13/0x00000400 the use of models and templates in engineering	knowledge.tsv:656
+the Monastery	Monastery	修道院	aliases	aliases site Fortress fortress=2	aliases.tsv:102
+the Monument	Monument	纪念碑	aliases	aliases site Monument monument=other	aliases.tsv:115
+Moon	Moon	月亮	spheres	spheres 70 MOON	spheres.tsv:72
+the Moon	Moon	月亮	knowledge	knowledge 5/0x00000001 the phases of the moon	knowledge.tsv:293
+the Moon and Tides	Moon and Tides	月亮与潮汐	knowledge	knowledge 5/0x00000008 the relationship between the moon and the tides	knowledge.tsv:301
+the Moon's Path	Moon's Path	月亮的运行轨迹	knowledge	knowledge 5/0x00000004 the path of the moon	knowledge.tsv:298
+Mortality	Mortality	必死性	secret-death	secret-death SECRET_DEATH 10	secret-death.tsv:12
+the Mountain	Mountain	山地	aliases	aliases region Mountains type	aliases.tsv:140
+the Mountain Halls	Mountain Halls	山地大厅	aliases	aliases site PlayerFortress type | aliases site MountainHalls type	aliases.tsv:69 | aliases.tsv:82
+the Mountainhome	Mountainhome	山中家园	aliases	aliases site PlayerFortress type | aliases site MountainHalls type	aliases.tsv:70 | aliases.tsv:83
+Mountains	Mountains	山峦	spheres	spheres 71 MOUNTAINS	spheres.tsv:73
+the Mountains	Mountains	山峦	aliases	aliases region Mountains type	aliases.tsv:138
+Mountains and Valleys	Mountains and Valleys	山脉与山谷	knowledge	knowledge 8/0x00000800 the measurement of the heights of land features	knowledge.tsv:432
+the Movement of Animals	Movement of Animals	动物运动	knowledge	knowledge 6/0x00000010 the migratory patterns of creatures	knowledge.tsv:342
+the Moves	Moves	舞步	aliases	aliases dance  form-alias	aliases.tsv:12
+the Moving Sun	Moving Sun	运动的太阳	knowledge	knowledge 5/0x00000100 the theory that the sun moves around the world	knowledge.tsv:312
+the Moving World	Moving World	运动的世界	knowledge	knowledge 5/0x00000200 the theory that the world moves around the sun	knowledge.tsv:314
+Muck	Muck		spheres	spheres 72 MUCK	spheres.tsv:74
+the Mural Instrument	Mural Instrument	壁式天文观测仪器	knowledge	knowledge 13/0x00010000 the construction and use of mural instruments	knowledge.tsv:668
+Mural Instruments	Mural Instruments	壁式天文观测仪器	knowledge	knowledge 13/0x00010000 the construction and use of mural instruments	knowledge.tsv:669
+Murder	Murder	谋杀	events-aliases | spheres	events-aliases 94 CHANGE_HF_MOOD mood 4 | spheres 73 MURDER	events-aliases.tsv:165 | spheres.tsv:75
+the Murk	Murk	阴霾	aliases	aliases region Swamp type	aliases.tsv:130
+the Muscles	Muscles	肌肉	knowledge	knowledge 10/0x01000000 the classification of muscles	knowledge.tsv:551
+Music	Music	音乐	spheres	spheres 74 MUSIC	spheres.tsv:76
+the Music	Music	音乐	events-aliases | aliases	events-aliases 91 MUSICAL_FORM_CREATED | aliases music  form-alias	events-aliases.tsv:157 | aliases.tsv:6
+the Mystery	Mystery	谜团	events-aliases | aliases	events-aliases 67 HF_LEARNS_SECRET | aliases site Monument monument=2	events-aliases.tsv:114 | aliases.tsv:112
+Nature	Nature	自然	values | events-aliases | spheres	values NATURE any | events-aliases 89 REGIONPOP_INCORPORATED_INTO_ENTITY | spheres 75 NATURE	values.tsv:83 | events-aliases.tsv:154 | spheres.tsv:77
+the Negation	Negation	否定	knowledge	knowledge 2/0x00000001 the method of proof by contradiction	knowledge.tsv:114
+Negativity	Negativity	负数	knowledge	knowledge 2/0x00000004 notation for negative quantities	knowledge.tsv:119
+Neighbors	Neighbors	邻居	events-aliases	events-aliases 76 SITE_DISPUTE	events-aliases.tsv:126
+the Nerves	Nerves	神经	knowledge	knowledge 10/0x00020000 the distinction between motor and sensory nerves | knowledge 10/0x00040000 the function of the nervous system	knowledge.tsv:540 | knowledge.tsv:542
+Night	Night		spheres	spheres 76 NIGHT	spheres.tsv:78
+Nightmares	Nightmares		spheres	spheres 77 NIGHTMARES	spheres.tsv:79
+No Sphere	No Sphere		spheres	spheres other other	spheres.tsv:132
+Notation	Notation	数学记号	knowledge	knowledge 3/0x00000200 notation for abbreviating the unknown and other elements of an equation in a systematic and useful fashion | knowledge 3/0x00004000 the idea of using symbolic notation for addition	knowledge.tsv:227 | knowledge.tsv:240
+the Notes	Notes	音符	aliases	aliases music  form-alias	aliases.tsv:7
+Nothing	Nothing	无	knowledge	knowledge 2/0x00000002 a symbol for nothingness	knowledge.tsv:116
+Nothingness	Nothingness	零	knowledge	knowledge 2/0x00000002 a symbol for nothingness	knowledge.tsv:117
+the Numbers	Numbers	数	knowledge	knowledge 2/0x00000004 notation for negative quantities	knowledge.tsv:120
+Oaths	Oaths		spheres	spheres 78 OATHS	spheres.tsv:80
+the Object	Object	事物	knowledge	knowledge 0/0x00020000 discourse on the relationship between objects and their properties	knowledge.tsv:54
+Objects	Objects	事物	knowledge	knowledge 0/0x00020000 discourse on the relationship between objects and their properties	knowledge.tsv:55
+Oblivion	Oblivion	遗忘	secret-death	secret-death SECRET_DEATH 13	secret-death.tsv:15
+Observation	Observation	观测	knowledge	knowledge 5/0x00040000 methods of empirical observation in astronomy	knowledge.tsv:332
+the Obsession	Obsession	执迷	events-aliases	events-aliases 73 HF_GAINS_SECRET_GOAL	events-aliases.tsv:120
+Occurrences	Occurrences	事件	knowledge	knowledge 0/0x00080000 discourse on the nature of events	knowledge.tsv:62
+the Ocean	Ocean	海洋	aliases	aliases region Ocean type	aliases.tsv:141
+Oceans	Oceans		spheres	spheres 79 OCEANS	spheres.tsv:81
+the Odometer	Odometer	里程计	knowledge	knowledge 12/0x01000000 the construction and use of the chariot odometer	knowledge.tsv:617
+Odometers	Odometers	里程计	knowledge	knowledge 12/0x01000000 the construction and use of the chariot odometer	knowledge.tsv:618
+the Offering	Offering	献礼	events-aliases	events-aliases 96 ARTIFACT_GIVEN	events-aliases.tsv:174
+Oil of Vitriol	Oil of Vitriol	硫酸	knowledge	knowledge 7/0x00080000 the preparation of oil of vitriol	knowledge.tsv:396
+Opposites	Opposites	相反之数	knowledge	knowledge 2/0x00000004 notation for negative quantities	knowledge.tsv:121
+Order	Order		spheres	spheres 80 ORDER	spheres.tsv:82
+Ores	Ores	矿石	knowledge	knowledge 7/0x00000002 the classification of ores	knowledge.tsv:363
+the Origin of Rainbows	Origin of Rainbows	彩虹的形成	knowledge	knowledge 13/0x00000100 the appearance of rainbows based on optical theories	knowledge.tsv:651
+the Origin of Rainfall	Origin of Rainfall	降雨的形成	knowledge	knowledge 8/0x00020000 the origin of rainfall through evaporation and condensation	knowledge.tsv:444
+Orreries	Orreries	太阳系运行仪	knowledge	knowledge 13/0x00020000 the construction and use of the orrery	knowledge.tsv:671
+the Orrery	Orrery	太阳系运行仪	knowledge	knowledge 13/0x00020000 the construction and use of the orrery	knowledge.tsv:670
+the Outcasts	Outcasts	被放逐者	aliases	aliases entity Outcast type	aliases.tsv:42
+Outcomes	Outcomes	结果	knowledge	knowledge 4/0x00020000 the exploration of how history would be different if some key past events had transpired differently	knowledge.tsv:285
+the Overthrow	Overthrow	推翻	events-aliases	events-aliases 79 INSURRECTION_ENDED outcome 0	events-aliases.tsv:135
+Painting	Painting		spheres	spheres 81 PAINTING	spheres.tsv:83
+the Parabola	Parabola	抛物线	knowledge	knowledge 2/0x40000000 the area enclosed by a parabola and a line	knowledge.tsv:202
+Parabolic Mirror	Parabolic Mirror	抛物面镜	knowledge	knowledge 13/0x00000040 the construction and use of the parabolic mirror	knowledge.tsv:645
+the Parabolic Mirror	Parabolic Mirror	抛物面镜	knowledge	knowledge 13/0x00000040 the construction and use of the parabolic mirror	knowledge.tsv:644
+Paroxysm	Paroxysm	阵发性发作	knowledge	knowledge 9/0x00004000 the notion of paroxysm	knowledge.tsv:483
+Parting	Parting	离别	secret-death	secret-death SECRET_DEATH 14	secret-death.tsv:16
+Parts	Parts	部分	knowledge	knowledge 0/0x00040000 discourse on the relationship between wholes and parts	knowledge.tsv:58
+the Party	Party	聚会	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 0	events-aliases.tsv:190
+the Path	Path	路径	knowledge	knowledge 5/0x00080000 the method of forming precise models for the paths of astronomical objects	knowledge.tsv:333
+the Path of the Moon	Path of Moon	月亮的运行轨迹	knowledge	knowledge 5/0x00000004 the path of the moon	knowledge.tsv:299
+Paths	Paths	路径	knowledge	knowledge 5/0x00080000 the method of forming precise models for the paths of astronomical objects	knowledge.tsv:334
+Peace	Peace	和平	values | events-aliases | spheres	values PEACE any | events-aliases 11 WAR_PEACE_ACCEPTED | spheres 82 PEACE	values.tsv:85 | events-aliases.tsv:20 | spheres.tsv:84
+the Peaks	Peaks	山峰	aliases	aliases region Mountains type	aliases.tsv:139
+the People	People	人们	aliases	aliases entity Civilization type | aliases entity SiteGovernment type | aliases entity MigratingGroup type | aliases entity NomadicGroup type	aliases.tsv:27 | aliases.tsv:30 | aliases.tsv:34 | aliases.tsv:36
+Perception	Perception	知觉	knowledge	knowledge 0/0x00000800 discourse on the nature of perception	knowledge.tsv:41
+Perfection	Perfection	完美	events-aliases	events-aliases 86 ARTIFACT_TRANSFORMED	events-aliases.tsv:149
+the Performance	Performance	表演	events-aliases | aliases	events-aliases 81 PERFORMANCE | aliases entity PerformanceTroupe type	events-aliases.tsv:143 | aliases.tsv:44
+Perpendicularity	Perpendicularity	垂直	knowledge	knowledge 2/0x00000100 the relationship between the length of the altitude of a right triangle and the lengths of the segments into which it divides the hypotenuse	knowledge.tsv:141
+Persecution	Persecution	迫害	events-aliases	events-aliases 121 ENTITY_PERSECUTED	events-aliases.tsv:242
+Perseverance	Perseverance	毅力	values	values PERSEVERANCE any	values.tsv:73
+Personal History	Personal History	个人史	knowledge	knowledge 4/0x00000100 the method of writing the history of a single individual	knowledge.tsv:264
+Persuasion	Persuasion		spheres	spheres 83 PERSUASION	spheres.tsv:85
+the Pet	Pet	宠物	events-aliases	events-aliases 62 HIST_FIGURE_NEW_PET	events-aliases.tsv:104
+the Phases	Phases	月相	knowledge	knowledge 5/0x00000001 the phases of the moon	knowledge.tsv:292
+Pillage	Pillage	劫掠	events-aliases	events-aliases 47 WAR_PLUNDERED_SITE	events-aliases.tsv:78
+the Piston	Piston	活塞	knowledge	knowledge 13/0x01000000 the construction and use of the piston	knowledge.tsv:684
+Pistons	Pistons	活塞	knowledge	knowledge 13/0x01000000 the construction and use of the piston	knowledge.tsv:685
+the Pit	Pit	深坑	aliases	aliases site Cave type	aliases.tsv:77
+the Pits	Pits	深坑	aliases	aliases site DarkFortress flag3=0	aliases.tsv:73
+the Place	Place	地点	aliases	aliases site ImportantLocation type	aliases.tsv:94
+Place Holders	Place Holders	占位符	knowledge	knowledge 2/0x00000010 positional notation	knowledge.tsv:126
+the Plague	Plague	瘟疫	knowledge	knowledge 9/0x00001000 the theory of epidemic disease	knowledge.tsv:479
+Plagues	Plagues	瘟疫	knowledge	knowledge 9/0x00001000 the theory of epidemic disease	knowledge.tsv:480
+the Plains	Plains	平原	aliases	aliases region Grassland type	aliases.tsv:152
+Plans	Plans	计划	values	values CUNNING >= -10	values.tsv:25
+Plants	Plants		spheres	spheres 84 PLANTS	spheres.tsv:86
+Plots	Plots	土地分区	knowledge	knowledge 8/0x00000020 surveying by triangulation for the purpose of allocating land	knowledge.tsv:419
+Plunder	Plunder	掠夺	events-aliases	events-aliases 47 WAR_PLUNDERED_SITE	events-aliases.tsv:79
+the Poem	Poem	诗歌	aliases	aliases poetry  form-alias	aliases.tsv:4
+Poetry	Poetry	诗歌	spheres	spheres 85 POETRY	spheres.tsv:87
+the Poetry	Poetry	诗歌	events-aliases | aliases	events-aliases 90 POETIC_FORM_CREATED | aliases poetry  form-alias	events-aliases.tsv:156 | aliases.tsv:5
+the Point	Point	点	knowledge	knowledge 2/0x00000020 geometric objects: points, lines, circles, triangles, and so on	knowledge.tsv:129
+Poisons	Poisons	毒物	knowledge	knowledge 9/0x00000200 the classification of toxic substances	knowledge.tsv:475
+Politeness	Politeness	礼貌	values	values DECORUM any	values.tsv:33
+the Poor	Poor	穷人	knowledge	knowledge 0/0x80000000 discourse on social welfare	knowledge.tsv:99
+Position	Position	位值	knowledge	knowledge 2/0x00000010 positional notation	knowledge.tsv:125
+Possession	Possession	附体	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 2	events-aliases.tsv:163
+the Postulates	Postulates	公设	knowledge	knowledge 2/0x00010000 axiomatic reasoning	knowledge.tsv:169
+Power	Power	权力	values	values POWER any	values.tsv:13
+the Powers	Powers	幂	knowledge	knowledge 3/0x00002000 methods for solving certain equations involving powers higher than the quadratic	knowledge.tsv:239
+Powers of Sums	Powers of Sums	和的幂	knowledge	knowledge 3/0x00001000 a triangular configuration of numbers relating to the successive powers of any sum	knowledge.tsv:235
+Practice	Practice	实践	values	values SKILL any	values.tsv:65
+Practicing Surgery	Practicing Surgery	外科练习	knowledge	knowledge 10/0x00000002 the use of practice models in surgery | knowledge 10/0x00000004 the use of mud bags as surgical models | knowledge 10/0x00000008 the use of plants as surgical models | knowledge 10/0x00000010 the use of animals as surgical models	knowledge.tsv:515 | knowledge.tsv:517 | knowledge.tsv:519 | knowledge.tsv:521
+Preaching	Preaching	布道	events-aliases	events-aliases 120 HF_PREACH	events-aliases.tsv:241
+Precession	Precession	岁差	knowledge	knowledge 5/0x00020000 the precession of the equinoxes over great periods of time	knowledge.tsv:331
+Predator and Prey	Predator and Prey	捕食者与猎物	knowledge	knowledge 6/0x00000080 the links between the diets of different creatures	knowledge.tsv:349
+Pregnancy	Pregnancy		spheres	spheres 86 PREGNANCY	spheres.tsv:88
+the Prestige	Prestige	声望	events-aliases	events-aliases 115 ADD_HF_ENTITY_HONOR	events-aliases.tsv:228
+the Price	Price	代价	events-aliases	events-aliases 124 HF_RANSOMED	events-aliases.tsv:248
+the Prime Divisors	Prime Divisors	质因数	knowledge	knowledge 2/0x00020000 the unique decomposition of a number into products of its prime divisors	knowledge.tsv:171
+the Primes	Primes	质数	knowledge	knowledge 2/0x00020000 the unique decomposition of a number into products of its prime divisors | knowledge 2/0x80000000 an algorithm for calculating prime numbers | knowledge 3/0x00000002 a proof that there are infinitely many prime numbers	knowledge.tsv:170 | knowledge.tsv:205 | knowledge.tsv:208
+the Primordial	Primordial	太初	aliases	aliases site Monument monument=2	aliases.tsv:114
+Probing	Probing	外科探查	knowledge	knowledge 9/0x40000000 the surgical method of probing	knowledge.tsv:511
+the Process	Process	过程	knowledge	knowledge 0/0x00100000 discourse on the nature of processes	knowledge.tsv:63
+Processes	Processes	过程	knowledge	knowledge 0/0x00100000 discourse on the nature of processes	knowledge.tsv:64
+the Procession	Procession	游行	events-aliases	events-aliases 83 PROCESSION	events-aliases.tsv:145
+Prognosis	Prognosis	预后	knowledge	knowledge 9/0x00000008 determining the likely outcome given a patient's current status	knowledge.tsv:463
+Proof	Proof	证明	knowledge	knowledge 0/0x00000001 formal reasoning | knowledge 0/0x00000002 deductive reasoning | knowledge 0/0x00000004 syllogistic logic | knowledge 0/0x00000008 hypothetical syllogisms | knowledge 0/0x00000010 propositional logic | knowledge 0/0x00001000 discourse on the nature of justification	knowledge.tsv:5 | knowledge.tsv:10 | knowledge.tsv:15 | knowledge.tsv:20 | knowledge.tsv:25 | knowledge.tsv:43
+the Proof	Proof	证明	knowledge	knowledge 2/0x00000001 the method of proof by contradiction | knowledge 2/0x00000040 the method of exhaustion	knowledge.tsv:113 | knowledge.tsv:132
+Propaganda	Propaganda	宣传	knowledge	knowledge 4/0x00000004 the role of state bias and propaganda in sources	knowledge.tsv:251
+Properties	Properties	属性	knowledge	knowledge 0/0x00020000 discourse on the relationship between objects and their properties	knowledge.tsv:56
+Prosperity	Prosperity	繁荣	knowledge	knowledge 0/0x00000200 discourse on ethics as it regards the benefit of the state	knowledge.tsv:37
+the Pulley	Pulley	滑轮	knowledge	knowledge 12/0x00000080 the reasons why pulleys are effective | knowledge 12/0x00000100 the construction and use of the pulley	knowledge.tsv:585 | knowledge.tsv:587
+Pulleys	Pulleys	滑轮	knowledge	knowledge 12/0x00000080 the reasons why pulleys are effective | knowledge 12/0x00000100 the construction and use of the pulley	knowledge.tsv:586 | knowledge.tsv:588
+the Punishment	Punishment	惩罚	events-aliases	events-aliases 79 INSURRECTION_ENDED outcome 1 | events-aliases 79 INSURRECTION_ENDED outcome 2 | events-aliases 130 HF_CONVICTED	events-aliases.tsv:137 | events-aliases.tsv:139 | events-aliases.tsv:260
+the Purchase	Purchase	购买	events-aliases	events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 1 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 2 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 3 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 4 | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type 5 | events-aliases 119 BUILDING_PROFILE_ACQUIRED	events-aliases.tsv:192 | events-aliases.tsv:194 | events-aliases.tsv:196 | events-aliases.tsv:198 | events-aliases.tsv:200 | events-aliases.tsv:239
+the Pyramid	Pyramid	棱锥	knowledge	knowledge 2/0x00080000 the computation of the volume of different pyramids	knowledge.tsv:175
+the Quadratic Equation	Quadratic Equation	二次方程	knowledge	knowledge 3/0x00000100 a formula which solves quadratic equations	knowledge.tsv:224
+Quadratics	Quadratics	二次方程	knowledge	knowledge 3/0x00000080 the solving of quadratic equations by completion of the square	knowledge.tsv:222
+Quality	Quality	品质	values | events-aliases	values CRAFTSMANSHIP any | events-aliases 117 ENTITY_EQUIPMENT_PURCHASE	values.tsv:59 | events-aliases.tsv:234
+the Questioning	Questioning	盘问	events-aliases	events-aliases 132 HF_INTERROGATED	events-aliases.tsv:263
+Quiet	Quiet	宁静	values	values TRANQUILITY any	values.tsv:50
+Rage	Rage	愤怒	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 7	events-aliases.tsv:168
+the Raid	Raid	突袭	events-aliases	events-aliases 101 SNEAK_INTO_SITE	events-aliases.tsv:183
+Rain	Rain		spheres	spheres 87 RAIN	spheres.tsv:89
+Rainbows	Rainbows	彩虹	knowledge | spheres	knowledge 13/0x00000100 the appearance of rainbows based on optical theories | spheres 88 RAINBOWS	knowledge.tsv:650 | spheres.tsv:90
+Rainfall	Rainfall	降雨	knowledge	knowledge 8/0x00020000 the origin of rainfall through evaporation and condensation	knowledge.tsv:445
+Rainfall and Rivers	Rainfall and Rivers	降雨与河流	knowledge	knowledge 8/0x00040000 a world-wide cycle involving precipitation, oceans, rivers and other forms of water	knowledge.tsv:448
+the Rampage	Rampage	暴行	events-aliases	events-aliases 80 HF_ATTACKED_SITE	events-aliases.tsv:142
+the Rank	Rank	地位	events-aliases	events-aliases 115 ADD_HF_ENTITY_HONOR	events-aliases.tsv:229
+the Ransom	Ransom	赎金	events-aliases	events-aliases 124 HF_RANSOMED	events-aliases.tsv:247
+the Ratio	Ratio	比	knowledge	knowledge 2/0x00400000 an approximate value of the ratio of the circumference of a circle to its diameter, using the circumference of polygons and the method of exhaustion | knowledge 2/0x08000000 an approximation of the ratio of the circumference of a circle to its diameter, using the area of polygons and the method of exhaustion	knowledge.tsv:182 | knowledge.tsv:196
+Ratios	Ratios	比	knowledge	knowledge 3/0x00000400 the relationship between the half chords of a triangle's angles, the opposite side lengths, and the diameter of the triangle's circumscribed circle	knowledge.tsv:231
+the Razing	Razing	夷平	events-aliases	events-aliases 1 WAR_DESTROYED_SITE | events-aliases 24 HF_DESTROYED_SITE | events-aliases 36 ENTITY_RAZED_BUILDING | events-aliases 54 HF_RAZED_BUILDING | events-aliases 106 ENTITY_RAMPAGED_IN_SITE	events-aliases.tsv:5 | events-aliases.tsv:44 | events-aliases.tsv:58 | events-aliases.tsv:89 | events-aliases.tsv:210
+Reaction Time	Reaction Time	反应时间	knowledge	knowledge 10/0x00080000 the study of reaction time	knowledge.tsv:543
+Reason	Reason	理性	knowledge	knowledge 0/0x00000001 formal reasoning | knowledge 0/0x00000002 deductive reasoning | knowledge 0/0x00000004 syllogistic logic | knowledge 0/0x00000008 hypothetical syllogisms | knowledge 0/0x00000010 propositional logic	knowledge.tsv:2 | knowledge.tsv:7 | knowledge.tsv:12 | knowledge.tsv:17 | knowledge.tsv:22
+Reasoning	Reasoning	推理	knowledge	knowledge 0/0x00000001 formal reasoning | knowledge 0/0x00000002 deductive reasoning | knowledge 0/0x00000004 syllogistic logic | knowledge 0/0x00000008 hypothetical syllogisms | knowledge 0/0x00000010 propositional logic | knowledge 0/0x00000020 dialectic reasoning | knowledge 1/0x00000001 inductive reasoning | knowledge 1/0x00000002 direct inference	knowledge.tsv:3 | knowledge.tsv:8 | knowledge.tsv:13 | knowledge.tsv:18 | knowledge.tsv:23 | knowledge.tsv:28 | knowledge.tsv:102 | knowledge.tsv:105
+the Rebellion	Rebellion	叛乱	events-aliases	events-aliases 78 INSURRECTION_STARTED	events-aliases.tsv:132
+Rebirth	Rebirth	重生	events-aliases | spheres	events-aliases 66 HIST_FIGURE_REVIVED | spheres 89 REBIRTH	events-aliases.tsv:112 | spheres.tsv:91
+the Reclamation	Reclamation	开垦	events-aliases	events-aliases 23 RECLAIM_SITE	events-aliases.tsv:41
+Refraction	Refraction	折射	knowledge	knowledge 13/0x00000200 the relation between refraction and the half chord | knowledge 13/0x00200000 atmospheric refraction	knowledge.tsv:652 | knowledge.tsv:680
+Relapse	Relapse	复发	knowledge	knowledge 9/0x00008000 the notion of relapse	knowledge.tsv:485
+Relations	Relations	关系	knowledge	knowledge 0/0x10000000 discourse on diplomacy	knowledge.tsv:93
+the Relationship	Relationship	关系	knowledge	knowledge 0/0x00800000 discourse on ethics as applied to interpersonal conduct	knowledge.tsv:76
+Relationships	Relationships	关系	knowledge	knowledge 0/0x00800000 discourse on ethics as applied to interpersonal conduct	knowledge.tsv:75
+Reliability	Reliability	可靠性	knowledge	knowledge 4/0x00000001 the idea of source reliability | knowledge 4/0x00010000 the role of cultural differences in source reliability and interpretation	knowledge.tsv:247 | knowledge.tsv:280
+Relics	Relics	遗物	knowledge	knowledge 4/0x00040000 the method of collecting and evaluating artifacts to learn about history and culture	knowledge.tsv:288
+the Religion	Religion	宗教	aliases	aliases entity Religion type	aliases.tsv:37
+Remainders	Remainders	余数	knowledge	knowledge 2/0x20000000 an algorithm for computing a number which has given remainders when divided by several given primes	knowledge.tsv:201
+Removing Stones	Removing Stones	取石	knowledge	knowledge 9/0x08000000 the lithotomy surgery	knowledge.tsv:508
+Repetition	Repetition	重复	knowledge	knowledge 4/0x00000020 the notion of historical, governmental and social cycles	knowledge.tsv:257
+Reproduction	Reproduction	繁殖	knowledge | events-aliases	knowledge 6/0x00000020 the reproductive behavior of creatures | events-aliases 100 ARTIFACT_COPIED	knowledge.tsv:344 | events-aliases.tsv:180
+the Rescue	Rescue	营救	events-aliases	events-aliases 104 HF_FREED	events-aliases.tsv:189
+the Resettlement	Resettlement	重新定居	events-aliases	events-aliases 23 RECLAIM_SITE	events-aliases.tsv:42
+Rest	Rest	休息	knowledge | values	knowledge 9/0x00010000 the theory of convalescence | values LEISURE_TIME any	knowledge.tsv:487 | values.tsv:76
+the Resurrection	Resurrection	复活	events-aliases	events-aliases 66 HIST_FIGURE_REVIVED	events-aliases.tsv:111
+the Retort	Retort	曲颈甑	knowledge	knowledge 7/0x00400000 the construction and use of the retort	knowledge.tsv:400
+Retorts	Retorts	曲颈甑	knowledge	knowledge 7/0x00400000 the construction and use of the retort	knowledge.tsv:401
+the Reunion	Reunion	重聚	events-aliases	events-aliases 59 HIST_FIGURE_REUNION	events-aliases.tsv:98
+Revelry	Revelry		spheres	spheres 90 REVELRY	spheres.tsv:92
+Revenge	Revenge		spheres	spheres 91 REVENGE	spheres.tsv:93
+the Revolt	Revolt	反叛	events-aliases	events-aliases 78 INSURRECTION_STARTED | events-aliases 79 INSURRECTION_ENDED outcome 1 | events-aliases 79 INSURRECTION_ENDED outcome 2	events-aliases.tsv:131 | events-aliases.tsv:136 | events-aliases.tsv:138
+the Revolution	Revolution	革命	events-aliases	events-aliases 78 INSURRECTION_STARTED | events-aliases 79 INSURRECTION_ENDED outcome 0	events-aliases.tsv:130 | events-aliases.tsv:134
+the Rhythm	Rhythm	节奏	aliases	aliases music  form-alias | aliases dance  form-alias	aliases.tsv:8 | aliases.tsv:13
+the Right Triangle	Right Triangle	直角三角形	knowledge	knowledge 2/0x00000800 the relationship between the lengths of the hypotenuse of a right triangle and the other two sides | knowledge 2/0x00001000 examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00002000 examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00004000 examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	knowledge.tsv:148 | knowledge.tsv:153 | knowledge.tsv:158 | knowledge.tsv:163
+Right Triangles	Right Triangles	直角三角形	knowledge	knowledge 2/0x00000100 the relationship between the length of the altitude of a right triangle and the lengths of the segments into which it divides the hypotenuse | knowledge 2/0x00000800 the relationship between the lengths of the hypotenuse of a right triangle and the other two sides | knowledge 2/0x00001000 examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00002000 examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00004000 examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	knowledge.tsv:140 | knowledge.tsv:146 | knowledge.tsv:151 | knowledge.tsv:156 | knowledge.tsv:161
+the Rising of the Moon	Rising of Moon	月出	knowledge	knowledge 5/0x00000002 the rise of the moon according to the season	knowledge.tsv:296
+the Rising of the Sun	Rising of Sun	日出	knowledge	knowledge 5/0x00000020 the rise of the sun according to the season	knowledge.tsv:305
+Ritual	Ritual	仪式	values	values TRADITION any	values.tsv:35
+the River Mouth	River Mouth	河口	knowledge	knowledge 8/0x00008000 the process of the formation of deltas at the mouths of rivers	knowledge.tsv:439
+Rivers	Rivers		spheres	spheres 92 RIVERS	spheres.tsv:94
+the Rocks	Rocks	岩石	aliases	aliases region Desert type	aliases.tsv:133
+Romance	Romance	浪漫	values	values ROMANCE any	values.tsv:81
+Ruin	Ruin	毁灭	events-aliases | secret-death	events-aliases 116 ENTITY_DISSOLVED | secret-death SECRET_DEATH 15	events-aliases.tsv:232 | secret-death.tsv:17
+Ruination	Ruination	毁灭	secret-death	secret-death SECRET_DEATH 16	secret-death.tsv:18
+Ruins	Ruins	遗迹	knowledge	knowledge 4/0x00040000 the method of collecting and evaluating artifacts to learn about history and culture	knowledge.tsv:287
+the Rule	Rule	法则	knowledge	knowledge 0/0x01000000 discourse on law	knowledge.tsv:81
+Rulership	Rulership		spheres	spheres 93 RULERSHIP	spheres.tsv:95
+Rules	Rules	法则	knowledge | values	knowledge 0/0x01000000 discourse on law | values LAW any	knowledge.tsv:83 | values.tsv:2
+Rumors	Rumors		spheres	spheres 94 RUMORS	spheres.tsv:96
+Sabotage	Sabotage	破坏	events-aliases	events-aliases 126 SABOTAGE	events-aliases.tsv:251
+Sacrifice	Sacrifice	牺牲	values | spheres	values SACRIFICE any | spheres 95 SACRIFICE	values.tsv:69 | spheres.tsv:97
+Salt	Salt		spheres	spheres 96 SALT	spheres.tsv:98
+the Sand	Sand	沙	aliases	aliases region Desert type	aliases.tsv:132
+the Savanna	Savanna	稀树草原	aliases	aliases region Grassland type	aliases.tsv:153
+the Sawmill	Sawmill	锯木厂	knowledge	knowledge 12/0x00800000 the construction and use of the water-powered sawmill	knowledge.tsv:615
+Sawmills	Sawmills	锯木厂	knowledge	knowledge 12/0x00800000 the construction and use of the water-powered sawmill	knowledge.tsv:616
+the Scalpel	Scalpel	手术刀	knowledge	knowledge 10/0x00000080 the construction and use of the scalpel	knowledge.tsv:526
+Scalpels	Scalpels	手术刀	knowledge	knowledge 10/0x00000080 the construction and use of the scalpel	knowledge.tsv:527
+Schemes	Schemes	计谋	values	values CUNNING < -10	values.tsv:24
+Scholarship	Scholarship		spheres	spheres 97 SCHOLARSHIP	spheres.tsv:99
+the School of Medicine	School of Medicine	医学学派	knowledge	knowledge 10/0x80000000 schools of medicine	knowledge.tsv:566
+Scraping	Scraping	外科刮除	knowledge	knowledge 9/0x10000000 the surgical method of scraping	knowledge.tsv:509
+the Scratch Test	Scratch Test	划痕测试	knowledge	knowledge 7/0x00000008 a method of classify the hardness of materials by scratching them against each other	knowledge.tsv:368
+the Screw	Screw	螺杆	knowledge	knowledge 12/0x00000200 the reasons why screws are effective | knowledge 12/0x00000400 the construction and use of the screw	knowledge.tsv:589 | knowledge.tsv:591
+Screws	Screws	螺杆	knowledge	knowledge 12/0x00000200 the reasons why screws are effective | knowledge 12/0x00000400 the construction and use of the screw	knowledge.tsv:590 | knowledge.tsv:592
+the Sea	Sea	海	aliases	aliases region Ocean type	aliases.tsv:144
+the Search	Search	搜寻	events-aliases	events-aliases 103 ENTITY_SEARCHED_SITE	events-aliases.tsv:186
+Seasons	Seasons		spheres	spheres 98 SEASONS	spheres.tsv:100
+Seasons and the Moon	Seasons and the Moon	季节与月亮	knowledge	knowledge 5/0x00000002 the rise of the moon according to the season	knowledge.tsv:297
+Seasons and the Sun	Seasons and the Sun	季节与太阳	knowledge	knowledge 5/0x00000020 the rise of the sun according to the season	knowledge.tsv:306
+the Secret	Secret	秘密	events-aliases	events-aliases 16 ARTIFACT_HIDDEN | events-aliases 67 HF_LEARNS_SECRET	events-aliases.tsv:29 | events-aliases.tsv:113
+Secrets	Secrets	秘密	events-aliases	events-aliases 94 CHANGE_HF_MOOD mood 1	events-aliases.tsv:162
+the Seekers	Seekers	探寻者	events-aliases	events-aliases 103 ENTITY_SEARCHED_SITE	events-aliases.tsv:187
+Self-Control	Self-Control	自制	values	values SELF_CONTROL any	values.tsv:49
+Self-Examination	Self-Examination	自我省察	values	values INTROSPECTION any	values.tsv:47
+the Sermon	Sermon	布道	events-aliases	events-aliases 120 HF_PREACH	events-aliases.tsv:240
+the Settlement	Settlement	聚落	aliases	aliases entity SiteGovernment type	aliases.tsv:29
+the Sewers	Sewers	下水道	aliases	aliases building DUNGEON dungeon=1	aliases.tsv:60
+the Shadow Clock	Shadow Clock	日晷	knowledge	knowledge 12/0x00000001 the use of shadows to tell direction and time	knowledge.tsv:570
+Shadow Clocks	Shadow Clocks	日晷	knowledge	knowledge 12/0x00000001 the use of shadows to tell direction and time	knowledge.tsv:572
+the Shape	Shape	形状	knowledge	knowledge 2/0x00000020 geometric objects: points, lines, circles, triangles, and so on	knowledge.tsv:128
+the Shape of the World	Shape of World	世界的形状	knowledge	knowledge 5/0x00010000 the shape of the world	knowledge.tsv:329
+Shapes	Shapes	形状	knowledge	knowledge 2/0x00000020 geometric objects: points, lines, circles, triangles, and so on	knowledge.tsv:130
+the Show	Show	演出	aliases	aliases entity PerformanceTroupe type	aliases.tsv:45
+the Shrine	Shrine	圣地	aliases	aliases site LairShrine lair=3	aliases.tsv:98
+the Shrubland	Shrubland	灌木丛	aliases	aliases region Grassland type	aliases.tsv:154
+Sides and Hypotenuse	Sides and Hypotenuse	边与斜边	knowledge	knowledge 2/0x00000800 the relationship between the lengths of the hypotenuse of a right triangle and the other two sides | knowledge 2/0x00001000 examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00002000 examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00004000 examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	knowledge.tsv:149 | knowledge.tsv:154 | knowledge.tsv:159 | knowledge.tsv:164
+Silence	Silence		spheres	spheres 99 SILENCE	spheres.tsv:101
+Similar Triangles	Similar Triangles	相似三角形	knowledge	knowledge 2/0x00000080 the properties of similar and congruent triangles	knowledge.tsv:136
+Similarity	Similarity	相似	knowledge	knowledge 2/0x00000080 the properties of similar and congruent triangles	knowledge.tsv:135
+Simultaneous Solutions	Simultaneous Solutions	联立求解	knowledge	knowledge 3/0x00000020 methods for solving systems of equations	knowledge.tsv:216
+the Siphon	Siphon	虹吸	knowledge	knowledge 12/0x80000000 the action of the siphon	knowledge.tsv:631
+Siphons	Siphons	虹吸	knowledge	knowledge 12/0x80000000 the action of the siphon	knowledge.tsv:632
+Skill	Skill	技艺	values	values SKILL any	values.tsv:63
+Sky	Sky		spheres	spheres 100 SKY	spheres.tsv:102
+the Sky and Refraction	Sky and Refraction	天空与折射	knowledge	knowledge 13/0x00200000 atmospheric refraction	knowledge.tsv:679
+Sleep	Sleep	睡眠	secret-death	secret-death SECRET_DEATH 17	secret-death.tsv:19
+Social Animals	Social Animals	群居动物	knowledge	knowledge 6/0x00000100 the social behavior of creatures	knowledge.tsv:350
+Social Welfare	Social Welfare	社会福利	knowledge	knowledge 0/0x80000000 discourse on social welfare	knowledge.tsv:98
+the Soldier	Soldier	士兵	knowledge	knowledge 0/0x00400000 discourse on ethics as applied to war	knowledge.tsv:72
+the Solution	Solution	解	knowledge	knowledge 3/0x00000020 methods for solving systems of equations | knowledge 3/0x00000100 a formula which solves quadratic equations | knowledge 3/0x00002000 methods for solving certain equations involving powers higher than the quadratic	knowledge.tsv:215 | knowledge.tsv:225 | knowledge.tsv:238
+Solutions	Solutions	溶液	knowledge	knowledge 7/0x00000100 the theory and methods involved in the extraction of a constituent liquid from one solution to another	knowledge.tsv:378
+Song	Song		spheres	spheres 101 SONG	spheres.tsv:103
+the Soul	Soul	灵魂	knowledge	knowledge 0/0x00010000 discourse on the nature of mind and body	knowledge.tsv:52
+Sources	Sources	史料	knowledge	knowledge 4/0x00000001 the idea of source reliability	knowledge.tsv:246
+Speech	Speech		spheres	spheres 102 SPEECH	spheres.tsv:104
+the Sphere	Sphere	球体	knowledge	knowledge 2/0x00200000 the computation of the volume of a sphere | knowledge 3/0x00000008 the computation of the surface area of a sphere	knowledge.tsv:179 | knowledge.tsv:212
+the Spherical Astrolabe	Spherical Astrolabe	球形星盘	knowledge	knowledge 13/0x00008000 the construction and use of the spherical astrolabe	knowledge.tsv:666
+Spherical Astrolabes	Spherical Astrolabes	球形星盘	knowledge	knowledge 13/0x00008000 the construction and use of the spherical astrolabe	knowledge.tsv:667
+the Spire	Spire	尖塔	aliases	aliases building UNDERWORLD_SPIRE type	aliases.tsv:62
+the Spirit	Spirit	幽魂	aliases	aliases figure  ghost	aliases.tsv:14
+Spirit of Niter	Spirit of Niter	硝酸	knowledge	knowledge 7/0x00040000 the preparation of spirit of niter	knowledge.tsv:395
+Squabbling	Squabbling	争吵	events-aliases	events-aliases 76 SITE_DISPUTE	events-aliases.tsv:125
+Stability	Stability	稳定	knowledge	knowledge 0/0x00000200 discourse on ethics as it regards the benefit of the state	knowledge.tsv:38
+the Staff	Staff	标尺	knowledge	knowledge 8/0x00000002 the construction and use of the surveying staff	knowledge.tsv:406
+Star Brightness	Star Brightness	恒星亮度	knowledge	knowledge 5/0x00008000 the classification of stars according to brightness	knowledge.tsv:327
+Star Catalogues	Star Catalogues	星表	knowledge	knowledge 5/0x00001000 the compilation of information about stars | knowledge 5/0x00002000 the precise compilation of information about stars	knowledge.tsv:320 | knowledge.tsv:322
+Star Charts	Star Charts	星图	knowledge	knowledge 5/0x00000800 the creation of star charts	knowledge.tsv:318
+Star Color	Star Color	恒星颜色	knowledge	knowledge 5/0x00004000 the classification of stars according to color	knowledge.tsv:325
+Stars	Stars	星辰	spheres	spheres 103 STARS	spheres.tsv:105
+the Stars	Stars	星辰	knowledge	knowledge 5/0x00000800 the creation of star charts | knowledge 5/0x00001000 the compilation of information about stars | knowledge 5/0x00002000 the precise compilation of information about stars	knowledge.tsv:319 | knowledge.tsv:321 | knowledge.tsv:323
+the State	State	国家	knowledge	knowledge 0/0x00000200 discourse on ethics as it regards the benefit of the state | knowledge 0/0x20000000 discourse on government	knowledge.tsv:36 | knowledge.tsv:95
+the Stationary Sun	Stationary Sun	静止的太阳	knowledge	knowledge 5/0x00000200 the theory that the world moves around the sun	knowledge.tsv:315
+the Steps	Steps	舞步	aliases	aliases dance  form-alias	aliases.tsv:11
+Storage	Storage	储藏	events-aliases	events-aliases 74 ARTIFACT_STORED	events-aliases.tsv:121
+Storms	Storms		spheres	spheres 104 STORMS	spheres.tsv:106
+the Straight Road	Straight Road	直道	knowledge	knowledge 8/0x00000080 surveying by triangulation for engineering projects	knowledge.tsv:424
+the Straight-Beam Balance	Straight-Beam Balance	直梁天平	knowledge	knowledge 12/0x00010000 the construction and use of the straight-beam balance	knowledge.tsv:601
+Straight-Beam Balances	Straight-Beam Balances	直梁天平	knowledge	knowledge 12/0x00010000 the construction and use of the straight-beam balance	knowledge.tsv:602
+Strategems	Strategems	谋略	values	values CUNNING any	values.tsv:23
+Strength	Strength		spheres	spheres 105 STRENGTH	spheres.tsv:107
+the Struggle	Struggle	斗争	events-aliases	events-aliases 57 HIST_FIGURE_SIMPLE_BATTLE_EVENT	events-aliases.tsv:96
+the Struggle of Animals	Struggle of Animals	动物的生存斗争	knowledge	knowledge 6/0x00001000 the struggle for survival among creatures	knowledge.tsv:358
+Stubborness	Stubborness	固执	values	values PERSEVERANCE any	values.tsv:74
+the Student	Student	学徒	knowledge	knowledge 0/0x02000000 discourse on education	knowledge.tsv:85
+Study	Study	学习	values	values SKILL any	values.tsv:66
+Sudden Attacks	Sudden Attacks	突然发作	knowledge	knowledge 9/0x00004000 the notion of paroxysm	knowledge.tsv:484
+Suicide	Suicide		spheres	spheres 106 SUICIDE	spheres.tsv:108
+the Sum	Sum	和	knowledge	knowledge 3/0x00008000 the divergence of the harmonic series	knowledge.tsv:243
+the Sum of Squares	Sum of Squares	平方和	knowledge	knowledge 2/0x00000800 the relationship between the lengths of the hypotenuse of a right triangle and the other two sides | knowledge 2/0x00001000 examples of triples of small whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00002000 examples of triples of large whole numbers which, when taken together, are the lengths of the sides of a right triangle | knowledge 2/0x00004000 examples of triples of very large whole numbers which, when taken together, are the lengths of the sides of a right triangle	knowledge.tsv:150 | knowledge.tsv:155 | knowledge.tsv:160 | knowledge.tsv:165
+Summaries	Summaries	概要	knowledge	knowledge 4/0x00000400 the compilation of brief biographies into one large collection | knowledge 4/0x00002000 the compilation of many summaries into a single text	knowledge.tsv:268 | knowledge.tsv:274
+the Summit	Summit	会谈	events-aliases	events-aliases 60 HIST_FIGURE_REACH_SUMMIT	events-aliases.tsv:100
+the Sums	Sums	和	knowledge	knowledge 3/0x00000010 simple formulas for certain arbitrarily large sums	knowledge.tsv:214
+Sums and Differences	Sums and Differences	和与差	knowledge	knowledge 3/0x00000800 trigonometric identities relating to the sums and differences of angles	knowledge.tsv:233
+Sun	Sun		spheres	spheres 107 SUN	spheres.tsv:109
+the Sun and Moon	Sun and Moon	太阳与月亮	knowledge	knowledge 5/0x00000040 the relationship between the lunar and solar year	knowledge.tsv:307
+the Sundial	Sundial	日晷	knowledge	knowledge 12/0x00000001 the use of shadows to tell direction and time	knowledge.tsv:569
+Sundials	Sundials	日晷	knowledge	knowledge 12/0x00000001 the use of shadows to tell direction and time	knowledge.tsv:571
+Surface Area	Surface Area	表面积	knowledge	knowledge 3/0x00000008 the computation of the surface area of a sphere	knowledge.tsv:211
+Surgery	Surgery	外科手术	knowledge	knowledge 9/0x00800000 the surgical method of excision | knowledge 9/0x01000000 the surgical method of incision	knowledge.tsv:503 | knowledge.tsv:505
+Surgery Models	Surgery Models	外科练习模型	knowledge	knowledge 10/0x00000002 the use of practice models in surgery | knowledge 10/0x00000004 the use of mud bags as surgical models | knowledge 10/0x00000008 the use of plants as surgical models | knowledge 10/0x00000010 the use of animals as surgical models	knowledge.tsv:516 | knowledge.tsv:518 | knowledge.tsv:520 | knowledge.tsv:522
+Surgical Instruments	Surgical Instruments	外科器械	knowledge	knowledge 10/0x00000020 the use of specialized surgical instruments	knowledge.tsv:524
+the Surgical Needle	Surgical Needle	手术针	knowledge	knowledge 10/0x00000200 the construction and use of surgical needles	knowledge.tsv:529
+Surgical Needles	Surgical Needles	手术针	knowledge	knowledge 10/0x00000200 the construction and use of surgical needles	knowledge.tsv:530
+Surgical Scissors	Surgical Scissors	手术剪	knowledge	knowledge 10/0x00000100 the construction and use of surgical scissors	knowledge.tsv:528
+Surgical Tools	Surgical Tools	外科工具	knowledge	knowledge 10/0x00000020 the use of specialized surgical instruments	knowledge.tsv:523
+the Surrender	Surrender	投降	events-aliases	events-aliases 110 SITE_SURRENDERED	events-aliases.tsv:217
+Surveying	Surveying	测量	knowledge	knowledge 8/0x00000001 the process of surveying land | knowledge 8/0x00000008 surveying by triangulation | knowledge 8/0x00000010 surveying by triangulation for the purpose of creating maps | knowledge 8/0x00000020 surveying by triangulation for the purpose of allocating land | knowledge 8/0x00000040 surveying by triangulation for military purposes | knowledge 8/0x00000080 surveying by triangulation for engineering projects	knowledge.tsv:404 | knowledge.tsv:411 | knowledge.tsv:413 | knowledge.tsv:418 | knowledge.tsv:421 | knowledge.tsv:423
+Surveying and War	Surveying and War	测量与战争	knowledge	knowledge 8/0x00000040 surveying by triangulation for military purposes	knowledge.tsv:422
+the Surveying Staff	Surveying Staff	测量标尺	knowledge	knowledge 8/0x00000002 the construction and use of the surveying staff	knowledge.tsv:405
+the Survival of Animals	Survival of Animals	动物生存	knowledge	knowledge 6/0x00001000 the struggle for survival among creatures	knowledge.tsv:359
+Suspicion	Suspicion	怀疑	events-aliases	events-aliases 129 FAILED_INTRIGUE_CORRUPTION	events-aliases.tsv:256
+Sutures	Sutures	缝合	knowledge	knowledge 9/0x80000000 the surgical method of suturing	knowledge.tsv:512
+Suturing	Suturing	缝合	knowledge	knowledge 9/0x80000000 the surgical method of suturing	knowledge.tsv:513
+the Swamp	Swamp	沼泽	aliases	aliases region Swamp type	aliases.tsv:127
+Systemic Bias	Systemic Bias	系统性偏见	knowledge	knowledge 4/0x00000002 the role of systemic bias in sources	knowledge.tsv:249
+the Table	Table	数表	knowledge	knowledge 2/0x01000000 a table of chord lengths indexed by angle	knowledge.tsv:186
+Tactics	Tactics	战术	events-aliases	events-aliases 108 TACTICAL_SITUATION	events-aliases.tsv:214
+the Tavern	Tavern	酒馆	aliases	aliases building INN_TAVERN type	aliases.tsv:63
+the Teacher	Teacher	教师	knowledge	knowledge 0/0x02000000 discourse on education	knowledge.tsv:84
+Techniques	Techniques	技术	knowledge	knowledge 4/0x00080000 the method of examining artifacts to determine how techniques have changed over time	knowledge.tsv:289
+Technology	Technology	技术	knowledge	knowledge 4/0x00080000 the method of examining artifacts to determine how techniques have changed over time	knowledge.tsv:291
+the Template	Template	模板	knowledge	knowledge 13/0x00000400 the use of models and templates in engineering	knowledge.tsv:658
+Templates	Templates	模板	knowledge	knowledge 13/0x00000400 the use of models and templates in engineering	knowledge.tsv:655
+the Temple	Temple	神殿	aliases	aliases building TEMPLE type	aliases.tsv:55
+Terror	Terror	恐惧	events-aliases	events-aliases 107 ENTITY_FLED_SITE	events-aliases.tsv:212
+Theft	Theft	盗窃	spheres	spheres 108 THEFT	spheres.tsv:110
+the Theft	Theft	盗窃	events-aliases	events-aliases 53 ITEM_STOLEN	events-aliases.tsv:86
+the Thief	Thief	小偷	events-aliases	events-aliases 53 ITEM_STOLEN	events-aliases.tsv:87
+Those in Need	Those in Need	困苦者	knowledge	knowledge 0/0x80000000 discourse on social welfare	knowledge.tsv:100
+Thought	Thought	思想	knowledge	knowledge 0/0x00010000 discourse on the nature of mind and body	knowledge.tsv:53
+Thralldom	Thralldom		spheres	spheres 109 THRALLDOM	spheres.tsv:111
+Thunder	Thunder		spheres	spheres 110 THUNDER	spheres.tsv:112
+the Tides	Tides	潮汐	knowledge	knowledge 5/0x00000008 the relationship between the moon and the tides	knowledge.tsv:300
+Tides and the Moon	Tides and the Moon	潮汐与月亮	knowledge	knowledge 5/0x00000008 the relationship between the moon and the tides	knowledge.tsv:302
+Tides and the Sun	Tides and the Sun	潮汐与太阳	knowledge	knowledge 5/0x00000010 the height of the tides, the moon and the sun	knowledge.tsv:304
+Time	Time	时间	knowledge	knowledge 0/0x00008000 discourse on the nature of time	knowledge.tsv:49
+the Time	Time	时间	events-aliases	events-aliases 4 ADD_HF_ENTITY_LINK | events-aliases 5 REMOVE_HF_ENTITY_LINK | events-aliases 14 AGREEMENTS_VOIDED | events-aliases 22 ARTIFACT_DROPPED | events-aliases 27 ENTITY_CREATED | events-aliases 28 ENTITY_ACTION | events-aliases 29 ENTITY_INCORPORATED | events-aliases 30 CREATED_BUILDING | events-aliases 31 REPLACED_BUILDING | events-aliases 32 ADD_HF_SITE_LINK | events-aliases 33 REMOVE_HF_SITE_LINK | events-aliases 34 ADD_HF_HF_LINK | events-aliases 35 REMOVE_HF_HF_LINK | events-aliases 44 CHANGE_HF_STATE | events-aliases 45 CHANGE_HF_JOB | events-aliases 48 WAR_SITE_NEW_LEADER | events-aliases 50 WAR_SITE_TAKEN_OVER | events-aliases 64 CREATE_ENTITY_POSITION | events-aliases 68 CHANGE_HF_BODY_STATE | events-aliases 69 HF_ACT_ON_BUILDING | events-aliases 70 HF_DOES_INTERACTION | events-aliases 72 ENTITY_LAW | events-aliases 79 INSURRECTION_ENDED outcome other | events-aliases 94 CHANGE_HF_MOOD mood 8 | events-aliases 94 CHANGE_HF_MOOD mood other | events-aliases 97 HF_ACT_ON_ARTIFACT | events-aliases 102 SPOTTED_LEAVING_SITE | events-aliases 105 HIST_FIGURE_SIMPLE_ACTION type other | events-aliases 113 ADD_ENTITY_SITE_PROFILE_FLAG added_flags other | events-aliases fallback	events-aliases.tsv:10 | events-aliases.tsv:11 | events-aliases.tsv:24 | events-aliases.tsv:40 | events-aliases.tsv:48 | events-aliases.tsv:49 | events-aliases.tsv:50 | events-aliases.tsv:51 | events-aliases.tsv:52 | events-aliases.tsv:53 | events-aliases.tsv:54 | events-aliases.tsv:55 | events-aliases.tsv:56 | events-aliases.tsv:73 | events-aliases.tsv:74 | events-aliases.tsv:80 | events-aliases.tsv:82 | events-aliases.tsv:109 | events-aliases.tsv:115 | events-aliases.tsv:116 | events-aliases.tsv:117 | events-aliases.tsv:119 | events-aliases.tsv:140 | events-aliases.tsv:169 | events-aliases.tsv:171 | events-aliases.tsv:176 | events-aliases.tsv:185 | events-aliases.tsv:208 | events-aliases.tsv:223 | pe/event.asm
+Toil	Toil	劳作	values	values HARD_WORK any	values.tsv:68
+the Tomb	Tomb	陵墓	aliases	aliases building TOMB type | aliases site Monument monument=0	aliases.tsv:58 | aliases.tsv:108
+Torture	Torture		spheres	spheres 111 TORTURE	spheres.tsv:113
+the Tower	Tower	高塔	aliases	aliases building DARK_TOWER type | aliases building TOWER type | aliases site Fortress fortress=1	aliases.tsv:56 | aliases.tsv:67 | aliases.tsv:101
+the Town	Town	城镇	aliases	aliases site Town flag3=1	aliases.tsv:89
+Toxic Substances	Toxic Substances	有毒物质	knowledge	knowledge 9/0x00000200 the classification of toxic substances	knowledge.tsv:474
+Tracheotomy	Tracheotomy	气管切开术	knowledge	knowledge 9/0x04000000 the tracheotomy surgery	knowledge.tsv:507
+Traction	Traction	牵引	knowledge	knowledge 9/0x00100000 the construction and use of the traction bench	knowledge.tsv:497
+the Traction Bench	Traction Bench	牵引台	knowledge	knowledge 9/0x00100000 the construction and use of the traction bench	knowledge.tsv:498
+Trade	Trade	贸易	knowledge | values | events-aliases | spheres	knowledge 8/0x00001000 the process of economic data collection | values COMMERCE any | events-aliases 15 MERCHANT | events-aliases 112 TRADE | spheres 112 TRADE	knowledge.tsv:434 | values.tsv:77 | events-aliases.tsv:25 | events-aliases.tsv:219 | spheres.tsv:114
+Trade Maps	Trade Maps	贸易地图	knowledge	knowledge 8/0x00002000 the placement of economic information on maps	knowledge.tsv:436
+the Traders	Traders	交易者	aliases	aliases entity MerchantCompany type	aliases.tsv:50
+Tradition	Tradition	传统	values	values TRADITION any	values.tsv:34
+Tragedy	Tragedy	悲剧	events-aliases	events-aliases 13 DIPLOMAT_LOST | events-aliases 19 ARTIFACT_LOST | events-aliases 25 SITE_DIED | events-aliases 43 MASTERPIECE_LOST | events-aliases 87 ARTIFACT_DESTROYED	events-aliases.tsv:23 | events-aliases.tsv:34 | events-aliases.tsv:45 | events-aliases.tsv:71 | events-aliases.tsv:152
+Training	Training	训练	knowledge | values	knowledge 0/0x02000000 discourse on education | values SKILL any	knowledge.tsv:87 | values.tsv:64
+Tranquility	Tranquility	宁静	values	values TRANQUILITY any	values.tsv:51
+Transactions	Transactions	交易	knowledge	knowledge 0/0x00800000 discourse on ethics as applied to interpersonal conduct	knowledge.tsv:78
+Transformation	Transformation	变身	events-aliases	events-aliases 86 ARTIFACT_TRANSFORMED	events-aliases.tsv:150
+Trauma	Trauma	创伤	knowledge	knowledge 9/0x00020000 the treatment of traumatic injuries	knowledge.tsv:488
+the Traveler	Traveler	旅人	events-aliases	events-aliases 61 HIST_FIGURE_TRAVEL	events-aliases.tsv:102
+Travelers	Travelers		spheres	spheres 113 TRAVELERS	spheres.tsv:115
+Treachery	Treachery		spheres	spheres 114 TREACHERY	spheres.tsv:116
+Treasure	Treasure	宝藏	events-aliases	events-aliases 95 ARTIFACT_CLAIM_FORMED	events-aliases.tsv:172
+the Treasure	Treasure	宝藏	events-aliases | aliases	events-aliases 20 ARTIFACT_FOUND | events-aliases 21 ARTIFACT_RECOVERED | aliases artifact  generic | aliases item-type  fixed	events-aliases.tsv:37 | events-aliases.tsv:39 | aliases.tsv:19 | aliases.tsv:25
+Treating Injuries	Treating Injuries	损伤治疗	knowledge	knowledge 9/0x00020000 the treatment of traumatic injuries	knowledge.tsv:491
+the Treaty	Treaty	条约	events-aliases	events-aliases 123 ENTITY_ALLIANCE_FORMED	events-aliases.tsv:246
+the Tree	Tree	树	aliases	aliases site ForestRetreat type	aliases.tsv:84
+Trees	Trees	树木	spheres	spheres 115 TREES	spheres.tsv:117
+the Trees	Trees	树木	aliases	aliases site ForestRetreat type | aliases region Forest type	aliases.tsv:85 | aliases.tsv:135
+the Trenches	Trenches	壕沟	aliases	aliases site DarkFortress flag3=0	aliases.tsv:74
+the Triangle	Triangle	三角形	knowledge	knowledge 2/0x02000000 the computation of the area of a triangle from its three side lengths alone | knowledge 3/0x00001000 a triangular configuration of numbers relating to the successive powers of any sum	knowledge.tsv:189 | knowledge.tsv:236
+the Triangles	Triangles	三角形	knowledge	knowledge 2/0x00000080 the properties of similar and congruent triangles	knowledge.tsv:138
+Triangles and Circles	Triangles and Circles	三角形与圆	knowledge	knowledge 2/0x00000400 the angles of triangles inscribed in a circle with one edge on the diameter	knowledge.tsv:145
+Triangulation	Triangulation	三角测量	knowledge	knowledge 8/0x00000008 surveying by triangulation	knowledge.tsv:412
+the Tribute	Tribute	贡物	events-aliases	events-aliases 49 WAR_SITE_TRIBUTE_FORCED	events-aliases.tsv:81
+Trickery	Trickery	诡计	events-aliases | spheres	events-aliases 63 ASSUME_IDENTITY | spheres 116 TRICKERY	events-aliases.tsv:107 | spheres.tsv:118
+the Trip Hammer	Trip Hammer	锻锤	knowledge	knowledge 13/0x00040000 the construction and use of the water-powered trip hammer | knowledge 13/0x20000000 the construction and use of the trip hammer	knowledge.tsv:672 | knowledge.tsv:692
+Trip Hammers	Trip Hammers	锻锤	knowledge	knowledge 13/0x00040000 the construction and use of the water-powered trip hammer | knowledge 13/0x20000000 the construction and use of the trip hammer	knowledge.tsv:673 | knowledge.tsv:693
+the Troupe	Troupe	剧团	aliases	aliases entity PerformanceTroupe type	aliases.tsv:47
+Truth	Truth	真理	values | spheres	values TRUTH any | spheres 117 TRUTH	values.tsv:18 | spheres.tsv:119
+the Truth	Truth	真理	knowledge | values	knowledge 0/0x00000400 discourse on the nature of truth | values TRUTH any	knowledge.tsv:39 | values.tsv:17
+the Tundra	Tundra	苔原	aliases	aliases region Tundra type	aliases.tsv:149
+the Tunnels	Tunnels	隧道	aliases	aliases site LairShrine lair=2	aliases.tsv:97
+Twilight	Twilight	曙暮光	knowledge | spheres	knowledge 13/0x00400000 a precise explanation of the cause of twilight involving atmospheric refraction | spheres 118 TWILIGHT	knowledge.tsv:681 | spheres.tsv:120
+Types of Diseases	Types of Diseases	疾病类型	knowledge	knowledge 9/0x00000100 the classification of disease	knowledge.tsv:472
+Types of Muscles	Types of Muscles	肌肉类型	knowledge	knowledge 10/0x01000000 the classification of muscles	knowledge.tsv:552
+Types of Nerves	Types of Nerves	神经类型	knowledge	knowledge 10/0x00020000 the distinction between motor and sensory nerves	knowledge.tsv:541
+Tyranny	Tyranny	暴政	values	values POWER < -10	values.tsv:15
+the Underground	Underground	地下	aliases	aliases layer SUBTERRANEAN type	aliases.tsv:157
+the Undergrowth	Undergrowth	林下植被	aliases	aliases region Forest type	aliases.tsv:137
+the Underworld	Underworld	地狱	aliases	aliases layer UNDERWORLD type	aliases.tsv:164
+Union	Union	联盟	values	values COOPERATION any | values HARMONY any	values.tsv:41 | values.tsv:53
+Uniqueness	Uniqueness	唯一性	knowledge	knowledge 2/0x00020000 the unique decomposition of a number into products of its prime divisors	knowledge.tsv:172
+the Uprising	Uprising	起义	events-aliases	events-aliases 78 INSURRECTION_STARTED	events-aliases.tsv:133
+Valor	Valor		spheres	spheres 119 VALOR	spheres.tsv:121
+Values	Values	价值观	values	values fallback	pe/values.asm
+the Valve	Valve	阀门	knowledge	knowledge 13/0x00000001 the construction and use of valves	knowledge.tsv:633
+Valves	Valves	阀门	knowledge	knowledge 13/0x00000001 the construction and use of valves	knowledge.tsv:634
+Vast Amounts	Vast Amounts	极大数	knowledge	knowledge 2/0x00000008 notation for very large numbers	knowledge.tsv:123
+the Vault	Vault	秘库	aliases	aliases site Monument monument=1	aliases.tsv:111
+Veins and Arteries	Veins and Arteries	静脉与动脉	knowledge	knowledge 10/0x00100000 the distinction between veins and arteries	knowledge.tsv:544
+the Verge Escapement	Verge Escapement	冠轮擒纵机构	knowledge	knowledge 12/0x20000000 the construction and use of the verge escapement	knowledge.tsv:627
+Verge Escapements	Verge Escapements	冠轮擒纵机构	knowledge	knowledge 12/0x20000000 the construction and use of the verge escapement	knowledge.tsv:628
+the Verse	Verse	诗篇	aliases	aliases poetry  form-alias	aliases.tsv:3
+the Vessel	Vessel	船只	aliases	aliases entity VesselCrew type	aliases.tsv:31
+the Vial	Vial	小药瓶	knowledge	knowledge 7/0x00008000 the construction and use of the vial	knowledge.tsv:389
+Vials	Vials	小药瓶	knowledge	knowledge 7/0x00008000 the construction and use of the vial	knowledge.tsv:390
+Victory	Victory		spheres	spheres 120 VICTORY	spheres.tsv:122
+the Village	Village	村庄	aliases	aliases site Town flag3=0	aliases.tsv:92
+the Voice	Voice	声音	knowledge | aliases	knowledge 10/0x00800000 the source of the voice | aliases music  form-alias	knowledge.tsv:550 | aliases.tsv:9
+Volcanos	Volcanos		spheres	spheres 121 VOLCANOS	spheres.tsv:123
+the Volume	Volume	体积	knowledge	knowledge 2/0x00080000 the computation of the volume of different pyramids | knowledge 2/0x00100000 the computation of the volume of a cone | knowledge 2/0x00200000 the computation of the volume of a sphere	knowledge.tsv:176 | knowledge.tsv:178 | knowledge.tsv:180
+War	War	战争	values | events-aliases | spheres	values PEACE any | events-aliases 12 WAR_PEACE_REJECTED | events-aliases 46 WAR_FIELD_BATTLE | events-aliases 109 SQUAD_VS_SQUAD | spheres 122 WAR	values.tsv:86 | events-aliases.tsv:21 | events-aliases.tsv:76 | events-aliases.tsv:216 | spheres.tsv:124
+the War	War	战争	knowledge	knowledge 0/0x00400000 discourse on ethics as applied to war	knowledge.tsv:74
+the Warrior	Warrior	战士	knowledge	knowledge 0/0x00400000 discourse on ethics as applied to war	knowledge.tsv:73
+Water	Water		spheres	spheres 123 WATER	spheres.tsv:125
+the Water Clock	Water Clock	水钟	knowledge	knowledge 12/0x00000002 the use of water-based devices to tell time | knowledge 12/0x00000004 the use of conical shapes in water-based clocks to improve their accuracy | knowledge 12/0x00000008 the use of reservoirs in water-based clocks to improve their accuracy	knowledge.tsv:573 | knowledge.tsv:575 | knowledge.tsv:577
+Water Clocks	Water Clocks	水钟	knowledge	knowledge 12/0x00000002 the use of water-based devices to tell time | knowledge 12/0x00000004 the use of conical shapes in water-based clocks to improve their accuracy | knowledge 12/0x00000008 the use of reservoirs in water-based clocks to improve their accuracy	knowledge.tsv:574 | knowledge.tsv:576 | knowledge.tsv:578
+the Water Cycle	Water Cycle	水循环	knowledge	knowledge 8/0x00040000 a world-wide cycle involving precipitation, oceans, rivers and other forms of water	knowledge.tsv:447
+Water Displacement	Water Displacement	排水量	knowledge	knowledge 13/0x00100000 a precise description of buoyancy and water displacement	knowledge.tsv:677
+the Water Wheel	Water Wheel	水轮	knowledge	knowledge 13/0x10000000 the construction and use of the water wheel	knowledge.tsv:690
+Water Wheels	Water Wheels	水轮	knowledge	knowledge 13/0x10000000 the construction and use of the water wheel	knowledge.tsv:691
+the Waters	Waters	水域	aliases	aliases region Lake type	aliases.tsv:146
+the Waves	Waves	波涛	aliases	aliases region Ocean type	aliases.tsv:142
+Waxing and Waning	Waxing and Waning	盈亏	knowledge	knowledge 5/0x00000001 the phases of the moon	knowledge.tsv:295
+Wealth	Wealth		spheres	spheres 124 WEALTH	spheres.tsv:126
+Weather	Weather		spheres	spheres 125 WEATHER	spheres.tsv:127
+the Wedge	Wedge	楔子	knowledge	knowledge 12/0x00002000 the reasons why the wedge is effective	knowledge.tsv:595
+Wedges	Wedges	楔子	knowledge	knowledge 12/0x00002000 the reasons why the wedge is effective	knowledge.tsv:596
+the Wetland	Wetland	湿地	aliases	aliases region Swamp type	aliases.tsv:125
+the Wheel-and-Axles	Wheel-and-Axles	轮轴	knowledge	knowledge 12/0x00000800 the reasons why the wheel-and-axle construction is effective	knowledge.tsv:593
+the Whole	Whole	整体	knowledge	knowledge 0/0x00040000 discourse on the relationship between wholes and parts	knowledge.tsv:57
+the Wilds	Wilds	荒野	values	values NATURE any	values.tsv:84
+Willpower	Willpower	意志力	values	values SELF_CONTROL any	values.tsv:48
+Wind	Wind	风	spheres	spheres 126 WIND	spheres.tsv:128
+the Wind	Wind	风	knowledge	knowledge 8/0x00010000 the forces that govern wind patterns	knowledge.tsv:441
+Wind Direction	Wind Direction	风向	knowledge	knowledge 8/0x00010000 the forces that govern wind patterns	knowledge.tsv:443
+Wind Patterns	Wind Patterns	风向与风力变化	knowledge	knowledge 8/0x00010000 the forces that govern wind patterns	knowledge.tsv:442
+the Windlass	Windlass	绞盘	knowledge	knowledge 12/0x00001000 the construction and use of the windlass	knowledge.tsv:594
+Wisdom	Wisdom		spheres	spheres 127 WISDOM	spheres.tsv:129
+the Word	Word	词	knowledge | values	knowledge 0/0x08000000 the notion of etymology | knowledge 1/0x00000010 dictionaries | values ELOQUENCE any	knowledge.tsv:89 | knowledge.tsv:110 | values.tsv:28
+Words	Words	词	knowledge | values	knowledge 0/0x08000000 the notion of etymology | values ELOQUENCE any	knowledge.tsv:90 | values.tsv:27
+the Words	Words	词	knowledge | aliases	knowledge 1/0x00000010 dictionaries | aliases poetry  form-alias	knowledge.tsv:111 | aliases.tsv:2
+the World's Shape	World's Shape	世界的形状	knowledge	knowledge 5/0x00010000 the shape of the world	knowledge.tsv:328
+the Wound	Wound	伤口	events-aliases	events-aliases 56 HIST_FIGURE_WOUNDED	events-aliases.tsv:92
+Wound Wrapping	Wound Wrapping	伤口包扎	knowledge	knowledge 9/0x00000080 the method of bandaging wounds	knowledge.tsv:470
+the Wounding	Wounding	负伤	events-aliases	events-aliases 56 HIST_FIGURE_WOUNDED	events-aliases.tsv:93
+Writing	Writing		spheres	spheres 128 WRITING	spheres.tsv:130
+the Year	Year	年	knowledge	knowledge 5/0x00000040 the relationship between the lunar and solar year	knowledge.tsv:308
+Your Own Story	Your Own Story	你自己的故事	knowledge	knowledge 4/0x00000800 the method of writing a biography of oneself, particularly as it concerns a military campaign or adventure	knowledge.tsv:270
+Youth	Youth		spheres	spheres 129 YOUTH	spheres.tsv:131

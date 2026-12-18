@@ -29,12 +29,7 @@ std::optional<std::string> Overlay::translate_journal_title(std::string_view sou
         // Bare BOOK_ART/BOOK_INSTRUCTION titles must reach the complete book
         // grammar before an unrestricted generated-name fallback consumes
         // their Course/Question/Mysteries wrapper as name words.
-        if (split_generated_name_identity(source) || split_repeated_title_identity(source) ||
-                lower(normalize_utterance(source)) == "untitled" ||
-                lower(normalize_utterance(source)) == "an unknown artifact")
-            target = translate_legends_artifact_identity(source);
-        else target = translate_world_artifact_name(source);
-        if (!target) target = translate_legends_book(source);
+        target = translate_legends_catalog_title(source, false);
         if (!target) target = translate_legends_item(source);
         if (!target) target = translate_legends_name(source, false);
         break;
@@ -216,14 +211,8 @@ bool Overlay::translated_legends_search_matches(std::string_view source,
             if (kind == LegendsSearchKind::Site) {
                 title = translate_legends_place(source);
             } else if (written) {
-                // Exactly the two-column artifact/book display strategy:
-                // repeated book titles use book grammar, not creature names.
-                if (split_generated_name_identity(source) || split_repeated_title_identity(source))
-                    title = translate_legends_artifact_identity(source);
-                else {
-                    if (kind == LegendsSearchKind::Artifact) title = translate_world_artifact_name(source);
-                    if (!title) title = translate_legends_book(source);
-                }
+                title = translate_legends_catalog_title(source,
+                    kind == LegendsSearchKind::WrittenContent);
             } else if (kind == LegendsSearchKind::Population) {
                 // Population rows display an English entity gloss or the
                 // existing species/region participant phrase, not a paired
@@ -249,8 +238,13 @@ bool Overlay::translated_legends_search_matches(std::string_view source,
         }
         std::optional<std::string> type;
         if (!description.empty() && !description_in_title) {
-            if (written) type = translate_item_description_term(std::string(description));
-            else if (kind == LegendsSearchKind::Building)
+            if (written) {
+                type = translate_item_description_term(std::string(description));
+                if (!type && (split_generated_name_identity(description) ||
+                        split_repeated_title_identity(description)))
+                    type = translate_legends_artifact_identity(description);
+                if (!type) type = translate_known_book_title(description);
+            } else if (kind == LegendsSearchKind::Building)
                 type = translate_legends_structure_type(description);
             else if (kind == LegendsSearchKind::Figure)
                 type = memoize_identity_translation('c', description, [&] {

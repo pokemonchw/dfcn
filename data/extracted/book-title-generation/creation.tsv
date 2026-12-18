@@ -1,0 +1,27 @@
+type_id	type	candidate_source	change_to_essay_if	normal_r12	selection	other_roles_except_9	role9_gate_by_effective_type	prepare_rva	essay_gate_rva	select_rva_if_kept
+0	Manual	F,S,L	F+S+L=0	poetic_form|musical_form|dance_form|interaction|knowledge_scholar_flag	ordered draws F -> S -> L, random member of selected pool		0		0xc4063f	0xc408f5
+1	Guide	sites(E,whereabouts)	N=0	site	random entry		0	0xc400e3	0xc406a3	0xc4196d
+2	Chronicle	sites(E,whereabouts) + linked entities	N=0	site|entity	random entry	5:site events 5..9 or entity events 1..5	0	0xc40284	0xc406a3	0xc41984
+3	ShortStory	V	never	value_level|none	V present and coin set -> strongest of 3, otherwise none		1	0xc4061e	0xc40715	0xc41fab
+4	Novel	V	never	value_level|none	V present and coin set -> strongest of 3, otherwise none		1	0xc4061e	0xc40715	0xc41fab
+5	Biography	figures(E), first usable draw, exclude author	N=0	historical_figure	first entry	5:figure events 1..5	1	0xc3e58a	0xc406a3	0xc40d3c
+6	Autobiography	author	E=0	historical_figure	author	5:E events 1..5	1	0xc4061e	0xc40671	0xc40b19
+7	Poem	poetic form actions	never	none|value_level	none initially, moral lesson can replace R12	6:value_level from all 33, becomes R12	0	0xc4061e	0xc40715	0xc410c6
+8	Play	V	never	value_level|none	V present and coin set -> strongest of 3, otherwise none		1	0xc4061e	0xc40715	0xc41fab
+9	Letter	V	never	value_level|none	V present and coin set -> strongest of 3, otherwise none		1	0xc4061e	0xc40715	0xc41fab
+10	Essay	V then E	never	value_level|historical_event|none	strongest of 3 if V, else one E draw if available and resolved		1	0xc4061e	0xc40715	0xc4074a
+11	Dialog	V	V=0	value_level	strongest of 3		0	0xc4061e	0xc406f9	0xc41ea0
+12	MusicalComposition		never	none	none	7:associated written_content if applicable	0	0xc4061e	0xc40715	0xc410c6
+13	Choreography		never	none	none	8:associated written_content if applicable	0	0xc4061e	0xc40715	0xc410c6
+14	ComparativeBiography	distinct figures(E), exclude author	N<2	historical_figure	two distinct indices, first pick	0:second figure	1	0xc3e6f5	0xc406bf	0xc40faa
+15	BiographicalDictionary	distinct figures(E), exclude author	N<3	historical_figure	first entry	0:remaining figures	0	0xc3e6f5	0xc406dc	0xc41054
+16	Genealogy	figures(E), exclude author, first must pass 0xbce520 list gate	N=0	historical_figure	first entry		0	0xc3e870	0xc406a3	0xc41313
+17	Encyclopedia	seven categories(E), deduplicate per category	N=0	historical_figure|site|artifact|subregion|entity|feature_layer|abstract_building	first entry in category order	0:remaining entries	0	0xc3f4de	0xc406a3	0xc417f1
+18	CulturalHistory	linked civilizations	N=0	entity	first entry	5:entity events 1..5	1	0xc3ebd9	0xc406a3	0xc41369
+19	CulturalComparison	linked civilizations	N<2	entity	two distinct indices, first pick	0:second entity	1	0xc3ebd9	0xc406bf	0xc415dc
+20	AlternateHistory	events related to author's civilization, then E	N=0	historical_event	random entry		1	0xc3ea80	0xc406a3	0xc41338
+21	TreatiseOnTechnologicalEvolution	known bits in T[12],T[13]	N=0	knowledge_scholar_flag	random entry		0	0xc3edeb	0xc406a3	0xc41659
+22	Dictionary	author name language if not -1	N=0	language	author name language		0	0xc3f1ef	0xc406a3	0xc416db
+23	StarChart		never	none	none		0	0xc4061e	0xc40715	0xc410c6
+24	StarCatalogue		never	none	none		0	0xc4061e	0xc40715	0xc410c6
+25	Atlas	subregions and feature layers(E), then whereabouts	N=0	subregion|feature_layer	first entry	0:remaining entries	0	0xc3f214	0xc406a3	0xc41713

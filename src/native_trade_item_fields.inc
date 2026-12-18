@@ -21,6 +21,104 @@ static bool populate_native_builtin_bar_material(NativeTradeItemCaption &caption
     return true;
 }
 
+// A tool can carry writing and still display its ordinary item name. Only
+// keep its work when the complete source actually contains the title field.
+static bool native_item_caption_shows_title(std::string_view source, std::string_view title) {
+    for (unsigned depth = 0; depth < 8; ++depth) {
+        if (written_item_title_matches(source, title)) return true;
+        if (source.size() <= title.size()) return false;
+        if (const auto count = item_number_suffix(source); !count.empty()) {
+            source.remove_suffix(count.size());
+            continue;
+        }
+        const auto designation = split_item_designation(source);
+        if (!designation.prefix.empty()) {
+            source = designation.item;
+            continue;
+        }
+        // The shared item translator will resolve the actual binding noun.
+        const auto paren = source.rfind(" (");
+        if (paren == std::string_view::npos || !source.ends_with(')')) return false;
+        const auto annotation = lower(std::string(source.substr(paren + 2, source.size() - paren - 3)));
+        if (annotation != "copy" && annotation != "codex" && annotation != "codices" &&
+                !annotation.ends_with("-bound codex") && !annotation.ends_with("-bound codices"))
+            return false;
+        source = source.substr(0, paren);
+    }
+    return false;
+}
+
+// Read while the formatter still owns the concrete item. Vanilla's short
+// description and DFHack's getBookTitle use different fallback rules.
+static void capture_native_item_book_title(uintptr_t object, NativeTradeItemCaption &caption,
+        std::optional<std::string_view> dfhack_title = std::nullopt) {
+    if (!object || !caption.typed_identity || (caption.type != 89 && caption.type != 86)) return;
+    // The native short name of an artifact is supplied by the artifact.
+    if (!dfhack_title && (caption.flags & 0x40000u)) return;
+    std::string title;
+    const auto keep = [&](int32_t id) {
+        // DFHack paints the bare title. The native item translator checks
+        // the exact title after removing its own wrappers and designation.
+        if (dfhack_title ? !written_item_title_matches(*dfhack_title, title)
+                : !native_item_caption_shows_title(caption.source, title)) return;
+        caption.expected_title = std::move(title);
+        caption.work_id = id;
+        caption.book_title = true;
+    };
+    if (caption.type == 89) {
+        if (!native_history_copy_string(native_history_object_field(
+                object, "item_bookst", 0xe8, sizeof(NativeString)), title)) return;
+        if (!title.empty()) {
+            keep(-1);
+            if (!caption.book_title) return;
+        } else if (!dfhack_title) return;
+    }
+    const bool own_title = caption.book_title;
+    int32_t sole_work = -1;
+    const auto read_work = [&](int32_t id) {
+        title.clear();
+        uintptr_t work = 0;
+        if (!native_history_material_find_id(native_history_global(0x24e7cb8), 0, id, work))
+            return false;
+        return !work || native_history_copy_string(native_history_object_field(work, "written_content",
+            8, sizeof(NativeString)), title);
+    };
+    NativeBorrowedVector<uintptr_t> entries;
+    if (!native_history_read_vector(native_history_object_field(
+            object, {}, 0xd0, sizeof(entries)), entries)) return;
+    for (size_t i = 0; i < entries.size(); ++i) {
+        const auto entry = native_history_vector_at(entries, i);
+        int32_t kind = -1;
+        if (!entry || !native_history_item_scalar(entry, 0x28, kind)) return;
+        if (kind != 12 && kind != 9) continue;
+        NativeBorrowedVector<int32_t> ids;
+        if (!native_history_copy(native_history_object_field(entry, {},
+                kind == 12 ? 0x28 : 0x30, sizeof(ids)), ids) || !ids.valid(65536)) return;
+        // 0x140c80724 and 0x140c807de read only contents[0] per improvement.
+        // DFHack instead looks for the first nonempty title across all IDs.
+        const size_t count = own_title || dfhack_title ? ids.size() : std::min<size_t>(1, ids.size());
+        for (size_t j = 0; j < count; ++j) {
+            int32_t id = -1;
+            if (!native_history_copy(reinterpret_cast<uintptr_t>(ids.begin) + j * sizeof(id), id)) return;
+            if (own_title) {
+                // A codex can collect several works. Never give its own
+                // title the identity of an arbitrary first page.
+                if (id < 0 || (sole_work >= 0 && sole_work != id)) return;
+                sole_work = id;
+                continue;
+            }
+            if (!read_work(id)) return;
+            if (title.empty()) continue;
+            keep(id);
+            return;
+        }
+    }
+    // Only lend a context to the carrier when the entire set of references
+    // agrees and the two stored titles match byte for byte.
+    if (sole_work >= 0 && read_work(sole_work) && title == caption.expected_title)
+        caption.work_id = sole_work;
+}
+
 // The trade formatter receives the actual item, before any display clipping.
 // Copy its identity and RAW fields while that pointer belongs to this call.
 static bool populate_native_trade_item_fields(uintptr_t object,

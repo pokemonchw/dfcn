@@ -1,0 +1,36 @@
+entity	position	field	singular	plural_raw	name	no_art_name	source	precedence	precedence_source
+MOUNTAIN	MONARCH	NAME	monarch	monarchs	the Monarch	Monarch	vanilla_entities/objects/entity_default.txt:426	1	vanilla_entities/objects/entity_default.txt:436
+MOUNTAIN	MONARCH	NAME_MALE	king	kings	the King	King	vanilla_entities/objects/entity_default.txt:427	1	vanilla_entities/objects/entity_default.txt:436
+MOUNTAIN	MONARCH	NAME_FEMALE	queen	queens	the Queen	Queen	vanilla_entities/objects/entity_default.txt:428	1	vanilla_entities/objects/entity_default.txt:436
+MOUNTAIN	GENERAL	NAME	general	generals	the General	General	vanilla_entities/objects/entity_default.txt:464	50	vanilla_entities/objects/entity_default.txt:470
+MOUNTAIN	LIEUTENANT	NAME	lieutenant	lieutenants	the Lieutenant	Lieutenant	vanilla_entities/objects/entity_default.txt:492	100	vanilla_entities/objects/entity_default.txt:497
+MOUNTAIN	CAPTAIN	NAME	captain	captains	the Captain	Captain	vanilla_entities/objects/entity_default.txt:516	190	vanilla_entities/objects/entity_default.txt:520
+MOUNTAIN	MILITIA_COMMANDER	NAME	militia commander	militia commanders	the Militia Commander	Militia Commander	vanilla_entities/objects/entity_default.txt:532	120	vanilla_entities/objects/entity_default.txt:540
+MOUNTAIN	MILITIA_CAPTAIN	NAME	militia captain	militia captains	the Militia Captain	Militia Captain	vanilla_entities/objects/entity_default.txt:544	200	vanilla_entities/objects/entity_default.txt:549
+MOUNTAIN	SHERIFF	NAME	sheriff	sheriffs	the Sheriff	Sheriff	vanilla_entities/objects/entity_default.txt:554	130	vanilla_entities/objects/entity_default.txt:561
+MOUNTAIN	CAPTAIN_OF_THE_GUARD	NAME	captain of the guard	captains of the guard	the Captain Of The Guard	Captain Of The Guard	vanilla_entities/objects/entity_default.txt:574	105	vanilla_entities/objects/entity_default.txt:583
+MOUNTAIN	EXPEDITION_LEADER	NAME	expedition leader	expedition leaders	the Expedition Leader	Expedition Leader	vanilla_entities/objects/entity_default.txt:596	110	vanilla_entities/objects/entity_default.txt:604
+MOUNTAIN	MAYOR	NAME	mayor	mayors	the Mayor	Mayor	vanilla_entities/objects/entity_default.txt:609	60	vanilla_entities/objects/entity_default.txt:618
+MOUNTAIN	MANAGER	NAME	manager	managers	the Manager	Manager	vanilla_entities/objects/entity_default.txt:637	160	vanilla_entities/objects/entity_default.txt:645
+MOUNTAIN	CHIEF_MEDICAL_DWARF	NAME	chief medical dwarf	chief medical dwarves	the Chief Medical Dwarf	Chief Medical Dwarf	vanilla_entities/objects/entity_default.txt:651	165	vanilla_entities/objects/entity_default.txt:659
+MOUNTAIN	BROKER	NAME	broker	brokers	the Broker	Broker	vanilla_entities/objects/entity_default.txt:664	170	vanilla_entities/objects/entity_default.txt:672
+MOUNTAIN	BOOKKEEPER	NAME	bookkeeper	bookkeepers	the Bookkeeper	Bookkeeper	vanilla_entities/objects/entity_default.txt:677	180	vanilla_entities/objects/entity_default.txt:685
+MOUNTAIN	OUTPOST_LIAISON	NAME	outpost liaison	outpost liaisons	the Outpost Liaison	Outpost Liaison	vanilla_entities/objects/entity_default.txt:691	80	vanilla_entities/objects/entity_default.txt:695
+MOUNTAIN	DIPLOMAT	NAME	diplomat	diplomats	the Diplomat	Diplomat	vanilla_entities/objects/entity_default.txt:712	70	vanilla_entities/objects/entity_default.txt:718
+MOUNTAIN	DUKE	NAME_MALE	duke	dukes	the Duke	Duke	vanilla_entities/objects/entity_default.txt:735	20	vanilla_entities/objects/entity_default.txt:746
+MOUNTAIN	DUKE	NAME_FEMALE	duchess	duchesses	the Duchess	Duchess	vanilla_entities/objects/entity_default.txt:736	20	vanilla_entities/objects/entity_default.txt:746
+MOUNTAIN	COUNT	NAME_MALE	count	counts	the Count	Count	vanilla_entities/objects/entity_default.txt:771	30	vanilla_entities/objects/entity_default.txt:783
+MOUNTAIN	COUNT	NAME_FEMALE	countess	countesses	the Countess	Countess	vanilla_entities/objects/entity_default.txt:772	30	vanilla_entities/objects/entity_default.txt:783
+MOUNTAIN	BARON	NAME_MALE	baron	barons	the Baron	Baron	vanilla_entities/objects/entity_default.txt:808	40	vanilla_entities/objects/entity_default.txt:820
+MOUNTAIN	BARON	NAME_FEMALE	baroness	baronesses	the Baroness	Baroness	vanilla_entities/objects/entity_default.txt:809	40	vanilla_entities/objects/entity_default.txt:820
+MOUNTAIN	CHAMPION	NAME	champion	champions	the Champion	Champion	vanilla_entities/objects/entity_default.txt:845	65	vanilla_entities/objects/entity_default.txt:853
+MOUNTAIN	HAMMERER	NAME	hammerer	hammerers	the Hammerer	Hammerer	vanilla_entities/objects/entity_default.txt:862	150	vanilla_entities/objects/entity_default.txt:870
+MOUNTAIN	DUNGEON_MASTER	NAME	dungeon master	dungeon masters	the Dungeon Master	Dungeon Master	vanilla_entities/objects/entity_default.txt:875	108	vanilla_entities/objects/entity_default.txt:883
+MOUNTAIN	FORCED_ADMINISTRATOR	NAME	administrator	administrators	the Administrator	Administrator	vanilla_entities/objects/entity_default.txt:896	65	vanilla_entities/objects/entity_default.txt:913
+MOUNTAIN	MESSENGER	NAME	messenger	messengers	the Messenger	Messenger	vanilla_entities/objects/entity_default.txt:920	250	vanilla_entities/objects/entity_default.txt:926
+FOREST	DRUID	NAME	druid	druids	the Druid	Druid	vanilla_entities/objects/entity_default.txt:1166	1	vanilla_entities/objects/entity_default.txt:1174
+FOREST	ACOLYTE	NAME	acolyte	acolytes	the Acolyte	Acolyte	vanilla_entities/objects/entity_default.txt:1184	100	vanilla_entities/objects/entity_default.txt:1189
+FOREST	GENERAL	NAME	princess	princesses	the Princess	Princess	vanilla_entities/objects/entity_default.txt:1197	3	vanilla_entities/objects/entity_default.txt:1207
+FOREST	LEADER	NAME	queen	queens	the Queen	Queen	vanilla_entities/objects/entity_default.txt:1217	2	vanilla_entities/objects/entity_default.txt:1228
+FOREST	DIPLOMAT	NAME	diplomat	diplomats	the Diplomat	Diplomat	vanilla_entities/objects/entity_default.txt:1238	70	vanilla_entities/objects/entity_default.txt:1244
+FOREST	RANGER_CAPTAIN	NAME	ranger captain	ranger captains	the Ranger Captain	Ranger Captain	vanilla_entities/objects/entity_default.txt:1253	200	vanilla_entities/objects/entity_default.txt:1259

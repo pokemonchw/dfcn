@@ -504,7 +504,7 @@
                 if (next == boundaries.begin() || next == boundaries.end() || source_end > *next) continue;
                 const size_t origin = *std::prev(next);
                 if (origin == source_begin) continue; // Already represented by the grammar.
-                const auto target = translate_legends_book(source);
+                const auto target = translate_legends_book(source, 0, -1, -1, true);
                 if (!target || target->empty()) continue;
                 size_t match = std::string::npos;
                 bool ambiguous = false;

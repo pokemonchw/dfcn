@@ -1,0 +1,40 @@
+role	index	text	with_plural_subject	plural_subject	nominal	branch_or_load_rva	weight_given_draw_of_2pow32
+ANY_PRONOUN	0	He			1/7	0xefec6f	613566760
+ANY_PRONOUN	1	She			1/7	0xefed38	613566758
+ANY_PRONOUN	2	I			1/7	0xefed57	613566758
+ANY_PRONOUN	3	You			1/7	0xefed64	613566758
+ANY_PRONOUN	4	We			1/7	0xefec75	613566758
+ANY_PRONOUN	5	They			1/7	0xefed8a	613566758
+ANY_PRONOUN	6	It			1/7	0xefec7b	613566746
+prefix		(empty)			2/3	0xeff4b4	
+prefix	0	Only			1/15	0xeff564	858993462
+prefix	1	Suddenly			1/15	0xeff55b	858993460
+prefix	2	Surely			1/15	0xeff54c	858993460
+prefix	3	Then			1/15	0xeff53d	858993460
+prefix	4	Slowly			1/15	0xeff534	858993454
+subject	0	Time		0	1/14	0xeff5f2	306783382
+subject	1	It		0	1/14	0xeff604	306783380
+subject	2	The Day		0	1/14	0xeff616	306783380
+subject	3	The Night		0	1/14	0xeff628	306783380
+subject	4	The Wind		0	1/14	0xeff634	306783380
+subject	5	The Sea		0	1/14	0xeff646	306783380
+subject	6	The Sands		1	1/14	0xeff658	306783380
+subject	7	The Wise		1	1/14	0xeff672	306783380
+subject	8	The Dirt		0	1/14	0xeff686	306783380
+subject	9	The Fool		0	1/14	0xeff68f	306783380
+subject	10	Nothing		0	1/14	0xeff69e	306783380
+subject	11	Nobody		0	1/14	0xeff6ad	306783380
+subject	12	The Future		0	1/14	0xeff6bc	306783380
+subject	13	The Past		0	1/14	0xeff6c5	306783354
+verb	0	Will Tell	Will Tell		1/7	0xeff740	613566760
+verb	1	Foretells	Foretell		1/7	0xeff75b	613566758
+verb	2	Can Say	Can Say		1/7	0xeff82c	613566758
+verb	3	Knows	Know		1/7	0xeff847	613566758
+verb	4	Mourns	Mourn		1/7	0xeff929	613566758
+verb	5	Weeps	Weep		1/7	0xeff93b	613566758
+verb	6	Laughs	Laugh		1/7	0xeff962	613566746
+suffix		(empty)			2/3	0xeff9bb	
+suffix	0	In The End			1/12	0xeffa76	1073741826
+suffix	1	Afterward			1/12	0xeffa67	1073741824
+suffix	2	In The Beginning			1/12	0xeffa58	1073741824
+suffix	3	There			1/12	0xeffa49	1073741822

@@ -420,12 +420,20 @@ std::optional<std::string> Overlay::translate_help_paragraph_uncached(
                         break;
                     case 'b':
                         if (ui_message) {
+                            if (ranges[i].second <= ranges[i].first) break;
+                            const auto sentence = normalize_utterance(rule.source);
+                            const auto first = source_origins[ranges[i].first];
+                            const auto last = source_origins[ranges[i].second - 1] + 1;
+                            const auto native = raw_source.substr(first, last - first);
+                            if (const auto genre = announcement_written_work_type(sentence)) {
+                                translated = translate_legends_book(native, 0, -1, *genre);
+                                break;
+                            }
                             // Trade's artifact formatter returns the complete
                             // item description for an unnamed non-book item.
                             // Only these constructor fields admit that branch;
                             // a fully consumed item production wins before the
                             // broad generated-name fallback can claim its nouns.
-                            const auto sentence = normalize_utterance(rule.source);
                             const bool trade_artifact =
                                 sentence == "You honor {e} with the presentation of {b}." ||
                                 sentence == "Villains! The seizure of {b} will not go unanswered." ||
@@ -452,7 +460,8 @@ std::optional<std::string> Overlay::translate_help_paragraph_uncached(
                                 adventure_barter_refusal_template(rule);
                             const bool described_item = described_artifact &&
                                 trim_view(captures[i]).starts_with("the ");
-                            if (trade_artifact || described_artifact) {
+                            translated = translate_known_book_title(native);
+                            if (!translated && (trade_artifact || described_artifact)) {
                                 auto item = trim_view(captures[i]);
                                 // c65450 mode 1 emits lowercase "the "; the
                                 // treasure reply capitalizes only that first
@@ -470,15 +479,15 @@ std::optional<std::string> Overlay::translate_help_paragraph_uncached(
                             // Named body components can omit the article.
                             // Their complete unit/body noun grammar also owns
                             // this artifact formatter's item fallback.
-                            if (!translated && described_artifact &&
-                                    trim_view(captures[i]).ends_with(" (copy)"))
-                                translated = translate_item_description_term(captures[i]);
+                            if (!translated && (trade_artifact || described_artifact) &&
+                                    trim_view(native).ends_with(')'))
+                                translated = translate_written_item_caption(native);
                             if (!translated && described_artifact && !described_item)
                                 translated = translate_corpsepiece_item_name(captures[i]);
                             if (!translated && !described_item)
-                                translated = translate_legends_artifact_identity(captures[i]);
+                                translated = translate_legends_artifact_identity(native);
                             if (!translated && !described_item)
-                                translated = translate_legends_book(captures[i]);
+                                translated = translate_legends_book(native);
                             if (!translated && (trade_artifact || described_artifact))
                                 translated = translate_item_description_term(captures[i]);
                         }

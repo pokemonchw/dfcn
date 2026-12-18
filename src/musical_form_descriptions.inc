@@ -65,7 +65,7 @@ TranslationResult Overlay::translate_musical_form_paragraph_result(
             return "吟诵“" + *work + "”体的诗作";
         }
         if (raw.starts_with("the words of ")) {
-            const auto work = translate_creative_title(raw.substr(13));
+            const auto work = translate_legends_book(raw.substr(13));
             if (!work) return std::nullopt;
             return "吟诵《" + *work + "》中的词句";
         }

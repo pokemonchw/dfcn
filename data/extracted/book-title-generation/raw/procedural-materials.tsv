@@ -1,0 +1,179 @@
+pool	sphere_or_condition	role	literal	source	alias_of
+metal_by_sphere	LIGHT	solid	shining metal	vanilla_procedural/scripts/generators/divine.lua:3	
+metal_by_sphere	LIGHTNING	solid	flashing metal	vanilla_procedural/scripts/generators/divine.lua:8	
+metal_by_sphere	BLIGHT	solid	rusted metal	vanilla_procedural/scripts/generators/divine.lua:13	
+metal_by_sphere	CHAOS	solid	twisting metal	vanilla_procedural/scripts/generators/divine.lua:18	
+metal_by_sphere	DARKNESS	solid	dark metal	vanilla_procedural/scripts/generators/divine.lua:23	
+metal_by_sphere	DAWN	solid	glowing metal	vanilla_procedural/scripts/generators/divine.lua:28	
+metal_by_sphere	DAY	solid	bright metal	vanilla_procedural/scripts/generators/divine.lua:33	
+metal_by_sphere	DEATH	solid	pale metal	vanilla_procedural/scripts/generators/divine.lua:38	
+metal_by_sphere	DEFORMITY	solid	pock-marked metal	vanilla_procedural/scripts/generators/divine.lua:43	
+metal_by_sphere	DISEASE	solid	blistered metal	vanilla_procedural/scripts/generators/divine.lua:48	
+metal_by_sphere	EARTH	solid	ruddy metal	vanilla_procedural/scripts/generators/divine.lua:53	
+metal_by_sphere	FIRE	solid	flickering metal	vanilla_procedural/scripts/generators/divine.lua:58	
+metal_by_sphere	JEWELS	solid	faceted metal	vanilla_procedural/scripts/generators/divine.lua:63	
+metal_by_sphere	MOON	solid	translucent metal	vanilla_procedural/scripts/generators/divine.lua:68	
+metal_by_sphere	MOUNTAINS	solid	frosty metal	vanilla_procedural/scripts/generators/divine.lua:73	
+metal_by_sphere	MUCK	solid	slick metal	vanilla_procedural/scripts/generators/divine.lua:78	
+metal_by_sphere	MUSIC	solid	singing metal	vanilla_procedural/scripts/generators/divine.lua:83	
+metal_by_sphere	NIGHT	solid	black metal	vanilla_procedural/scripts/generators/divine.lua:88	
+metal_by_sphere	RAINBOWS	solid	multicolored metal	vanilla_procedural/scripts/generators/divine.lua:93	
+metal_by_sphere	SKY	solid	clear blue metal	vanilla_procedural/scripts/generators/divine.lua:98	
+metal_by_sphere	STARS	solid	twinkling metal	vanilla_procedural/scripts/generators/divine.lua:103	
+metal_by_sphere	STORMS	solid	crashing metal	vanilla_procedural/scripts/generators/divine.lua:108	
+metal_by_sphere	SUN	solid	blazing metal	vanilla_procedural/scripts/generators/divine.lua:113	
+metal_by_sphere	THUNDER	solid	booming metal	vanilla_procedural/scripts/generators/divine.lua:118	
+metal_by_sphere	TORTURE	solid	searing metal	vanilla_procedural/scripts/generators/divine.lua:123	
+metal_by_sphere	VOLCANOS	solid	flowing metal	vanilla_procedural/scripts/generators/divine.lua:128	
+silk_by_sphere	LIGHT	solid	glowing cloth	vanilla_procedural/scripts/generators/divine.lua:180	
+silk_by_sphere	LIGHTNING	solid	flashing sparks	vanilla_procedural/scripts/generators/divine.lua:185	
+silk_by_sphere	BEAUTY	solid	dancing wisps	vanilla_procedural/scripts/generators/divine.lua:190	
+silk_by_sphere	BLIGHT	solid	rotted fabric	vanilla_procedural/scripts/generators/divine.lua:195	
+silk_by_sphere	CHAOS	solid	never-still cloth	vanilla_procedural/scripts/generators/divine.lua:200	
+silk_by_sphere	DARKNESS	solid	liquid darkness	vanilla_procedural/scripts/generators/divine.lua:205	
+silk_by_sphere	DAWN	solid	shining cloth	vanilla_procedural/scripts/generators/divine.lua:210	
+silk_by_sphere	DAY	solid	bright cloth	vanilla_procedural/scripts/generators/divine.lua:215	
+silk_by_sphere	DEATH	solid	pale fabric	vanilla_procedural/scripts/generators/divine.lua:220	
+silk_by_sphere	DEFORMITY	solid	twisted fabric	vanilla_procedural/scripts/generators/divine.lua:225	
+silk_by_sphere	DISEASE	solid	patchy cloth	vanilla_procedural/scripts/generators/divine.lua:230	
+silk_by_sphere	DREAMS	solid	wispy cloth	vanilla_procedural/scripts/generators/divine.lua:235	
+silk_by_sphere	DUSK	solid	translucent cloth	vanilla_procedural/scripts/generators/divine.lua:240	
+silk_by_sphere	FIRE	solid	flickering cloth	vanilla_procedural/scripts/generators/divine.lua:245	
+silk_by_sphere	JEWELS	solid	faceted cloth	vanilla_procedural/scripts/generators/divine.lua:250	
+silk_by_sphere	LAKES	solid	still blue fabric	vanilla_procedural/scripts/generators/divine.lua:255	
+silk_by_sphere	LIES	solid	heavy cloth	vanilla_procedural/scripts/generators/divine.lua:260	
+silk_by_sphere	MIST	solid	misty cloth	vanilla_procedural/scripts/generators/divine.lua:265	
+silk_by_sphere	MOON	solid	white cloth	vanilla_procedural/scripts/generators/divine.lua:270	
+silk_by_sphere	MUCK	solid	dirty fabric	vanilla_procedural/scripts/generators/divine.lua:275	
+silk_by_sphere	MUSIC	solid	sonorous lines	vanilla_procedural/scripts/generators/divine.lua:280	
+silk_by_sphere	NIGHT	solid	pitch-black fabric	vanilla_procedural/scripts/generators/divine.lua:285	
+silk_by_sphere	NIGHTMARES	solid	screaming mouths	vanilla_procedural/scripts/generators/divine.lua:290	
+silk_by_sphere	OCEANS	solid	undulating cloth	vanilla_procedural/scripts/generators/divine.lua:295	
+silk_by_sphere	RAIN	solid	moist fabric	vanilla_procedural/scripts/generators/divine.lua:300	
+silk_by_sphere	RAINBOWS	solid	multicolored cloth	vanilla_procedural/scripts/generators/divine.lua:305	
+silk_by_sphere	RIVERS	solid	flowing fabric	vanilla_procedural/scripts/generators/divine.lua:310	
+silk_by_sphere	SKY	solid	clear blue cloth	vanilla_procedural/scripts/generators/divine.lua:315	
+silk_by_sphere	STARS	solid	motes of light	vanilla_procedural/scripts/generators/divine.lua:320	
+silk_by_sphere	STORMS	solid	flowing cloth	vanilla_procedural/scripts/generators/divine.lua:325	
+silk_by_sphere	SUN	solid	blazing cloth	vanilla_procedural/scripts/generators/divine.lua:330	
+silk_by_sphere	THUNDER	solid	shining cloth	vanilla_procedural/scripts/generators/divine.lua:335	
+silk_by_sphere	TRICKERY	solid	shimmering cloth	vanilla_procedural/scripts/generators/divine.lua:340	
+silk_by_sphere	TWILIGHT	solid	shadow stuff	vanilla_procedural/scripts/generators/divine.lua:345	
+silk_by_sphere	VOLCANOS	solid	molten liquid	vanilla_procedural/scripts/generators/divine.lua:350	
+silk_by_sphere	WATER	solid	liquid cloth	vanilla_procedural/scripts/generators/divine.lua:355	
+silk_by_sphere	WIND	solid	rustling fabric	vanilla_procedural/scripts/generators/divine.lua:360	
+mythical_remnant_adjectives		adjective	primordial	vanilla_procedural/scripts/generators/materials.lua:2	
+mythical_remnant_adjectives		adjective	elder	vanilla_procedural/scripts/generators/materials.lua:3	
+mythical_remnant_adjectives		adjective	cosmic	vanilla_procedural/scripts/generators/materials.lua:4	
+mythical_remnant_adjectives		adjective	primal	vanilla_procedural/scripts/generators/materials.lua:5	
+mythical_remnant_adjectives		adjective	elemental	vanilla_procedural/scripts/generators/materials.lua:6	
+mythical_remnant_adjectives		adjective	primeval	vanilla_procedural/scripts/generators/materials.lua:7	
+mythical_remnant_spheres	MOUNTAINS	noun	stone	vanilla_procedural/scripts/generators/materials.lua:13	
+mythical_remnant_spheres	MINERALS	noun	stone	vanilla_procedural/scripts/generators/materials.lua:18	MOUNTAINS
+mythical_remnant_spheres	CAVERNS	noun	stone	vanilla_procedural/scripts/generators/materials.lua:19	MOUNTAINS
+mythical_remnant_spheres	EARTH	noun	stone	vanilla_procedural/scripts/generators/materials.lua:20	MOUNTAINS
+mythical_remnant_spheres	JEWELS	noun	crystal	vanilla_procedural/scripts/generators/materials.lua:23	
+mythical_remnant_spheres	CHAOS	noun	chaos	vanilla_procedural/scripts/generators/materials.lua:29	
+mythical_remnant_spheres	DARKNESS	noun	darkness	vanilla_procedural/scripts/generators/materials.lua:35	
+mythical_remnant_spheres	DEATH	noun	darkness	vanilla_procedural/scripts/generators/materials.lua:40	DARKNESS
+mythical_remnant_spheres	NIGHTMARES	noun	darkness	vanilla_procedural/scripts/generators/materials.lua:41	DARKNESS
+mythical_remnant_spheres	DREAMS	noun	dreamstuff	vanilla_procedural/scripts/generators/materials.lua:44	
+mythical_remnant_spheres	FIRE	noun	fire	vanilla_procedural/scripts/generators/materials.lua:50	
+mythical_remnant_spheres	LIGHT	noun	light	vanilla_procedural/scripts/generators/materials.lua:56	
+mythical_remnant_spheres	LIGHTNING	noun	lightning	vanilla_procedural/scripts/generators/materials.lua:62	
+mythical_remnant_spheres	METALS	noun	metal	vanilla_procedural/scripts/generators/materials.lua:68	
+mythical_remnant_spheres	MOON	noun	moonstone	vanilla_procedural/scripts/generators/materials.lua:74	
+mythical_remnant_spheres	MUCK	noun	mudstone	vanilla_procedural/scripts/generators/materials.lua:80	
+mythical_remnant_spheres	OCEANS	noun	ice	vanilla_procedural/scripts/generators/materials.lua:86	
+mythical_remnant_spheres	WATER	noun	ice	vanilla_procedural/scripts/generators/materials.lua:91	OCEANS
+mythical_remnant_spheres	PLANTS	noun	leaf	vanilla_procedural/scripts/generators/materials.lua:94	
+mythical_remnant_spheres	SALT	noun	salt	vanilla_procedural/scripts/generators/materials.lua:100	
+mythical_remnant_spheres	MIST	noun	cloudstuff	vanilla_procedural/scripts/generators/materials.lua:106	
+mythical_remnant_spheres	SKY	noun	cloudstuff	vanilla_procedural/scripts/generators/materials.lua:111	MIST
+mythical_remnant_spheres	STORMS	noun	cloudstuff	vanilla_procedural/scripts/generators/materials.lua:112	MIST
+mythical_remnant_spheres	WIND	noun	cloudstuff	vanilla_procedural/scripts/generators/materials.lua:113	MIST
+mythical_remnant_spheres	STARS	noun	stardust	vanilla_procedural/scripts/generators/materials.lua:116	
+mythical_remnant_spheres	SUN	noun	sunstone	vanilla_procedural/scripts/generators/materials.lua:122	
+mythical_remnant_spheres	TREES	noun	wood	vanilla_procedural/scripts/generators/materials.lua:128	
+mythical_remnant_spheres	VOLCANOS	noun	obsidian	vanilla_procedural/scripts/generators/materials.lua:134	
+mythical_remnant_spheres	fallback	noun	glitchstuff	vanilla_procedural/scripts/generators/materials.lua:143	
+mythical_healing_adjectives		adjective	curious	vanilla_procedural/scripts/generators/materials.lua:180	
+mythical_healing_adjectives		adjective	weird	vanilla_procedural/scripts/generators/materials.lua:181	
+mythical_healing_adjectives		adjective	odd	vanilla_procedural/scripts/generators/materials.lua:182	
+mythical_healing_adjectives		adjective	strange	vanilla_procedural/scripts/generators/materials.lua:183	
+mythical_healing_adjectives		adjective	unusual	vanilla_procedural/scripts/generators/materials.lua:184	
+mythical_healing_adjectives		adjective	peculiar	vanilla_procedural/scripts/generators/materials.lua:185	
+mythical_healing_liquids		noun	liquid	vanilla_procedural/scripts/generators/materials.lua:189	
+mythical_healing_liquids		noun	fluid	vanilla_procedural/scripts/generators/materials.lua:190	
+mythical_healing_liquids		noun	broth	vanilla_procedural/scripts/generators/materials.lua:191	
+mythical_healing_liquids		noun	juice	vanilla_procedural/scripts/generators/materials.lua:192	
+mythical_healing_liquids		noun	goo	vanilla_procedural/scripts/generators/materials.lua:193	
+mythical_healing_liquids		noun	liquor	vanilla_procedural/scripts/generators/materials.lua:194	
+mythical_healing_liquids		noun	solution	vanilla_procedural/scripts/generators/materials.lua:195	
+mythical_healing_globs		noun	jelly	vanilla_procedural/scripts/generators/materials.lua:203	
+mythical_healing_globs		noun	pulp	vanilla_procedural/scripts/generators/materials.lua:204	
+mythical_healing_globs		noun	wax	vanilla_procedural/scripts/generators/materials.lua:205	
+mythical_healing_globs		noun	jam	vanilla_procedural/scripts/generators/materials.lua:206	
+mythical_healing_globs		noun	dough	vanilla_procedural/scripts/generators/materials.lua:207	
+cloud_adjs		adjective	cursed	vanilla_procedural/scripts/generators/evil.lua:3	
+cloud_adjs		adjective	wicked	vanilla_procedural/scripts/generators/evil.lua:4	
+cloud_adjs		adjective	evil	vanilla_procedural/scripts/generators/evil.lua:5	
+cloud_adjs		adjective	creeping	vanilla_procedural/scripts/generators/evil.lua:6	
+cloud_adjs		adjective	haunting	vanilla_procedural/scripts/generators/evil.lua:7	
+cloud_adjs		adjective	abominable	vanilla_procedural/scripts/generators/evil.lua:8	
+cloud_adjs		adjective	devilish	vanilla_procedural/scripts/generators/evil.lua:9	
+cloud_adjs		adjective	fiendish	vanilla_procedural/scripts/generators/evil.lua:10	
+cloud_adjs		adjective	foul	vanilla_procedural/scripts/generators/evil.lua:11	
+cloud_adjs		adjective	heinous	vanilla_procedural/scripts/generators/evil.lua:12	
+cloud_adjs		adjective	nefarious	vanilla_procedural/scripts/generators/evil.lua:13	
+cloud_adjs		adjective	profane	vanilla_procedural/scripts/generators/evil.lua:14	
+cloud_adjs		adjective	vile	vanilla_procedural/scripts/generators/evil.lua:15	
+cloud_adjs		adjective	accursed	vanilla_procedural/scripts/generators/evil.lua:16	
+cloud_adjs		adjective	blighted	vanilla_procedural/scripts/generators/evil.lua:17	
+cloud_adjs		adjective	execrable	vanilla_procedural/scripts/generators/evil.lua:18	
+cloud_adjs		adjective	infernal	vanilla_procedural/scripts/generators/evil.lua:19	
+cloud_adjs		adjective	unholy	vanilla_procedural/scripts/generators/evil.lua:20	
+cloud_adjs		adjective	eerie	vanilla_procedural/scripts/generators/evil.lua:21	
+cloud_names		noun	mist	vanilla_procedural/scripts/generators/evil.lua:26	
+cloud_names		noun	dust	vanilla_procedural/scripts/generators/evil.lua:27	
+cloud_names		noun	ash	vanilla_procedural/scripts/generators/evil.lua:28	
+cloud_names		noun	soot	vanilla_procedural/scripts/generators/evil.lua:29	
+cloud_names		noun	fog	vanilla_procedural/scripts/generators/evil.lua:30	
+cloud_names		noun	gloom	vanilla_procedural/scripts/generators/evil.lua:31	
+cloud_names		noun	murk	vanilla_procedural/scripts/generators/evil.lua:32	
+cloud_names		noun	smoke	vanilla_procedural/scripts/generators/evil.lua:33	
+cloud_names		noun	vapor	vanilla_procedural/scripts/generators/evil.lua:34	
+rain_adjs		adjective	pungent	vanilla_procedural/scripts/generators/evil.lua:113	
+rain_adjs		adjective	acrid	vanilla_procedural/scripts/generators/evil.lua:114	
+rain_adjs		adjective	bitter	vanilla_procedural/scripts/generators/evil.lua:115	
+rain_adjs		adjective	stinking	vanilla_procedural/scripts/generators/evil.lua:116	
+rain_adjs		adjective	abhorrent	vanilla_procedural/scripts/generators/evil.lua:117	
+rain_adjs		adjective	fetid	vanilla_procedural/scripts/generators/evil.lua:118	
+rain_adjs		adjective	filthy	vanilla_procedural/scripts/generators/evil.lua:119	
+rain_adjs		adjective	heinous	vanilla_procedural/scripts/generators/evil.lua:120	
+rain_adjs		adjective	horrid	vanilla_procedural/scripts/generators/evil.lua:121	
+rain_adjs		adjective	loathsome	vanilla_procedural/scripts/generators/evil.lua:122	
+rain_adjs		adjective	malodorous	vanilla_procedural/scripts/generators/evil.lua:123	
+rain_adjs		adjective	nauseating	vanilla_procedural/scripts/generators/evil.lua:124	
+rain_adjs		adjective	putrid	vanilla_procedural/scripts/generators/evil.lua:125	
+rain_adjs		adjective	repellent	vanilla_procedural/scripts/generators/evil.lua:126	
+rain_adjs		adjective	repulsive	vanilla_procedural/scripts/generators/evil.lua:127	
+rain_adjs		adjective	revolting	vanilla_procedural/scripts/generators/evil.lua:128	
+rain_adjs		adjective	rotten	vanilla_procedural/scripts/generators/evil.lua:129	
+rain_adjs		adjective	vile	vanilla_procedural/scripts/generators/evil.lua:130	
+rain_names		noun	slime	vanilla_procedural/scripts/generators/evil.lua:134	
+rain_names		noun	goo	vanilla_procedural/scripts/generators/evil.lua:135	
+rain_names		noun	mucus	vanilla_procedural/scripts/generators/evil.lua:136	
+rain_names		noun	ooze	vanilla_procedural/scripts/generators/evil.lua:137	
+rain_names		noun	sludge	vanilla_procedural/scripts/generators/evil.lua:138	
+rain_names		noun	filth	vanilla_procedural/scripts/generators/evil.lua:139	
+rain_names		noun	muck	vanilla_procedural/scripts/generators/evil.lua:140	
+rain_names		noun	slush	vanilla_procedural/scripts/generators/evil.lua:141	
+rain_names		noun	CE_PAIN	vanilla_procedural/scripts/generators/evil.lua:177	
+rain_names		noun	CE_OOZING	vanilla_procedural/scripts/generators/evil.lua:178	
+rain_names		noun	CE_BRUISING	vanilla_procedural/scripts/generators/evil.lua:179	
+rain_names		noun	CE_BLISTERS	vanilla_procedural/scripts/generators/evil.lua:180	
+rain_names		noun	CE_FEVER	vanilla_procedural/scripts/generators/evil.lua:181	
+rain_names		noun	CE_COUGH_BLOOD	vanilla_procedural/scripts/generators/evil.lua:182	
+rain_names		noun	CE_NAUSEA	vanilla_procedural/scripts/generators/evil.lua:183	
+rain_names		noun	CE_DIZZINESS	vanilla_procedural/scripts/generators/evil.lua:184	

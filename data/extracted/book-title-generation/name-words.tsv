@@ -1,0 +1,2197 @@
+word_id	word_line	Noun	NounPlural	Adjective	Prefix	Verb	Verb3rdPerson	VerbPast	VerbPassive	VerbGerund	noun_line	adj_line	prefix_line	verb_line
+ABBEY	5	abbey	abbeys								6			
+ACE	13	ace	aces	ace							14	20		
+ACT	25	act	acts			act	acts	acted	acted	acting	26			32
+AFTER	35				after								36	
+AGE	40	age	ages			age	ages	aged	aged	aging	41			50
+AGELESS	53			ageless								54		
+ALE	57	ale	ales								58			
+ANCIENT	68	ancient	ancients	ancient							69	74		
+ANGEL	78	angel	angels	angelic							79	85		
+ANGER	88	anger	angers	angry							89	96		
+ANIMAL	101	animal	animals								102			
+APE	107	ape	apes								108			
+APPLE	117	apple	apples								118			
+ARCH	127				arch								128	
+ARM	132	arm	arms								133			
+ARMOR	138	armor	armors	armored							139	146		
+ARROW	150	arrow	arrows								151			
+ARTIFICE	158	artifice	artifices	artificial							159	164		
+ASH	167	ash	ashes	ashen							168	176		
+AUNT	181	aunt	aunts								182			
+AURA	190	aura	auras								191			
+AUTUMN	199	autumn	autumns	autumnal							200	206		
+AWE-INSPIRING	210			awe-inspiring								211		
+AXE	214	axe	axes								215			
+BACK	223	back	backs								224			
+BAD	228			bad								229		
+BALD	234	baldness	baldnesses	bald		bald	balds	balded	balded	balding	235	240		243
+BAKE	246	baker	bakers			bake	bakes	baked	baked	baking	247			256
+BALL	259	ball	balls								260			
+BANE	269	bane	banes								270			
+BAR	278	bar	bars								279			
+BARB	288	barb	barbs								289			
+BATH	298	bath	baths			bathe	bathes	bathed	bathed	bathing	299			308
+BATTLE	311	battle	battles								312			
+BEAK	322	beak	beaks								323			
+BEAST	331	beast	beasts								332			
+BEAR	340	bear	bears								341			
+BEAR_VERB	349					bear	bears	bore	born	bearing				350
+BEE	353	bee	bees								354			
+BEER	365	beer	beers								366			
+BEETLE	378	beetle	beetles								379			
+BEGUILER	388	beguiler	beguilers			beguile	beguiles	beguiled	beguiled	beguiling	389			395
+BELCH	398	belch	belches								399			
+BERRY	408	berry	berries								409			
+BIG	419			big								420		
+BILE	424	bile	biles								425			
+BIN	435	bin	bins								436			
+BIRD	447	bird	birds								448			
+BLACK	459	blackness	blacknesses	black							460	461		
+BLADE	467	blade	blades								468			
+BLAZE	477	blaze	blazes			blaze	blazes	blazed	blazed	blazing	478			487
+BLIND	490	blindness	blindnesses	blind		blind	blinds	blinded	blinded	blinding	491	492		497
+BLISTER	500	blister	blisters								501			
+BLOAT	510	bloat	bloats	bloated							511	517		
+BLOOD	521	blood	bloods								522			
+BLOODY	530	bloodiness	bloodinesses	bloody							531	532		
+BLOSSOM	536	blossom	blossoms			blossom	blossoms	blossomed	blossomed	blossoming	537			544
+BLUE	547	blueness	bluenesses	blue							548	549		
+BOAR	555	boar	boars								556			
+BOAT	564	boat	boats								565			
+BODICE	576	bodice	bodices								577			
+BOG	585	bog	bogs								586			
+BOIL	594	boil	boils								595			
+BOIL_V	604					boil	boils	boiled	boiled	boiling				605
+BOLD	608	boldness	boldnesses	bold							609	610		
+BOLT	616	bolt	bolts			bolt	bolts	bolted	bolted	bolting	617			627
+BONE	630	bone	bones								631			
+BOOK	643	book	books								644			
+BOOT	653	boot	boots								654			
+BOTHER	663					bother	bothers	bothered	bothered	bothering				664
+BOW	667	bow	bows								668			
+BOW_VERB	678					bow	bows	bowed	bowed	bowing				679
+BRAIN	682	brain	brains								683			
+BREACH	692	breach	breaches			breach	breaches	breached	breached	breaching	693			700
+BREECHES	703	breeches	breeches								704			
+BREAD	712	bread	breads								713			
+BREAK	721	breaker	breakers			break	breaks	broke	broken	breaking	722			726
+BREAKFAST	729	breakfast	breakfasts								730			
+BREATH	740	breath	breaths								741			
+BREED	749	breed	breeds								750			
+BREW	758	brew	brews								759			
+BRIDE	765	bride	brides								766			
+BRIDLE	774	bridle	bridles	bridled							775	782		
+BRIGHT	787	brightness	brightnesses	bright							788	795		
+BRISTLE	800	bristle	bristles			bristle	bristles	bristled	bristled	bristling	801			809
+BRILLIANT	812	brilliance	brilliances	brilliant							813	818		
+BRIM	821	brim	brims								822			
+BROIL	831					broil	broils	broiled	broiled	broiling				832
+BROTHER	835	brother	brothers								836			
+BRUNCH	843	brunch	brunches								844			
+BUCK	854	buck	bucks								855			
+BUCKLE	863	buckle	buckles			buckle	buckles	buckled	buckled	buckling	864			872
+BUNCH	875	bunch	bunches								876			
+BURDEN	886	burden	burdens								887			
+BURN	897	burn	burns			burn	burns	burned	burned	burning	898			906
+BURY	909	burial	burials			bury	buries	buried	buried	burying	910			917
+BUSH	920	bush	bushes								921			
+BUSHEL	930	bushel	bushels								931			
+BUST_NOUN	940	bust	busts								941			
+BUST_VERB	949	buster	busters			bust	busts	busted	busted	busting	950			957
+BUSINESS	960	business	businesses								961			
+BUSY	968	business	business	busy							969	975		
+BUTCHER	981	butcher	butchers								982			
+BUTTER	990	butter	butters	buttery		butter	butters	buttered	buttered	buttering	991	1001		1004
+BUTTERFLY	1007	butterfly	butterflies								1008			
+BUTTON	1013	button	buttons			button	buttons	buttoned	buttoned	buttoning	1014			1024
+BUZZARD	1027	buzzard	buzzards								1028			
+CACKLE	1036					cackle	cackles	cackled	cackled	cackling				1037
+CAD	1040	cad	cads								1041			
+CAGE	1050	cage	cages								1051			
+CAKE	1059	cake	cakes								1060			
+CALL	1071	call	calls			call	calls	called	called	calling	1072			1079
+CAMP	1082	camp	camps			camp	camps	camped	camped	camping	1083			1092
+CANCER	1095	cancer	cancers								1096			
+CANDLE	1105	candle	candles								1106			
+CANDY	1115	candy	candies								1116			
+CANKER	1126	canker	cankers								1127			
+CANYON	1135	canyon	canyons								1136			
+CARNAGE	1145	carnage	carnages								1146			
+CASKET	1155	casket	caskets								1156			
+CASTLE	1164	castle	castles								1165			
+CAT	1173	cat	cats								1174			
+CAVE	1182	cave	caves								1183			
+CELL	1191	cell	cells								1192			
+CHAIN	1200	chain	chains			chain	chains	chained	chained	chaining	1201			1209
+CHANT	1212	chant	chants			chant	chants	chanted	chanted	chanting	1213			1222
+CHAOS	1225	chaos	chaoses								1226			
+CHAMBER	1234	chamber	chambers								1235			
+CHAR	1244					char	chars	charred	charred	charring				1245
+CHARM	1248	charm	charms			charm	charms	charmed	charmed	charming	1249			1258
+CHILD	1261	child	children								1262			
+CHILL	1270	chill	chills			chill	chills	chilled	chilled	chilling	1271			1280
+CHIP_NOUN	1283	chip	chips								1284			
+CHIP_VERB	1294					chip	chips	chipped	chipped	chipping				1295
+CHIRP	1298					chirp	chirps	chirped	chirped	chirping				1299
+CHOKE	1302					choke	chokes	choked	choked	choking				1303
+CHOP	1306					chop	chops	chopped	chopped	chopping				1307
+CHUCK	1310					chuck	chucks	chucked	chucked	chucking				1311
+CINDER	1314	cinder	cinders								1315			
+CLAM	1324	clam	clams								1325			
+CLAP	1333					clap	claps	clapped	clapped	clapping				1334
+CLASP	1337	clasp	clasps			clasp	clasps	clasped	clasped	clasping	1338			1346
+CLAW	1349	claw	claws								1350			
+CLEAR	1359			clear		clear	clears	cleared	cleared	clearing		1360		1365
+CLEARING	1368	clearing	clearings								1369			
+CLEAVE	1378	cleft	clefts			cleave	cleaves	clove	cloven	cleaving	1379			1385
+CLING	1388					cling	clings	clinged	clinged	clinging				1389
+CLOAK	1392	cloak	cloaks								1393			
+CLOBBER	1401					clobber	clobbers	clobbered	clobbered	clobbering				1402
+CLOCK	1405	clock	clocks								1406			
+CLOD	1415	clod	clods								1416			
+CLOISTER	1426	cloister	cloisters			cloister	cloisters	cloistered	cloistered	cloistering	1427			1435
+CLOSET	1438	closet	closets								1439			
+CLUB	1448	club	clubs								1449			
+CLUSTER	1457	cluster	clusters			cluster	clusters	clustered	clustered	clustering	1458			1466
+CLUTTER	1469	clutter	clutter			clutter	clutters	cluttered	cluttered	cluttering	1470			1478
+COBRA	1481	cobra	cobras								1482			
+COIL	1490	coil	coils			coil	coils	coiled	coiled	coiling	1491			1500
+COLD	1503	coldness	coldnesses	cold							1504	1506		
+COLOR	1512	color	colors			color	colors	colored	colored	coloring	1513			1522
+COMET	1525	comet	comets								1526			
+CONQUEROR	1534	conqueror	conquerors								1535			
+COOK	1540	cook	cooks			cook	cooks	cooked	cooked	cooking	1541			1548
+COVER	1551	cover	covers			cover	covers	covered	covered	covering	1552			1562
+COTTON	1565	cotton	cottons								1566			
+COUPLE	1574	couple	couples								1575			
+CRAB	1583	crab	crabs								1584			
+CRAWL	1592					crawl	crawls	crawled	crawled	crawling				1593
+CRAZE	1596	craze	crazes	crazed							1597	1603		
+CRAZY	1608	craziness	crazinesses	crazy							1609	1611		
+CREAM	1617	cream	creams	creamy							1618	1629		
+CREEK	1634	creek	creeks								1635			
+CREEP	1643	creep	creeps			creep	creeps	crept	crept	creeping	1644			1651
+CREEPY	1654	creepiness	creepinesses	creepy							1655	1656		
+CRESCENT	1660	crescent	crescents								1661			
+CROSS_NOUN	1669	cross	crosses								1670			
+CROSS_VERB	1680					cross	crosses	crossed	crossed	crossing				1681
+CROSS_ADJ	1684			cross								1685		
+CROW	1689	crow	crows								1690			
+CROWN	1698	crown	crowns								1699			
+CRUCIFY	1707	crucifixion	crucifixions			crucify	crucifies	crucified	crucified	crucifying	1708			1713
+CRUMBLE	1715					crumble	crumbles	crumbled	crumbled	crumbling				1716
+CRUSH	1719					crush	crushes	crushed	crushed	crushing				1720
+CRUSHER	1723	crusher	crushers								1724			
+CRY	1730					cry	cries	cried	cried	crying				1731
+CRYPT	1734	crypt	crypts								1735			
+CRYSTAL	1745	crystal	crystals	crystalline							1746	1754		
+CUDDLE	1757					cuddle	cuddles	cuddled	cuddled	cuddling				1758
+CUDGEL	1761	cudgel	cudgels								1762			
+CUP	1770	cup	cups								1771			
+CURSE	1781	curse	curses								1782			
+CUT	1791	cut	cuts								1792			
+CYST	1801	cyst	cysts								1802			
+DANCE	1811	dance	dances			dance	dances	danced	danced	dancing	1812			1821
+DANGLE	1824					dangle	dangles	dangled	dangled	dangling				1825
+DANK	1828	dankness	danknesses	dank							1829	1830		
+DAGGER	1836	dagger	daggers								1837			
+DARK	1846	darkness	darknesses	dark							1847	1848		
+DATE_FRUIT	1854	date	dates								1855			
+DATE_VERB	1865	date	dates			date	dates	dated	dated	dating	1866			1875
+DAWN	1878	dawn	dawns			dawn	dawns	dawned	dawned	dawning	1879			1887
+DAY	1890	day	days								1891			
+DEAD	1901	dead	dead	dead							1902	1905		
+DEAR	1910			dear								1911		
+DEATH	1916	death	deaths			die	dies	died	died	dying	1917			1924
+DECAY	1927	decay	decays								1928			
+DECEIVER	1936	deceiver	deceivers								1937			
+DEEP	1942	deep	deeps	deep							1943	1951		
+DEER	1956	deer	deer								1957			
+DEMON	1967	demon	demons								1968			
+DESPAIR	1976	despair	despairs								1977			
+DESTROYER	1985	destroyer	destroyers								1986			
+DESTRUCTION	1991	destruction	destructions								1992			
+DEVIL	1997	devil	devils								1998			
+DEVOURER	2006	devourer	devourers								2007			
+DINE	2012					dine	dines	dined	dined	dining				2013
+DINNER	2016	dinner	dinners								2017			
+DIRT	2027	dirt	dirts								2028			
+DITCH	2036	ditch	ditches								2037			
+DOG	2045	dog	dogs								2046			
+DOMESTIC	2054	domicile	domiciles	domestic							2055	2060		
+DONKEY	2063	donkey	donkeys								2064			
+DOOM	2070	doom	dooms	doomed							2071	2079		
+DOOR	2084	door	doors								2085			
+DRAGON	2094	dragon	dragons								2095			
+DRAIN	2103	drain	drains			drain	drains	drained	drained	draining	2104			2113
+DRAWL	2115	drawl	drawls			drawl	drawls	drawled	drawled	drawling	2116			2125
+DREG	2127	dreg	dregs								2128			
+DRESS_CLOTHING	2138	dress	dresses								2139			
+DRESS_GENERAL	2150	dress	dresses			dress	dresses	dressed	dressed	dressing	2151			2160
+DRINKER	2163	drinker	drinkers								2164			
+DRIP	2170	drip	drips			drip	drips	dripped	dripped	dripping	2171			2179
+DROOL	2182	drool	drools								2183			
+DROWNED	2191					drown	drowns	drowned	drowned	drowning				2192
+DRUM	2195	drum	drums								2196			
+DRY	2205					dry	dries	dried	dried	drying				2206
+DUMP	2208	dump	dumps			dump	dumps	dumped	dumped	dumping	2209			2220
+DUMPLING	2223	dumpling	dumplings								2224			
+DUNG	2234	dung	dungs								2235			
+DUNGEON	2246	dungeon	dungeons								2247			
+DUSK	2256	dusk	dusks								2257			
+DUST	2266	dust	dusts								2267			
+DUTY	2276	duty	duties	dutiful							2277	2285		
+DYE	2288	dye	dyes								2289			
+EAGLE	2299	eagle	eagles								2300			
+EAR	2310	ear	ears								2311			
+EAST	2320			east								2321		
+EAT	2327	eater	eaters			eat	eats	ate	eaten	eating	2328			2333
+ECTO	2336				ecto								2337	
+EEL	2341	eel	eels								2342			
+EERIE	2351	eerieness	eerienesses	eerie							2352	2353		
+EGG	2359	egg	eggs								2360			
+ELDER	2370	elder	elders	elder							2371	2380		
+ENTRAILS	2386	entrails	entrails								2387			
+ETERNAL	2391			eternal								2392		
+EVER	2396				ever								2397	
+EVERLASTING	2401			everlasting								2402		
+EVERSEEING	2405			everseeing								2406		
+EVIL	2409	evil	evils	evil							2410	2416		
+EXECUTE	2421	execution	executions			execute	executes	executed	executed	executing	2422			2427
+EXECUTIONER	2429	executioner	executioners								2430			
+EYE	2435	eye	eyes								2436			
+FACE	2445	face	faces								2446			
+FALL	2455	fall	falls			fall	falls	fell	fallen	falling	2456			2462
+FALSE	2465	falsehood	falsehoods	false							2466	2467		
+FAMINE	2472	famine	famines								2473			
+FANG	2483	fang	fangs								2484			
+FAT	2493	fat	fats	fat							2494	2502		
+FATAL	2507			fatal								2508		
+FATHER	2514	father	fathers								2515			
+FEAR	2524	fear	fears								2525			
+FEAST	2535	feast	feasts								2536			
+FETID	2545			fetid								2546		
+FIEND	2552	fiend	fiends								2553			
+FIERCE	2561	fierceness	fiercenesses	fierce							2562	2564		
+FILTH	2570	filth	filths								2571			
+FIN	2581	fin	fins								2582			
+FIND	2591	finder	finders			find	finds	found	found	finding	2592			2601
+FINGER	2604	finger	fingers								2605			
+FIRE	2614	fire	fires	fiery							2615	2624		
+FIRST	2628			first								2629		
+FISH_ANIMAL	2635	fish	fishes								2636			
+FISH_VERB	2645	fisher	fishers			fish	fishes	fished	fished	fishing	2646			2654
+FIST	2657	fist	fists								2658			
+FLAME	2667	flame	flames								2668			
+FLANK	2678	flank	flanks								2679			
+FLEA	2687	flea	fleas								2688			
+FLESH	2697	flesh	fleshes	fleshy							2698	2705		
+FLING	2710					fling	flings	flung	flung	flinging				2711
+FLOOD	2714	flood	floods			flood	floods	flooded	flooded	flooding	2715			2723
+FLOWER	2726	flower	flowers	flowery							2727	2734		
+FLUTE	2737	flute	flutes								2738			
+FLY_ANIMAL	2748	fly	flies								2749			
+FLY_VERB	2759	flier	fliers			fly	flies	flew	flew	flying	2760			2768
+FOCUS	2771	focus	focuses			focus	focuses	focused	focused	focusing	2772			2779
+FOG	2782	fog	fogs	foggy							2783	2792		
+FOOL	2796	fool	fools	foolish							2797	2804		
+FOOT	2807	foot	feet								2808			
+FOREST	2819	forest	forests								2820			
+FORK	2829	fork	forks			fork	forks	forked	forked	forking	2830			2838
+FORTIFY	2841	fortification	fortifications			fortify	fortifies	fortified	fortified	fortifying	2842			2846
+FORTRESS	2848	fortress	fortresses								2849			
+FRAGILE	2857			fragile								2858		
+FRAGMENT	2863	fragment	fragments			fragment	fragments	fragmented	fragmented	fragmenting	2864			2872
+FRAME	2874	frame	frames			frame	frames	framed	framed	framing	2875			2883
+FRAY	2886					fray	frays	frayed	frayed	fraying				2887
+FREE	2890	freedom	freedoms	free							2891	2892		
+FRENZY	2898	frenzy	frenzies								2899			
+FREEZE	2908					freeze	freezes	froze	frozen	freezing				2909
+FRILL	2912	frill	frills	frilly							2913	2922		
+FROG	2927	frog	frogs								2928			
+FRUIT	2937	fruit	fruits	fruity							2938	2948		
+FUNGUS	2953	fungus	fungi								2954			
+FUR	2966	fur	furs								2967			
+GALL	2977	gall	galls								2978			
+GAME	2987	game	games								2988			
+GARISH	2997			garish								2998		
+GARLIC	3002	garlic	garlics								3003			
+GARNISH	3012	garnish	garnishes			garnish	garnishes	garnished	garnished	garnishing	3013			3021
+GATE	3024	gate	gates								3025			
+GAUNT	3034			gaunt								3035		
+GAZE	3040	gaze	gazes								3041			
+GEAR	3049	gear	gears	geared							3050	3059		
+GERBIL	3064	gerbil	gerbils								3065			
+GHOST	3073	ghost	ghosts								3074			
+GHOUL	3082	ghoul	ghouls								3083			
+GIFT	3091	gift	gifts			gift	gifts	gifted	gifted	gifting	3092			3100
+GILL	3103	gill	gills								3104			
+GIRDLE	3113	girdle	girdles	girdled							3114	3122		
+GLAND	3126	gland	glands								3127			
+GLAZE	3135	glaze	glazes			glaze	glazes	glazed	glazed	glazing	3136			3146
+GLEN	3149	glen	glens								3150			
+GLIDE	3159					glide	glides	glided	glided	gliding				3160
+GLIMMER	3163	glimmer	glimmers			glimmer	glimmers	glimmered	glimmered	glimmering	3164			3171
+GLISTEN	3174					glisten	glistens	glistened	glistened	glistening				3175
+GLOSS	3178	gloss	glosses			gloss	glosses	glossed	glossed	glossing	3179			3187
+GLOVE	3190	glove	gloves	gloved							3191	3199		
+GLUTTON	3203	glutton	gluttons								3204			
+GOAT	3212	goat	goats								3213			
+GOD	3221	god	gods	godly							3222	3230		
+GOD-FORSAKEN	3234			god-forsaken								3235		
+GOLD	3238	gold	golds	golden							3239	3246		
+GOOSE	3251	goose	geese								3252			
+GORE	3262					gore	gores	gored	gored	goring				3263
+GORGE_NOUN	3266	gorge	gorges								3267			
+GORGE_VERB	3275					gorge	gorges	gorged	gorged	gorging				3276
+GRAIN	3279	grain	grains								3280			
+GRAND	3290			grand								3291		
+GRAPE	3297	grape	grapes								3298			
+GRASS	3308	grass	grasses								3309			
+GRAVE	3319	grave	graves								3320			
+GREASE	3328	grease	greases								3329			
+GREAT	3337	greatness	greatnesses	great							3338	3339		
+GREED	3344	greed	greeds								3345			
+GREEN	3353	greenness	greennessses	green							3354	3355		
+GRIFFON	3359	griffon	griffons								3360			
+GRILL	3369					grill	grills	grilled	grilled	grilling				3370
+GRIM	3373			grim								3374		
+GRIND	3378					grind	grinds	ground	ground	grinding				3379
+GRIP	3382	grip	grips			grip	grips	gripped	gripped	gripping	3383			3391
+GRISTLE	3394	gristle	gristles	gristly							3395	3403		
+GRIZZLE	3408	grizzle	grizzles	grizzly							3409	3416		
+GROVE	3421	grove	groves								3422			
+GROW	3430	grower	growers			grow	grows	grew	grown	growing	3431			3438
+GROWL	3441	growl	growls			growl	growls	growled	growled	growling	3442			3450
+GROWTH	3453	growth	growths								3454			
+GRUB	3464	grub	grubs								3465			
+GUARD	3474	guard	guards			guard	guards	guarded	guarded	guarding	3475			3482
+GUILE	3485	guile	guiles								3486			
+GUISE	3495	guise	guises								3496			
+GUT	3505	gut	guts								3506			
+GUTTER	3518	gutter	gutters								3519			
+HAG	3528	hag	hags								3529			
+HAIR	3537	hair	hairs								3538			
+HAIRY	3547			hairy								3548		
+HAME	3553	hame	hames								3554			
+HAMMER	3563	hammer	hammers								3564			
+HAMMERER	3573	hammerer	hammerers								3574			
+HAND	3579	hand	hands								3580			
+HANDY	3589			handy								3590		
+HARE	3595	hare	hares								3596			
+HARVEST	3606	harvest	harvests								3607			
+HARVEST_VERB	3616	harvester	harvesters			harvest	harvests	harvested	harvested	harvesting	3617			3621
+HATCHET	3623	hatchet	hatchets								3624			
+HATE	3633	hate	hates	hateful		hate	hates	hated	hated	hating	3634	3641		3643
+HAUNT	3646	haunt	haunts			haunt	haunts	haunted	haunted	haunting	3647			3656
+HAWK	3659	hawk	hawks								3660			
+HAY	3668	hay	hays								3669			
+HEAD	3678	head	heads								3679			
+HEART	3687	heart	hearts								3688			
+HEARTH	3697	hearth	hearths								3698			
+HEATHER	3707	heather	heathers								3708			
+HEDGE	3718	hedge	hedges								3719			
+HELL	3729	hell	hells	hellish							3730	3737		
+HELM	3740	helm	helms	helmed							3741	3751		
+HERO	3755	hero	heroes	heroic							3756	3763		
+HEX	3767	hex	hexes								3768			
+HIDE	3776	hide	hides								3777			
+HIDEOUS	3787			hideous								3788		
+HIGH	3792			high								3793		
+HILL	3799	hill	hills								3800			
+HIP	3809	hip	hips								3810			
+HOARY	3820			hoary								3821		
+HOBBLE	3826					hobble	hobbles	hobbled	hobbled	hobbling				3827
+HOG	3830	hog	hogs								3831			
+HOLY	3840	holiness	holinesses	holy							3841	3844		
+HOIST	3850					hoist	hoists	hoisted	hoisted	hoisting				3851
+HOLE	3854	hole	holes								3855			
+HOME	3864	home	homes								3865			
+HONEY	3877	honey	honeys								3878			
+HOOD	3888	hood	hoods								3889			
+HOOF	3897	hoof	hooves								3898			
+HOP_NOUN	3907	hop	hops								3908			
+HOP_VERB	3917	hopper	hoppers			hop	hops	hopped	hopped	hopping	3918			3926
+HORN	3929	horn	horns								3930			
+HORSE	3939	horse	horses								3940			
+HOUND	3949	hound	hounds								3950			
+HOWL	3959	howl	howls								3960			
+HUG	3969	hug	hugs			hug	hugs	hugged	hugged	hugging	3970			3980
+HUM	3983					hum	hums	hummed	hummed	humming				3984
+HUNGER	3987	hunger	hungers	hungry							3988	3995		
+HUSTLE	3998					hustle	hustles	hustled	hustled	hustling				3999
+ICE	4002	ice	ices	icy							4003	4010		
+IDLE	4014	idleness	idlenesses	idle							4015	4019		
+IDOL	4025	idol	idols								4026			
+ILL	4034	illness	illnesses	ill							4035	4042		
+IMPURE	4046	impurity	impurities	impure							4047	4048		
+INCENSE	4051	incense	incenses								4052			
+INCH	4061	inch	inches			inch	inches	inched	inched	inching	4062			4070
+INK	4073	ink	inks	inky		ink	inks	inked	inked	inking	4074	4084		4087
+INN	4090	inn	inns								4091			
+INSANITY	4101	insanity	insanities								4102			
+INVISIBLE	4109			invisible								4110		
+IRON	4113	iron	irons								4114			
+ITCH	4124	itch	itches								4125			
+IVY	4134	ivy	ivy								4135			
+JACK	4146	jack	jacks								4147			
+JACKAL	4157	jackal	jackals								4158			
+JAUNDICE	4166	jaundice	jaundices	jaundiced							4167	4174		
+JAW	4180	jaw	jaws								4181			
+JEST	4190	jester	jesters			jest	jests	jested	jested	jesting	4191			4200
+JOKE	4203	joke	jokes			joke	jokes	joked	joked	joking	4204			4213
+JUGGLE	4216	juggler	jugglers			juggle	juggles	juggled	juggled	juggling	4217			4224
+JUICE	4227	juice	juices								4228			
+JUNGLE	4238	jungle	jungles								4239			
+JUST	4248	justice	justices	just							4249	4256		
+JUSTIFY	4259					justify	justifies	justified	justified	justifying				4260
+KEEPER	4262	keeper	keepers								4263			
+KEG	4271	keg	kegs								4272			
+KEY	4282	key	keys								4283			
+KINDNESS	4292	kindness	kindnesses	kind							4293	4301		
+KILLER	4306	killer	killers			kill	kills	killed	killed	killing	4307			4314
+KISS	4317	kiss	kisses			kiss	kisses	kissed	kissed	kissing	4318			4326
+KING	4329	king	kings								4330			
+KNEAD	4338					knead	kneads	kneaded	kneaded	kneading				4339
+KNIFE	4342	knife	knives								4343			
+KNIGHT	4352	knight	knights			knight	knights	knighted	knighted	knighting	4353			4360
+KNIT	4363					knit	knits	knit	knitted	knitting				4364
+KNOT	4367	knot	knots								4368			
+LACE	4377	lace	laces	lacy							4378	4388		
+LAKE	4393	lake	lakes								4394			
+LARD	4405	lard	lards	lardy							4406	4415		
+LARK	4420	lark	larks								4421			
+LARVA	4431	larva	larvae	larval							4432	4439		
+LAST	4443			last								4444		
+LAW	4450	law	laws								4451			
+LAZY	4461	laziness	lazinesses	lazy							4462	4466		
+LEADER	4472	leader	leaders			lead	leads	led	led	leading	4473			4480
+LEAF	4483	leaf	leaves	leafy							4484	4493		
+LEAK	4497	leak	leaks	leaky		leak	leaks	leaked	leaked	leaking	4498	4506		4509
+LEAN	4512			lean								4513		
+LEECH	4517	leech	leeches								4518			
+LEGEND	4527	legend	legends	legendary							4528	4536		
+LENS	4540	lens	lenses								4541			
+LEOPARD	4551	leopard	leopards								4552			
+LEPER	4560	leper	lepers								4561			
+LEPROSY	4571	leprosy	leprosies								4572			
+LETTER	4578	letter	letters								4579			
+LIE	4587	lie	lies								4588			
+LIGHT	4597	light	lights	light							4598	4607		
+LIGHTNING	4612	lightning	lightnings								4613			
+LIMB	4621	limb	limbs								4622			
+LIP	4631	lip	lips								4632			
+LISTEN	4642					listen	listens	listened	listened	listening				4643
+LIZARD	4646	lizard	lizards								4647			
+LOBSTER	4655	lobster	lobsters								4656			
+LOCK	4664	lock	locks			lock	locks	locked	locked	locking	4665			4673
+LONE	4676			lone								4677		
+LONG	4682	length	lengths	long							4683	4691		
+LOOT	4697	loot	loots								4698			
+LORD	4706	lord	lords								4707			
+LOST	4715			lost								4716		
+LOUSE	4722	louse	lice								4723			
+LOVE	4734	love	loves	lovely		love	loves	loved	loved	loving	4735	4744		4748
+LOW	4751	lowness	lownesses	low							4752	4759		
+LUNCH	4765	lunch	lunches								4766			
+LUNG	4778	lung	lungs								4779			
+LURID	4788			lurid								4789		
+LURCH	4795					lurch	lurches	lurched	lurched	lurching				4796
+LURK	4799					lurk	lurks	lurked	lurked	lurking				4800
+LUSH	4803			lush								4804		
+LUST	4808	lust	lusts	lustful							4809	4816		
+LUTE	4821	lute	lutes								4822			
+LYRIC	4832	lyric	lyrics	lyrical							4833	4841		
+MAGGOT	4845	maggot	maggots								4846			
+MAGIC	4855	magic	magics	magical							4856	4864		
+MAN	4868	man	men								4869			
+MANGE	4880	mange	manges	mangy							4881	4890		
+MANY	4895				many								4896	
+MARSH	4900	marsh	marshes								4901			
+MARTYR	4911	martyr	martyrs			martyr	martyrs	martyred	martyred	martyring	4912			4919
+MASTER	4922	master	masters			master	masters	mastered	mastered	mastering	4923			4930
+MAW	4933	maw	maws								4934			
+MEAD	4942	mead	meads								4943			
+MEADOW	4953	meadow	meadows								4954			
+MEAL_DOM	4962	meal	meals								4963			
+MEAL_GROUND	4970	meal	meals								4971			
+MEAT	4978	meat	meats								4979			
+MEDITATION	4988	meditation	meditations			meditate	meditates	meditated	meditated	meditating	4989			4994
+MELLOW	4996			mellow								4997		
+MENACE	5001	menace	menaces			menace	menaces	menaced	menaced	menacing	5002			5009
+MESS	5012	mess	messes								5013			
+METAL	5021	metal	metals								5022			
+MIDNIGHT	5030	midnight	midnights								5031			
+MIGHTY	5037	might	mights	mighty							5038	5039		
+MIGHTINESS	5045	mightiness	mightinesses								5046			
+MILE	5051	mile	miles								5052			
+MINCE	5061					mince	minces	minced	minced	mincing				5062
+MIND	5065	mind	minds	mindful							5066	5073		
+MINION	5078	minion	minions								5079			
+MIRROR	5084	mirror	mirrors			mirror	mirrors	mirrored	mirrored	mirroring	5085			5094
+MISERY	5097	misery	miseries								5098			
+MIST	5105	mist	mists	misty							5106	5115		
+MITE	5119	mite	mites								5120			
+MOLD	5129	mold	molds								5130			
+MOLE	5140	mole	moles								5141			
+MOLTEN	5149			molten								5150		
+MONKEY	5156	monkey	monkeys								5157			
+MOON	5165	moon	moons								5166			
+MONGER	5174	monger	mongers								5175			
+MOTH	5182	moth	moths								5183			
+MOTHER	5191	mother	mothers								5192			
+MOUSE	5200	mouse	mice	mousy							5201	5208		
+MOUTH	5212	mouth	mouths								5213			
+MUCK	5221	muck	mucks								5222			
+MUD	5232	mud	muds	muddy							5233	5242		
+MUFFIN	5247	muffin	muffins								5248			
+MULE	5258	mule	mules								5259			
+MUNCH	5267					munch	munches	munched	munched	munching				5268
+MURDER	5271	murder	murders			murder	murders	murdered	murdered	murdering	5272			5280
+MUSH	5283	mush	mushes								5284			
+MUSHROOM	5292	mushroom	mushrooms								5293			
+MUSIC	5303	music	musics	musical							5304	5312		
+MYSTERY	5316	mystery	mysteries	mysterious							5317	5325		
+MYTH	5328	myth	myths	mythical							5329	5336		
+NAIL	5340	nail	nails								5341			
+NASTY	5350			nasty								5351		
+NATURE	5355	nature	natures	natural							5356	5364		
+NECRO	5368				necro								5369	
+NEGATIVE	5373			negative								5374		
+NEGATE	5379	negator	negators			negate	negates	negated	negated	negating	5380			5384
+NEO	5387				neo								5388	
+NEST	5392	nest	nests			nest	nests	nested	nested	nesting	5393			5400
+NESTLE	5403					nestle	nestles	nestled	nestled	nestling				5404
+NET	5407	net	nets								5408			
+NETTLE	5417	nettle	nettles								5418			
+NEW	5427			new								5428		
+NEWT	5432	newt	newts								5433			
+NIBBLE	5441					nibble	nibbles	nibbled	nibbled	nibbling				5442
+NIGHT	5445	night	nights								5446			
+NIGHTMARE	5456	nightmare	nightmares								5457			
+NOBLE	5466	noble	nobles	noble							5467	5474		
+NOOSE	5478	noose	nooses								5479			
+NORTH	5488			north								5489		
+NOSE	5493	nose	noses								5494			
+NULL	5502			null								5503		
+NUMBER	5508	number	numbers								5509			
+NURTURE	5518					nurture	nurtures	nurtured	nurtured	nurturing				5519
+NUT	5522	nut	nuts								5523			
+OAK	5534	oak	oaks	oaken							5535	5543		
+OAR	5548	oar	oars								5549			
+OAT	5559	oat	oats								5560			
+OBLIVION	5570	oblivion	oblivions								5571			
+OCEAN	5576	ocean	oceans	oceanic							5577	5585		
+OLD	5588			old								5589		
+OMEN	5595	omen	omens								5596			
+ONE	5605	one	ones								5606			
+ONE_PREF	5610				one								5611	
+ONION	5615	onion	onions								5616			
+OOZE	5625	ooze	oozes								5626			
+OPEN	5636					open	opens	opened	opened	opening				5637
+ORB	5640	orb	orbs								5641			
+OVER	5652				over								5653	
+OWL	5657	owl	owls								5658			
+OX	5666	ox	oxen								5667			
+PACK	5675	pack	packs			pack	packs	packed	packed	packing	5676			5685
+PAD_NOUN	5688	pad	pads	padded							5689	5699		
+PAD_VERB	5703					pad	pads	padded	padded	padding				5704
+PAGE	5707	page	pages			page	pages	paged	paged	paging	5708			5717
+PAIN	5720	pain	pains	painful							5721	5729		
+PAINT	5733	paint	paints			paint	paints	painted	painted	painting	5734			5742
+PALE	5745	paleness	palenesses	pale							5746	5747		
+PALM	5753	palm	palms								5754			
+PANT	5763					pant	pants	panted	panted	panting				5764
+PANTHER	5767	panther	panthers								5768			
+PANTS	5776	pants	pants								5777			
+PAPER	5787	paper	papers								5788			
+PEACE	5798	peace	peaces	peaceful							5799	5806		
+PEACH	5812	peach	peaches								5813			
+PEPPER	5825	pepper	peppers								5826			
+PHLEGM	5837	phlegm	phlegms								5838			
+PIG	5847	pig	pigs								5848			
+PIT	5856	pit	pits								5857			
+PITCH	5866	pitch	pitches								5867			
+PLAGUE	5875	plague	plagues								5876			
+PLANT	5886	plant	plants			plant	plants	planted	planted	planting	5887			5895
+PLANTER	5898	planter	planters								5899			
+PLOT	5907	plot	plots			plot	plots	plotted	plotted	plotting	5908			5916
+POCKET_NOUN	5919	pocket	pockets								5920			
+POCKET_VERB	5929					pocket	pockets	pocketed	pocketed	pocketing				5930
+POISON	5932	poison	poisons	poisoned							5933	5942		
+PORTAL	5945	portal	portals								5946			
+POWER	5955	power	powers								5956			
+PRANK	5965	prank	pranks								5966			
+PREGNANT	5975	pregnancy	pregnancies	pregnant							5976	5981		
+PRIDE	5987	pride	prides								5988			
+PRIEST	5996	priest	priests								5997			
+PRIM	6005			prim								6006		
+PRIME	6010			prime								6011		
+PRIMITIVE	6015			primitive								6016		
+PROFANE	6019	profanity	profanities	profane							6020	6021		
+PROPHECY	6027	prophecy	prophecies								6028			
+PROPHET	6035	prophet	prophets								6036			
+PROWL	6044	prowler	prowlers			prowl	prowls	prowled	prowled	prowling	6045			6052
+PUKE	6055	puke	pukes								6056			
+PULL	6064					pull	pulls	pulled	pulled	pulling				6065
+PULLEY	6068	pulley	pulleys								6069			
+PULP	6077	pulp	pulps	pulpy							6078	6088		
+PUNCH	6092	punch	punches								6093			
+PURPLE	6102			purple								6103		
+PUS	6107	pus	pusses								6108			
+PUTRID	6117	putrescence	putrescences	putrid							6118	6119		
+QUAKE	6125	quake	quakes								6126			
+QUEEN	6135	queen	queens								6136			
+QUICK	6144	quickness	quicknesses	quick							6145	6152		
+QUILL	6158	quill	quills								6159			
+RABBIT	6168	rabbit	rabbits								6169			
+RABBLE	6178	rabble	rabbles								6179			
+RACE_GROUP	6188	race	races								6189			
+RACE_VERB	6197	race	races			race	races	raced	raced	racing	6198			6199
+RACK	6202	rack	racks								6203			
+RAG	6211	rag	rags								6212			
+RAGE	6222	rage	rages								6223			
+RAIN	6233	rain	rains	rainy		rain	rains	rained	rained	raining	6234	6242		6246
+RAKE	6249					rake	rakes	raked	raked	raking				6250
+RAM	6253	ram	rams								6254			
+RAMPAGE	6262	rampage	rampages			rampage	rampages	rampaged	rampaged	rampaging	6263			6272
+RANDOM	6275			random								6276		
+RANSACK	6280					ransack	ransacks	ransacked	ransacked	ransacking				6281
+RAPTOR	6284	raptor	raptors								6285			
+RAT	6293	rat	rats								6294			
+RAUNCH	6302	raunch	raunches								6303			
+RAVAGER	6311	ravager	ravagers								6312			
+RAVEN	6317	raven	ravens								6318			
+RAW	6326	rawness	rawnesses	raw							6327	6334		
+RAZOR	6340	razor	razors								6341			
+RED	6350	redness	rednesses	red							6351	6352		
+REGAL	6358			regal								6359		
+REIGN	6363	reign	reigns			reign	reigns	reigned	reigned	reigning	6364			6372
+REIN	6375	rein	reins			rein	reins	reined	reined	reining	6376			6377
+REND	6380					rend	rends	rent	rent	rending				6381
+RIDER	6384	rider	riders								6385			
+RIM	6393	rim	rims								6394			
+RING_OBJECT	6402	ring	rings			ring	rings	ringed	ringed	ringing	6403			6410
+RING_SOUND	6413					ring	rings	rang	rung	ringing				6414
+RIP	6417	rip	rips								6418			
+RIPE	6427	ripeness	ripenesses	ripe							6428	6429		
+RIPPER	6435	ripper	rippers								6436			
+RISE	6444					rise	rises	rose	risen	rising				6445
+RITE	6448	rite	rites								6449			
+RIVER	6458	river	rivers								6459			
+ROCK	6468	rock	rocks								6469			
+ROGUE	6480	rogue	rogues								6481			
+ROMANCE	6489	romance	romances	romantic		romance	romances	romanced	romanced	romancing	6490	6499		6503
+ROOM	6506	room	rooms								6507			
+ROOMY	6516			roomy								6517		
+ROOT	6522	root	roots								6523			
+ROSE	6532	rose	roses	rosy							6533	6541		
+ROT	6545	rot	rots								6546			
+ROUGH	6554	roughness	roughnesses	rough							6555	6561		
+ROYAL	6567			royal								6568		
+RUIN	6572	ruin	ruins	ruined							6573	6582		
+RUIN_V	6587					ruin	ruins	ruined	ruined	ruining				6588
+RULER	6590	ruler	rulers			rule	rules	ruled	ruled	ruling	6591			6598
+RUMOR	6601	rumor	rumors	rumored							6602	6610		
+RUST	6614	rust	rusts								6615			
+SABRE	6623	sabre	sabres								6624			
+SACK	6633	sack	sacks								6634			
+SAINT	6644	saint	saints								6645			
+SALT	6653	salt	salts	salty							6654	6663		
+SALVE	6666	salve	salves								6667			
+SAP	6676	sap	saps								6677			
+SATIN	6685	satin	satins	satiny							6686	6694		
+SAVAGE	6698	savage	savages	savage							6699	6706		
+SAVAGERY	6712	savagery	savageries								6713			
+SAVIOR	6719	savior	saviors								6720			
+SCAB	6728	scab	scabs	scabrous							6729	6739		
+SCAR	6744	scar	scars			scar	scars	scarred	scarred	scarring	6745			6754
+SCOLD	6757					scold	scolds	scolded	scolded	scolding				6758
+SCORPION	6761	scorpion	scorpions								6762			
+SCRATCH	6770	scratch	scratches								6771			
+SCOURGE	6780	scourge	scourges								6781			
+SCREAM	6789	scream	screams			scream	screams	screamed	screamed	screaming	6790			6798
+SCUM	6801	scum	scum								6802			
+SEA	6809	sea	seas								6810			
+SEAL_ANIMAL	6820	seal	seals								6821			
+SEAL_ART	6830	seal	seals								6831			
+SEAM	6840	seam	seams								6841			
+SEASON	6850	season	seasons								6851			
+SECRET	6860	secret	secrets	secretive		secret	secrets	secreted	secreted	secreting	6861	6869		6872
+SEDUCE	6874	seduction	seductions			seduce	seduces	seduced	seduced	seducing	6875			6880
+SEDUCER	6883	seducer	seducers								6884			
+SEED	6889	seed	seeds								6890			
+SEER	6899	seer	seers								6900			
+SEIZE	6908	seizure	seizures			seize	seizes	seized	seized	seizing	6909			6916
+SERPENT	6919	serpent	serpents								6920			
+SERVANT	6928	servant	servants								6929			
+SEVER	6937	sever	severs			sever	severs	severed	severed	severing	6938			6945
+SEWER	6948	sewer	sewers								6949			
+SHADOW	6958	shadow	shadows								6959			
+SHAFT	6969	shaft	shafts								6970			
+SHANK	6979	shank	shanks								6980			
+SHARK	6989	shark	sharks								6990			
+SHEAR	6998					shear	shears	sheared	shorn	shearing				6999
+SHEEN	7002	sheen	sheens								7003			
+SHELL	7013	shell	shells								7014			
+SHELTER	7026	shelter	shelters			shelter	shelters	sheltered	sheltered	sheltering	7027			7036
+SHIELD	7039	shield	shields			shield	shields	shielded	shielded	shielding	7040			7048
+SHIMMER	7050					shimmer	shimmers	shimmered	shimmered	shimmering				7051
+SHIP	7054	ship	ships								7055			
+SHOOT	7064					shoot	shoots	shot	shot	shooting				7065
+SHOW	7068	show	shows			show	shows	showed	shown	showing	7069			7077
+SHRED	7080	shred	shreds								7081			
+SHRIEK	7090	shriek	shrieks								7091			
+SHUT	7100					shut	shuts	shut	shut	shutting				7101
+SICK	7104	sick	sick	sick							7105	7108		
+SICKNESS	7114	sickness	sicknesses								7115			
+SIEGE	7123	siege	sieges			siege	sieges	sieged	sieged	sieging	7124			7132
+SILENCE	7135	silence	silences	silent		silence	silences	silenced	silenced	silencing	7136	7144		7148
+SILK	7151	silk	silks	silken							7152	7160		
+SILKY	7165	silkiness	silkinesses	silky							7166	7171		
+SILT	7177	silt	silt	silty							7178	7184		
+SILVER	7189	silver	silvers	silvery							7190	7198		
+SIN	7202	sin	sins	sinful							7203	7212		
+SINEW	7217	sinew	sinews								7218			
+SING	7228	song	songs			sing	sings	sang	sung	singing	7229			7238
+SISTER	7241	sister	sisters								7242			
+SKIRT_CLOTHING	7250	skirt	skirts								7251			
+SKIRT_VERB	7260					skirt	skirts	skirted	skirted	skirting				7261
+SKUNK	7264	skunk	skunks								7265			
+SKULL	7273	skull	skulls								7274			
+SKY	7285	sky	skies								7286			
+SLAUGHTER	7295	slaughter	slaughters								7296			
+SLAVE	7308	slave	slaves								7309			
+SLAYER	7317	slayer	slayers								7318			
+SLIM	7326			slim								7327		
+SLIME	7331	slime	slimes								7332			
+SLING	7342	sling	slings								7343			
+SLINK	7351					slink	slinks	slunk	slunk	slinking				7352
+SLIT	7355	slit	slits	slitted		slit	slits	slit	slit	slitting	7356	7366		7369
+SLITHER	7372					slither	slithers	slithered	slithered	slithering				7373
+SLIVER	7376	sliver	slivers								7377			
+SLOTH	7386	sloth	sloths								7387			
+SLUG	7396	slug	slugs								7397			
+SMASH	7406					smash	smashes	smashed	smashed	smashing				7407
+SMILE	7410	smile	smiles			smile	smiles	smiled	smiled	smiling	7411			7419
+SMITH	7422	smith	smiths								7423			
+SMOKE	7431	smoke	smokes								7432			
+SMOOTH	7442	smoothness	smoothnesses	smooth							7443	7449		
+SMOULDER	7453					smoulder	smoulders	smouldered	smouldered	smouldering				7454
+SNACK	7457	snack	snacks			snack	snacks	snacked	snacked	snacking	7458			7467
+SNAKE	7470	snake	snakes								7471			
+SNEER	7480	sneer	sneers								7481			
+SNOT	7490	snot	snots								7491			
+SNUGGLE	7503					snuggle	snuggles	snuggled	snuggled	snuggling				7504
+SOIL	7507	soil	soils								7508			
+SOLDIER	7520	soldier	soldiers								7521			
+SOOT	7529	soot	soots	sooty							7530	7538		
+SOOTHE	7542					soothe	soothes	soothed	soothed	soothing				7543
+SORROW	7546	sorrow	sorrows								7547			
+SOUL	7557	soul	souls								7558			
+SOUND	7569	sound	sounds			sound	sounds	sounded	sounded	sounding	7570			7578
+SOUTH	7581			south								7582		
+SPASM	7587	spasm	spasms								7588			
+SPAWN	7597	spawn	spawns								7598			
+SPEAR	7606	spear	spears								7607			
+SPELL	7616	spell	spells								7617			
+SPICE	7626	spice	spices	spicy							7627	7636		
+SPIDER	7641	spider	spiders								7642			
+SPIDERY	7651			spidery								7652		
+SPIKE	7656	spike	spikes								7657			
+SPIN	7668					spin	spins	spun	spun	spinning				7669
+SPINE	7672	spine	spines								7673			
+SPIRIT	7684	spirit	spirits								7685			
+SPIT	7695	spit	spits								7696			
+SPITTLE	7704	spittle	spittles								7705			
+SPOIL	7713	spoils	spoils			spoil	spoils	spoiled	spoiled	spoiling	7714			7720
+SPOON	7723	spoon	spoons			spoon	spoons	spooned	spooned	spooning	7724			7734
+SPRING_NOUN	7737	spring	springs								7738			
+SPRING_SEASON	7749	spring	springs								7750			
+SPRING_VERB	7758					spring	springs	sprang	sprung	springing				7759
+SPRY	7762			spry								7763		
+SPY	7767	spy	spies								7768			
+SQUID	7776	squid	squids								7777			
+SQUIRM	7785					squirm	squirms	squirmed	squirmed	squirming				7786
+STAB	7789					stab	stabs	stabbed	stabbed	stabbing				7790
+STAFF	7793	staff	staves								7794			
+STALK	7802	stalker	stalkers			stalk	stalks	stalked	stalked	stalking	7803			7810
+STAND	7813	stance	stances			stand	stands	stood	stood	standing	7814			7822
+STAR	7825	star	stars								7826			
+STEED	7834	steed	steeds								7835			
+STARVE	7843	starvation	starvations			starve	starves	starved	starved	starving	7844			7849
+STEAL	7852					steal	steals	stole	stolen	stealing				7853
+STEEL	7856	steel	steels								7857			
+STENCH	7865	stench	stenches								7866			
+STERN	7876			stern								7877		
+STICK_WOOD	7883	stick	sticks								7884			
+STICK_VERB	7895					stick	sticks	stuck	stuck	sticking				7896
+STICKY	7899			sticky								7900		
+STONE	7904	stone	stones								7905			
+STORM	7915	storm	storms	stormy							7916	7924		
+STRANGE	7927	strangeness	strangenesses	strange							7928	7933		
+STRAP	7939	strap	straps			strap	straps	strapped	strapped	strapping	7940			7950
+STRAPPING_ADJ	7953			strapping								7954		
+STRAW	7958	straw	straws								7959			
+STRAY	7971	stray	strays			stray	strays	strayed	strayed	straying	7972			7980
+STRENGTH	7983	strength	strengths	strong							7984	7991		
+STRETCH	7997					stretch	stretches	stretched	stretched	stretching				7998
+STRIKE	8001	strike	strikes			strike	strikes	struck	stricken	striking	8002			8010
+STROKE	8013	stroke	strokes			stroke	strokes	stroked	stroked	stroking	8014			8022
+STUNT	8025	stunt	stunts								8026			
+STUNTED	8037			stunted								8038		
+STUPID	8043			stupid								8044		
+STUTTER	8049					stutter	stutters	stuttered	stuttered	stuttering				8050
+STYLE	8053	style	styles			style	styles	styled	styled	styling	8054			8064
+SUBORDINATE	8067	subordinate	subordinates	subordinate							8068	8072		
+SUCK	8076	sucker	suckers			suck	sucks	sucked	sucked	sucking	8077			8085
+SUFFERING	8088	suffering	sufferings								8089			
+SUGAR	8094	sugar	sugars	sugary							8095	8104		
+SULLY	8109					sully	sullies	sullied	sullied	sullying				8110
+SULLEN	8113			sullen								8114		
+SUMMER	8118	summer	summers								8119			
+SUN	8128	sun	suns	sunny							8129	8139		
+SUNDER	8144					sunder	sunders	sundered	sunder	sundering				8145
+SUPPER	8148	supper	suppers								8149			
+SURPRISE	8160	surprise	surprises								8161			
+SWAMP	8171	swamp	swamps								8172			
+SWEAT	8181	sweat	sweats			sweat	sweats	sweat	sweat	sweating	8182			8189
+SWEET	8192	sweetness	sweetnesses	sweet							8193	8200		
+SWIFT	8206			swift								8207		
+SWIM	8212					swim	swims	swam	swam	swimming				8213
+SWINE	8216	swine	swines								8217			
+SWORD	8225	sword	swords								8226			
+SYRUP	8235	syrup	syrups								8236			
+TAKER	8245	taker	takers			take	takes	took	taken	taking	8246			8251
+TAIL	8254	tail	tails								8255			
+TALON	8264	talon	talons								8265			
+TAR	8274	tar	tars								8275			
+TARNISH	8284	tarnish				tarnish	tarnishes	tarnished	tarnished	tarnishing	8285			8290
+TELL	8293					tell	tells	told	told	telling				8294
+TEMPEST	8297	tempest	tempests								8298			
+TEAR	8307	tear	tears								8308			
+TERROR	8317	terror	terrors	terrible		terrify	terrifies	terrified	terrified	terrifying	8318	8327		8329
+THIEF	8331	thief	thieves								8332			
+THIRST	8340	thirst	thirsts								8341			
+THORN	8351	thorn	thorns								8352			
+THRALL	8361	thrall	thralls								8362			
+THREE	8370				three								8371	
+THROAT	8375	throat	throats								8376			
+THRONE	8384	throne	thrones								8385			
+THROWER	8393	thrower	throwers			throw	throws	threw	thrown	throwing	8394			8401
+THUNDER	8404	thunder	thunders			thunder	thunders	thundered	thundered	thundering	8405			8413
+TICK_ANIMAL	8416	tick	ticks								8417			
+TICK_CLOCK	8426	tick	ticks			tick	ticks	ticked	ticked	ticking	8427			8437
+TIGHT	8440	tightness	tightnesses	tight							8441	8448		
+TIME	8451	time	times								8452			
+TOAD	8461	toad	toads								8462			
+TOE	8470	toe	toes								8471			
+TOMB	8480	tomb	tombs								8481			
+TOME	8492	tome	tomes								8493			
+TONGUE	8504	tongue	tongues								8505			
+TOOTH	8514	tooth	teeth								8515			
+TORMENT	8526	torment	torments			torment	torments	tormented	tormented	tormenting	8527			8536
+TOUCH	8538	touch	touches			touch	touches	touched	touched	touching	8539			8547
+TOUCHY	8550			touchy								8551		
+TOUR	8556	tour	tours								8557			
+TOWER	8566	tower	towers								8567			
+TRAIL	8576	trail	trails			trail	trails	trailed	trailed	trailing	8577			8585
+TRANCE	8588	trance	trances								8589			
+TRAP	8598	trap	traps			trap	traps	trapped	trapped	trapping	8599			8607
+TRASH	8610	trash	trashes								8611			
+TREASURE	8619	treasure	treasures								8620			
+TREAT	8630	treat	treats			treat	treats	treated	treated	treating	8631			8639
+TREATY	8642	treaty	treaties								8643			
+TRENCH	8652	trench	trenches								8653			
+TRIBE	8662	tribe	tribes								8663			
+TRICK	8671	trick	tricks			trick	tricks	tricked	tricked	tricking	8672			8682
+TRICKERY	8685	trickery	trickeries								8686			
+TRIM	8692	trim	trims	trim		trim	trims	trimmed	trimmed	trimming	8693	8703		8706
+TROUBLE	8709	trouble	troubles			trouble	troubles	troubled	troubled	troubling	8710			8718
+TUG	8721					tug	tugs	tugged	tugged	tugging				8722
+TULIP	8725	tulip	tulips								8726			
+TUMBLE	8736					tumble	tumbles	tumbled	tumbled	tumbling				8737
+TUMOR	8740	tumor	tumors								8741			
+TURMOIL	8751	turmoil	turmoils								8752			
+TUSK	8761	tusk	tusks								8762			
+TWEET	8771					tweet	tweets	tweeted	tweeted	tweeting				8772
+TWILIGHT	8774	twilight	twilights								8775			
+TWINE	8783	twine	twines								8784			
+TWIST	8793	twist	twists			twist	twists	twisted	twisted	twisting	8794			8800
+TWO	8803				two								8804	
+UGLY	8808	ugliness	uglinesses	ugly							8809	8810		
+ULCER	8816	ulcer	ulcers								8817			
+ULTIMATE	8827			ultimate								8828		
+ULTRA	8831				ultra								8832	
+UNBRIDLED	8836			unbridled								8837		
+UNCLE	8840	uncle	uncles								8841			
+UNGODLY	8849			ungodly								8850		
+UNHOLY	8853	unholiness	unholinesses	unholy							8854	8855		
+UNKEMPT	8858			unkempt								8859		
+UNSEEN	8862			unseen								8863		
+UNTOWARD	8866			untoward								8867		
+UNWELCOME	8871			unwelcome								8872		
+URN	8875	urn	urns								8876			
+USELESS	8885			useless								8886		
+VANDAL	8890	vandal	vandals			vandalize	vandalizes	vandalized	vandalized	vandalizing	8891			8898
+VEGETABLE	8900	vegetable	vegetables								8901			
+VEGETATE	8908					vegetate	vegetates	vegetated	vegetated	vegetating				8909
+VEGETATION	8911	vegetation	vegetations								8912			
+VELVET	8917	velvet	velvets	velvety							8918	8925		
+VENOM	8929	venom	venoms								8930			
+VERMIN	8940	vermin	vermins								8941			
+VILE	8949	vileness	vilenesses	vile							8950	8951		
+VIOLATOR	8957	violator	violators								8958			
+VIOLENCE	8963	violence	violences	violent							8964	8970		
+VIOLET	8974			violet								8975		
+VIPER	8979	viper	vipers								8980			
+VOICE	8988	voice	voices			voice	voices	voiced	voiced	voicing	8989			8998
+VOID	9001	void	voids								9002			
+VOLCANO	9012	volcano	volcanos								9013			
+VOMIT	9018	vomit	vomits								9019			
+VULTURE	9027	vulture	vultures								9028			
+WAIL	9036	wail	wails								9037			
+WANDER	9046	wanderer	wanderers			wander	wanders	wandered	wandered	wandering	9047			9051
+WAR	9054	war	wars								9055			
+WARRIOR	9064	warrior	warriors								9065			
+WASP	9070	wasp	wasps								9071			
+WASTE	9080	waste	wastes			waste	wastes	wasted	wasted	wasting	9081			9090
+WATCH	9093	watch	watches			watch	watches	watched	watched	watching	9094			9102
+WATCHFUL	9105	watchfulness	watchfulnesses	watchful							9106	9110		
+WAVE	9115	wave	waves			wave	waves	waved	waved	waving	9116			9124
+WAVY	9127	waviness	wavinesses	wavy							9128	9132		
+WEAR	9137					wear	wears	wore	worn	wearing				9138
+WEASEL	9141	weasel	weasels								9142			
+WEAVER	9150	weaver	weavers								9151			
+WEED	9159	weed	weeds								9160			
+WEIGHT	9169	weight	weights								9170			
+WEIRD	9179	weird	weirds								9180			
+WERE	9188				were								9189	
+WEST	9193			west								9194		
+WHEAT	9198	wheat	wheats								9199			
+WHEEL	9208	wheel	wheels			wheel	wheels	wheeled	wheeled	wheeling	9209			9219
+WHIP	9222	whip	whips			whip	whips	whipped	whipped	whipping	9223			9231
+WHISK	9234					whisk	whisks	whisked	whisked	whisking				9235
+WHISKY	9238	whisky	whiskies								9239			
+WHISPER	9247	whisper	whispers			whisper	whispers	whispered	whispered	whispering	9248			9258
+WHITE	9261	whiteness	whitenesses	white							9262	9263		
+WICKED	9269	wickedness	wickednesses	wicked							9270	9274		
+WILD	9280	wildness	wildnesses	wild							9281	9287		
+WILL	9293	will	wills	willful							9294	9302		
+WING	9306	wing	wings								9307			
+WINTER	9316	winter	winters								9317			
+WISP	9326	wisp	wisps	wispy							9327	9335		
+WITCH	9339	witch	witches								9340			
+WONDER_NOUN	9348	wonder	wonders	wondrous							9349	9357		
+WONDER_VERB	9361					wonder	wonders	wondered	wondered	wondering				9362
+WOOD	9365	wood	woods	wooden							9366	9375		
+WORK	9379	work	works			work	works	worked	worked	working	9380			9389
+WORM	9392	worm	worms								9393			
+WRAITH	9402	wraith	wraiths								9403			
+WRATH	9411	wrath	wraths								9412			
+WRETCH	9420	wretch	wretches	wretched							9421	9428		
+YARN	9434	yarn	yarns								9435			
+YEAR	9444	year	years								9445			
+YEARLING	9454	yearling	yearlings								9455			
+YELLOW	9463	yellowness	yellownesses	yellow							9464	9465		
+YORE	9469	yore	yore								9470			
+YOUNG	9482			young								9483		
+YOUTH	9489	youth	youths	youthful							9490	9498		
+ZEAL	9502	zeal	zeals								9503			
+ZEALOT	9511	zealot	zealots								9512			
+ZEPHYR	9520	zephyr	zephyrs								9521			
+EARTH	9529	earth	earths	earthen							9530	9537		
+ARTIFACT	9543	artifact	artifacts								9544			
+BED	9548	bed	beds								9549			
+BUD	9557	bud	buds			bud	buds	budded	budded	budding	9558			9566
+CAVORT	9569					cavort	cavorts	cavorted	cavorted	cavorting				9570
+COMMON	9572			common								9573		
+DAUB	9579	daub	daubs			daub	daubs	daubed	daubed	daubing	9580			9587
+DESERT	9590	desert	deserts								9591			
+DESSERT	9599	dessert	desserts								9600			
+DIAMOND	9609	diamond	diamonds	diamond							9610	9619		
+DOMAIN	9623	domain	domains								9624			
+DREAM	9632	dream	dreams	dreamy		dream	dreams	dreamed	dreamed	dreaming	9633	9642		9647
+TIN	9650	tin	tin	tin							9651	9655		
+COPPER	9661	copper	copper	copper							9662	9666		
+BRONZE	9672	bronze	bronze	bronze							9673	9677		
+GRANITE	9683	granite	granite	granite							9684	9688		
+FANCY	9694	fanciness	fancinesses	fancy							9695	9697		
+FARM	9702	farm	farms			farm	farms	farmed	farmed	farming	9703			9710
+FIELD	9713	field	fields								9714			
+FROTH	9723	froth	froths	frothy		froth	froths	frothed	frothed	frothing	9724	9733		9738
+GENIUS	9741	genius	geniuses								9742			
+GLACIER	9750	glacier	glaciers	glacial							9751	9758		
+GURGLE	9763					gurgle	gurgles	gurgled	gurgled	gurgling				9764
+IMPALE	9767					impale	impales	impaled	impaled	impaling				9768
+JOIN	9771					join	joins	joined	joined	joining				9772
+JADE	9775	jade	jades	jade							9776	9781		
+IVORY	9787	ivory	ivory	ivory							9788	9792		
+LAND	9798	land	lands								9799			
+LATHER	9809					lather	lathers	lathered	lathered	lathering				9810
+LIMP	9813			limp								9814		
+LUCID	9820	lucidity	lucidities	lucid							9821	9824		
+MOUNTAIN	9830	mountain	mountains	mountainous							9831	9838		
+MUCUS	9841	mucus	mucuses	mucous							9842	9849		
+PATTERN	9854	pattern	patterns	patterned		pattern	patterns	patterned	patterned	patterning	9855	9863		9867
+PEBBLE	9870	pebble	pebbles								9871			
+BOULDER	9880	boulder	boulders								9881			
+PETAL	9890	petal	petals								9891			
+DROPLET	9900	droplet	droplets								9901			
+PINNACLE	9910	pinnacle	pinnacles								9911			
+PLAIN	9917	plain	plains								9918			
+PLAINADJ	9929			plain								9930		
+POINT	9933	point	points	pointy							9934	9942		
+POT	9948	pot	pots								9949			
+PRAIRIE	9958	prairie	prairies								9959			
+RUSH	9968					rush	rushes	rushed	rushed	rushing				9969
+SLAP	9972					slap	slaps	slapped	slapped	slapping				9973
+SLEEVE	9976	sleeve	sleeves								9977			
+SPECK	9986	speck	specks	speckled							9987	9994		
+STEPPE	10000	steppe	steppes								10001			
+TENTACLE	10010	tentacle	tentacles								10011			
+TEST	10017	test	tests			test	tests	tested	tested	testing	10018			10026
+TROT	10029					trot	trots	trotted	trotted	trotting				10030
+TUB	10033	tub	tubs								10034			
+TUBE	10043	tube	tubes								10044			
+TUNDRA	10054	tundra	tundras								10055			
+UN	10064				un								10065	
+WADDLE	10069					waddle	waddles	waddled	waddled	waddling				10070
+WEALTH	10073	wealth	wealths	wealthy							10074	10084		
+WEEVIL	10090	weevil	weevils								10091			
+WHIM	10099	whim	whims	whimsical							10100	10109		
+WHIRL	10113			whirling		whirl	whirls	whirled	whirled	whirling		10114		10116
+WORLD	10119	world	worlds								10120			
+DESERTVERB	10128					desert	deserts	deserted	deserted	deserting				10129
+FANCYVERB	10131					fancy	fancies	fancied	fancied	fancying				10132
+LIMPVERB	10135					limp	limps	limped	limped	limping				10136
+POINTVERB	10139					point	points	pointed	pointed	pointing				10140
+PANTOMIME	10143	pantomime	pantomimes			pantomime	pantomimes	pantomimed	pantomimed	pantomiming	10144			10148
+SLUDGE	10150	sludge	sludges								10151			
+GOO	10159	goo	goos								10160			
+REALM	10168	realm	realms								10169			
+PLANE	10179	plane	planes								10180			
+DIMENSION	10190	dimension	dimensions								10191			
+UNIVERSE	10197	universe	universes								10198			
+PLANET	10204	planet	planets								10205			
+LIVID	10211			livid								10212		
+TEPID	10218			tepid								10219		
+HONEST	10225	honesty	honesties	honest							10226	10231		
+KINGDOM	10235	kingdom	kingdoms								10236			
+EMPIRE	10246	empire	empires	imperial							10247	10256		
+CONFEDERATION	10259	confederation	confederations								10260			
+SIMPLE	10267	simplicity	simplicities	simple							10268	10273		
+TROOPER	10279	trooper	troopers								10280			
+CRIMSON	10287			crimson								10288		
+DUNE	10294	dune	dunes								10295			
+DIRECT	10305	direction	directions			direct	directs	directed	directed	directing	10306			10312
+CLASH	10314	clash	clashes			clash	clashes	clashed	clashed	clashing	10315			10325
+FOREVER	10328	forever	forever								10329			
+SUBTLE	10333	subtlety	subtleties	subtle							10334	10340		
+PUPPET	10346	puppet	puppets								10347			
+HEGEMON	10357	hegemon	hegemons								10358			
+AMAZE	10363	amazement	amazements	amazing		amaze	amazes	amazed	amazed	amazing	10364	10370		10373
+ALCHEMY	10376	alchemy	alchemies	alchemical							10377	10383		
+INSIGHT	10387	insight	insights	insightful							10388	10398		
+UNION	10402	union	unions			unite	unites	united	united	uniting	10403			10412
+CONFEDERACY	10415	confederacy	confederacies			confederate	confederates	confederated	confederated	confederating	10416			10422
+SPEAK	10424	speech	speeches			speak	speaks	spoke	spoken	speaking	10425			10434
+SPEAKER	10437	speaker	speakers								10438			
+PERSUADE	10447	persuasion	persuasions	persuasive		persuade	persuades	persuaded	persuaded	persuading	10448	10453		10456
+PERSUADER	10458	persuader	persuaders								10459			
+CONTROL	10465	control	controls			control	controls	controlled	controlled	controlling	10466			10476
+CONTROLLER	10479	controller	controllers								10480			
+WORKER	10486	worker	workers								10487			
+BASIC	10496	basis	bases	basic							10497	10506		
+SYSTEM	10512	system	systems	systemic							10513	10522		
+RAY	10525	ray	rays								10526			
+TARGET	10536	target	targets			target	targets	targeted	targeted	targeting	10537			10545
+BANK	10547	bank	banks								10548			
+CLEAN	10557			clean		clean	cleans	cleaned	cleaned	cleaning		10558		10563
+DRIVE	10566					drive	drives	drove	driven	driving				10567
+SOAR	10570					soar	soars	soared	soared	soaring				10571
+GLORY	10574	glory	glories	glorious		glorify	glorifies	glorified	glorified	glorifying	10575	10585		10588
+DISMAL	10590			dismal								10591		
+RADIANCE	10597	radiance	radiances	radiant							10598	10604		
+PINE	10608	pine	pines								10609			
+MESSIAH	10620	messiah	messiahs	messianic							10621	10627		
+CRAFT	10631	craft	crafts			craft	crafts	crafted	crafted	crafting	10632			10642
+LABOR	10645	labor	labors	laborious		labor	labors	labored	labored	laboring	10646	10655		10658
+DISCOVER	10661	discovery	discoveries			discover	discovers	discovered	discovered	discovering	10662			10668
+PROLIFERATE	10670	proliferation	proliferations			proliferate	proliferates	proliferated	proliferated	proliferating	10671			10676
+CHUNK	10678	chunk	chunks	chunky							10679	10687		
+SLIP	10693			slippery		slip	slips	slipped	slipped	slipping		10694		10697
+SLIDE	10700					slide	slides	slid	slid	sliding				10701
+SINGLE	10704			single								10705		
+PICK	10711	pick	picks								10712			
+TONGS	10721	tongs	tongs								10722			
+PERMANENCY	10734	permanency	permanencies	permanent							10735	10741		
+RESPONSIBLE	10745	responsibility	responsibilities	responsible							10746	10752		
+REQUIRE	10756	requirement	requirements			require	requires	required	required	requiring	10757			10762
+ROOTVERB	10764	rooter	rooters			root	roots	rooted	rooted	rooting	10765			10773
+BLIZZARD	10776	blizzard	blizzards								10777			
+GENERAL	10786	general	generals								10787			
+MEMORY	10793	memory	memories								10794			
+CONSTRUCT	10801	construct	constructs	constructive		construct	constructs	constructed	constructed	constructing	10802	10810		10813
+LAMB	10815	lamb	lambs								10816			
+TOAST	10826	toast	toasts								10827			
+GROSS	10838			gross								10839		
+PADDLE	10845	paddle	paddles			paddle	paddles	paddled	paddled	paddling	10846			10854
+COUNCIL	10857	council	councils								10858			
+COUNSEL	10866	counsellor	counsellors			counsel	counsels	counselled	counselled	counseling	10867			10872
+GNARLED	10875			gnarled								10876		
+STUMP	10881	stump	stumps								10882			
+NAUGHTY	10890	naughtiness		naughty							10891	10894		
+PLAY FUN	10898	play		playful		play	plays	played	played	playing	10899	10904		10907
+PLAY PERFORM	10910	play	plays			play	plays	played	played	playing	10911			10918
+FLIMSY	10920	flimsiness		flimsy							10921	10924		
+GREATER	10928			greater								10929		
+GREATEST	10933			greatest								10934		
+LESSER	10938			lesser								10939		
+LEAST	10943			least								10944		
+BEARD	10948	beard	beards	bearded							10949	10956		
+DREAD	10961	dread		dreadful		dread	dreads	dreaded	dreaded	dreading	10962	10968		10971
+WALL	10973	wall	walls	walled							10974	10981		
+WALLOW	10986					wallow	wallows	wallowed	wallowed	wallowing				10987
+TAX	10990	tax	taxes			tax	taxes	taxed	taxed	taxing	10991			10998
+FRAGRANCE	11001	fragrance	fragrances	fragrant							11002	11008		
+LANTERN	11012	lantern	lanterns								11013			
+TORCH	11021	torch	torches								11022			
+WATER	11030	water	waters								11031			
+WINE	11040	wine	wines								11041			
+LINE	11050	line	lines	lined							11051	11058		
+MINE	11063	mine	mines			mine	mines	mined	mined	mining	11064			11072
+WAX	11075	wax	waxes	waxy		wax	waxes	waxed	waxed	waxing	11076	11084		11087
+SHOVE	11090	shove	shoves			shove	shoves	shoved	shoved	shoving	11091			11097
+SHOVEL	11100	shovel	shovels			shovel	shovels	shoveled	shoveled	shoveling	11101			11108
+MELT	11111					melt	melts	melted	melted	melting				11112
+WRACK	11115	wrack				wrack	wracks	wracked	wracked	wracking	11116			11120
+GLITTER	11123	glitter		glittery		glitter	glitters	glittered	glittered	glittering	11124	11129		11131
+SPARK	11134	spark	sparks								11135			
+SPARKLE	11143	sparkle	sparkles			sparkle	sparkles	sparkled	sparkled	sparkling	11144			11151
+FLASH	11154	flash	flashes			flash	flashes	flashed	flashed	flashing	11155			11162
+GLEAM	11165	gleam	gleams			gleam	gleams	gleamed	gleamed	gleaming	11166			11173
+RUN	11176					run	runs	ran	run	running				11177
+DASH	11180					dash	dashes	dashed	dashed	dashing				11181
+SAVANT	11184	savant	savants								11185			
+ROAR	11193	roar	roars			roar	roars	roared	roared	roaring	11194			11202
+YELL	11205	yell	yells			yell	yells	yelled	yelled	yelling	11206			11214
+ECHO	11217	echo	echoes			echo	echoes	echoed	echoed	echoing	11218			11225
+HOLLOW	11228	hollow	hollows	hollow							11229	11236		
+FULL	11242			full		fill	fills	filled	filled	filling		11243		11247
+EMPTY	11250	emptiness		empty		empty	empties	emptied	emptied	emptying	11251	11253		11258
+WORD	11261	word	words	wordy							11262	11270		
+INTENSE	11275	intensity		intense							11276	11279		
+SAD	11284	sadness	sadnesses	sad							11285	11291		
+GLAD	11296	gladness		glad							11297	11302		
+TRAGEDY	11307	tragedy	tragedies	tragic							11308	11313		
+BELL	11318	bell	bells								11319			
+BELLY	11328	belly	bellies								11329			
+TUMMY	11337	tummy	tummies								11338			
+SHOCK	11346	shock	shocks			shock	shocks	shocked	shocked	shocking	11347			11354
+PONDER	11357					ponder	ponders	pondered	pondered	pondering				11358
+PONDEROUS	11361			ponderous								11362		
+HEAVEN	11365	heaven	heavens	heavenly							11366	11375		
+ROUND	11378			round								11379		
+ROUNDED	11384			rounded								11385		
+UNSPEAKABLE	11390			unspeakable								11391		
+UNTHINKABLE	11394			unthinkable								11395		
+UNNAMEABLE	11398			unnameable								11399		
+CALAMITY	11402	calamity	calamities	calamitous							11403	11407		
+CYCLOPEAN	11410			cyclopean								11411		
+TAME	11414			tame		tame	tames	tamed	tamed	taming		11415		11419
+UNTAMED	11422			untamed								11423		
+BURST	11426					burst	bursts	burst	burst	bursting				11427
+METEOR	11430	meteor	meteors								11431			
+TRITE	11436			trite								11437		
+TRIFLE	11442	trifle	trifles	trifling							11443	11449		
+RANK	11453			rank								11454		
+RANCOR	11460	rancor		rancorous							11461	11466		
+BITTER	11469	bitterness		bitter							11470	11473		
+SOUR	11478	sourness		sour							11479	11482		
+DANGER	11487	danger	dangers	dangerous							11488	11496		
+IMPERVIOUS	11499			impervious								11500		
+UNSWERVING	11503			unswerving								11504		
+SWAY	11507					sway	sways	swayed	swayed	swaying				11508
+LUXURY	11511	luxury	luxuries	luxurious							11512	11517		
+EUPHORIA	11520	euphoria		euphoric							11521	11524		
+SCINTILLATE	11527			scintillating		scintillate	scintillates	scintillated	scintillated	scintillating		11528		11530
+DIVINE	11532			divine								11533		
+DIVIDE	11538					divide	divides	divided	divided	dividing				11539
+TAINT	11541			tainted		taint	taints	tainted	tainted	tainting		11542		11546
+CORRUPT	11549	corruption		corrupt		corrupt	corrupts	corrupted	corrupted	corrupting	11550	11553		11557
+MALIGN SLANDER V	11559			maligned		malign	maligns	maligned	maligned	maligning		11560		11564
+MALIGN ADJ	11567			malign								11568		
+MALIGNANT	11573			malignant								11574		
+TRUST	11577	trust				trust	trusts	trusted	trusted	trusting	11578			11583
+DISTRUST	11586	distrust				distrust	distrusts	distrusted	distrusted	distrusting	11587			11592
+TRUSTWORTHY	11594			trustworthy								11595		
+UNTRUSTWORTHY	11598			untrustworthy								11599		
+DISHONEST	11602			dishonest								11603		
+BLIGHT	11606	blight	blights	blighted		blight	blights	blighted	blighted	blighting	11607	11614		11618
+CUNNING	11621			cunning								11622		
+SLY	11627			sly								11628		
+RUSTIC	11633			rustic								11634		
+HOMELY	11639			homely								11640		
+LONELY	11645			lonely								11646		
+LONESOME	11651			lonesome								11652		
+CLOSE	11657			closed		close	closes	closed	closed	closing		11658		11660
+FORD	11663	ford	fords			ford	fords	forded	forded	fording	11664			11671
+WAY	11674	way	ways								11675			
+WAYWARD	11683			wayward								11684		
+BANDIT	11689	bandit	bandits								11690			
+BRIGAND	11699	brigand	brigands								11700			
+MONSTER	11708	monster	monsters	monstrous							11709	11717		
+SENSE	11722	sense	senses	sensitive		sense	senses	sensed	sensed	sensing	11723	11731		11733
+INSENSITIVE	11736			insensitive								11737		
+SENSUAL	11740			sensual								11741		
+ODOR	11745	odor	odors	odorous							11746	11754		
+MALODOROUS	11757	malodor	malodors	malodorous							11758	11763		
+IGNORANT	11766	ignorance		ignorant							11767	11770		
+IGNOBLE	11773			ignoble								11774		
+HUMBLE	11777	humility		humble							11778	11781		
+MORAL	11784	moral	morals	moral							11785	11792		
+IMMORAL	11797			immoral								11798		
+SUPERIOR	11801			superior								11802		
+INFERIOR	11805			inferior								11806		
+INFINITE	11809			infinite								11810		
+SABLE COLOR	11813			sable								11814		
+FELL CRUEL	11819			fell								11820		
+FELL HIDE	11826	fell	fells								11827			
+PELT HIDE	11835	pelt	pelts								11836			
+DIGNITY	11844	dignity		dignified							11845	11848		
+UNDIGNIFIED	11851			undignified								11852		
+INDIGNATION	11855	indignation									11856			
+RIGHT BETTER	11860	right	rights	righteous							11861	11870		
+ABSOLUTE	11875			absolute								11876		
+FAIR EVEN	11879			fair								11880		
+FAIR COLOR	11885			fair								11886		
+SNARL	11891	snarl	snarls	snarling		snarl	snarls	snarled	snarled	snarling	11892	11899		11903
+LOYAL	11906	loyalty		loyal							11907	11910		
+DISLOYAL	11915	disloyalty		disloyal							11916	11919		
+HELP	11922	help		helpful		help	helps	helped	helped	helping	11923	11927		11931
+FRIEND	11934	friend	friends	friendly							11935	11942		
+COURTESY	11947	courtesy	courtesies	courteous							11948	11953		
+CHEERFUL	11956			cheerful								11957		
+THRIFT	11962	thrift		thrifty							11963	11968		
+BRAVERY	11973	bravery		brave		brave	braves	braved	braved	braving	11974	11977		11981
+REVERE	11984	reverence	reverences	revered		revere	reveres	revered	revered	revering	11985	11990		11994
+VENERATE	11997	veneration		venerable		venerate	venerates	venerated	venerated	venerating	11998	12001		12003
+SALUTE	12005	salute	salutes			salute	salutes	saluted	saluted	saluting	12006			12013
+NATION	12015	nation	nations	national							12016	12024		
+DRINK	12027	drink	drinks			drink	drinks	drank	drunken	drinking	12028			12036
+CONSIDERATE	12039	consideration		considerate							12040	12043		
+CONVENIENT	12046	convenience	conveniences	convenient							12047	12052		
+INCONSIDERATE	12055			inconsiderate								12056		
+INCONVENIENT	12059	inconvenience	inconveniences	inconvenient							12060	12065		
+CONTINENT	12068	continent	continents								12069			
+FLIGHT	12075	flight	flights								12076			
+FLIGHTY	12083			flighty								12084		
+GILD	12089			gilded		gild	gilds	gilt	gilt	gilding		12090		12092
+GUILD	12095	guild	guilds								12096			
+MERCHANT	12104	merchant	merchants								12105			
+TRADE	12113	trade	trades			trade	trades	traded	traded	trading	12114			12122
+PLAIT	12125	plait	plaits	plaited		plait	plaits	plaited	plaited	plaiting	12126	12133		12138
+BRAID	12141	braid	braids	braided		braid	braids	braided	braided	braiding	12142	12149		12154
+PLEAT	12157	pleat	pleats	pleated		pleat	pleats	pleated	pleated	pleating	12158	12165		12170
+FOLD	12173	fold	folds	folded		fold	folds	folded	folded	folding	12174	12181		12185
+BUNION	12188	bunion	bunions								12189			
+UNCOMMON	12197			uncommon								12198		
+RARE	12201			rare								12202		
+SCARCE	12207			scarce								12208		
+REMARKABLE	12213			remarkable								12214		
+UNREMARKABLE	12217			unremarkable								12218		
+SOLITARY	12221			solitary								12222		
+BEND	12225	bend	bends	bent		bend	bends	bent	bent	bending	12226	12233		12237
+BLAME	12240	blame	blames			blame	blames	blamed	blamed	blaming	12241			12248
+BLAMELESS	12251			blameless								12252		
+TWIG	12257	twig	twigs								12258			
+GIRDER	12266	girder	girders								12267			
+TRUSS	12275	truss	trusses	trussed		truss	trusses	trussed	trussed	trussing	12276	12283		12286
+SKEWER	12289	skewer	skewers	skewered		skewer	skewers	skewered	skewered	skewering	12290	12297		12301
+SCULPT	12304	sculpture	sculptures	sculpted		sculpt	sculpts	sculpted	sculpted	sculpting	12305	12313		12317
+TRESS	12320	tress	tresses	tressed							12321	12328		
+LOCK HAIR	12333	lock	locks								12334			
+CURL	12342	curl	curls	curled		curl	curls	curled	curled	curling	12343	12350		12353
+TUFT	12356	tuft	tufts	tufted							12357	12364		
+MEAN NASTY	12369	meanness		mean							12370	12374		
+MEAN LOW	12379	meanness		mean							12380	12384		
+SHAME	12389	shame	shames	shameful		shame	shames	shamed	shamed	shaming	12390	12398		12402
+ASHAMED	12405			ashamed								12406		
+STEAM	12411	steam		steamy							12412	12417		
+FERN	12422	fern	ferns								12423			
+FERRY	12431	ferry	ferries			ferry	ferries	ferried	ferried	ferrying	12432			12439
+GULLY	12442	gully	gullies								12443			
+WORRY	12451	worry	worries	worried		worry	worries	worried	worried	worrying	12452	12460		12464
+LION	12467	lion	lions								12468			
+CACTUS	12476	cactus	cacti								12477			
+DESK	12485	desk	desks								12486			
+BOTTLE	12494	bottle	bottles			bottle	bottles	bottled	bottled	bottling	12495			12502
+SHINGLE	12505	shingle	shingles								12506			
+BLANKET	12514	blanket	blankets	blanketed							12515	12522		
+CLOUD	12525	cloud	clouds	cloudy							12526	12533		
+PLATE	12538	plate	plates	plated							12539	12546		
+ROAD	12551	road	roads								12552			
+HOUSE	12560	house	houses								12561			
+BEAN	12569	bean	beans								12570			
+BLOCK DEFEND	12578					block	blocks	blocked	blocked	blocking				12579
+BLOCK SQUARE	12582	block	blocks								12583			
+FOUNTAIN	12591	fountain	fountains								12592			
+PEARL	12600	pearl	pearls								12601			
+PEAR	12609	pear	pears								12610			
+THIMBLE	12618	thimble	thimbles								12619			
+BUNNY	12627	bunny	bunnies								12628			
+ROPE	12636	rope	ropes								12637			
+STRING	12646	string	strings								12647			
+WIRE	12656	wire	wires								12657			
+LASH	12666	lash	lashes			lash	lashes	lashed	lashed	lashing	12667			12674
+SORCERY	12677	sorcery		sorcerous							12678	12681		
+SORCERER	12684	sorcerer	sorcerers								12685			
+ENSORCEL	12690					ensorcel	ensorcels	ensorceled	ensorceled	ensorceling				12691
+BEWITCH	12693			bewitched		bewitch	bewitches	bewitched	bewitched	bewitching		12694		12698
+MAGICIAN	12701	magician	magicians								12702			
+CONJURE	12707					conjure	conjures	conjured	conjured	conjuring				12708
+CONJURER	12711	conjurer	conjurers								12712			
+ENCHANT	12717	enchantment	enchantments	enchanted		enchant	enchants	enchanted	enchanted	enchanting	12718	12723		12725
+ENCHANTER	12727	enchanter	enchanters								12728			
+LANCE	12733	lance	lances			lance	lances	lanced	lanced	lancing	12734			12741
+LANCER	12744	lancer	lancers								12745			
+STINK	12753			stinky		stink	stinks	stank	stank	stinking		12754		12758
+FRECKLE	12761	freckle	freckles								12762			
+PIMPLE	12770	pimple	pimples								12771			
+WART	12779	wart	warts								12780			
+BLOTCH	12788	blotch	blotches								12789			
+CALLUS	12797	callus	calluses								12798			
+WIND STORM	12805	wind	winds	windy							12806	12814		
+WIND CLOCK	12819					wind	winds	wound	wound	winding				12820
+HAZE	12823	haze		hazy							12824	12829		
+SKIN	12834	skin	skins								12835			
+SHIN	12843	shin	shins								12844			
+TORTURE	12852	torture	tortures	torturous		torture	tortures	tortured	tortured	torturing	12853	12861		12863
+TOOL	12866	tool	tools								12867			
+SCHOLAR	12875	scholar	scholars	scholarly							12876	12883		
+WEEP	12886					weep	weeps	wept	wept	weeping				12887
+MASSIVE	12890			massive								12891		
+LARGE	12896			large								12897		
+SMALL	12902			small								12903		
+LOAF	12908	loaf	loaves								12909			
+TILE	12917	tile	tiles	tiled							12918	12926		
+SPORT	12931	sport	sports								12932			
+SEARCH	12941	search	searches			search	searches	searched	searched	searching	12942			12946
+STALE	12949			stale								12950		
+FRESH	12955			fresh								12956		
+RUB	12961					rub	rubs	rubbed	rubbed	rubbing				12962
+WORTHY	12965	worth		worthy							12966	12971		
+WORTHLESS	12976			worthless								12977		
+FRIGHT	12982	fright		frightful		frighten	frightens	frightened	frightened	frightening	12983	12988		12992
+REVOLTING	12995			revolting		revolt	revolts	revolted	revolted	revolting		12996		12998
+DISGUST	13000	disgust		disgusting		disgust	disgusts	disgusted	disgusted	disgusting	13001	13006		13008
+OUTRAGE	13010	outrage		outrageous							13011	13016		
+CRUEL	13019	cruelty	cruelties	cruel							13020	13026		
+DEVIANT	13031	deviance		deviant							13032	13037		
+DEVIOUS	13042			devious								13043		
+FABULOUS	13048			fabulous								13049		
+MORALITY	13052	morality									13053			
+IMMORALITY	13057	immorality									13058			
+SKIN VERB	13062					skin	skins	skinned	skinned	skinning				13063
+SKINNY	13066			skinny								13067		
+NARROW	13072			narrow								13073		
+GRIEF	13078	grief		grieving		grieve	grieves	grieved	grieved	grieving	13079	13084		13088
+BELT	13091	belt	belts	belted							13092	13099		
+SANDAL	13104	sandal	sandals	sandaled							13105	13112		
+FUTURE	13116	future		future							13117	13121		
+PAST	13126	past		past							13127	13131		
+PRESENT	13136	present		present							13137	13141		
+BITE	13146	bite	bites			bite	bites	bit	bitten	biting	13147			13154
+SPLIT	13157			split		split	splits	split	split	splitting		13158		13162
+BRASH	13165			brash								13166		
+BRAZEN	13171			brazen								13172		
+STRANGLE	13177	strangulation		strangled		strangle	strangles	strangled	strangled	strangling	13178	13181		13185
+GALLOWS	13188	gallows	gallows								13189			
+MUSCLE	13197	muscle	muscles	muscular							13198	13206		
+DIM	13209			dim		dim	dims	dimmed	dimmed	dimming		13210		13214
+SPURT	13217	spurt	spurts	spurting		spurt	spurts	spurted	spurted	spurting	13218	13225		13229
+GRAVEL	13232	gravel									13233			
+RISK	13239	risk	risks	risky		risk	risks	risked	risked	risking	13240	13248		13252
+CHANCE	13255	chance	chances			chance	chances	chanced	chanced	chancing	13256			13264
+CHANNEL	13267	channel	channels			channel	channels	channeled	channeled	channeling	13268			13275
+MIRTH	13278	mirth		mirthful							13279	13284		
+GLEE	13289	glee		gleeful							13290	13295		
+VICTIM	13300	victim	victims								13301			
+STRANGER	13309	stranger	strangers								13310			
+DRAB	13318			drab								13319		
+VISION	13324	vision	visions								13325			
+VISIONARY	13334	visionary	visionaries								13335			
+ORACLE	13339	oracle	oracles	oracular							13340	13345		
+UTTER	13348	utterance	utterances			utter	utters	uttered	uttered	uttering	13349			13353
+DECIDE	13356	decision	decisions			decide	decides	decided	decided	deciding	13357			13361
+DECISIVE	13363			decisive								13364		
+SPECIAL	13367			special								13368		
+AUTHOR	13373	author	authors			author	authors	authored	authored	authoring	13374			13380
+AUTHORITY	13383	authority									13384			
+PORTENT	13388	portent	portents	portentous							13389	13397		
+MOMENTOUS	13400			momentous								13401		
+INFALLIBLE	13404			infallible								13405		
+AMBIGUOUS	13408	ambiguity		ambiguous							13409	13412		
+CURIOUS	13415	curiosity		curious							13416	13419		
+OBSCURE	13423	obscurity		obscure							13424	13427		
+OBSCENE	13432	obscenity		obscene							13433	13435		
+OBSTACLE	13440	obstacle	obstacles								13441			
+VULGAR	13446	vulgarity	vulgarities	vulgar							13447	13452		
+OMINOUS	13457			ominous								13458		
+ISLAND	13461	island	islands								13462			
+CHURCH	13469	church	churches								13470			
+TEMPLE	13479	temple	temples								13480			
+CULT	13488	cult	cults								13489			
+COVEN	13497	coven	covens								13498			
+SECT	13506	sect	sects								13507			
+ORDER GROUP	13515	order	orders								13516			
+CREED	13524	creed	creeds								13525			
+COMMUNION	13533	communion	communions								13534			
+DOCTRINE	13539	doctrine	doctrines								13540			
+FAITH	13550	faith	faiths								13551			
+DENOMINATION	13559	denomination	denominations								13560			
+TEMPLE HEAD	13564	temple	temples								13565			
+OCCULT	13574			occult								13575		
+ORDER CONCEPT	13579	order		ordered							13580	13586		
+FAITH LOYALTY	13590	faith		faithful							13591	13597		
+GUILT	13602	guilt		guilty							13603	13609		
+BABY	13614	baby	babies								13615			
+BLEED	13623					bleed	bleeds	bled	bled	bleeding				13624
+GIRL	13627	girl	girls	girlish							13628	13635		
+BOY	13640	boy	boys	boyish							13641	13648		
+WOMAN	13653	woman	women								13654			
+FLAG	13663	flag	flags								13664			
+BANNER	13673	banner	banners								13674			
+WREATH	13683	wreath	wreaths								13684			
+STANDARD FLAG	13693	standard	standards								13694			
+TRUMPET	13703	trumpet	trumpets								13704			
+GOAL	13713	goal	goals								13714			
+JAIL	13722	jail	jails								13723			
+PRISON	13732	prison	prisons								13733			
+LIBRARY	13742	library	libraries								13743			
+AVALANCHE	13748	avalanche	avalanches								13749			
+STIGMA	13754	stigma	stigmata								13755			
+SLICK	13762			slick								13763		
+TALK	13768					talk	talks	talked	talked	talking				13769
+JAILER	13772	jailer	jailers								13773			
+STILL UNMOVING	13781			still		still	stills	stilled	stilled	stilling		13782		13786
+CALM	13789	calm		calm		calm	calms	calmed	calmed	calming	13790	13795		13799
+HUSH	13802					hush	hushes	hushed	hushed	hushing				13803
+LACONIC	13806			laconic								13807		
+LULL	13810	lull	lulls			lull	lulls	lulled	lulled	lulling	13811			13817
+MUTE	13820			mute		mute	mutes	muted	muted	muting		13821		13825
+NOISELESS	13828	noiselessness		noiseless							13829	13831		
+QUIESCENT	13836	quiescence		quiescent							13837	13840		
+QUIET	13843	quietness		quiet		quiet	quiets	quieted	quieted	quieting	13844	13847		13851
+RETICENT	13853	reticence		reticent							13854	13857		
+SATURNINE	13860	saturninity		saturnine							13861	13864		
+SPEECHLESS	13867	speechlessness		speechless							13868	13871		
+TACITURN	13876			taciturn								13877		
+FORTUNE LUCK	13880	fortune	fortunes	fortunate							13881	13889		
+FORTUNE WEALTH	13892	fortune	fortunes								13893			
+ACCIDENT	13902	accident	accidents	accidental							13903	13906		
+CIRCUMSTANCE	13909	circumstance	circumstances	circumstantial							13910	13914		
+CONTINGENT	13917	contingent	contingents								13918			
+CONTINGENCY	13922	contingency	contingencies	contingent							13923	13927		
+COINCIDENCE	13930	coincidence	coincidences	coincidental							13931	13936		
+FLUKE	13939	fluke	flukes								13940			
+LUCK	13947	luck		lucky							13948	13953		
+CERTAIN	13958	certainty		certain							13959	13962		
+UNCERTAIN	13967	uncertainty		uncertain							13968	13971		
+FORTUITOUS	13974			fortuitous								13975		
+INCIDENTAL	13978	incident	incidents	incidental							13979	13982		
+AMUSE	13985	amusement		amusing		amuse	amuses	amused	amused	amusing	13986	13989		13991
+PASTIME	13994	pastime	pastimes								13995			
+DISTRACT ANNOY	14002	distraction	distractions	distracting		distract	distracts	distracted	distracted	distracting	14003	14007		14009
+DISTRACTION GAME	14011	distraction	distractions								14012			
+DIVERSION GAME	14017	diversion	diversions								14018			
+DIVERT DETOUR	14023	diversion	diversions			divert	diverts	diverted	diverted	diverting	14024			14028
+RECREATION GAME	14030	recreation	recreations								14031			
+COMPETE	14036	competition	competitions	competitive		compete	competes	competed	competed	competing	14037	14041		14043
+CONTEST	14045	contest	contests	contested		contest	contests	contested	contested	contesting	14046	14052		14054
+MATCH CONTEST	14056	match	matches	matched		match	matches	matched	matched	matching	14057	14063		14067
+MATCH EQUAL	14070	match	matches	matched		match	matches	matched	matched	matching	14071	14078		14082
+TOURNAMENT	14085	tournament	tournaments								14086			
+PLAN	14090	plan	plans			plan	plans	planned	planned	planning	14091			14097
+SCENARIO	14100	scenario	scenarios								14101			
+STRATEGY	14105	strategy	strategies	strategic							14106	14110		
+TACTIC	14113	tactic	tactics	tactical							14114	14121		
+AUTONOMY	14124	autonomy		autonomous							14125	14128		
+EMANCIPATE	14131	emancipation		emancipated		emancipate	emancipates	emancipated	emancipated	emancipating	14132	14135		14137
+EXTRICATE	14139	extrication				extricate	extricates	extricated	extricated	extricating	14140			14143
+IMPUNITY	14145	impunity									14146			
+LIBERATE	14150	liberation				liberate	liberates	liberated	liberated	liberating	14151			14154
+LIBERTY	14156	liberty	liberties								14157			
+RELEASE	14162	release		released		release	releases	released	released	releasing	14163	14168		14172
+RELIEVE	14175	relief		relieved		relieve	relieves	relieved	relieved	relieving	14176	14181		14185
+EVEN	14188	evenness		even		even	evens	evened	evened	evening	14189	14192		14196
+BALANCE	14199	balance	balances	balanced		balance	balances	balanced	balanced	balancing	14200	14205		14209
+EQUITY	14212	equity									14213			
+EQUIVALENCE	14217	equivalence		equivalent							14218	14221		
+PARITY	14224	parity									14225			
+STASIS	14229	stasis		static							14230	14235		
+SYMMETRY	14240	symmetry	symmetries	symmetric							14241	14245		
+EQUAL	14248	equality		equal		equal	equals	equaled	equaled	equaling	14249	14252		14256
+HARMONY	14259	harmony	harmonies	harmonious		harmonize	harmonizes	harmonized	harmonized	harmonizing	14260	14265		14267
+NEUTRALIZE	14269	neutralization				neutralize	neutralizes	neutralized	neutralized	neutralizing	14270			14273
+NEUTRAL	14275	neutrality		neutral							14276	14279		
+STABLE UNCHANGING	14284	stability		stable		stabilize	stabilizes	stabilized	stabilized	stabilizing	14285	14288		14292
+LULL MISLEAD	14294					lull	lulls	lulled	lulled	lulling				14295
+DOUR	14298	dourness		dour							14299	14302		
+GLOOM	14307	gloom		gloomy							14308	14313		
+SEVERE	14318	severity		severe							14319	14322		
+GLUM	14327	glumness		glum							14328	14333		
+IMAGE	14338	image	images								14339			
+SHRINE	14346	shrine	shrines								14347			
+SANCTUARY	14354	sanctuary	sanctuaries								14355			
+MONASTERY	14360	monastery	monasteries								14361			
+CONVENT	14365	convent	convents								14366			
+CATHEDRAL	14373	cathedral	cathedrals								14374			
+CHAPEL	14378	chapel	chapels								14379			
+SANCTUM	14386	sanctum	sanctums								14387			
+INFERNO	14394	inferno	infernos								14395			
+CONFLAGRATION	14399	conflagration	conflagrations								14400			
+FLARE	14405	flare	flares								14406			
+HEAT	14413	heat		hot		heat	heats	heated	heated	heating	14414	14419		14423
+SAND	14426	sand	sands								14427			
+PILLAR	14436	pillar	pillars								14437			
+COLUMN	14445	column	columns								14446			
+ARCH NOUN	14454	arch	arches								14455			
+GROTTO	14463	grotto	grottoes								14464			
+CAVERN	14471	cavern	caverns	cavernous							14472	14478		
+DEPTH	14481	depth	depths								14482			
+SHADE	14491	shade	shades	shady							14492	14499		
+VEIL	14503	veil	veils	veiled		veil	veils	veiled	veiled	veiling	14504	14510		14514
+RELIC	14517	relic	relics								14518			
+UMBRA	14525	umbra	umbras	umbral							14526	14532		
+PHANTOM	14537	phantom	phantoms								14538			
+MURK	14545	murk		murky							14546	14551		
+FAINT INTENSITY	14555			faint								14556		
+FAINT VERB	14561					faint	faints	fainted	fainted	fainting				14562
+SOMBER	14565			somber								14566		
+TENEBROUS	14571			tenebrous								14572		
+MOROSE	14575			morose								14576		
+LOVER	14581	lover	lovers								14582			
+BELOVED	14589			beloved								14590		
+ESCORT	14594	escort	escorts	escorted		escort	escorts	escorted	escorted	escorting	14595	14601		14603
+SUITOR	14605	suitor	suitors								14606			
+PUNGENT	14613	pungency		pungent							14614	14617		
+MUSTY	14622			musty								14623		
+INFECT	14628	infection		infected		infect	infects	infected	infected	infecting	14629	14632		14634
+LESION	14636	lesion	lesions								14637			
+AFFLICT	14645	affliction	afflictions	afflicted		afflict	afflicts	afflicted	afflicted	afflicting	14646	14650		14652
+ACHE	14654	ache	aches	aching		ache	aches	ached	ached	aching	14655	14661		14665
+EPIDEMIC	14668	epidemic	epidemics	epidemic							14669	14672		
+FIGHT	14675	fight	fights			fight	fights	fought	fought	fighting	14676			14682
+SCUFFLE	14685	scuffle	scuffles			scuffle	scuffles	scuffled	scuffled	scuffling	14686			14692
+YAWN	14695	yawn	yawns	yawning		yawn	yawns	yawned	yawned	yawning	14696	14702		14706
+ACTION	14709	action	actions								14710			
+ASSAULT	14719	assault	assaults	assaulted		assault	assaults	assaulted	assaulted	assaulting	14720	14728		14730
+CARNAL	14732	carnality		carnal							14733	14736		
+STRIFE	14741	strife		strifeful							14742	14747		
+COMBAT	14751	combat	combats			combat	combats	combated	combated	combating	14752			14758
+CITADEL	14760	citadel	citadels								14761			
+CITY	14765	city	cities								14766			
+TOWN	14773	town	towns								14774			
+VILLAGE	14781	village	villages								14782			
+MANOR	14788	manor	manors								14789			
+MANSION	14796	mansion	mansions								14797			
+PALACE	14804	palace	palaces								14805			
+COTTAGE	14811	cottage	cottages								14812			
+SHACK	14818	shack	shacks								14819			
+HUT	14826	hut	huts								14827			
+HOVEL	14834	hovel	hovels								14835			
+BASTION	14842	bastion	bastions								14843			
+FURNACE	14850	furnace	furnaces								14851			
+ANVIL	14858	anvil	anvils								14859			
+BRIDGE	14866	bridge	bridges			bridge	bridges	bridged	bridged	bridging	14867			14873
+SAFE	14876	safety		safe		save	saves	saved	saved	saving	14877	14882		14886
+GOAD	14889	goad	goads			goad	goads	goaded	goaded	goading	14890			14896
+MACHINE	14899	machine	machines								14900			
+FLAY	14907	flayer	flayers	flayed		flay	flays	flayed	flayed	flaying	14908	14914		14918
+OIL	14921	oil	oils	oily		oil	oils	oiled	oiled	oiling	14922	14929		14932
+SUICIDE	14935	suicide	suicides	suicidal							14936	14939		
+MARBLE BALL	14942	marble	marbles								14943			
+BAIT	14950	bait	baits			bait	baits	baited	baited	baiting	14951			14957
+LURE	14960	lure	lures			lure	lures	lured	lured	luring	14961			14967
+REWARD	14970	reward	rewards			reward	rewards	rewarded	rewarded	rewarding	14971			14978
+WARD	14980	ward	wards			ward	wards	warded	warded	warding	14981			14987
+PRICE	14990	price	prices			price	prices	priced	priced	pricing	14991			14997
+PRINCE	15000	prince	princes								15001			
+PRINCESS	15008	princess	princesses								15009			
+TEMPT	15015	temptation		tempted		tempt	tempts	tempted	tempted	tempting	15016	15019		15023
+SPURN	15026	spurn	spurns			spurn	spurns	spurned	spurned	spurning	15027			15032
+SCORN	15035	scorn	scorns			scorn	scorns	scorned	scorned	scorning	15036			15042
+CONTEMPT	15045	contempt		contemptible							15046	15051		
+AFFECTION	15054	affection									15055			
+COMPASSION	15058	compassion									15059			
+SACRIFICE	15062	sacrifice	sacrifices	sacrificial		sacrifice	sacrifices	sacrificed	sacrificed	sacrificing	15063	15067		15069
+CHARITY	15071	charity									15072			
+CHERISH	15076					cherish	cherishes	cherished	cherished	cherishing				15077
+TRAMPLE	15080			trampled		trample	tramples	trampled	trampled	trampling		15081		15085
+MALICE	15088	malice		malicious							15089	15094		
+HATRED	15097	hatred									15098			
+SPITE	15104	spite		spiteful		spite	spites	spited	spited	spiting	15105	15110		15113
+SHORE	15116	shore	shores								15117			
+BEACH	15125	beach	beaches			beach	beaches	beached	beached	beaching	15126			15133
+COAST	15136	coast	coasts	coastal							15137	15144		
+INSECT	15149	insect	insects								15150			
+BUG	15157	bug	bugs								15158			
+CRITTER	15165	critter	critters								15166			
+BRUTE	15173	brute	brutes	brutal		brutalize	brutalizes	brutalized	brutalized	brutalizing	15174	15180		15184
+PET	15186	pet	pets								15187			
+BARBARIAN	15194	barbarian	barbarians								15195			
+HARSH	15199	harshness		harsh							15200	15205		
+PRISTINE	15210			pristine								15211		
+FEROCITY	15216	ferocity		ferocious							15217	15220		
+BARBARITY	15223	barbarity		barbarous							15224	15227		
+FERAL	15230			feral								15231		
+FURY	15236	fury		furious							15237	15242		
+RUTHLESS	15245	ruthlessness		ruthless							15246	15249		
+GORE NOUN	15254	gore		gory							15255	15260		
+CHAMPION	15265	champion	champions								15266			
+VIRTUE	15273	virtue	virtues	virtuous							15274	15281		
+SCANDAL	15284	scandal	scandals	scandalous							15285	15292		
+APOGEE	15295	apogee	apogees								15296			
+SPIRE	15300	spire	spires								15301			
+SPIRAL	15309	spiral	spirals			spiral	spirals	spiraled	spiraled	spiraling	15310			15316
+CLIMAX	15319	climax	climaxes	climactic							15320	15325		
+CLIMATE	15328	climate	climates								15329			
+WEATHER	15336	weather									15337			
+CREST	15343	crest	crests	crested		crest	crests	crested	crested	cresting	15344	15350		15354
+CULMINATE	15357	culmination				culminate	culminates	culminated	culminated	culminating	15358			15361
+CUSP	15363	cusp	cusps								15364			
+MOST	15371			most								15372		
+PEAK	15377	peak	peaks			peak	peaks	peaked	peaked	peaking	15378			15385
+BLUNT	15388			blunt		blunt	blunts	blunted	blunted	blunting		15389		15393
+ROOF	15396	roof	roofs								15397			
+CEILING	15404	ceiling	ceilings								15405			
+FLOOR	15412	floor	floors								15413			
+SUMMIT	15420	summit	summits								15421			
+TIP	15428	tip	tips								15429			
+TOP	15436	top	tops								15437			
+BOTTOM	15444	bottom	bottoms								15445			
+SIDE	15452	side	sides								15453			
+ZENITH	15461	zenith	zeniths								15462			
+FLANK VERB	15469					flank	flanks	flanked	flanked	flanking				15470
+PASS MOUNTAIN	15473	pass	passes								15474			
+PASS VERB	15481					pass	passes	passed	passed	passing				15482
+PASSAGE	15485	passage	passages								15486			
+CORRIDOR	15492	corridor	corridors								15493			
+HALL	15498	hall	halls								15499			
+GALLERY	15507	gallery	galleries								15508			
+GALLEY	15512	galley	galleys								15513			
+ARENA	15520	arena	arenas								15521			
+ARMORY	15525	armory	armories								15526			
+ASSEMBLE	15530	assembly	assemblies			assemble	assembles	assembled	assembled	assembling	15531			15534
+MEET	15536	meeting	meetings			meet	meets	met	met	meeting	15537			15543
+THEATER	15546	theater	theaters								15547			
+ENTRANCE	15555	entrance	entrances								15556			
+EXIT	15562	exit	exits			exit	exits	exited	exited	exiting	15563			15569
+ENTRY	15571	entry	entries			enter	enters	entered	entered	entering	15572			15578
+VESTIBULE	15581	vestibule	vestibules								15582			
+FROST	15586	frost		frosty							15587	15592		
+FEVER	15596	fever	fevers	feverish							15597	15604		
+HUMID	15607	humidity		humid							15608	15610		
+HUMOR	15615	humor		humorous							15616	15621		
+COMEDY	15624	comedy		comedic							15625	15628		
+SIZZLE	15631			sizzling		sizzle	sizzles	sizzled	sizzled	sizzling		15632		15634
+SWELTER	15637			sweltering		swelter	swelters	sweltered	sweltered	sweltering		15638		15640
+WARM	15643	warmth		warm							15644	15649		
+TORRID	15654			torrid								15655		
+ACRID	15660			acrid								15661		
+DALE	15666	dale	dales								15667			
+DELL	15674	dell	dells								15675			
+GLADE	15682	glade	glades								15683			
+VALE	15690	vale	vales								15691			
+BASIN	15698	basin	basins								15699			
+BOWL	15706	bowl	bowls								15707			
+CAVITY	15714	cavity	cavities								15715			
+CRATER	15719	crater	craters	craterous							15720	15726		
+DEN	15729	den	dens								15730			
+DENT	15737	dent	dents	dented		dent	dents	dented	dented	denting	15738	15745		15749
+DEPRESS SAD	15752	depression		depressed		depress	depresses	depressed	depressed	depressing	15753	15756		15759
+DEPRESSION LOW	15762	depression	depressions								15763			
+DIMPLE	15767	dimple	dimples	dimpled		dimple	dimples	dimpled	dimpled	dimpling	15768	15775		15778
+DIP	15781	dip	dips	dipped		dip	dips	dipped	dipped	dipping	15782	15788		15792
+DISH	15795	dish	dishes								15796			
+EXCAVATE	15803	excavation	excavations	excavated		excavate	excavates	excavated	excavated	excavating	15804	15808		15810
+GROOVE	15812	groove	grooves	grooved		groove	grooves	grooved	grooved	grooving	15813	15820		15824
+GULF SEA	15827	gulf	gulfs								15828			
+GULF PIT	15835	gulf	gulfs								15836			
+GULF DISTANCE	15843	gulf	gulfs								15844			
+DISTANCE	15850	distance	distances	distant							15851	15856		
+NOTCH	15861	notch	notches	notched		notch	notches	notched	notched	notching	15862	15868		15872
+SAG	15875			sagging		sag	sags	sagged	sagged	sagging		15876		15880
+SCOOP	15883	scoop	scoops			scoop	scoops	scooped	scooped	scooping	15884			15890
+SOCKET	15893	socket	sockets	socketed		socket	sockets	socketed	socketed	socketing	15894	15901		15903
+TROUGH	15905	trough	troughs								15906			
+VALLEY	15914	valley	valleys								15915			
+FENCE	15922	fence	fences	fenced							15923	15930		
+BARRICADE	15935	barricade	barricades	barricaded		barricade	barricades	barricaded	barricaded	barricading	15936	15939		15941
+BLOCKADE	15943	blockade	blockades	blockaded		blockade	blockades	blockaded	blockaded	blockading	15944	15950		15952
+BOARD PLANK	15954	board	boards								15955			
+BOARD GET ON	15962					board	boards	boarded	boarded	boarding				15963
+PLANK	15966	plank	planks								15967			
+DEFEND	15974	defender	defenders	defended		defend	defends	defended	defended	defending	15975	15978		15980
+DEFENSE	15982	defense	defenses	defensive							15983	15989		
+DIKE	15992	dike	dikes								15993			
+PALISADE	16000	palisade	palisades								16001			
+POST	16005	post	posts								16006			
+RAMPART	16013	rampart	ramparts								16014			
+STAKE	16020	stake	stakes								16021			
+STOP	16028	stop	stops			stop	stops	stopped	stopped	stopping	16029			16035
+STOCKADE	16038	stockade	stockades								16039			
+ABYSS	16046	abyss	abysses	abyssal							16047	16053		
+CHASM	16056	chasm	chasms								16057			
+CREVICE	16065	crevice	crevices								16066			
+RIFT	16073	rift	rifts								16074			
+FISSURE	16081	fissure	fissures								16082			
+UNDER	16089				under								16090	
+ABYSMAL	16094			abysmal								16095		
+SUBMERGE	16098			submerged		submerge	submerges	submerged	submerged	submerging		16099		16101
+CYCLONE	16104	cyclone	cyclones								16105			
+TYPHOON	16112	typhoon	typhoons								16113			
+HURRICANE	16120	hurricane	hurricanes								16121			
+GALE	16125	gale	gales								16126			
+TORNADO	16133	tornado	tornados								16134			
+HAIL GREET	16138					hail	hails	hailed	hailed	hailing				16139
+HAIL ICE	16142	hail				hail	hails	hailed	hailed	hailing	16143			16148
+HALE	16151			hale								16152		
+ROBUST	16157	robustness		robust							16158	16161		
+HARDY	16166	hardiness		hardy							16167	16170		
+VIGOR	16174	vigor		vigorous							16175	16180		
+AIR	16183	air									16184			
+SPLASH	16190	splash	splashes			splash	splashes	splashed	splashed	splashing	16191			16197
+DABBLE	16200	dabbler	dabblers	dabbling		dabble	dabbles	dabbled	dabbled	dabbling	16201	16207		16211
+DOUSE	16214			doused		douse	douses	doused	doused	dousing		16215		16219
+DRENCH	16222			drenched		drench	drenches	drenched	drenched	drenching		16223		16226
+MOIST	16229	moistness		moist		moisten	moistens	moistened	moistened	moistening	16230	16235		16239
+PLUNGE	16242	plunge	plunges			plunge	plunges	plunged	plunged	plunging	16243			16249
+SHOWER	16252	shower	showers			shower	showers	showered	showered	showering	16253			16259
+SLOP	16262	slop		sloppy		slop	slops	slopped	slopped	slopping	16263	16268		16272
+SLOSH	16275					slosh	sloshes	sloshed	sloshed	sloshing				16276
+SOAK	16279			soaked		soak	soaks	soaked	soaked	soaking		16280		16283
+SPATTER	16286			spattered		spatter	spatters	spattered	spattered	spattering		16287		16290
+SPLATTER	16293			splattered		splatter	splatters	splattered	splattered	splattering		16294		16297
+SPRAY	16300	spray	sprays	sprayed		spray	sprays	sprayed	sprayed	spraying	16301	16308		16311
+SPREAD	16314			spread		spread	spreads	spread	spread	spreading		16315		16318
+SPRINKLE	16321					sprinkle	sprinkles	sprinkled	sprinkled	sprinkling				16322
+TWINKLE	16325	twinkle	twinkles	twinkling		twinkle	twinkles	twinkled	twinkled	twinkling	16326	16332		16336
+SQUIRT	16339					squirt	squirts	squirted	squirted	squirting				16340
+WAD	16343	wad	wads								16344			
+WADE	16351					wade	wades	waded	waded	wading				16352
+WET	16355			wet		wet	wets	wet	wet	wetting		16356		16360
+FADE	16363			faded		fade	fades	faded	faded	fading		16364		16367
+COLORLESS	16370			colorless								16371		
+BLANCH	16374					blanch	blanches	blanched	blanched	blanching				16375
+BLEACH	16378					bleach	bleaches	bleached	bleached	bleaching				16379
+BLENCH	16382					blench	blenches	blenched	blenched	blenching				16383
+FLINCH	16386					flinch	flinches	flinched	flinched	flinching				16387
+APPEAR	16390	appearance	appearances			appear	appears	appeared	appeared	appearing	16391			16395
+DISAPPEAR	16398	disappearance	disappearances			disappear	disappears	disappeared	disappeared	disappearing	16399			16403
+DISSOLVE	16405					dissolve	dissolves	dissolved	dissolved	dissolving				16406
+DULL	16409			dull		dull	dulls	dulled	dulled	dulling		16410		16414
+EVAPORATE	16417	evaporation		evaporated		evaporate	evaporates	evaporated	evaporated	evaporating	16418	16421		16423
+LUSTER	16425	luster	lusters	lustrous							16426	16432		
+TONE	16437	tone	tones			tone	tones	toned	toned	toning	16438			16446
+VANISH	16449	vanishment		vanished		vanish	vanishes	vanished	vanished	vanishing	16450	16453		16456
+WASH	16459			washed		wash	washes	washed	washed	washing		16460		16463
+ABATE	16466	abatement		abated		abate	abates	abated	abated	abating	16467	16470		16472
+DECLINE	16474	decline	declines	declining		decline	declines	declined	declined	declining	16475	16482		16484
+DETERIORATE	16487	deterioration		deteriorated		deteriorate	deteriorates	deteriorated	deteriorated	deteriorating	16488	16491		16493
+DIMINISH	16495	diminishment		diminished		diminish	diminishes	diminished	diminished	diminishing	16496	16499		16501
+DISPERSE	16503	dispersal		dispersed		disperse	disperses	dispersed	dispersed	dispersing	16504	16507		16510
+DROOP	16513	droopiness		droopy		droop	droops	drooped	drooped	drooping	16514	16517		16521
+DWINDLE	16524			dwindling		dwindle	dwindles	dwindled	dwindled	dwindling		16525		16529
+KINDLE	16532	kindling		kindled		kindle	kindles	kindled	kindled	kindling	16533	16538		16541
+STOKE	16544	stoker	stokers	stoked		stoke	stokes	stoked	stoked	stoking	16545	16551		16554
+POKE	16557	poker	pokers			poke	pokes	poked	poked	poking	16558			16564
+STIR	16567			stirred		stir	stirs	stirred	stirred	stirring		16568		16571
+FEED	16574	feed		fed		feed	feeds	fed	fed	feeding	16575	16580		16583
+FAIL	16586	failure	failures	failed		fail	fails	failed	failed	failing	16587	16594		16598
+LANGUISH	16601			languishing		languish	languishes	languished	languished	languishing		16602		16604
+LESSEN	16607			lessened		lessen	lessens	lessened	lessened	lessening		16608		16611
+LESSON	16614	lesson	lessons								16615			
+TEACH	16623	teacher	teachers			teach	teaches	taught	taught	teaching	16624			16630
+MASTERY	16633	mastery									16634			
+PERISH	16638	perishment				perish	perishes	perished	perished	perishing	16639			16642
+SHRIVEL	16645			shriveled		shrivel	shrivels	shriveled	shriveled	shriveling		16646		16649
+SINK	16652			sunken		sink	sinks	sank	sunk	sinking		16653		16657
+TAPER	16660			tapered		taper	tapers	tapered	tapered	tapering		16661		16664
+THIN	16667			thin		thin	thins	thinned	thinned	thinning		16668		16672
+TIRE	16675	tiredness		tired		tire	tires	tired	tired	tiring	16676	16679		16682
+WANE	16685	wane	wanes	waning		wane	wanes	waned	waned	waning	16686	16691		16695
+WEAK	16698	weakness	weaknesses	weak		weaken	weakens	weakened	weakened	weakening	16699	16705		16709
+WILT	16712	wilt	wilts	wilted		wilt	wilts	wilted	wilted	wilting	16713	16720		16722
+WITHER	16725			withered		wither	withers	withered	withered	withering		16726		16729
+HONOR	16732	honor		honorable		honor	honors	honored	honored	honoring	16733	16738		16740
+ADORE	16743	adoration		adorable		adore	adores	adored	adored	adoring	16744	16747		16749
+ADULATE	16752	adulation									16753			
+CELEBRATE	16757	celebration	celebrations	celebrated		celebrate	celebrates	celebrated	celebrated	celebrating	16758	16762		16764
+CONFIDENT	16766	confidence		confident							16767	16770		
+DEFERENCE	16773	deference		deferent							16774	16777		
+DEITY	16780	deity	deities								16781			
+DISTINCT	16785	distinction	distinctions	distinct		distinguish	distinguishes	distinguished	distinguished	distinguishing	16786	16790		16794
+ELEVATE	16796	elevation		elevated		elevate	elevates	elevated	elevated	elevating	16797	16800		16802
+ESTEEM	16804	esteem		esteemed		esteem	esteems	esteemed	esteemed	esteeming	16805	16810		16812
+EXALT	16815	exaltation		exalted		exalt	exalts	exalted	exalted	exalting	16816	16819		16821
+FAME	16823	fame		famous							16824	16829		
+FEALTY	16834	fealty	fealties								16835			
+HOMAGE	16842	homage	homages								16843			
+MORTAL	16850	mortal	mortals	mortal							16851	16857		
+IMMORTAL	16862	immortal	immortals	immortal							16863	16866		
+LAUD	16869			lauded		laud	lauds	lauded	lauded	lauding		16870		16873
+OBEISANCE	16876	obeisance		obeisant							16877	16880		
+PRAISE	16883	praise	praises	praised		praise	praises	praised	praised	praising	16884	16892		16895
+PRESTIGE	16898	prestige		prestigious							16899	16904		
+RENOWN	16907	renown		renowned							16908	16913		
+REPUTATION	16918	reputation	reputations	reputed		repute	reputes	reputed	reputed	reputing	16919	16922		16924
+TRIBUTE	16926	tribute	tributes								16927			
+WORSHIP	16935	worship		worshipful		worship	worships	worshipped	worshipped	worshipping	16936	16941		16943
+CHASTITY	16946	chastity		chaste							16947	16950		
+COURAGE	16955	courage		courageous							16956	16961		
+DECENT	16964	decency		decent							16965	16968		
+GOOD	16973	good		good							16974	16979		
+INNOCENT	16984	innocence		innocent							16985	16988		
+MODEST	16991	modesty		modest							16992	16995		
+PRINCIPLE	17000	principle	principles								17001			
+PURE	17006	purity		pure		purify	purifies	purified	purified	purifying	17007	17010		17014
+RIGHTEOUSNESS	17016	righteousness									17017			
+TRUTH	17021	truth	truths	true							17022	17029		
+TRUTHFUL	17034			truthful								17035		
+VIRGIN	17040	virgin	virgins	virginal							17041	17047		
+VIRGINITY	17050	virginity									17051			
+HOLD	17055	hold	holds	held		hold	holds	held	held	holding	17056	17062		17065
+SCALD	17068			scalded		scald	scalds	scalded	scalded	scalding		17069		17072
+SCALE VERB	17075					scale	scales	scaled	scaled	scaling				17076
+SCALE SKIN	17079	scale	scales	scaly							17080	17087		
+CLAN	17092	clan	clans								17093			
+LABYRINTH	17100	labyrinth	labyrinths	labyrinthine							17101	17104		
+MAZE	17107	maze	mazes								17108			
+WEB	17115	web	webs			web	webs	webbed	webbed	webbing	17116			17123
+CROWD	17126	crowd	crowds	crowded		crowd	crowds	crowded	crowded	crowding	17127	17133		17136
+FAMILY	17139	family	families	familial							17140	17143		
+KIN	17146	kin									17147			
+MOB	17153	mob	mobs			mob	mobs	mobbed	mobbed	mobbing	17154			17160
+ORGAN	17163	organ	organs								17164			
+ORGANIZE	17171	organization	organizations	organized		organize	organizes	organized	organized	organizing	17172	17176		17178
+MESH	17180	mesh	meshes								17181			
+TANGLE	17189	tangle	tangles	tangled		tangle	tangles	tangled	tangled	tangling	17190	17197		17200
+ENTANGLE	17203	entanglement		entangled		entangle	entangles	entangled	entangled	entangling	17204	17207		17209
+PUZZLE	17211	puzzle	puzzles	puzzling		puzzle	puzzles	puzzled	puzzled	puzzling	17212	17218		17222
+PERPLEX	17225			perplexing		perplex	perplexes	perplexed	perplexed	perplexing		17226		17228
+QUANDARY	17231	quandary	quandaries								17232			
+COMBINE	17236	combination	combinations	combined		combine	combines	combined	combined	combining	17237	17240		17243
+FLICKER	17246	flicker	flickers	flickering		flicker	flickers	flickered	flickered	flickering	17247	17253		17255
+BRAND	17258	brand	brands	branded		brand	brands	branded	branded	branding	17259	17266		17270
+SINGE	17273			singed		singe	singes	singed	singed	singing		17274		17277
+SEAR	17280			searing		sear	sears	seared	seared	searing		17281		17284
+SCORCH	17287			scorching		scorch	scorches	scorched	scorched	scorching		17288		17292
+ROAST	17295			roasted		roast	roasts	roasted	roasted	roasting		17296		17299
+PARCH	17302			parched		parch	parches	parched	parched	parching		17303		17306
+IGNITE	17309	ignition		ignited		ignite	ignites	ignited	ignited	igniting	17310	17313		17315
+INCINERATE	17317	incineration		incinerated		incinerate	incinerates	incinerated	incinerated	incinerating	17318	17321		17323
+GLOW	17325	glow	glows	glowing		glow	glows	glowed	glowed	glowing	17326	17332		17336
+CREMATE	17339	cremation	cremations	cremated		cremate	cremates	cremated	cremated	cremating	17340	17344		17346
+FACTION	17348	faction	factions	factional							17349	17355		
+CREW	17358	crew	crews	crewed		crew	crews	crewed	crewed	crewing	17359	17365		17368
+VESSEL	17371	vessel	vessels								17372			
+LEAGUE GROUP	17379	league	leagues								17380			
+COOPERATE	17387	cooperation		cooperative		cooperate	cooperates	cooperated	cooperated	cooperating	17388	17391		17393
+GROUP	17395	group	groups			group	groups	grouped	grouped	grouping	17396			17402
+GANG	17405	gang	gangs								17406			
+FELLOWSHIP	17413	fellowship	fellowships								17414			
+PARTNER	17419	partner	partners			partner	partners	partnered	partnered	partnering	17420			17426
+RIDDLE	17429	riddle	riddles			riddle	riddles	riddled	riddled	riddling	17430			17437
+ROUT	17440	rout	routs	routed		rout	routs	routed	routed	routing	17441	17447		17450
+SCRAPE	17453	scrape	scrapes	scraped		scrape	scrapes	scraped	scraped	scraping	17454	17460		17463
+SCRAP	17466	scrap	scraps								17467			
+SCOUR	17475			scoured		scour	scours	scoured	scoured	scouring		17476		17479
+SCRUB	17482			scrubbed		scrub	scrubs	scrubbed	scrubbed	scrubbing		17483		17486
+SHAKE	17489			shaken		shake	shakes	shook	shaken	shaking		17490		17494
+SOAP	17497	soap	soaps	soapy							17498	17504		
+SPONGE	17509	sponge	sponges	spongy							17510	17516		
+SWEEP	17521					sweep	sweeps	swept	swept	sweeping				17522
+WHISKER	17525	whisker	whiskers	whiskered							17526	17533		
+FASTEN	17538					fasten	fastens	fastened	fastened	fastening				17539
+WINNOW	17542	winnower	winnowers			winnow	winnows	winnowed	winnowed	winnowing	17543			17546
+WIPE	17549					wipe	wipes	wiped	wiped	wiping				17550
+CLENCH	17553					clench	clenches	clenched	clenched	clenching				17554
+CLINCH	17557	clinch	clinches			clinch	clinches	clinched	clinched	clinching	17558			17564
+CLOUT	17567	clout	clouts			clout	clouts	clouted	clouted	clouting	17568			17574
+CLUTCH	17577	clutch	clutches			clutch	clutches	clutched	clutched	clutching	17578			17585
+DOMINATE	17588	domination		dominant		dominate	dominates	dominated	dominated	dominating	17589	17592		17594
+DOMINION	17596	dominion	dominions								17597			
+GRASP	17602	grasp	grasps	grasping		grasp	grasps	grasped	grasped	grasping	17603	17610		17614
+INFLUENCE	17617	influence	influences	influential		influence	influences	influenced	influenced	influencing	17618	17623		17625
+OWN	17627	owner	owners			own	owns	owned	owned	owning	17628			17634
+OWNERSHIP	17637	ownership									17638			
+TENACITY	17642	tenacity		tenacious							17643	17646		
+BIND	17649					bind	binds	bound	bound	binding				17650
+CARRY	17653					carry	carries	carried	carried	carrying				17654
+CATCH	17657	catch	catches			catch	catches	caught	caught	catching	17658			17664
+CONFINE	17667	confinement		confining		confine	confines	confined	confined	confining	17668	17671		17673
+CONTAIN	17676	container	containers	contained		contain	contains	contained	contained	containing	17677	17680		17683
+CRADLE	17686	cradle	cradles	cradled		cradle	cradles	cradled	cradled	cradling	17687	17694		17696
+EMBRACE	17699	embrace	embraces	embraced		embrace	embraces	embraced	embraced	embracing	17700	17706		17710
+POOL	17713	pool	pools								17714			
+SOCIETY	17722	society	societies								17723			
+CIRCLE	17728	circle	circles	circular		circle	circles	circled	circled	circling	17729	17735		17737
+SQUARE	17740	square	squares	square							17741	17747		
+TRIANGLE	17752	triangle	triangles	triangular							17753	17756		
+CONNECT	17759	connection	connections	connected		connect	connects	connected	connected	connecting	17760	17763		17765
+MERGE	17767			merged		merge	merges	merged	merged	merging		17768		17772
+CONFUSE	17775	confusion		confusing		confuse	confuses	confused	confused	confusing	17776	17779		17781
+COMPLEX	17784	complexity		complex							17785	17788		
+MEANDER	17792			meandering		meander	meanders	meandered	meandered	meandering		17793		17795
+MUDDLE	17797			muddled		muddle	muddles	muddled	muddled	muddling		17798		17801
+BEWILDER	17804	bewilderment		bewildering		bewilder	bewilders	bewildered	bewildered	bewildering	17805	17808		17810
+MORASS	17812	morass	morasses								17813			
+PROBLEM	17819	problem	problems	problematic							17820	17826		
+INTRICATE	17829	intricacy	intricacies	intricate							17830	17835		
+FLUSH	17838					flush	flushes	flushed	flushed	flushing				17839
+MOP	17842	mop	mops			mop	mops	mopped	mopped	mopping	17843			17849
+POLISH	17852	polish		polished		polish	polishes	polished	polished	polishing	17853	17858		17861
+PURGE	17864	purge	purges	purged		purge	purges	purged	purged	purging	17865	17871		17874
+RASP	17877	rasp	rasps			rasp	rasps	rasped	rasped	rasping	17878			17885
+RINSE	17888					rinse	rinses	rinsed	rinsed	rinsing				17889
+BAND OBJECT	17892	band	bands	banded							17893	17900		
+BAND GROUP	17905	band	bands								17906			
+TALL	17913			tall								17914		
+SHORT	17919			short								17920		
+BULBOUS	17925			bulbous								17926		
+BULB	17931	bulb	bulbs								17932			
+ALLY	17939	ally	allies	allied		ally	allies	allied	allied	allying	17940	17946		17950
+ALLIANCE	17953	alliance	alliances								17954			
+ALLEGIANCE	17959	allegiance	allegiances								17960			
+COALITION	17965	coalition	coalitions								17966			
+COAL	17970	coal									17971			
+ENJOY	17977	enjoyment		enjoyable		enjoy	enjoys	enjoyed	enjoyed	enjoying	17978	17981		17983
+FONDLE	17986			fondled		fondle	fondles	fondled	fondled	fondling		17987		17990
+HANDLE OBJECT	17993	handle	handles								17994			
+HANDLE VERB	18002					handle	handles	handled	handled	handling				18003
+IMPRISON	18006	imprisonment		imprisoned		imprison	imprisons	imprisoned	imprisoned	imprisoning	18007	18010		18012
+NOURISH	18014	nourishment		nourishing		nourish	nourishes	nourished	nourished	nourishing	18015	18018		18020
+SQUEEZE	18023			squeezing		squeeze	squeezes	squeezed	squeezed	squeezing		18024		18027
+TRAMMEL	18030	trammel	trammels			trammel	trammels	trammeled	trammeled	trammeling	18031			18037
+VICE	18040	vice									18041			
+VISE	18047	vise	vises			vise	vises	vised	vised	vising	18048			18055
+DEFECT FAULT	18058	defect	defects	defective							18059	18066		
+PERFECT	18069	perfection		perfect		perfect	perfects	perfected	perfected	perfecting	18070	18073		18077
+GEM	18079	gem	gems								18080			
+JEWEL	18087	jewel	jewels	bejeweled		bejewel	bejewels	bejeweled	bejeweled	bejeweling	18088	18095		18097
+WIELD	18099					wield	wields	wielded	wielded	wielding				18100
+WRING	18102					wring	wrings	wrung	wrung	wringing				18103
+CONJUNCTION	18106	conjunction	conjunctions								18107			
+BLOT	18111	blot	blots	blotted		blot	blots	blotted	blotted	blotting	18112	18118		18120
+BLOW	18123			blowing		blow	blows	blew	blown	blowing		18124		18128
+BRUSH	18131	brush	brushes	brushed		brush	brushes	brushed	brushed	brushing	18132	18138		18141
+CLARIFY	18144	clarity				clarify	clarifies	clarified	clarified	clarifying	18145			18148
+CLEANSE	18150					cleanse	cleanses	cleansed	cleansed	cleansing				18151
+DREDGE	18154					dredge	dredges	dredged	dredged	dredging				18155
+ERASE	18158	erasure		erased		erase	erases	erased	erased	erasing	18159	18162		18165
+MORSEL	18168	morsel	morsels								18169			
+MONGREL	18177	mongrel	mongrels								18178			
+TENDER	18185	tenderness		tender							18186	18189		
+URGE	18194	urge	urges			urge	urges	urged	urged	urging	18195			18202
+MECHANISM	18205	mechanism	mechanisms	mechanical							18206	18210		
+SMEAR	18213	smear	smears	smeared		smear	smears	smeared	smeared	smearing	18214	18220		18223
+TATTOO	18226	tattoo	tattoos	tattooed		tattoo	tattoos	tattooed	tattooed	tattooing	18227	18234		18237
+WEATHER VERB	18240	weathering		weathered		weather	weathers	weathered	weathered	weathering	18241	18244		18247
+CRUX	18250	crux	cruxes								18251			
+PEEK	18258	peek	peeks			peek	peeks	peeked	peeked	peeking	18259			18265
+SNEAK	18268					sneak	sneaks	sneaked	sneaked	sneaking				18269
+ATTIC	18272	attic	attics								18273			
+BASEMENT	18280	basement	basements								18281			
+DEARTH	18288	dearth									18289			
+APEX	18294	apex	apexes								18295			
+NADIR	18301	nadir	nadirs								18302			
+TUNNEL	18309	tunnel	tunnels			tunnel	tunnels	tunneled	tunneled	tunneling	18310			18316
+ENTRANCE VERB	18319			entrancing		entrance	entrances	entranced	entranced	entrancing		18320		18322
+DELIGHT	18325	delight	delights	delightful		delight	delights	delighted	delighted	delighting	18326	18334		18336
+JOY	18338	joy	joys	joyous							18339	18347		
+FRIGID	18352	frigidity		frigid							18353	18356		
+ANKLE	18361	ankle	ankles								18362			
+ELBOW	18370	elbow	elbows								18371			
+PASSION	18379	passion	passions	passionate							18380	18388		
+ARDENT	18392			ardent								18393		
+STREAM	18398	stream	streams								18399			
+BOWEL GUT	18406	bowel	bowels								18407			
+BOWEL INTERIOR	18415	bowel	bowels								18416			
+DRILL BORE	18424					drill	drills	drilled	drilled	drilling				18425
+DRILL ROUTINE	18428	drill	drills			drill	drills	drilled	drilled	drilling	18429			18435
+BORE DRILL	18438					bore	bores	bored	bored	boring				18439
+BOREDOM	18442	boredom		boring		bore	bores	bored	bored	boring	18443	18448		18452
+FLECK	18455	fleck	flecks	flecked							18456	18463		
+SPOT	18467	spot	spots	spotted							18468	18475		
+DOT	18480	dot	dots								18481			
+CREATE	18489	creation	creations	creative		create	creates	created	created	creating	18490	18494		18496
+POEM	18498	poem	poems								18499			
+POETRY	18506	poetry		poetic							18507	18510		
+POET	18513	poet	poets								18514			
+SCRIBE	18521	scribe	scribes			scribe	scribes	scribed	scribed	scribing	18522			18528
+MONK	18531	monk	monks								18532			
+HERMIT	18539	hermit	hermits	hermitic							18540	18546		
+RECLUSE	18549	recluse	recluses	reclusive							18550	18556		
+NAME	18559	name	names	named		name	names	named	named	naming	18560	18566		18569
+LANGUAGE	18572	language	languages								18573			
+PHRASE	18580	phrase	phrases			phrase	phrases	phrased	phrased	phrasing	18581			18588
+RHYME	18591	rhyme	rhymes	rhyming		rhyme	rhymes	rhymed	rhymed	rhyming	18592	18600		18604
+RHYTHM	18607	rhythm	rhythms	rhythmic							18608	18614		
+VERSE	18619	verse	verses								18620			
+DRUM VERB	18629					drum	drums	drummed	drummed	drumming				18630
+CREATURE	18633	creature	creatures								18634			
+SNAIL	18641	snail	snails								18642			
+VINE	18649	vine	vines								18650			
+SQUASH	18658			squashed		squash	squashes	squashed	squashed	squashing		18659		18662
+NEVER	18665				never								18666	
+DWELL	18670	dweller	dwellers			dwell	dwells	dwelled	dwelled	dwelling	18671			18677
+HABIT	18680	habit	habits	habitual							18681	18688		
+CHEW	18691					chew	chews	chewed	chewed	chewing				18692
+SWALLOW	18695	swallow	swallows			swallow	swallows	swallowed	swallowed	swallowing	18696			18702
+DISEMBOWEL	18705	disemboweler	disembowelers	disemboweled		disembowel	disembowels	disemboweled	disemboweled	disemboweling	18706	18709		18711
+EVISCERATE	18713	eviscerator	eviscerators	eviscerated		eviscerate	eviscerates	eviscerated	eviscerated	eviscerating	18714	18717		18719
+RAPID	18721	rapidity		rapid							18722	18725		
+MEDICINE	18730	medicine									18731			
+HEAL	18735	healer	healers	healing		heal	heals	healed	healed	healing	18736	18742		18745
+SELL	18748					sell	sells	sold	sold	selling				18749
+MARKET	18752	market	markets								18753			
+SLOW	18759			slow		slow	slows	slowed	slowed	slowing		18760		18764
+MIRE	18767	mire	mires	mired		mire	mires	mired	mired	miring	18768	18774		18777
+ADMIRE	18780	admirer	admirers	admired		admire	admires	admired	admired	admiring	18781	18784		18787
+DIRGE	18790	dirge	dirges								18791			
+LAMENT	18798	lamentation		lamented		lament	laments	lamented	lamented	lamenting	18799	18802		18804
+FUNERAL	18806	funeral	funerals								18807			
+QUEST	18811	quest	quests			quest	quests	quested	quested	questing	18812			18818
+ADVENTURE	18821	adventure	adventures	adventurous		adventure	adventures	adventured	adventured	adventuring	18822	18826		18828
+MOURN	18830			mournful		mourn	mourns	mourned	mourned	mourning		18831		18835
+MORNING	18838	morning	mornings								18839			
+BULWARK	18847	bulwark	bulwarks								18848			
+COSMOS	18855	cosmos									18856			
+ANGUISH	18861	anguish		anguished		anguish	anguishes	anguished	anguished	anguishing	18862	18867		18870
+TAUT	18873			taut								18874		
+DEIFY	18879	deification		deified		deify	deifies	deified	deified	deifying	18880	18883		18885
+INFAMY	18887	infamy		infamous							18888	18891		
+MORTALITY	18894	mortality									18895			
+IMMORTALITY	18899	immortality									18900			
+MORTIFY	18904	mortification		mortified		mortify	mortifies	mortified	mortified	mortifying	18905	18908		18910
+OBEY	18912					obey	obeys	obeyed	obeyed	obeying				18913
+WORSHIPPER	18916	worshipper	worshippers								18917			
+RIDDLE HOLES	18921			riddled		riddle	riddles	riddled	riddled	riddling		18922		18925
+DWELLING	18928	dwelling	dwellings								18929			
+DISEMBOWELMENT	18936	disembowelment									18937			
+EVISCERATION	18941	evisceration									18942			
+HEALING	18946	healing									18947			
+ADMIRATION	18951	admiration									18952			
+CONFLICT	18956	conflict	conflicts								18957			
+ATTACK	18964	attack	attacks			attack	attacks	attacked	attacked	attacking	18965			18971
+ONSLAUGHT	18973	onslaught	onslaughts								18974			
+TREE	18981	tree	trees								18982			
+AMBER	18989	amber	ambers	amber							18990	18997		
+AMETHYST	19002	amethyst	amethysts	amethyst							19003	19007		
+AQUA	19010			aqua								19011		
+AQUAMARINE	19016	aquamarine	aquamarines	aquamarine							19017	19021		
+GRAY	19024	grayness	graynesses	gray							19025	19026		
+AUBURN	19031			auburn								19032		
+AZURE	19037			azure								19038		
+BEIGE	19043			beige								19044		
+BRASS	19049	brass		brass							19050	19054		
+BROWN	19059			brown								19060		
+BUFF	19065			buff								19066		
+SIENNA	19071			sienna								19072		
+UMBER	19075			umber								19076		
+CARDINAL_COLOR	19081			cardinal								19082		
+CARMINE	19085			carmine								19086		
+CERULEAN	19091			cerulean								19092		
+CHARCOAL	19095	charcoal		charcoal							19096	19101		
+CHARTREUSE	19106			chartreuse								19107		
+CHESTNUT	19110	chestnut	chestnuts	chestnut							19111	19116		
+CHOCOLATE	19120	chocolate	chocolates	chocolate							19121	19124		
+CINNAMON	19127	cinnamon		cinnamon							19128	19131		
+COBALT	19134	cobalt		cobalt							19135	19139		
+INDIGO	19144			indigo								19145		
+OLIVE	19149	olive	olives	olive							19150	19156		
+PINK	19161			pink								19162		
+SCARLET	19167			scarlet								19168		
+TAN	19173			tan								19174		
+ECRU	19179			ecru								19180		
+EMERALD	19185	emerald	emeralds	emerald							19186	19192		
+FLAX	19197	flax		flaxen							19198	19203		
+FUCHSIA	19208			fuchsia								19209		
+GOLDENROD	19214			goldenrod								19215		
+HELIOTROPE	19218			heliotrope								19219		
+LAVENDER	19222			lavender								19223		
+BLUSH	19226	blush	blushes			blush	blushes	blushed	blushed	blushing	19227			19233
+LEMON	19236	lemon	lemons								19237			
+LILAC	19244	lilac	lilacs								19245			
+LIME	19252	lime	limes								19253			
+MAHOGANY	19260			mahogany								19261		
+MAROON_COLOR	19264			maroon								19265		
+MAUVE	19270			mauve								19271		
+TAUPE	19276			taupe								19277		
+MINT	19282			mint								19283		
+MOSS	19288	moss	mosses								19289			
+OCHRE	19296			ochre								19297		
+ORANGE	19302	orange	oranges								19303			
+PERIWINKLE	19310	periwinkle	periwinkles								19311			
+PLUM	19315	plum	plums								19316			
+PUCE	19323			puce								19324		
+PUMPKIN	19329	pumpkin	pumpkins								19330			
+RUSSET	19337			russet								19338		
+SAFFRON	19343	saffron		saffron							19344	19349		
+SEPIA	19354			sepia								19355		
+TEAL	19358			teal								19359		
+TURQUOISE	19364	turquoise	turquoises	turquoise							19365	19368		
+VERMILION	19371			vermilion								19372		
+PATH	19375	path	paths								19376			
+THREAT	19383	threat	threats			threaten	threatens	threatened	threatened	threatening	19384			19390
+WARNING	19392	warning	warnings			warn	warns	warned	warned	warning	19393			19399
+FATE	19402	fate	fates	fated							19403	19409		
+DESTINY	19414	destiny	destinies	destined							19415	19418		
+HORROR	19423	horror	horrors								19424			
+LITTLE	19431			little								19432		
+EARLY	19437			early								19438		
+LATE	19443			late								19444		
+LIFE	19449	life	lives	living		live	lives	lived	lived	living	19450	19456		19460
+CHEESE	19462	cheese	cheeses								19463			
+FIGURE_OBJECT	19470	figure	figures								19471			
+HOPE	19478	hope	hopes	hopeful		hope	hopes	hoped	hoped	hoping	19479	19485		19489
+BODY	19491	body	bodies								19492			
+WALK	19499	walk	walks			walk	walks	walked	walked	walking	19500			19506
+HOUR	19509	hour	hours								19510			
+SIT	19517					sit	sits	sat	sat	sitting				19518
+MOMENT	19520	moment	moments								19521			
+BEAUTY	19528	beauty		beautiful							19529	19534		
+JUDGE	19537	judge	judges			judge	judges	judged	judged	judging	19538			19544
+WISH	19547	wish	wishes			wish	wishes	wished	wished	wishing	19548			19554
+RESPECT	19556	respect		respectful		respect	respects	respected	respected	respecting	19557	19562		19564
+MARK	19566	mark	marks			mark	marks	marked	marked	marking	19567			19572
+HEAVY	19575	heaviness		heavy							19576	19579		
+TRIAL	19584	trial	trials								19585			
+PRACTICE	19592	practice				practice	practices	practiced	practiced	practicing	19593			19598
+END	19601	end	ends			end	ends	ended	ended	ending	19602			19609
+START	19612	start	starts			start	starts	started	started	starting	19613			19616
+BEGIN	19618	beginning	beginnings			begin	begins	began	begun	beginning	19619			19622
+BIRTH	19625	birth	births	born		bear	bears	bore	born	bearing	19626	19633		19637
+LEARN	19639	learning		learned		learn	learns	learned	learned	learning	19640	19644		19648
+MISCHIEF	19651	mischief		mischievous							19652	19657		
+WISDOM	19660	wisdom		wise							19661	19666		
+KNOW	19671	knower	knowers	knowing		know	knows	knew	known	knowing	19672	19675		19679
+KNOWLEDGE	19682	knowledge									19683			
+CRACK	19689	crack	cracks	cracked		crack	cracks	cracked	cracked	cracking	19690	19696		19700
+SHATTER	19703			shattered		shatter	shatters	shattered	shattered	shattering		19704		19707
+LEAP	19710	leap	leaps			leap	leaps	leaped	leaped	leaping	19711			19716
+JUMP	19719	jump	jumps			jump	jumps	jumped	jumped	jumping	19720			19725
+DIVE	19728	dive	dives			dive	dives	dove	dived	diving	19729			19734
+VAULT VERB	19737					vault	vaults	vaulted	vaulted	vaulting				19738
+VAULT PLACE	19741	vault	vaults								19742			
+TREASURY	19749	treasury	treasuries								19750			
+BETRAY	19754	betrayal	betrayals			betray	betrays	betrayed	betrayed	betraying	19755			19758
+TREASON	19760	treason									19761			
+REASON	19767	reason	reasons			reason	reasons	reasoned	reasoned	reasoning	19768			19773
+SQUAT	19775			squat		squat	squats	squatted	squatted	squatting		19776		19780
+FESTIVAL	19782	festival	festivals	festive							19783	19786		
+COMPANY	19790	company	companies								19791			

@@ -234,9 +234,10 @@
                         item = item.substr(0, captive_at);
                     }
                 }
-                auto target = translate_dfhack_named_artifact(item);
+                auto target = translate_known_book_title(item, true);
+                if (!target) target = translate_dfhack_named_artifact(item);
                 if (!target) target = translate_fortress_item_caption(item);
-                if (!target) target = translate_legends_book(item);
+                if (!target) target = translate_legends_book(item, 0, -1, -1, true);
                 if (target && captive) *target += " [" + *captive + "]";
                 emit(x, y, text, target, list_right);
             }

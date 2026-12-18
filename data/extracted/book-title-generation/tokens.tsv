@@ -1,0 +1,8 @@
+order	token	find_va	replace_va	source	fallback	table
+1	[NAME]	0x140efea09	0x140efea33	same subject	[NOUN] if no primary reference	subject-index.tsv
+2	[NO_ART_NAME]	0x140efeb5d	0x140efeb87	same subject, usually with article filter	[NOUN] if no primary reference	subject-index.tsv
+3	[ANY_PRONOUN]	0x140efecaf	0x140efedbc	one of seven		factors.tsv
+4	[ANY_AGE]	0x140efef1b	0x140eff00a	one era record	the Age (empty vector) / Unknown Age (empty base)	ages/base-names.tsv
+5	[ADJ]	0x140eff09b	0x140eff1ac	WORD +0x60, up to 100 draws	large	word-forms.tsv
+6	[NOUN]	0x140eff241	0x140eff384	WORD +0x20 / +0x40, up to 100 draws	rock	word-forms.tsv
+7	[PHRASE]	0x140eff48b	0x140effaa7	prefix? subject verb suffix?		phrases.tsv

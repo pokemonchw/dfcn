@@ -1,0 +1,94 @@
+id	token	branch_va	material_allowed	noun_source	base_if_no_subtype	name	no_art_name	base_literal_refs
+0	BAR	0x140a9fa09	1	type	bars	the Bars	Bars	0x140a9fa7a
+1	SMALLGEM	0x140a9fb9e	1	type	cut gems	the Cut Gems	Cut Gems	0x140a9fc78|0x140a9fcdb
+2	BLOCKS	0x140a9fd85	1	type	blocks	the Blocks	Blocks	0x140a9fe18|0x140a9fe2f
+3	ROUGH	0x140a9f6d1	1	type	rough gems	the Rough Gems	Rough Gems	0x140a9f6dd|0x140a9f74a|0x140a9f768
+4	BOULDER	0x140a9f932	1	type	boulders	the Boulders	Boulders	0x140a9f99d
+5	WOOD	0x140a9f5a5	1	type	logs	the Logs	Logs	0x140a9f626
+6	DOOR	0x140a9fe40	1	type	door	the Door	Door	0x140a9fedd
+7	FLOODGATE	0x140a9fef6	1	type	floodgate	the Floodgate	Floodgate	0x140a9ff5a
+8	BED	0x140aa2ce2	1	type	bed	the Bed	Bed	0x140aa2d46
+9	CHAIR	0x140aa1241	1	type	throne	the Throne	Throne	0x140aa12cb
+10	CHAIN	0x140aa088b	1	type	chain	the Chain	Chain	0x140aa0994
+11	FLASK	0x140aa09b4	1	type	flask	the Flask	Flask	0x140aa0af9
+12	GOBLET	0x140aa0ef6	1	type	goblet	the Goblet	Goblet	0x140aa0fbb
+13	INSTRUMENT	0x140aa0b1c	1	subtype_or_fallback	musical instrument	the Musical Instrument	Musical Instrument	0x140aa0bb9
+14	TOY	0x140aa0e29	1	subtype_or_fallback	toy	the Toy	Toy	0x140aa0ebd
+15	WINDOW	0x140aa0fc7	1	type	window	the Window	Window	0x140aa102b
+16	CAGE	0x140aa1037	1	type	cage	the Cage	Cage	0x140aa10da
+17	BARREL	0x140aa10f1	1	type	barrel	the Barrel	Barrel	0x140aa1155
+18	BUCKET	0x140aa1161	1	type	bucket	the Bucket	Bucket	0x140aa11c5
+19	ANIMALTRAP	0x140aa11d1	1	type	animal trap	the Animal Trap	Animal Trap	0x140aa1235
+20	TABLE	0x140aa0046	1	type	table	the Table	Table	0x140aa00aa
+21	COFFIN	0x140aa0787	1	type	coffin	the Coffin	Coffin	0x140aa085b|0x140aa0877
+22	STATUE	0x140aa2ea2	1	type	statue	the Statue	Statue	0x140aa2f06
+23	CORPSE	0x140aa31c2	0	type	corpse	the Corpse	Corpse	0x140aa31e9
+24	WEAPON	0x140aa3d44	1	subtype_or_fallback	weapon	the Weapon	Weapon	0x140aa3dc2
+25	ARMOR	0x140aa3e7d	1	subtype_or_fallback	armor	the Armor	Armor	0x140aa3f36
+26	SHOES	0x140aa431b	1	subtype_or_fallback	footwear	the Footwear	Footwear	0x140aa4477
+27	SHIELD	0x140aa4247	1	subtype_or_fallback	shield/buckler	the Shield/buckler	Shield/buckler	0x140aa42d7|0x140aa42f6|0x140aa430a
+28	HELM	0x140aa448b	1	subtype_or_fallback	headwear	the Headwear	Headwear	0x140aa4568
+29	GLOVES	0x140aa405a	1	subtype_or_fallback	handwear	the Handwear	Handwear	0x140aa4233
+30	BOX	0x140aa0276	1	type	box	the Box	Box	0x140aa0311|0x140aa03ac
+31	BAG	0x140aa03c0	1	type	bag	the Bag	Bag	0x140aa0424
+32	BIN	0x140aa0206	1	type	bin	the Bin	Bin	0x140aa026a
+33	ARMORSTAND	0x140aa0196	1	type	armor stand	the Armor Stand	Armor Stand	0x140aa01fa
+34	WEAPONRACK	0x140aa0126	1	type	weapon rack	the Weapon Rack	Weapon Rack	0x140aa018a
+35	CABINET	0x140aa00b6	1	type	cabinet	the Cabinet	Cabinet	0x140aa011a
+36	FIGURINE	0x140aa16bc	1	type	figurine	the Figurine	Figurine	0x140aa1720
+37	AMULET	0x140aa24ee	1	type	amulet	the Amulet	Amulet	0x140aa2552
+38	SCEPTER	0x140aa27c7	1	type	scepter	the Scepter	Scepter	0x140aa282b
+39	AMMO	0x140aa26aa	1	subtype_or_fallback	ammunition	the Ammunition	Ammunition	0x140aa27b3
+40	CROWN	0x140aa2837	1	type	crown	the Crown	Crown	0x140aa289b
+41	RING	0x140aa2b98	1	type	ring	the Ring	Ring	0x140aa2bf6
+42	EARRING	0x140aa2c02	1	type	earring	the Earring	Earring	0x140aa2c66
+43	BRACELET	0x140aa2c72	1	type	bracelet	the Bracelet	Bracelet	0x140aa2cd6
+44	GEM	0x140aa2911	1	type	large gem	the Large Gem	Large Gem	0x140aa2933|0x140aa2a63|0x140aa2b1b
+45	ANVIL	0x140aa247e	1	type	anvil	the Anvil	Anvil	0x140aa24e2
+46	CORPSEPIECE	0x140aa31f5	0	type	body part	the Body Part	Body Part	0x140aa3352
+47	REMAINS	0x140aa3366	0	type	remains	the Remains	Remains	0x140aa34e2
+48	MEAT	0x140aa3be7	1	type	meat	the Meat	Meat	0x140aa3d16|0x140aa3d30
+49	FISH	0x140aa3a3a	0	type	fish	the Fish	Fish	0x140aa3b4b
+50	FISH_RAW	0x140aa36ea	0	type	raw fish	the Raw Fish	Raw Fish	0x140aa3714|0x140aa38c4
+51	VERMIN	0x140aa3b5f	0	type	small live animal	the Small Live Animal	Small Live Animal	0x140aa3b68|0x140aa3ba1
+52	PET	0x140aa3bb2	0	type	small tame animal	the Small Tame Animal	Small Tame Animal	0x140aa3bbb|0x140aa3bc4
+53	SEEDS	0x140aa34f6	1	type	seeds	the Seeds	Seeds	0x140aa3541
+54	PLANT	0x140aa3658	1	type	plant	the Plant	Plant	0x140aa36bd
+55	SKIN_TANNED	0x140aa15a3	1	type	tanned hide	the Tanned Hide	Tanned Hide	0x140aa15b2
+56	PLANT_GROWTH	0x140aa35a0	1	type	leaf or fruit	the Leaf Or Fruit	Leaf Or Fruit	0x140aa3637
+57	THREAD	0x140aa12d7	1	type	thread	the Thread	Thread	0x140aa1410
+58	CLOTH	0x140aa1421	1	type	cloth	the Cloth	Cloth	0x140aa1485
+59	TOTEM	0x140aa160f	1	type	totem	the Totem	Totem	0x140aa1615
+60	PANTS	0x140aa45c0	1	subtype_or_fallback	legwear	the Legwear	Legwear	0x140aa4668
+61	BACKPACK	0x140aa0430	1	type	backpack	the Backpack	Backpack	0x140aa04bf
+62	QUIVER	0x140aa06ec	1	type	quiver	the Quiver	Quiver	0x140aa077b
+63	CATAPULTPARTS	0x140aa209c	1	type	catapult parts	the Catapult Parts	Catapult Parts	0x140aa2100
+64	BALLISTAPARTS	0x140aa2406	1	type	ballista parts	the Ballista Parts	Ballista Parts	0x140aa246a
+65	SIEGEAMMO	0x140aa25ce	1	subtype_or_fallback	siege ammo	the Siege Ammo	Siege Ammo	0x140aa2669
+66	BALLISTAARROWHEAD	0x140aa255e	1	type	ballista arrow head	the Ballista Arrow Head	Ballista Arrow Head	0x140aa25c2
+67	TRAPPARTS	0x140aa218c	1	type	mechanisms	the Mechanisms	Mechanisms	0x140aa21f0
+68	TRAPCOMP	0x140aa22cd	1	subtype_or_fallback	trap component	the Trap Component	Trap Component	0x140aa2357
+69	DRINK	0x140aa172c	1	type	drink	the Drink	Drink	0x140aa1763
+70	POWDER_MISC	0x140aa1f29	1	type	powder	the Powder	Powder	0x140aa1ffc
+71	CHEESE	0x140aa204a	1	type	cheese	the Cheese	Cheese	0x140aa2078
+72	FOOD	0x140aa3bd5	0	type	prepared meal	the Prepared Meal	Prepared Meal	0x140aa3bdb
+73	LIQUID_MISC	0x140aa1787	1	type	liquid	the Liquid	Liquid	0x140aa1aba
+74	COIN	0x140aa28a7	1	type	coin	the Coin	Coin	0x140aa2905
+75	GLOB	0x140aa1787	1	type	glob	the Glob	Glob	0x140aa1c51
+76	ROCK	0x140a9f7ae	1	type	small rock	the Small Rock	Small Rock	0x140a9f807|0x140a9f81e|0x140a9f8fe|0x140a9f91e
+77	PIPE_SECTION	0x140aa2204	1	type	pipe section	the Pipe Section	Pipe Section	0x140aa22b9
+78	HATCH_COVER	0x140a9ff66	1	type	hatch cover	the Hatch Cover	Hatch Cover	0x140a9ffca
+79	GRATE	0x140a9ffd6	1	type	grate	the Grate	Grate	0x140aa003a
+80	QUERN	0x140aa2dc2	1	type	quern	the Quern	Quern	0x140aa2e26
+81	MILLSTONE	0x140aa2e32	1	type	millstone	the Millstone	Millstone	0x140aa2e96
+82	SPLINT	0x140aa0612	1	type	splint	the Splint	Splint	0x140aa0676
+83	CRUTCH	0x140aa0682	1	type	crutch	the Crutch	Crutch	0x140aa06e0
+84	TRACTION_BENCH	0x140aa2d52	1	type	traction bench	the Traction Bench	Traction Bench	0x140aa2db6
+85	ORTHOPEDIC_CAST	0x140aa04cb	1	type	limb/body cast	the Limb/body Cast	Limb/body Cast	0x140aa057c|0x140aa0588|0x140aa0597|0x140aa05f7|0x140aa0606
+86	TOOL	0x140aa0bf2	1	subtype_or_fallback	tool	the Tool	Tool	0x140aa0e1d
+87	SLAB	0x140aa2f12	1	type	slab	the Slab	Slab	0x140aa31a2|0x140aa31b6
+88	EGG	0x140aa38d8	0	type	egg	the Egg	Egg	0x140aa3a26
+89	BOOK	0x140aa1621	1	type	codex	the Codex	Codex	0x140aa169a
+90	SHEET	0x140aa1499	1	type	sheet	the Sheet	Sheet	0x140aa158f
+91	BRANCH	0x140a9f63a	1	type	branch	the Branch	Branch	0x140a9f698
+92	BOLT_THROWER_PARTS	0x140aa2114	1	type	bolt thrower parts	the Bolt Thrower Parts	Bolt Thrower Parts	0x140aa2178

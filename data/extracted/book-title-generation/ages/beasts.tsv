@@ -1,0 +1,26 @@
+flag	creature_or_region	region_condition	singular	plural	adjective	source
+MEGABEAST	DRAGON		dragon	dragons	draconic	vanilla_creatures/objects/creature_standard.txt:2239
+MEGABEAST	COLOSSUS_BRONZE		bronze colossus	bronze colossuses	bronze colossus	vanilla_creatures/objects/creature_standard.txt:2616
+SEMIMEGABEAST	GIANT		giant	giants	giant	vanilla_creatures/objects/creature_standard.txt:2687
+SEMIMEGABEAST	CYCLOPS		cyclops	cyclopes	cyclops	vanilla_creatures/objects/creature_standard.txt:2942
+SEMIMEGABEAST	ETTIN		ettin	ettins	ettin	vanilla_creatures/objects/creature_standard.txt:3191
+SEMIMEGABEAST	MINOTAUR		minotaur	minotaurs	minotaur	vanilla_creatures/objects/creature_standard.txt:3446
+MEGABEAST	HYDRA		hydra	hydras	hydra	vanilla_creatures/objects/creature_standard.txt:5090
+MEGABEAST	BIRD_ROC		roc	rocs	roc	vanilla_creatures/objects/creature_standard.txt:5626
+TITAN	SWAMP	SWAMP keys >= MARSH keys	swamp titan	swamp titans	swamp-titan	vanilla_procedural/scripts/generators/creatures.lua:24;244-247
+TITAN	SWAMP	SWAMP keys < MARSH keys	marsh titan	marsh titans	marsh-titan	vanilla_procedural/scripts/generators/creatures.lua:24;244-247
+TITAN	DESERT	sand > rock + badland	sand titan	sand titans	sand-titan	vanilla_procedural/scripts/generators/creatures.lua:35;244-247
+TITAN	DESERT	sand <= rock + badland	desert titan	desert titans	desert-titan	vanilla_procedural/scripts/generators/creatures.lua:35;244-247
+TITAN	FOREST	taiga > other 5 forest biomes combined	taiga titan	taiga titans	taiga-titan	vanilla_procedural/scripts/generators/creatures.lua:53;244-247
+TITAN	FOREST	tropical moist broadleaf > other 5 forest biomes combined	jungle titan	jungle titans	jungle-titan	vanilla_procedural/scripts/generators/creatures.lua:60;244-247
+TITAN	FOREST	otherwise	forest titan	forest titans	forest-titan	vanilla_procedural/scripts/generators/creatures.lua:62;244-247
+TITAN	MOUNTAINS	fixed	mountain titan	mountain titans	mountain-titan	vanilla_procedural/scripts/generators/creatures.lua:75;244-247
+TITAN	OCEAN	fixed	ocean titan	ocean titans	ocean-titan	vanilla_procedural/scripts/generators/creatures.lua:85;244-247
+TITAN	LAKE	fixed	lake titan	lake titans	lake-titan	vanilla_procedural/scripts/generators/creatures.lua:96;244-247
+TITAN	GLACIER	fixed	glacier titan	glacier titans	glacier-titan	vanilla_procedural/scripts/generators/creatures.lua:103;244-247
+TITAN	TUNDRA	fixed	tundra titan	tundra titans	tundra-titan	vanilla_procedural/scripts/generators/creatures.lua:110;244-247
+TITAN	GRASSLAND	shrubland > grassland + savanna	brush titan	brush titans	brush-titan	vanilla_procedural/scripts/generators/creatures.lua:126;244-247
+TITAN	GRASSLAND	savanna > shrubland + grassland	savanna titan	savanna titans	savanna-titan	vanilla_procedural/scripts/generators/creatures.lua:133;244-247
+TITAN	GRASSLAND	otherwise	plains titan	plains titans	plains-titan	vanilla_procedural/scripts/generators/creatures.lua:135;244-247
+TITAN	HILLS	fixed	hill titan	hill titans	hill-titan	vanilla_procedural/scripts/generators/creatures.lua:146;244-247
+TITAN	NONE	NONE or no subregion	buggy titan	buggy titans	buggy-titan	vanilla_procedural/scripts/generators/creatures.lua:150;244-247

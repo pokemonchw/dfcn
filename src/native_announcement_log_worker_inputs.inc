@@ -1028,6 +1028,7 @@ static void native_announcement_log_preheat_dependencies(uintptr_t world,
                 if (resolved && std::chrono::steady_clock::now() >= deadline) break;
                 const auto key = request.key();
                 if (request.kind == NativeAnnouncementLogReferenceRequest::Kind::Artifact ||
+                        request.kind == NativeAnnouncementLogReferenceRequest::Kind::Book ||
                         request.kind == NativeAnnouncementLogReferenceRequest::Kind::Entity ||
                         request.kind == NativeAnnouncementLogReferenceRequest::Kind::EntityId) {
                     if (inputs->name_targets.contains(key)) continue;

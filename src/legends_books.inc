@@ -52,6 +52,34 @@ std::optional<std::string> Overlay::translate_legends_written_item(
     });
 }
 
+// A book can occupy both halves of an artifact identity. Translate the
+// original title once, including any commas or other punctuation it owns.
+static std::string legends_book_identity(const std::string &title, bool repeated) {
+    return repeated ? title + "，“" + title + "”" : title;
+}
+
+std::optional<std::string> Overlay::translate_legends_catalog_title(
+        std::string_view source, bool written) const {
+    source = trim_view(source);
+    if (source.empty() || source.ends_with("...")) return std::nullopt;
+    const auto folded = lower(normalize_utterance(source));
+    if (folded == "untitled" || folded == "an unknown artifact")
+        return translate_legends_artifact_identity(source);
+    const auto repeated = split_repeated_title_identity(source);
+    const bool paired_name = !repeated && split_generated_name_identity(source).has_value();
+    if (written && !paired_name) {
+        // A written-content row proves the role even for the single NAME
+        // production, which has no distinguishing book-specific literals.
+        const auto title = translate_legends_book(repeated.value_or(source));
+        if (!title) return std::nullopt;
+        return legends_book_identity(*title, repeated.has_value());
+    }
+    if (repeated || paired_name) return translate_legends_artifact_identity(source);
+    if (auto title = translate_known_book_title(source)) return title;
+    if (auto artifact = translate_world_artifact_name(source)) return artifact;
+    return translate_legends_book(source);
+}
+
 std::optional<std::string> Overlay::translate_legends_artifact_identity(
         std::string_view source) const {
     return legends_translation_work([&]() -> std::optional<std::string> {
@@ -71,20 +99,16 @@ std::optional<std::string> Overlay::translate_legends_artifact_identity(
         return translate_legends_term("an unknown artifact");
     if (folded == "untitled") return translate_legends_term("Untitled");
     const auto repeated = split_repeated_title_identity(source);
+    const auto title = repeated.value_or(source);
+    if (auto translated = translate_known_book_title(title))
+        return legends_book_identity(*translated, repeated.has_value());
     if (!repeated)
         if (auto artifact = translate_world_artifact_name(source)) return artifact;
-    const auto title = repeated.value_or(source);
-    // Native single-name figures also repeat their names. Only an actual
-    // BOOK_ART/BOOK_INSTRUCTION production selects semantic book parsing for
-    // either a bare title or a repeated identity; other names keep their resolver.
-    for (int index : legends_book_rules_) {
-        translation_work_step();
-        const Rule &rule = rules_[static_cast<size_t>(index)];
-        size_t end = 0;
-        std::vector<std::string> captures;
-        if (!match_template(rule, title, 0, &end, &captures) || end != title.size()) continue;
+    // Single-name figures can also repeat their names. Without a matching
+    // work record require a full title production before the name fallback.
+    if (has_book_title_frame(title)) {
         if (auto translated = translate_legends_book(title))
-            return repeated ? *translated + "，“" + *translated + "”" : *translated;
+            return legends_book_identity(*translated, repeated.has_value());
     }
     // This is a complete artifact-name field supplied by b94400, not an
     // equipment/material phrase. Keep it on the name grammar so a history
@@ -112,14 +136,13 @@ std::optional<LegendsWrittenHeading> Overlay::resolve_legends_written_heading(
     // inside a book title remains part of that title. The existing written
     // item grammar must resolve the complete suffix before this is a heading.
     source = trim_view(source);
-    if (source.find('"') != std::string_view::npos) return std::nullopt;
     const size_t comma = source.rfind(',');
     if (comma == std::string_view::npos) return std::nullopt;
     const auto title = trim_view(source.substr(0, comma));
     if (title.empty() || title.ends_with("...")) return std::nullopt;
     auto item = translate_legends_written_item(trim_view(source.substr(comma + 1)));
     if (!item) return std::nullopt;
-    auto translated = translate_legends_book(title);
+    auto translated = translate_legends_catalog_title(title, true);
     if (!translated && !generated_title_shape(title)) return std::nullopt;
     return LegendsWrittenHeading{title,
         translated.value_or(cp437_to_utf8(std::string(title))), std::move(*item)};
@@ -171,13 +194,14 @@ std::optional<std::string> Overlay::translate_legends_detail_heading(
             }
         }
     }
+    if (auto written = resolve_legends_written_heading(source))
+        return written->title + "，" + written->item;
+    if (auto title = translate_known_book_title(source)) return title;
     if (auto civilization = translate_civilization_reference(source))
         return civilization;
     if (auto figure = translate_legends_unnamed_figure(source)) return figure;
     if (legends_unnamed_region_heading(source))
         return exact_literal_translation(source);
-    if (auto written = resolve_legends_written_heading(source))
-        return written->title + "，" + written->item;
     // Site headings append their type after the native/English identity.
     // Split that field before the item parser: its whole-term dictionary
     // also recognizes labels such as Cave, which otherwise turn this
@@ -297,11 +321,7 @@ bool Overlay::append_legends_typed_list_matches(std::vector<std::string> &rows,
                 return translate_tavern_title(source);
             }
             if (structures) return translate_procedural_fragment(source);
-            if (split_generated_name_identity(source) || split_repeated_title_identity(source))
-                return translate_legends_artifact_identity(source);
-            if (artifacts)
-                if (auto artifact = translate_world_artifact_name(source)) return artifact;
-            return translate_legends_book(source);
+            return translate_legends_catalog_title(source, !artifacts);
         };
         auto type_translation = [&](const std::string &source) -> std::optional<std::string> {
             if (ages) {
@@ -327,6 +347,7 @@ bool Overlay::append_legends_typed_list_matches(std::vector<std::string> &rows,
             if (auto item = translate_item_description_term(source)) return item;
             if (split_generated_name_identity(source) || split_repeated_title_identity(source))
                 return translate_legends_artifact_identity(source);
+            if (auto title = translate_known_book_title(source)) return title;
             return translate_legends_name(source, false);
         };
         bool captured_row = false;

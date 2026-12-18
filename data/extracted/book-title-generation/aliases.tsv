@@ -1,0 +1,165 @@
+role	kind_id	kind	branch_condition	choice_index	choice_count	nominal_within_group	weight_of_2pow32	NAME	NO_ART_NAME	project_zh	group_entry_rva	literal_load_rva
+poetry			form-alias	0	4	1/4	1073741826	the Words	Words	词	0xeffe7c	0xefff04
+poetry			form-alias	1	4	1/4	1073741824	the Verse	Verse	诗篇	0xeffe7c	0xeffef3
+poetry			form-alias	2	4	1/4	1073741824	the Poem	Poem	诗歌	0xeffe7c	0xeffedf
+poetry			form-alias	3	4	1/4	1073741822	the Poetry	Poetry	诗歌	0xeffe7c	0xeffec1
+music			form-alias	0	4	1/4	1073741826	the Music	Music	音乐	0xf001ea	0xf0026a
+music			form-alias	1	4	1/4	1073741824	the Notes	Notes	音符	0xf001ea	0xf00259
+music			form-alias	2	4	1/4	1073741824	the Rhythm	Rhythm	节奏	0xf001ea	0xf00240
+music			form-alias	3	4	1/4	1073741822	the Voice	Voice	声音	0xf001ea	0xf0022a
+dance			form-alias	0	4	1/4	1073741826	the Dance	Dance	舞蹈	0xf0055a	0xf005da
+dance			form-alias	1	4	1/4	1073741824	the Steps	Steps	舞步	0xf0055a	0xf005c9
+dance			form-alias	2	4	1/4	1073741824	the Moves	Moves	舞步	0xf0055a	0xf005b8
+dance			form-alias	3	4	1/4	1073741822	the Rhythm	Rhythm	节奏	0xf0055a	0xf0059f
+figure			ghost	0	3	1/3	1431655768	the Spirit	Spirit	幽魂	0xf0c434	0xf0c4ae
+figure			ghost	1	3	1/3	1431655766	the Dead	Dead	死者	0xf0c434	0xf0c55f
+figure			ghost	2	3	1/3	1431655762	the Ghost	Ghost	幽灵	0xf0c434	0xf0c484
+figure			undead_name	0	2	1/2	2147483650	the Corpse	Corpse	尸体	0xf0c51d	0xf0c580
+figure			undead_name	1	2	1/2	2147483646	the Dead	Dead	死者	0xf0c51d	0xf0c55f
+artifact			generic	0	2	1/2	2147483650	the Treasure	Treasure	宝藏	0xf07eae	0xf080b3
+artifact			generic	1	2	1/2	2147483646	the Artifact	Artifact	造物	0xf07eae	0xf07f19
+art-image			fixed	0	1	1	4294967296	the Art	Art	艺术	0xf104c0	0xf10504
+coins			fixed	0	1	1	4294967296	the Coins	Coins	钱币	0xf10380	0xf103c4
+creature			fixed	0	1	1	4294967296	the Creature	Creature	生物	0xf10050	0xf10094
+population			fixed	0	1	1	4294967296	the Creatures	Creatures	生物	0xf0fe40	0xf0fe84
+item-type			fixed	0	1	1	4294967296	the Treasure	Treasure	宝藏	0xf10240	0xf10284
+entity	0	Civilization	type	0	2	1/2	2147483650	Civilization	Civilization	政权	0xf10cf2	0xf10ea6
+entity	0	Civilization	type	1	2	1/2	2147483646	the People	People	人们	0xf10cf2	0xf10d55
+entity	1	SiteGovernment	type	0	3	1/3	1431655768	the Group	Group	群体	0xf10f12	0xf11076
+entity	1	SiteGovernment	type	1	3	1/3	1431655766	the Settlement	Settlement	聚落	0xf10f12	0xf10f95
+entity	1	SiteGovernment	type	2	3	1/3	1431655762	the People	People	人们	0xf10f12	0xf10f58
+entity	2	VesselCrew	type	0	1	1	4294967296	the Vessel	Vessel	船只	0xf11351	0xf11378
+entity	3	MigratingGroup	type	0	3	1/3	1431655768	the Journey	Journey	旅途	0xf113de	0xf11456
+entity	3	MigratingGroup	type	1	3	1/3	1431655766	the Migration	Migration	迁徙	0xf113de	0xf11436
+entity	3	MigratingGroup	type	2	3	1/3	1431655762	the People	People	人们	0xf113de	0xf11420
+entity	4	NomadicGroup	type	0	2	1/2	2147483650	the Journey	Journey	旅途	0xf11583	0xf11456
+entity	4	NomadicGroup	type	1	2	1/2	2147483646	the People	People	人们	0xf11583	0xf10d55
+entity	5	Religion	type	0	3	1/3	1431655768	the Religion	Religion	宗教	0xf115e1	0xf11676
+entity	5	Religion	type	1	3	1/3	1431655766	the Faith	Faith	信仰	0xf115e1	0xf11639
+entity	5	Religion	type	2	3	1/3	1431655762	Beliefs	Beliefs	信仰	0xf115e1	0xf11623
+entity	6	MilitaryUnit	type	0	2	1/2	2147483650	the Fighters	Fighters	战士	0xf116e2	0xf117bb
+entity	6	MilitaryUnit	type	1	2	1/2	2147483646	the Company	Company	商团	0xf116e2	0xf11728
+entity	7	Outcast	type	0	2	1/2	2147483650	the Outcasts	Outcasts	被放逐者	0xf11827	0xf11927
+entity	7	Outcast	type	1	2	1/2	2147483646	the Criminals	Criminals	罪犯	0xf11827	0xf1188a
+entity	8	PerformanceTroupe	type	0	4	1/4	1073741826	the Performance	Performance	表演	0xf114e7	0xf1156d
+entity	8	PerformanceTroupe	type	1	4	1/4	1073741824	the Show	Show	演出	0xf114e7	0xf11557
+entity	8	PerformanceTroupe	type	2	4	1/4	1073741824	Entertainment	Entertainment	娱乐	0xf114e7	0xf11541
+entity	8	PerformanceTroupe	type	3	4	1/4	1073741822	the Troupe	Troupe	剧团	0xf114e7	0xf1152b
+entity	9	MerchantCompany	type	0	3	1/3	1431655768	the Merchants	Merchants	商人	0xf110e3	0xf11178
+entity	9	MerchantCompany	type	1	3	1/3	1431655766	the Company	Company	商团	0xf110e3	0xf1113b
+entity	9	MerchantCompany	type	2	3	1/3	1431655762	the Traders	Traders	交易者	0xf110e3	0xf11125
+entity	10	Guild	type	0	2	1/2	2147483650	the Guild	Guild	行会	0xf111ee	0xf112e4
+entity	10	Guild	type	1	2	1/2	2147483646	the Artisans	Artisans	工匠	0xf111ee	0xf11251
+building	0	MEAD_HALL	type	0	1	1	4294967296	the Mead Hall	Mead Hall	宴饮厅	0xf08de6	0xf08deb
+building	1	KEEP	type	0	1	1	4294967296	the Keep	Keep	城堡主楼	0xf08e0f	0xf08e14
+building	2	TEMPLE	type	0	1	1	4294967296	the Temple	Temple	神殿	0xf08e2b	0xf08e30
+building	3	DARK_TOWER	type	0	1	1	4294967296	the Tower	Tower	高塔	0xf08f6e	0xf08f6e
+building	4	MARKET	type	0	1	1	4294967296	the Market	Market	市场	0xf08eac	0xf08eb1
+building	5	TOMB	type	0	1	1	4294967296	the Tomb	Tomb	陵墓	0xf08ecd	0xf08ed2
+building	6	DUNGEON	dungeon=0	0	1	1	4294967296	the Dungeon	Dungeon	地牢	0xf08f46	0xf08f4b
+building	6	DUNGEON	dungeon=1	0	1	1	4294967296	the Sewers	Sewers	下水道	0xf08f28	0xf08f2d
+building	6	DUNGEON	dungeon=2	0	1	1	4294967296	the Catacombs	Catacombs	地下墓穴	0xf08f02	0xf08f07
+building	7	UNDERWORLD_SPIRE	type	0	1	1	4294967296	the Spire	Spire	尖塔	0xf08e98	0xf08e98
+building	8	INN_TAVERN	type	0	1	1	4294967296	the Tavern	Tavern	酒馆	0xf08e77	0xf08e7c
+building	9	LIBRARY	type	0	1	1	4294967296	the Library	Library	图书馆	0xf08e4c	0xf08e51
+building	10	COUNTING_HOUSE	type	0	1	1	4294967296	the Counting House	Counting House	商行	0xf08d63	0xf08d7c
+building	11	GUILDHALL	type	0	1	1	4294967296	the Guildhall	Guildhall	行会大厅	0xf08dbd	0xf08dc2
+building	12	TOWER	type	0	1	1	4294967296	the Tower	Tower	高塔	0xf08f6e	0xf08f6e
+building	13	HOSPITAL	type	0	1	1	4294967296	the Hospital	Hospital	医院	0xf08d9e	0xf08da3
+site	0	PlayerFortress	type	0	2	1/2	2147483650	the Mountain Halls	Mountain Halls	山地大厅	0xf0cec0	0xf0d068
+site	0	PlayerFortress	type	1	2	1/2	2147483646	the Mountainhome	Mountainhome	山中家园	0xf0cec0	0xf0cf21
+site	1	DarkFortress	flag3=1	0	2	1/2	2147483650	the Fortress	Fortress	要塞	0xf0d0fb	0xf0d1df
+site	1	DarkFortress	flag3=1	1	2	1/2	2147483646	the Dark Fortress	Dark Fortress	黑暗要塞	0xf0d0fb	0xf0d15c
+site	1	DarkFortress	flag3=0	0	3	1/3	1431655768	the Pits	Pits	深坑	0xf0d268	0xf0d39a
+site	1	DarkFortress	flag3=0	1	3	1/3	1431655766	the Trenches	Trenches	壕沟	0xf0d268	0xf0d2e8
+site	1	DarkFortress	flag3=0	2	3	1/3	1431655762	the Gutter	Gutter	排水沟	0xf0d268	0xf0d2ae
+site	2	Cave	type	0	6	1/6	715827886	the Cave	Cave	洞穴	0xf0d406	0xf0d459
+site	2	Cave	type	1	6	1/6	715827884	the Pit	Pit	深坑	0xf0d406	0xf0d46e
+site	2	Cave	type	2	6	1/6	715827884	the Dark	Dark	黑暗	0xf0d406	0xf0d483
+site	2	Cave	type	3	6	1/6	715827884	the Darkness	Darkness	黑暗	0xf0d406	0xf0d498
+site	2	Cave	type	4	6	1/6	715827884	the Hole	Hole	洞	0xf0d406	0xf0d4ad
+site	2	Cave	type	5	6	1/6	715827874	the Cavern	Cavern	洞穴	0xf0d406	0xf0d4c2
+site	3	MountainHalls	type	0	2	1/2	2147483650	the Mountain Halls	Mountain Halls	山地大厅	0xf0cec0	0xf0d068
+site	3	MountainHalls	type	1	2	1/2	2147483646	the Mountainhome	Mountainhome	山中家园	0xf0cec0	0xf0cf21
+site	4	ForestRetreat	type	0	4	1/4	1073741826	the Tree	Tree	树	0xf0d4d7	0xf0d71a
+site	4	ForestRetreat	type	1	4	1/4	1073741824	the Trees	Trees	树木	0xf0d4d7	0xf0d684
+site	4	ForestRetreat	type	2	4	1/4	1073741824	the Forest	Forest	森林	0xf0d4d7	0xf0d5e7
+site	4	ForestRetreat	type	3	4	1/4	1073741822	the Forest Retreat	Forest Retreat	森林聚落	0xf0d4d7	0xf0d54c
+site	5	Town	flag3=1	0	3	1/3	1431655768	the City	City	城市	0xf0d7a3	0xf0d82e
+site	5	Town	flag3=1	1	3	1/3	1431655766	the Town	Town	城镇	0xf0d7a3	0xf0d7fa
+site	5	Town	flag3=1	2	3	1/3	1431655762	the Market	Market	市场	0xf0d7a3	0xf0d7e5
+site	5	Town	flag3=0	0	3	1/3	1431655768	the Farm	Farm	农场	0xf0d89a	0xf0d925
+site	5	Town	flag3=0	1	3	1/3	1431655766	the Village	Village	村庄	0xf0d89a	0xf0d8f1
+site	5	Town	flag3=0	2	3	1/3	1431655762	the Hamlet	Hamlet	村庄	0xf0d89a	0xf0d8dc
+site	6	ImportantLocation	type	0	1	1	4294967296	the Place	Place	地点	0xf0df38	0xf0df5d
+site	7	LairShrine	lair=2	0	3	1/3	1431655768	the Labyrinth	Labyrinth	迷宫	0xf0d9e2	0xf0da28
+site	7	LairShrine	lair=2	1	3	1/3	1431655766	the Maze	Maze	迷宫	0xf0d9e2	0xf0da13
+site	7	LairShrine	lair=2	2	3	1/3	1431655762	the Tunnels	Tunnels	隧道	0xf0d9e2	0xf0d9fe
+site	7	LairShrine	lair=3	0	1	1	4294967296	the Shrine	Shrine	圣地	0xf0d9c0	0xf0d9cd
+site	7	LairShrine	lair=other	0	2	1/2	2147483650	the Lair	Lair	巢穴	0xf0da3d	0xf0db35
+site	7	LairShrine	lair=other	1	2	1/2	2147483646	the Burrow	Burrow	地洞	0xf0da3d	0xf0da9e
+site	8	Fortress	fortress=1	0	1	1	4294967296	the Tower	Tower	高塔	0xf0dc98	0xf0dc98
+site	8	Fortress	fortress=2	0	1	1	4294967296	the Monastery	Monastery	修道院	0xf0dc71	0xf0dc83
+site	8	Fortress	fortress=3	0	1	1	4294967296	the Fort	Fort	堡垒	0xf0dc4a	0xf0dc5c
+site	8	Fortress	fortress=other	0	3	1/3	1431655768	the Fortress	Fortress	要塞	0xf0dbcb	0xf0d1df
+site	8	Fortress	fortress=other	1	3	1/3	1431655766	the Castle	Castle	城堡	0xf0dbcb	0xf0dc22
+site	8	Fortress	fortress=other	2	3	1/3	1431655762	the Keep	Keep	城堡主楼	0xf0dbcb	0xf0dc0d
+site	9	Camp	type	0	1	1	4294967296	the Camp	Camp	营地	0xf0dea9	0xf0dec8
+site	10	Monument	monument=0	0	3	1/3	1431655768	the Tomb	Tomb	陵墓	0xf0de4e	0xf0de94
+site	10	Monument	monument=0	1	3	1/3	1431655766	the Burial	Burial	埋葬	0xf0de4e	0xf0de7f
+site	10	Monument	monument=0	2	3	1/3	1431655762	the Mausoleum	Mausoleum	陵寝	0xf0de4e	0xf0de6a
+site	10	Monument	monument=1	0	1	1	4294967296	the Vault	Vault	秘库	0xf0ddae	0xf0ddd3
+site	10	Monument	monument=2	0	3	1/3	1431655768	the Mystery	Mystery	谜团	0xf0dd53	0xf0dd99
+site	10	Monument	monument=2	1	3	1/3	1431655766	Creation	Creation	创造	0xf0dd53	0xf0dd84
+site	10	Monument	monument=2	2	3	1/3	1431655762	the Primordial	Primordial	太初	0xf0dd53	0xf0dd6f
+site	10	Monument	monument=other	0	1	1	4294967296	the Monument	Monument	纪念碑	0xf0dcd7	0xf0dce5
+region			evil	0	3	1/3	1431655768	Evil		邪恶	0xf0e3eb	0xf0e5cb
+region			evil	1	3	1/3	1431655766	the Darkness		黑暗	0xf0e3eb	0xf0e4f7
+region			evil	2	3	1/3	1431655762	the Horror		恐怖	0xf0e3eb	0xf0e45a
+region			good	0	3	1/3	1431655768	Goodness		善良	0xf0e668	0xf0e80d
+region			good	1	3	1/3	1431655766	Peace		和平	0xf0e668	0xf0e77b
+region			good	2	3	1/3	1431655762	the Joy		喜悦	0xf0e668	0xf0e6d7
+region			generic	0	3	1/3	1431655768	the World		世界	0xf0e8ab	0xf0ea4b
+region			generic	1	3	1/3	1431655766	the Region		地域	0xf0e8ab	0xf0e9ae
+region			generic	2	3	1/3	1431655762	the Universe		宇宙	0xf0e8ab	0xf0e91a
+region	0	Swamp	type	0	6	1/6	715827886	the Wetland	Wetland	湿地	0xf0eae3	0xf0eb36
+region	0	Swamp	type	1	6	1/6	715827884	the Marsh	Marsh	沼泽	0xf0eae3	0xf0eb4b
+region	0	Swamp	type	2	6	1/6	715827884	the Swamp	Swamp	沼泽	0xf0eae3	0xf0eb60
+region	0	Swamp	type	3	6	1/6	715827884	the Bog	Bog	泥沼	0xf0eae3	0xf0eb75
+region	0	Swamp	type	4	6	1/6	715827884	the Mire	Mire	泥沼	0xf0eae3	0xf0eb8a
+region	0	Swamp	type	5	6	1/6	715827874	the Murk	Murk	阴霾	0xf0eae3	0xf0eb9f
+region	1	Desert	type	0	3	1/3	1431655768	the Desert	Desert	沙漠	0xf0ebb4	0xf0ecdc
+region	1	Desert	type	1	3	1/3	1431655766	the Sand	Sand	沙	0xf0ebb4	0xf0ec2e
+region	1	Desert	type	2	3	1/3	1431655762	the Rocks	Rocks	岩石	0xf0ebb4	0xf0ebfa
+region	2	Forest	type	0	4	1/4	1073741826	the Forest	Forest	森林	0xf0ee0b	0xf0ee8e
+region	2	Forest	type	1	4	1/4	1073741824	the Trees	Trees	树木	0xf0ee0b	0xf0ee79
+region	2	Forest	type	2	4	1/4	1073741824	the Canopy	Canopy	林冠	0xf0ee0b	0xf0ee64
+region	2	Forest	type	3	4	1/4	1073741822	the Undergrowth	Undergrowth	林下植被	0xf0ee0b	0xf0ee4f
+region	3	Mountains	type	0	3	1/3	1431655768	the Mountains	Mountains	山峦	0xf0eea3	0xf0ef34
+region	3	Mountains	type	1	3	1/3	1431655766	the Peaks	Peaks	山峰	0xf0eea3	0xf0eefa
+region	3	Mountains	type	2	3	1/3	1431655762	the Mountain	Mountain	山地	0xf0eea3	0xf0eee5
+region	4	Ocean	type	0	4	1/4	1073741826	the Ocean	Ocean	海洋	0xf0efb4	0xf0f037
+region	4	Ocean	type	1	4	1/4	1073741824	the Waves	Waves	波涛	0xf0efb4	0xf0f022
+region	4	Ocean	type	2	4	1/4	1073741824	the Deep	Deep	深处	0xf0efb4	0xf0f00d
+region	4	Ocean	type	3	4	1/4	1073741822	the Sea	Sea	海	0xf0efb4	0xf0eff8
+region	5	Lake	type	0	2	1/2	2147483650	the Lake	Lake	湖泊	0xf0f04c	0xf0f13c
+region	5	Lake	type	1	2	1/2	2147483646	the Waters	Waters	水域	0xf0f04c	0xf0f0ad
+region	6	Glacier	type	0	2	1/2	2147483650	the Glacier	Glacier	冰川	0xf0f1a8	0xf0f2ad
+region	6	Glacier	type	1	2	1/2	2147483646	the Ice	Ice	冰	0xf0f1a8	0xf0f209
+region	7	Tundra	type	0	2	1/2	2147483650	the Tundra	Tundra	苔原	0xf0f32f	0xf0f42a
+region	7	Tundra	type	1	2	1/2	2147483646	the Frozen Wastes	Frozen Wastes	冰封荒原	0xf0f32f	0xf0f390
+region	8	Grassland	type	0	4	1/4	1073741826	the Grassland	Grassland	草原	0xf0f49a	0xf0f51d
+region	8	Grassland	type	1	4	1/4	1073741824	the Plains	Plains	平原	0xf0f49a	0xf0f508
+region	8	Grassland	type	2	4	1/4	1073741824	the Savanna	Savanna	稀树草原	0xf0f49a	0xf0f4f3
+region	8	Grassland	type	3	4	1/4	1073741822	the Shrubland	Shrubland	灌木丛	0xf0f49a	0xf0f4de
+region	9	Hills	type	0	1	1	4294967296	the Hills	Hills	丘陵	0xf0f532	0xf0f557
+layer	0	SUBTERRANEAN	type	0	4	1/4	1073741826	the Depths	Depths	深处	0xf0fb54	0xf0fc10
+layer	0	SUBTERRANEAN	type	1	4	1/4	1073741824	the Underground	Underground	地下	0xf0fb54	0xf0fbe3
+layer	0	SUBTERRANEAN	type	2	4	1/4	1073741824	the Darkness	Darkness	黑暗	0xf0fb54	0xf0fbc9
+layer	0	SUBTERRANEAN	type	3	4	1/4	1073741822	the Caverns	Caverns	洞窟	0xf0fb54	0xf0fba1
+layer	1	MAGMA_CORE	type	0	4	1/4	1073741826	the Fire	Fire	火	0xf0fa91	0xf0fb3d
+layer	1	MAGMA_CORE	type	1	4	1/4	1073741824	the Flames	Flames	火焰	0xf0fa91	0xf0fb24
+layer	1	MAGMA_CORE	type	2	4	1/4	1073741824	the Magma	Magma	岩浆	0xf0fa91	0xf0fb09
+layer	1	MAGMA_CORE	type	3	4	1/4	1073741822	the Fiery Depths	Fiery Depths	烈焰深处	0xf0fa91	0xf0faed
+layer	2	UNDERWORLD	type	0	2	1/2	2147483650	the Underworld	Underworld	地狱	0xf0fa1a	0xf0fa6c
+layer	2	UNDERWORLD	type	1	2	1/2	2147483646	Hell	Hell	地狱	0xf0fa1a	0xf0fa57

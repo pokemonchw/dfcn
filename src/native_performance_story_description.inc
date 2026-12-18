@@ -366,6 +366,7 @@ static void prepare_native_performance_story_document(const char *drawn_row) {
         auto document = read_native_reading_box(&current, &rich, false, false, false);
         if (!document || document->rows.size() != rows.size()) return;
         document->performance_choice_type = type;
+        document->performance_work_id = native_performance_work_id(type, id, event);
         if (story) {
             story->owner = owner;
             std::lock_guard<std::mutex> lock(g_native_history_mutex);

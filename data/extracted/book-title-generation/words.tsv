@@ -1,0 +1,2197 @@
+raw_order	word_id	word_line	noun_line	singular	plural	noun_project_zh	adj_line	adjective	adj_project_zh
+0	ABBEY	5	6	abbey	abbeys	修道院			
+1	ACE	13	14	ace	aces	王牌	20	ace	一流
+2	ACT	25	26	act	acts	行动			
+3	AFTER	35							
+4	AGE	40	41	age	ages	年龄			
+5	AGELESS	53					54	ageless	不老
+6	ALE	57	58	ale	ales	艾尔啤酒			
+7	ANCIENT	68	69	ancient	ancients	古人	74	ancient	古老
+8	ANGEL	78	79	angel	angels	天使	85	angelic	天使
+9	ANGER	88	89	anger	angers	愤怒	96	angry	愤怒
+10	ANIMAL	101	102	animal	animals	动物			
+11	APE	107	108	ape	apes	无尾猿			
+12	APPLE	117	118	apple	apples	苹果			
+13	ARCH	127							
+14	ARM	132	133	arm	arms	手臂			
+15	ARMOR	138	139	armor	armors	盔甲	146	armored	装甲
+16	ARROW	150	151	arrow	arrows	箭			
+17	ARTIFICE	158	159	artifice	artifices	技艺	164	artificial	人工
+18	ASH	167	168	ash	ashes	灰烬	176	ashen	灰烬
+19	AUNT	181	182	aunt	aunts	阿姨			
+20	AURA	190	191	aura	auras	气场			
+21	AUTUMN	199	200	autumn	autumns	秋天	206	autumnal	秋
+22	AWE-INSPIRING	210					211	awe-inspiring	撼人
+23	AXE	214	215	axe	axes	斧			
+24	BACK	223	224	back	backs	背部			
+25	BAD	228					229	bad	坏
+26	BALD	234	235	baldness	baldnesses	光秃	240	bald	秃头
+27	BAKE	246	247	baker	bakers	面包师			
+28	BALL	259	260	ball	balls	球			
+29	BANE	269	270	bane	banes	祸根			
+30	BAR	278	279	bar	bars	条			
+31	BARB	288	289	barb	barbs	倒钩			
+32	BATH	298	299	bath	baths	沐浴			
+33	BATTLE	311	312	battle	battles	战斗			
+34	BEAK	322	323	beak	beaks	鸟嘴			
+35	BEAST	331	332	beast	beasts	野兽			
+36	BEAR	340	341	bear	bears	熊			
+37	BEAR_VERB	349							
+38	BEE	353	354	bee	bees	蜜蜂			
+39	BEER	365	366	beer	beers	啤酒			
+40	BEETLE	378	379	beetle	beetles	甲虫			
+41	BEGUILER	388	389	beguiler	beguilers	欺骗者			
+42	BELCH	398	399	belch	belches	打嗝			
+43	BERRY	408	409	berry	berries	浆果			
+44	BIG	419					420	big	大
+45	BILE	424	425	bile	biles	胆汁			
+46	BIN	435	436	bin	bins	容器			
+47	BIRD	447	448	bird	birds	鸟			
+48	BLACK	459	460	blackness	blacknesses	黑	461	black	黑色
+49	BLADE	467	468	blade	blades	刀刃			
+50	BLAZE	477	478	blaze	blazes	火焰			
+51	BLIND	490	491	blindness	blindnesses	盲目	492	blind	盲目
+52	BLISTER	500	501	blister	blisters	水疱			
+53	BLOAT	510	511	bloat	bloats	肿胀	517	bloated	膨胀
+54	BLOOD	521	522	blood	bloods	血			
+55	BLOODY	530	531	bloodiness	bloodinesses	残忍	532	bloody	血腥
+56	BLOSSOM	536	537	blossom	blossoms	花			
+57	BLUE	547	548	blueness	bluenesses	蓝	549	blue	蓝色
+58	BOAR	555	556	boar	boars	公猪			
+59	BOAT	564	565	boat	boats	船			
+60	BODICE	576	577	bodice	bodices	紧身衣			
+61	BOG	585	586	bog	bogs	沼泽			
+62	BOIL	594	595	boil	boils	疖			
+63	BOIL_V	604							
+64	BOLD	608	609	boldness	boldnesses	勇猛	610	bold	勇猛
+65	BOLT	616	617	bolt	bolts	弩矢			
+66	BONE	630	631	bone	bones	骨头			
+67	BOOK	643	644	book	books	书			
+68	BOOT	653	654	boot	boots	长靴			
+69	BOTHER	663							
+70	BOW	667	668	bow	bows	弓			
+71	BOW_VERB	678							
+72	BRAIN	682	683	brain	brains	脑			
+73	BREACH	692	693	breach	breaches	裂口			
+74	BREECHES	703	704	breeches	breeches	马裤			
+75	BREAD	712	713	bread	breads	面包			
+76	BREAK	721	722	breaker	breakers	破坏者			
+77	BREAKFAST	729	730	breakfast	breakfasts	早餐			
+78	BREATH	740	741	breath	breaths	呼吸			
+79	BREED	749	750	breed	breeds	种类			
+80	BREW	758	759	brew	brews	酿造酒			
+81	BRIDE	765	766	bride	brides	新娘			
+82	BRIDLE	774	775	bridle	bridles	马勒	782	bridled	戴辔
+83	BRIGHT	787	788	brightness	brightnesses	光亮	795	bright	明亮
+84	BRISTLE	800	801	bristle	bristles	刚毛			
+85	BRILLIANT	812	813	brilliance	brilliances	光辉	818	brilliant	璀璨
+86	BRIM	821	822	brim	brims	边缘			
+87	BROIL	831							
+88	BROTHER	835	836	brother	brothers	兄弟			
+89	BRUNCH	843	844	brunch	brunches	早午餐			
+90	BUCK	854	855	buck	bucks	公鹿			
+91	BUCKLE	863	864	buckle	buckles	皮带扣			
+92	BUNCH	875	876	bunch	bunches	串			
+93	BURDEN	886	887	burden	burdens	负担			
+94	BURN	897	898	burn	burns	烧伤			
+95	BURY	909	910	burial	burials	埋葬			
+96	BUSH	920	921	bush	bushes	矮树丛			
+97	BUSHEL	930	931	bushel	bushels	斗			
+98	BUST_NOUN	940	941	bust	busts	半身像			
+99	BUST_VERB	949	950	buster	busters	破坏者			
+100	BUSINESS	960	961	business	businesses	生意			
+101	BUSY	968	969	business	business	繁忙	975	busy	忙碌
+102	BUTCHER	981	982	butcher	butchers	屠夫			
+103	BUTTER	990	991	butter	butters	奶油	1001	buttery	奶油
+104	BUTTERFLY	1007	1008	butterfly	butterflies	蝴蝶			
+105	BUTTON	1013	1014	button	buttons	钮扣			
+106	BUZZARD	1027	1028	buzzard	buzzards	秃鹫			
+107	CACKLE	1036							
+108	CAD	1040	1041	cad	cads	恶棍			
+109	CAGE	1050	1051	cage	cages	笼			
+110	CAKE	1059	1060	cake	cakes	蛋糕			
+111	CALL	1071	1072	call	calls	呼叫			
+112	CAMP	1082	1083	camp	camps	营地			
+113	CANCER	1095	1096	cancer	cancers	癌			
+114	CANDLE	1105	1106	candle	candles	蜡烛			
+115	CANDY	1115	1116	candy	candies	糖果			
+116	CANKER	1126	1127	canker	cankers	溃烂			
+117	CANYON	1135	1136	canyon	canyons	峡谷			
+118	CARNAGE	1145	1146	carnage	carnages	屠戮			
+119	CASKET	1155	1156	casket	caskets	棺材			
+120	CASTLE	1164	1165	castle	castles	城堡			
+121	CAT	1173	1174	cat	cats	猫			
+122	CAVE	1182	1183	cave	caves	洞			
+123	CELL	1191	1192	cell	cells	小室			
+124	CHAIN	1200	1201	chain	chains	链			
+125	CHANT	1212	1213	chant	chants	圣歌			
+126	CHAOS	1225	1226	chaos	chaoses	大混乱			
+127	CHAMBER	1234	1235	chamber	chambers	房间			
+128	CHAR	1244							
+129	CHARM	1248	1249	charm	charms	吸引力			
+130	CHILD	1261	1262	child	children	孩子			
+131	CHILL	1270	1271	chill	chills	寒意			
+132	CHIP_NOUN	1283	1284	chip	chips	碎片			
+133	CHIP_VERB	1294							
+134	CHIRP	1298							
+135	CHOKE	1302							
+136	CHOP	1306							
+137	CHUCK	1310							
+138	CINDER	1314	1315	cinder	cinders	灰烬			
+139	CLAM	1324	1325	clam	clams	蛤			
+140	CLAP	1333							
+141	CLASP	1337	1338	clasp	clasps	扣子			
+142	CLAW	1349	1350	claw	claws	爪			
+143	CLEAR	1359					1360	clear	清澈
+144	CLEARING	1368	1369	clearing	clearings	林间空地			
+145	CLEAVE	1378	1379	cleft	clefts	裂缝			
+146	CLING	1388							
+147	CLOAK	1392	1393	cloak	cloaks	斗篷			
+148	CLOBBER	1401							
+149	CLOCK	1405	1406	clock	clocks	时钟			
+150	CLOD	1415	1416	clod	clods	土块			
+151	CLOISTER	1426	1427	cloister	cloisters	修道院			
+152	CLOSET	1438	1439	closet	closets	壁橱			
+153	CLUB	1448	1449	club	clubs	棍棒			
+154	CLUSTER	1457	1458	cluster	clusters	簇			
+155	CLUTTER	1469	1470	clutter	clutter	杂乱			
+156	COBRA	1481	1482	cobra	cobras	眼镜蛇			
+157	COIL	1490	1491	coil	coils	线圈			
+158	COLD	1503	1504	coldness	coldnesses	寒冷	1506	cold	寒冷
+159	COLOR	1512	1513	color	colors	颜色			
+160	COMET	1525	1526	comet	comets	彗星			
+161	CONQUEROR	1534	1535	conqueror	conquerors	征服者			
+162	COOK	1540	1541	cook	cooks	厨子			
+163	COVER	1551	1552	cover	covers	盖子			
+164	COTTON	1565	1566	cotton	cottons	棉花			
+165	COUPLE	1574	1575	couple	couples	一对			
+166	CRAB	1583	1584	crab	crabs	螃蟹			
+167	CRAWL	1592							
+168	CRAZE	1596	1597	craze	crazes	狂热	1603	crazed	癫狂
+169	CRAZY	1608	1609	craziness	crazinesses	发狂	1611	crazy	发狂
+170	CREAM	1617	1618	cream	creams	奶油	1629	creamy	含乳脂
+171	CREEK	1634	1635	creek	creeks	小溪			
+172	CREEP	1643	1644	creep	creeps	爬行			
+173	CREEPY	1654	1655	creepiness	creepinesses	诡异	1656	creepy	诡异
+174	CRESCENT	1660	1661	crescent	crescents	新月			
+175	CROSS_NOUN	1669	1670	cross	crosses	十字架			
+176	CROSS_VERB	1680							
+177	CROSS_ADJ	1684					1685	cross	生气
+178	CROW	1689	1690	crow	crows	乌鸦			
+179	CROWN	1698	1699	crown	crowns	王冠			
+180	CRUCIFY	1707	1708	crucifixion	crucifixions	钉刑			
+181	CRUMBLE	1715							
+182	CRUSH	1719							
+183	CRUSHER	1723	1724	crusher	crushers	粉碎者			
+184	CRY	1730							
+185	CRYPT	1734	1735	crypt	crypts	地穴			
+186	CRYSTAL	1745	1746	crystal	crystals	水晶	1754	crystalline	晶莹
+187	CUDDLE	1757							
+188	CUDGEL	1761	1762	cudgel	cudgels	棍棒			
+189	CUP	1770	1771	cup	cups	杯子			
+190	CURSE	1781	1782	curse	curses	诅咒			
+191	CUT	1791	1792	cut	cuts	切口			
+192	CYST	1801	1802	cyst	cysts	包囊			
+193	DANCE	1811	1812	dance	dances	跳舞			
+194	DANGLE	1824							
+195	DANK	1828	1829	dankness	danknesses	阴湿	1830	dank	阴湿
+196	DAGGER	1836	1837	dagger	daggers	匕首			
+197	DARK	1846	1847	darkness	darknesses	黑暗	1848	dark	黑暗
+198	DATE_FRUIT	1854	1855	date	dates	枣			
+199	DATE_VERB	1865	1866	date	dates	约会			
+200	DAWN	1878	1879	dawn	dawns	破晓			
+201	DAY	1890	1891	day	days	天			
+202	DEAD	1901	1902	dead	dead	死者	1905	dead	死
+203	DEAR	1910					1911	dear	亲爱
+204	DEATH	1916	1917	death	deaths	死亡			
+205	DECAY	1927	1928	decay	decays	衰败			
+206	DECEIVER	1936	1937	deceiver	deceivers	欺人者			
+207	DEEP	1942	1943	deep	deeps	深处	1951	deep	深邃
+208	DEER	1956	1957	deer	deer	鹿			
+209	DEMON	1967	1968	demon	demons	恶魔			
+210	DESPAIR	1976	1977	despair	despairs	绝望			
+211	DESTROYER	1985	1986	destroyer	destroyers	破坏者			
+212	DESTRUCTION	1991	1992	destruction	destructions	毁灭			
+213	DEVIL	1997	1998	devil	devils	魔鬼			
+214	DEVOURER	2006	2007	devourer	devourers	吞噬者			
+215	DINE	2012							
+216	DINNER	2016	2017	dinner	dinners	晚餐			
+217	DIRT	2027	2028	dirt	dirts	泥土			
+218	DITCH	2036	2037	ditch	ditches	沟渠			
+219	DOG	2045	2046	dog	dogs	狗			
+220	DOMESTIC	2054	2055	domicile	domiciles	家园	2060	domestic	家养
+221	DONKEY	2063	2064	donkey	donkeys	驴子			
+222	DOOM	2070	2071	doom	dooms	厄运	2079	doomed	注定
+223	DOOR	2084	2085	door	doors	门			
+224	DRAGON	2094	2095	dragon	dragons	龙			
+225	DRAIN	2103	2104	drain	drains	排水沟			
+226	DRAWL	2115	2116	drawl	drawls	拖腔			
+227	DREG	2127	2128	dreg	dregs	残渣			
+228	DRESS_CLOTHING	2138	2139	dress	dresses	服装			
+229	DRESS_GENERAL	2150	2151	dress	dresses	服装			
+230	DRINKER	2163	2164	drinker	drinkers	饮者			
+231	DRIP	2170	2171	drip	drips	水滴			
+232	DROOL	2182	2183	drool	drools	口水			
+233	DROWNED	2191							
+234	DRUM	2195	2196	drum	drums	鼓			
+235	DRY	2205							
+236	DUMP	2208	2209	dump	dumps	垃圾堆			
+237	DUMPLING	2223	2224	dumpling	dumplings	饺子			
+238	DUNG	2234	2235	dung	dungs	粪			
+239	DUNGEON	2246	2247	dungeon	dungeons	地牢			
+240	DUSK	2256	2257	dusk	dusks	薄暮			
+241	DUST	2266	2267	dust	dusts	灰尘			
+242	DUTY	2276	2277	duty	duties	责任	2285	dutiful	尽职
+243	DYE	2288	2289	dye	dyes	颜料			
+244	EAGLE	2299	2300	eagle	eagles	鹰			
+245	EAR	2310	2311	ear	ears	耳朵			
+246	EAST	2320					2321	east	东方
+247	EAT	2327	2328	eater	eaters	吞食者			
+248	ECTO	2336							
+249	EEL	2341	2342	eel	eels	鳗鱼			
+250	EERIE	2351	2352	eerieness	eerienesses	诡异	2353	eerie	诡异
+251	EGG	2359	2360	egg	eggs	蛋			
+252	ELDER	2370	2371	elder	elders	年长者	2380	elder	年长
+253	ENTRAILS	2386	2387	entrails	entrails	内脏			
+254	ETERNAL	2391					2392	eternal	永恒
+255	EVER	2396							
+256	EVERLASTING	2401					2402	everlasting	永恒
+257	EVERSEEING	2405					2406	everseeing	永视
+258	EVIL	2409	2410	evil	evils	邪恶	2416	evil	邪恶
+259	EXECUTE	2421	2422	execution	executions	实行			
+260	EXECUTIONER	2429	2430	executioner	executioners	刽子手			
+261	EYE	2435	2436	eye	eyes	眼睛			
+262	FACE	2445	2446	face	faces	脸			
+263	FALL	2455	2456	fall	falls	坠落			
+264	FALSE	2465	2466	falsehood	falsehoods	谎言	2467	false	虚假
+265	FAMINE	2472	2473	famine	famines	饥荒			
+266	FANG	2483	2484	fang	fangs	尖牙			
+267	FAT	2493	2494	fat	fats	脂肪	2502	fat	肥
+268	FATAL	2507					2508	fatal	致命
+269	FATHER	2514	2515	father	fathers	父亲			
+270	FEAR	2524	2525	fear	fears	恐惧			
+271	FEAST	2535	2536	feast	feasts	宴会			
+272	FETID	2545					2546	fetid	恶臭
+273	FIEND	2552	2553	fiend	fiends	恶魔			
+274	FIERCE	2561	2562	fierceness	fiercenesses	凶猛	2564	fierce	凶猛
+275	FILTH	2570	2571	filth	filths	污秽			
+276	FIN	2581	2582	fin	fins	鳍			
+277	FIND	2591	2592	finder	finders	发现者			
+278	FINGER	2604	2605	finger	fingers	手指			
+279	FIRE	2614	2615	fire	fires	火	2624	fiery	炽热
+280	FIRST	2628					2629	first	第一
+281	FISH_ANIMAL	2635	2636	fish	fishes	鱼			
+282	FISH_VERB	2645	2646	fisher	fishers	渔夫			
+283	FIST	2657	2658	fist	fists	拳头			
+284	FLAME	2667	2668	flame	flames	火焰			
+285	FLANK	2678	2679	flank	flanks	侧翼			
+286	FLEA	2687	2688	flea	fleas	跳蚤			
+287	FLESH	2697	2698	flesh	fleshes	血肉	2705	fleshy	肉
+288	FLING	2710							
+289	FLOOD	2714	2715	flood	floods	洪水			
+290	FLOWER	2726	2727	flower	flowers	花	2734	flowery	多花
+291	FLUTE	2737	2738	flute	flutes	笛			
+292	FLY_ANIMAL	2748	2749	fly	flies	苍蝇			
+293	FLY_VERB	2759	2760	flier	fliers	飞行者			
+294	FOCUS	2771	2772	focus	focuses	焦点			
+295	FOG	2782	2783	fog	fogs	雾	2792	foggy	多雾
+296	FOOL	2796	2797	fool	fools	愚人	2804	foolish	愚蠢
+297	FOOT	2807	2808	foot	feet	脚			
+298	FOREST	2819	2820	forest	forests	森林			
+299	FORK	2829	2830	fork	forks	叉子			
+300	FORTIFY	2841	2842	fortification	fortifications	筑城			
+301	FORTRESS	2848	2849	fortress	fortresses	要塞			
+302	FRAGILE	2857					2858	fragile	易碎
+303	FRAGMENT	2863	2864	fragment	fragments	碎片			
+304	FRAME	2874	2875	frame	frames	框			
+305	FRAY	2886							
+306	FREE	2890	2891	freedom	freedoms	自由	2892	free	自由
+307	FRENZY	2898	2899	frenzy	frenzies	疯狂			
+308	FREEZE	2908							
+309	FRILL	2912	2913	frill	frills	皱边	2922	frilly	有饰边
+310	FROG	2927	2928	frog	frogs	青蛙			
+311	FRUIT	2937	2938	fruit	fruits	水果	2948	fruity	水果
+312	FUNGUS	2953	2954	fungus	fungi	真菌			
+313	FUR	2966	2967	fur	furs	毛皮			
+314	GALL	2977	2978	gall	galls	胆汁			
+315	GAME	2987	2988	game	games	游戏			
+316	GARISH	2997					2998	garish	艳俗
+317	GARLIC	3002	3003	garlic	garlics	大蒜			
+318	GARNISH	3012	3013	garnish	garnishes	装饰			
+319	GATE	3024	3025	gate	gates	大门			
+320	GAUNT	3034					3035	gaunt	瘦削
+321	GAZE	3040	3041	gaze	gazes	凝视			
+322	GEAR	3049	3050	gear	gears	齿轮	3059	geared	齿轮驱动
+323	GERBIL	3064	3065	gerbil	gerbils	沙鼠			
+324	GHOST	3073	3074	ghost	ghosts	鬼			
+325	GHOUL	3082	3083	ghoul	ghouls	食尸鬼			
+326	GIFT	3091	3092	gift	gifts	礼物			
+327	GILL	3103	3104	gill	gills	鳃			
+328	GIRDLE	3113	3114	girdle	girdles	腰带	3122	girdled	有环带
+329	GLAND	3126	3127	gland	glands	腺			
+330	GLAZE	3135	3136	glaze	glazes	釉			
+331	GLEN	3149	3150	glen	glens	峡谷			
+332	GLIDE	3159							
+333	GLIMMER	3163	3164	glimmer	glimmers	微光			
+334	GLISTEN	3174							
+335	GLOSS	3178	3179	gloss	glosses	光泽			
+336	GLOVE	3190	3191	glove	gloves	手套	3199	gloved	戴手套
+337	GLUTTON	3203	3204	glutton	gluttons	暴食者			
+338	GOAT	3212	3213	goat	goats	山羊			
+339	GOD	3221	3222	god	gods	神	3230	godly	神圣
+340	GOD-FORSAKEN	3234					3235	god-forsaken	神弃
+341	GOLD	3238	3239	gold	golds	黄金	3246	golden	金
+342	GOOSE	3251	3252	goose	geese	鹅			
+343	GORE	3262							
+344	GORGE_NOUN	3266	3267	gorge	gorges	峡谷			
+345	GORGE_VERB	3275							
+346	GRAIN	3279	3280	grain	grains	谷粒			
+347	GRAND	3290					3291	grand	宏伟
+348	GRAPE	3297	3298	grape	grapes	葡萄			
+349	GRASS	3308	3309	grass	grasses	草			
+350	GRAVE	3319	3320	grave	graves	墓			
+351	GREASE	3328	3329	grease	greases	油脂			
+352	GREAT	3337	3338	greatness	greatnesses	大	3339	great	大
+353	GREED	3344	3345	greed	greeds	贪欲			
+354	GREEN	3353	3354	greenness	greennessses	绿色	3355	green	绿色
+355	GRIFFON	3359	3360	griffon	griffons	狮鹫			
+356	GRILL	3369							
+357	GRIM	3373					3374	grim	冷酷
+358	GRIND	3378							
+359	GRIP	3382	3383	grip	grips	紧握			
+360	GRISTLE	3394	3395	gristle	gristles	软骨	3403	gristly	软骨
+361	GRIZZLE	3408	3409	grizzle	grizzles	灰白	3416	grizzly	灰白
+362	GROVE	3421	3422	grove	groves	小树林			
+363	GROW	3430	3431	grower	growers	种植者			
+364	GROWL	3441	3442	growl	growls	吠声			
+365	GROWTH	3453	3454	growth	growths	生长			
+366	GRUB	3464	3465	grub	grubs	幼虫			
+367	GUARD	3474	3475	guard	guards	守卫者			
+368	GUILE	3485	3486	guile	guiles	狡猾			
+369	GUISE	3495	3496	guise	guises	外表			
+370	GUT	3505	3506	gut	guts	内脏			
+371	GUTTER	3518	3519	gutter	gutters	排水沟			
+372	HAG	3528	3529	hag	hags	女巫			
+373	HAIR	3537	3538	hair	hairs	头发			
+374	HAIRY	3547					3548	hairy	多毛
+375	HAME	3553	3554	hame	hames	颈轭			
+376	HAMMER	3563	3564	hammer	hammers	锤			
+377	HAMMERER	3573	3574	hammerer	hammerers	锤手			
+378	HAND	3579	3580	hand	hands	手			
+379	HANDY	3589					3590	handy	灵巧
+380	HARE	3595	3596	hare	hares	野兔			
+381	HARVEST	3606	3607	harvest	harvests	收获			
+382	HARVEST_VERB	3616	3617	harvester	harvesters	收获者			
+383	HATCHET	3623	3624	hatchet	hatchets	斧头			
+384	HATE	3633	3634	hate	hates	憎恨	3641	hateful	憎恨
+385	HAUNT	3646	3647	haunt	haunts	幽所			
+386	HAWK	3659	3660	hawk	hawks	鹰			
+387	HAY	3668	3669	hay	hays	干草			
+388	HEAD	3678	3679	head	heads	头			
+389	HEART	3687	3688	heart	hearts	心			
+390	HEARTH	3697	3698	hearth	hearths	炉床			
+391	HEATHER	3707	3708	heather	heathers	石南花			
+392	HEDGE	3718	3719	hedge	hedges	树篱			
+393	HELL	3729	3730	hell	hells	地狱	3737	hellish	地狱
+394	HELM	3740	3741	helm	helms	头盔	3751	helmed	戴头盔
+395	HERO	3755	3756	hero	heroes	英雄	3763	heroic	英勇
+396	HEX	3767	3768	hex	hexes	诅咒			
+397	HIDE	3776	3777	hide	hides	兽皮			
+398	HIDEOUS	3787					3788	hideous	丑恶
+399	HIGH	3792					3793	high	高
+400	HILL	3799	3800	hill	hills	丘陵			
+401	HIP	3809	3810	hip	hips	臀部			
+402	HOARY	3820					3821	hoary	灰白
+403	HOBBLE	3826							
+404	HOG	3830	3831	hog	hogs	猪			
+405	HOLY	3840	3841	holiness	holinesses	神圣	3844	holy	神圣
+406	HOIST	3850							
+407	HOLE	3854	3855	hole	holes	孔			
+408	HOME	3864	3865	home	homes	家			
+409	HONEY	3877	3878	honey	honeys	蜂蜜			
+410	HOOD	3888	3889	hood	hoods	头巾			
+411	HOOF	3897	3898	hoof	hooves	蹄			
+412	HOP_NOUN	3907	3908	hop	hops	单脚跳			
+413	HOP_VERB	3917	3918	hopper	hoppers	跃者			
+414	HORN	3929	3930	horn	horns	角			
+415	HORSE	3939	3940	horse	horses	马			
+416	HOUND	3949	3950	hound	hounds	猎犬			
+417	HOWL	3959	3960	howl	howls	嗥叫			
+418	HUG	3969	3970	hug	hugs	紧抱			
+419	HUM	3983							
+420	HUNGER	3987	3988	hunger	hungers	饥饿	3995	hungry	饥饿
+421	HUSTLE	3998							
+422	ICE	4002	4003	ice	ices	冰	4010	icy	冰
+423	IDLE	4014	4015	idleness	idlenesses	懒惰	4019	idle	懒惰
+424	IDOL	4025	4026	idol	idols	偶像			
+425	ILL	4034	4035	illness	illnesses	疾病	4042	ill	生病
+426	IMPURE	4046	4047	impurity	impurities	杂质	4048	impure	不纯
+427	INCENSE	4051	4052	incense	incenses	香			
+428	INCH	4061	4062	inch	inches	英寸			
+429	INK	4073	4074	ink	inks	墨水	4084	inky	墨水
+430	INN	4090	4091	inn	inns	旅馆			
+431	INSANITY	4101	4102	insanity	insanities	疯狂			
+432	INVISIBLE	4109					4110	invisible	看不见
+433	IRON	4113	4114	iron	irons	铁			
+434	ITCH	4124	4125	itch	itches	痒			
+435	IVY	4134	4135	ivy	ivy	常春藤			
+436	JACK	4146	4147	jack	jacks	千斤顶			
+437	JACKAL	4157	4158	jackal	jackals	豺			
+438	JAUNDICE	4166	4167	jaundice	jaundices	黄疸	4174	jaundiced	黄疸
+439	JAW	4180	4181	jaw	jaws	颚			
+440	JEST	4190	4191	jester	jesters	弄臣			
+441	JOKE	4203	4204	joke	jokes	笑话			
+442	JUGGLE	4216	4217	juggler	jugglers	杂耍者			
+443	JUICE	4227	4228	juice	juices	汁			
+444	JUNGLE	4238	4239	jungle	jungles	丛林			
+445	JUST	4248	4249	justice	justices	正义	4256	just	正直
+446	JUSTIFY	4259							
+447	KEEPER	4262	4263	keeper	keepers	守护者			
+448	KEG	4271	4272	keg	kegs	小桶			
+449	KEY	4282	4283	key	keys	钥匙			
+450	KINDNESS	4292	4293	kindness	kindnesses	仁慈	4301	kind	亲切
+451	KILLER	4306	4307	killer	killers	杀手			
+452	KISS	4317	4318	kiss	kisses	吻			
+453	KING	4329	4330	king	kings	国王			
+454	KNEAD	4338							
+455	KNIFE	4342	4343	knife	knives	小刀			
+456	KNIGHT	4352	4353	knight	knights	骑士			
+457	KNIT	4363							
+458	KNOT	4367	4368	knot	knots	结			
+459	LACE	4377	4378	lace	laces	花边	4388	lacy	丝带
+460	LAKE	4393	4394	lake	lakes	湖			
+461	LARD	4405	4406	lard	lards	猪油	4415	lardy	猪油
+462	LARK	4420	4421	lark	larks	云雀			
+463	LARVA	4431	4432	larva	larvae	幼虫	4439	larval	幼虫
+464	LAST	4443					4444	last	最后
+465	LAW	4450	4451	law	laws	法律			
+466	LAZY	4461	4462	laziness	lazinesses	怠惰	4466	lazy	懒惰
+467	LEADER	4472	4473	leader	leaders	领导者			
+468	LEAF	4483	4484	leaf	leaves	叶	4493	leafy	叶茂盛
+469	LEAK	4497	4498	leak	leaks	漏洞	4506	leaky	有漏洞
+470	LEAN	4512					4513	lean	瘦
+471	LEECH	4517	4518	leech	leeches	水蛭			
+472	LEGEND	4527	4528	legend	legends	传说	4536	legendary	传说
+473	LENS	4540	4541	lens	lenses	透镜			
+474	LEOPARD	4551	4552	leopard	leopards	豹			
+475	LEPER	4560	4561	leper	lepers	麻风病人			
+476	LEPROSY	4571	4572	leprosy	leprosies	麻疯病			
+477	LETTER	4578	4579	letter	letters	字母			
+478	LIE	4587	4588	lie	lies	谎言			
+479	LIGHT	4597	4598	light	lights	光	4607	light	轻
+480	LIGHTNING	4612	4613	lightning	lightnings	闪电			
+481	LIMB	4621	4622	limb	limbs	四肢			
+482	LIP	4631	4632	lip	lips	唇			
+483	LISTEN	4642							
+484	LIZARD	4646	4647	lizard	lizards	蜥蜴			
+485	LOBSTER	4655	4656	lobster	lobsters	龙虾			
+486	LOCK	4664	4665	lock	locks	锁			
+487	LONE	4676					4677	lone	孤单
+488	LONG	4682	4683	length	lengths	长度	4691	long	长
+489	LOOT	4697	4698	loot	loots	赃物			
+490	LORD	4706	4707	lord	lords	领主			
+491	LOST	4715					4716	lost	失去
+492	LOUSE	4722	4723	louse	lice	虱子			
+493	LOVE	4734	4735	love	loves	爱	4744	lovely	可爱
+494	LOW	4751	4752	lowness	lownesses	低下	4759	low	低
+495	LUNCH	4765	4766	lunch	lunches	午餐			
+496	LUNG	4778	4779	lung	lungs	肺			
+497	LURID	4788					4789	lurid	骇人
+498	LURCH	4795							
+499	LURK	4799							
+500	LUSH	4803					4804	lush	繁茂
+501	LUST	4808	4809	lust	lusts	贪欲	4816	lustful	贪欲
+502	LUTE	4821	4822	lute	lutes	鲁特琴			
+503	LYRIC	4832	4833	lyric	lyrics	抒情诗	4841	lyrical	抒情
+504	MAGGOT	4845	4846	maggot	maggots	蛆			
+505	MAGIC	4855	4856	magic	magics	魔法	4864	magical	魔法
+506	MAN	4868	4869	man	men	男人			
+507	MANGE	4880	4881	mange	manges	兽疥癣	4890	mangy	疥癣
+508	MANY	4895							
+509	MARSH	4900	4901	marsh	marshes	沼泽			
+510	MARTYR	4911	4912	martyr	martyrs	烈士			
+511	MASTER	4922	4923	master	masters	主人			
+512	MAW	4933	4934	maw	maws	巨口			
+513	MEAD	4942	4943	mead	meads	蜂蜜酒			
+514	MEADOW	4953	4954	meadow	meadows	草地			
+515	MEAL_DOM	4962	4963	meal	meals	餐			
+516	MEAL_GROUND	4970	4971	meal	meals	粉			
+517	MEAT	4978	4979	meat	meats	肉			
+518	MEDITATION	4988	4989	meditation	meditations	沉思			
+519	MELLOW	4996					4997	mellow	醇和
+520	MENACE	5001	5002	menace	menaces	威胁			
+521	MESS	5012	5013	mess	messes	混乱			
+522	METAL	5021	5022	metal	metals	金属			
+523	MIDNIGHT	5030	5031	midnight	midnights	午夜			
+524	MIGHTY	5037	5038	might	mights	力量	5039	mighty	强大
+525	MIGHTINESS	5045	5046	mightiness	mightinesses	强大			
+526	MILE	5051	5052	mile	miles	英里			
+527	MINCE	5061							
+528	MIND	5065	5066	mind	minds	思想	5073	mindful	留心
+529	MINION	5078	5079	minion	minions	爪牙			
+530	MIRROR	5084	5085	mirror	mirrors	镜子			
+531	MISERY	5097	5098	misery	miseries	痛苦			
+532	MIST	5105	5106	mist	mists	雾	5115	misty	有雾
+533	MITE	5119	5120	mite	mites	螨虫			
+534	MOLD	5129	5130	mold	molds	霉菌			
+535	MOLE	5140	5141	mole	moles	鼹鼠			
+536	MOLTEN	5149					5150	molten	熔化
+537	MONKEY	5156	5157	monkey	monkeys	猴子			
+538	MOON	5165	5166	moon	moons	月亮			
+539	MONGER	5174	5175	monger	mongers	商人			
+540	MOTH	5182	5183	moth	moths	蛾			
+541	MOTHER	5191	5192	mother	mothers	母亲			
+542	MOUSE	5200	5201	mouse	mice	老鼠	5208	mousy	象老鼠
+543	MOUTH	5212	5213	mouth	mouths	嘴			
+544	MUCK	5221	5222	muck	mucks	垃圾			
+545	MUD	5232	5233	mud	muds	泥	5242	muddy	泥泞
+546	MUFFIN	5247	5248	muffin	muffins	松饼			
+547	MULE	5258	5259	mule	mules	骡			
+548	MUNCH	5267							
+549	MURDER	5271	5272	murder	murders	谋杀			
+550	MUSH	5283	5284	mush	mushes	糊			
+551	MUSHROOM	5292	5293	mushroom	mushrooms	蘑菇			
+552	MUSIC	5303	5304	music	musics	音乐	5312	musical	音乐
+553	MYSTERY	5316	5317	mystery	mysteries	秘密	5325	mysterious	神秘
+554	MYTH	5328	5329	myth	myths	神话	5336	mythical	神话
+555	NAIL	5340	5341	nail	nails	钉子			
+556	NASTY	5350					5351	nasty	恶劣
+557	NATURE	5355	5356	nature	natures	自然	5364	natural	自然
+558	NECRO	5368							
+559	NEGATIVE	5373					5374	negative	否定
+560	NEGATE	5379	5380	negator	negators	否定者			
+561	NEO	5387							
+562	NEST	5392	5393	nest	nests	巢			
+563	NESTLE	5403							
+564	NET	5407	5408	net	nets	网			
+565	NETTLE	5417	5418	nettle	nettles	荨麻			
+566	NEW	5427					5428	new	新
+567	NEWT	5432	5433	newt	newts	水螈			
+568	NIBBLE	5441							
+569	NIGHT	5445	5446	night	nights	夜			
+570	NIGHTMARE	5456	5457	nightmare	nightmares	梦魇			
+571	NOBLE	5466	5467	noble	nobles	贵族	5474	noble	高贵
+572	NOOSE	5478	5479	noose	nooses	套索			
+573	NORTH	5488					5489	north	北
+574	NOSE	5493	5494	nose	noses	鼻子			
+575	NULL	5502					5503	null	虚无
+576	NUMBER	5508	5509	number	numbers	数			
+577	NURTURE	5518							
+578	NUT	5522	5523	nut	nuts	坚果			
+579	OAK	5534	5535	oak	oaks	橡树	5543	oaken	橡木制
+580	OAR	5548	5549	oar	oars	桨			
+581	OAT	5559	5560	oat	oats	燕麦			
+582	OBLIVION	5570	5571	oblivion	oblivions	遗忘			
+583	OCEAN	5576	5577	ocean	oceans	海洋	5585	oceanic	海洋
+584	OLD	5588					5589	old	老
+585	OMEN	5595	5596	omen	omens	预兆			
+586	ONE	5605	5606	one	ones	一			
+587	ONE_PREF	5610							
+588	ONION	5615	5616	onion	onions	洋葱			
+589	OOZE	5625	5626	ooze	oozes	污泥			
+590	OPEN	5636							
+591	ORB	5640	5641	orb	orbs	球体			
+592	OVER	5652							
+593	OWL	5657	5658	owl	owls	猫头鹰			
+594	OX	5666	5667	ox	oxen	牛			
+595	PACK	5675	5676	pack	packs	兽群			
+596	PAD_NOUN	5688	5689	pad	pads	垫	5699	padded	衬垫
+597	PAD_VERB	5703							
+598	PAGE	5707	5708	page	pages	页			
+599	PAIN	5720	5721	pain	pains	痛苦	5729	painful	痛苦
+600	PAINT	5733	5734	paint	paints	油漆			
+601	PALE	5745	5746	paleness	palenesses	苍白	5747	pale	苍白
+602	PALM	5753	5754	palm	palms	手掌			
+603	PANT	5763							
+604	PANTHER	5767	5768	panther	panthers	豹			
+605	PANTS	5776	5777	pants	pants	裤子			
+606	PAPER	5787	5788	paper	papers	纸			
+607	PEACE	5798	5799	peace	peaces	和平	5806	peaceful	平静
+608	PEACH	5812	5813	peach	peaches	桃子			
+609	PEPPER	5825	5826	pepper	peppers	胡椒			
+610	PHLEGM	5837	5838	phlegm	phlegms	痰			
+611	PIG	5847	5848	pig	pigs	猪			
+612	PIT	5856	5857	pit	pits	深坑			
+613	PITCH	5866	5867	pitch	pitches	沥青			
+614	PLAGUE	5875	5876	plague	plagues	瘟疫			
+615	PLANT	5886	5887	plant	plants	植物			
+616	PLANTER	5898	5899	planter	planters	种植者			
+617	PLOT	5907	5908	plot	plots	阴谋			
+618	POCKET_NOUN	5919	5920	pocket	pockets	口袋			
+619	POCKET_VERB	5929							
+620	POISON	5932	5933	poison	poisons	毒药	5942	poisoned	中毒
+621	PORTAL	5945	5946	portal	portals	入口			
+622	POWER	5955	5956	power	powers	力			
+623	PRANK	5965	5966	prank	pranks	恶作剧			
+624	PREGNANT	5975	5976	pregnancy	pregnancies	怀孕	5981	pregnant	怀孕
+625	PRIDE	5987	5988	pride	prides	骄傲			
+626	PRIEST	5996	5997	priest	priests	祭司			
+627	PRIM	6005					6006	prim	整洁
+628	PRIME	6010					6011	prime	主要
+629	PRIMITIVE	6015					6016	primitive	原始
+630	PROFANE	6019	6020	profanity	profanities	亵渎	6021	profane	亵渎
+631	PROPHECY	6027	6028	prophecy	prophecies	预言			
+632	PROPHET	6035	6036	prophet	prophets	预言者			
+633	PROWL	6044	6045	prowler	prowlers	徘徊者			
+634	PUKE	6055	6056	puke	pukes	呕吐			
+635	PULL	6064							
+636	PULLEY	6068	6069	pulley	pulleys	滑轮			
+637	PULP	6077	6078	pulp	pulps	果肉	6088	pulpy	果肉状
+638	PUNCH	6092	6093	punch	punches	重拳			
+639	PURPLE	6102					6103	purple	紫色
+640	PUS	6107	6108	pus	pusses	脓			
+641	PUTRID	6117	6118	putrescence	putrescences	腐败	6119	putrid	腐败
+642	QUAKE	6125	6126	quake	quakes	震颤			
+643	QUEEN	6135	6136	queen	queens	女王			
+644	QUICK	6144	6145	quickness	quicknesses	急速	6152	quick	快
+645	QUILL	6158	6159	quill	quills	羽毛笔			
+646	RABBIT	6168	6169	rabbit	rabbits	兔子			
+647	RABBLE	6178	6179	rabble	rabbles	乌合之众			
+648	RACE_GROUP	6188	6189	race	races	种族			
+649	RACE_VERB	6197	6198	race	races	赛跑			
+650	RACK	6202	6203	rack	racks	架			
+651	RAG	6211	6212	rag	rags	碎布			
+652	RAGE	6222	6223	rage	rages	愤怒			
+653	RAIN	6233	6234	rain	rains	雨	6242	rainy	下雨
+654	RAKE	6249							
+655	RAM	6253	6254	ram	rams	公羊			
+656	RAMPAGE	6262	6263	rampage	rampages	乱闹			
+657	RANDOM	6275					6276	random	任意
+658	RANSACK	6280							
+659	RAPTOR	6284	6285	raptor	raptors	猛禽			
+660	RAT	6293	6294	rat	rats	鼠			
+661	RAUNCH	6302	6303	raunch	raunches	粗俗			
+662	RAVAGER	6311	6312	ravager	ravagers	破坏者			
+663	RAVEN	6317	6318	raven	ravens	渡鸦			
+664	RAW	6326	6327	rawness	rawnesses	生	6334	raw	生
+665	RAZOR	6340	6341	razor	razors	剃刀			
+666	RED	6350	6351	redness	rednesses	红	6352	red	红
+667	REGAL	6358					6359	regal	帝王
+668	REIGN	6363	6364	reign	reigns	统治			
+669	REIN	6375	6376	rein	reins	缰绳			
+670	REND	6380							
+671	RIDER	6384	6385	rider	riders	骑手			
+672	RIM	6393	6394	rim	rims	边			
+673	RING_OBJECT	6402	6403	ring	rings	环			
+674	RING_SOUND	6413							
+675	RIP	6417	6418	rip	rips	裂痕			
+676	RIPE	6427	6428	ripeness	ripenesses	成熟	6429	ripe	成熟
+677	RIPPER	6435	6436	ripper	rippers	撕裂者			
+678	RISE	6444							
+679	RITE	6448	6449	rite	rites	仪式			
+680	RIVER	6458	6459	river	rivers	河			
+681	ROCK	6468	6469	rock	rocks	岩石			
+682	ROGUE	6480	6481	rogue	rogues	恶棍			
+683	ROMANCE	6489	6490	romance	romances	浪漫	6499	romantic	浪漫
+684	ROOM	6506	6507	room	rooms	房间			
+685	ROOMY	6516					6517	roomy	广阔
+686	ROOT	6522	6523	root	roots	根			
+687	ROSE	6532	6533	rose	roses	玫瑰	6541	rosy	蔷薇色
+688	ROT	6545	6546	rot	rots	腐烂			
+689	ROUGH	6554	6555	roughness	roughnesses	粗糙	6561	rough	粗糙
+690	ROYAL	6567					6568	royal	王室
+691	RUIN	6572	6573	ruin	ruins	毁灭	6582	ruined	毁灭
+692	RUIN_V	6587							
+693	RULER	6590	6591	ruler	rulers	统治者			
+694	RUMOR	6601	6602	rumor	rumors	谣言	6610	rumored	传闻
+695	RUST	6614	6615	rust	rusts	锈			
+696	SABRE	6623	6624	sabre	sabres	军刀			
+697	SACK	6633	6634	sack	sacks	麻布袋			
+698	SAINT	6644	6645	saint	saints	圣徒			
+699	SALT	6653	6654	salt	salts	盐	6663	salty	有盐分
+700	SALVE	6666	6667	salve	salves	油膏			
+701	SAP	6676	6677	sap	saps	树液			
+702	SATIN	6685	6686	satin	satins	缎子	6694	satiny	缎子似
+703	SAVAGE	6698	6699	savage	savages	野人	6706	savage	野蛮
+704	SAVAGERY	6712	6713	savagery	savageries	兽性			
+705	SAVIOR	6719	6720	savior	saviors	救世主			
+706	SCAB	6728	6729	scab	scabs	痂	6739	scabrous	粗糙
+707	SCAR	6744	6745	scar	scars	疤痕			
+708	SCOLD	6757							
+709	SCORPION	6761	6762	scorpion	scorpions	蝎子			
+710	SCRATCH	6770	6771	scratch	scratches	抓痕			
+711	SCOURGE	6780	6781	scourge	scourges	鞭			
+712	SCREAM	6789	6790	scream	screams	尖叫声			
+713	SCUM	6801	6802	scum	scum	浮渣			
+714	SEA	6809	6810	sea	seas	海			
+715	SEAL_ANIMAL	6820	6821	seal	seals	海豹			
+716	SEAL_ART	6830	6831	seal	seals	印章			
+717	SEAM	6840	6841	seam	seams	接缝			
+718	SEASON	6850	6851	season	seasons	季节			
+719	SECRET	6860	6861	secret	secrets	秘密	6869	secretive	秘密
+720	SEDUCE	6874	6875	seduction	seductions	诱惑			
+721	SEDUCER	6883	6884	seducer	seducers	诱惑者			
+722	SEED	6889	6890	seed	seeds	种子			
+723	SEER	6899	6900	seer	seers	预言者			
+724	SEIZE	6908	6909	seizure	seizures	捕获			
+725	SERPENT	6919	6920	serpent	serpents	巨蛇			
+726	SERVANT	6928	6929	servant	servants	仆人			
+727	SEVER	6937	6938	sever	severs	切断			
+728	SEWER	6948	6949	sewer	sewers	下水道			
+729	SHADOW	6958	6959	shadow	shadows	阴影			
+730	SHAFT	6969	6970	shaft	shafts	轴			
+731	SHANK	6979	6980	shank	shanks	胫			
+732	SHARK	6989	6990	shark	sharks	鲨鱼			
+733	SHEAR	6998							
+734	SHEEN	7002	7003	sheen	sheens	光辉			
+735	SHELL	7013	7014	shell	shells	贝壳			
+736	SHELTER	7026	7027	shelter	shelters	庇护所			
+737	SHIELD	7039	7040	shield	shields	盾			
+738	SHIMMER	7050							
+739	SHIP	7054	7055	ship	ships	船			
+740	SHOOT	7064							
+741	SHOW	7068	7069	show	shows	展示			
+742	SHRED	7080	7081	shred	shreds	碎布条			
+743	SHRIEK	7090	7091	shriek	shrieks	尖啸			
+744	SHUT	7100							
+745	SICK	7104	7105	sick	sick	病患	7108	sick	病弱
+746	SICKNESS	7114	7115	sickness	sicknesses	疾病			
+747	SIEGE	7123	7124	siege	sieges	围城			
+748	SILENCE	7135	7136	silence	silences	沉默	7144	silent	沉默
+749	SILK	7151	7152	silk	silks	丝	7160	silken	丝
+750	SILKY	7165	7166	silkiness	silkinesses	丝般	7171	silky	丝
+751	SILT	7177	7178	silt	silt	淤泥	7184	silty	淤泥
+752	SILVER	7189	7190	silver	silvers	银	7198	silvery	像银
+753	SIN	7202	7203	sin	sins	罪	7212	sinful	有罪
+754	SINEW	7217	7218	sinew	sinews	筋腱			
+755	SING	7228	7229	song	songs	歌			
+756	SISTER	7241	7242	sister	sisters	姐妹			
+757	SKIRT_CLOTHING	7250	7251	skirt	skirts	裙子			
+758	SKIRT_VERB	7260							
+759	SKUNK	7264	7265	skunk	skunks	臭鼬			
+760	SKULL	7273	7274	skull	skulls	头盖骨			
+761	SKY	7285	7286	sky	skies	天空			
+762	SLAUGHTER	7295	7296	slaughter	slaughters	残杀			
+763	SLAVE	7308	7309	slave	slaves	奴隶			
+764	SLAYER	7317	7318	slayer	slayers	杀人者			
+765	SLIM	7326					7327	slim	瘦
+766	SLIME	7331	7332	slime	slimes	烂泥			
+767	SLING	7342	7343	sling	slings	投石索			
+768	SLINK	7351							
+769	SLIT	7355	7356	slit	slits	裂缝	7366	slitted	撕裂
+770	SLITHER	7372							
+771	SLIVER	7376	7377	sliver	slivers	碎片			
+772	SLOTH	7386	7387	sloth	sloths	懒惰			
+773	SLUG	7396	7397	slug	slugs	鼻涕虫			
+774	SMASH	7406							
+775	SMILE	7410	7411	smile	smiles	微笑			
+776	SMITH	7422	7423	smith	smiths	铁匠			
+777	SMOKE	7431	7432	smoke	smokes	烟			
+778	SMOOTH	7442	7443	smoothness	smoothnesses	柔滑	7449	smooth	平滑
+779	SMOULDER	7453							
+780	SNACK	7457	7458	snack	snacks	小吃			
+781	SNAKE	7470	7471	snake	snakes	蛇			
+782	SNEER	7480	7481	sneer	sneers	冷笑			
+783	SNOT	7490	7491	snot	snots	鼻水			
+784	SNUGGLE	7503							
+785	SOIL	7507	7508	soil	soils	土壤			
+786	SOLDIER	7520	7521	soldier	soldiers	军人			
+787	SOOT	7529	7530	soot	soots	煤烟	7538	sooty	烟熏
+788	SOOTHE	7542							
+789	SORROW	7546	7547	sorrow	sorrows	悲伤			
+790	SOUL	7557	7558	soul	souls	灵魂			
+791	SOUND	7569	7570	sound	sounds	声音			
+792	SOUTH	7581					7582	south	南
+793	SPASM	7587	7588	spasm	spasms	痉挛			
+794	SPAWN	7597	7598	spawn	spawns	卵			
+795	SPEAR	7606	7607	spear	spears	矛			
+796	SPELL	7616	7617	spell	spells	咒语			
+797	SPICE	7626	7627	spice	spices	香料	7636	spicy	辛香
+798	SPIDER	7641	7642	spider	spiders	蜘蛛			
+799	SPIDERY	7651					7652	spidery	蛛形
+800	SPIKE	7656	7657	spike	spikes	长钉			
+801	SPIN	7668							
+802	SPINE	7672	7673	spine	spines	脊柱			
+803	SPIRIT	7684	7685	spirit	spirits	精神			
+804	SPIT	7695	7696	spit	spits	唾液			
+805	SPITTLE	7704	7705	spittle	spittles	唾沫			
+806	SPOIL	7713	7714	spoils	spoils	赃物			
+807	SPOON	7723	7724	spoon	spoons	匙			
+808	SPRING_NOUN	7737	7738	spring	springs	泉			
+809	SPRING_SEASON	7749	7750	spring	springs	春天			
+810	SPRING_VERB	7758							
+811	SPRY	7762					7763	spry	精神好
+812	SPY	7767	7768	spy	spies	间谍			
+813	SQUID	7776	7777	squid	squids	枪乌贼			
+814	SQUIRM	7785							
+815	STAB	7789							
+816	STAFF	7793	7794	staff	staves	杖			
+817	STALK	7802	7803	stalker	stalkers	潜猎者			
+818	STAND	7813	7814	stance	stances	姿态			
+819	STAR	7825	7826	star	stars	星			
+820	STEED	7834	7835	steed	steeds	战马			
+821	STARVE	7843	7844	starvation	starvations	饥饿			
+822	STEAL	7852							
+823	STEEL	7856	7857	steel	steels	钢			
+824	STENCH	7865	7866	stench	stenches	恶臭			
+825	STERN	7876					7877	stern	严厉
+826	STICK_WOOD	7883	7884	stick	sticks	棍			
+827	STICK_VERB	7895							
+828	STICKY	7899					7900	sticky	粘
+829	STONE	7904	7905	stone	stones	石头			
+830	STORM	7915	7916	storm	storms	暴风雨	7924	stormy	暴风雨
+831	STRANGE	7927	7928	strangeness	strangenesses	奇异	7933	strange	奇异
+832	STRAP	7939	7940	strap	straps	带			
+833	STRAPPING_ADJ	7953					7954	strapping	魁伟
+834	STRAW	7958	7959	straw	straws	稻草			
+835	STRAY	7971	7972	stray	strays	迷途者			
+836	STRENGTH	7983	7984	strength	strengths	力量	7991	strong	强壮
+837	STRETCH	7997							
+838	STRIKE	8001	8002	strike	strikes	打击			
+839	STROKE	8013	8014	stroke	strokes	抚触			
+840	STUNT	8025	8026	stunt	stunts	绝技			
+841	STUNTED	8037					8038	stunted	发育不良
+842	STUPID	8043					8044	stupid	愚蠢
+843	STUTTER	8049							
+844	STYLE	8053	8054	style	styles	风格			
+845	SUBORDINATE	8067	8068	subordinate	subordinates	属下	8072	subordinate	下级
+846	SUCK	8076	8077	sucker	suckers	乳儿			
+847	SUFFERING	8088	8089	suffering	sufferings	苦难			
+848	SUGAR	8094	8095	sugar	sugars	糖	8104	sugary	含糖
+849	SULLY	8109							
+850	SULLEN	8113					8114	sullen	阴郁
+851	SUMMER	8118	8119	summer	summers	夏季			
+852	SUN	8128	8129	sun	suns	太阳	8139	sunny	晴朗
+853	SUNDER	8144							
+854	SUPPER	8148	8149	supper	suppers	晚餐			
+855	SURPRISE	8160	8161	surprise	surprises	惊奇			
+856	SWAMP	8171	8172	swamp	swamps	沼泽			
+857	SWEAT	8181	8182	sweat	sweats	汗			
+858	SWEET	8192	8193	sweetness	sweetnesses	甜蜜	8200	sweet	甜
+859	SWIFT	8206					8207	swift	迅速
+860	SWIM	8212							
+861	SWINE	8216	8217	swine	swines	猪			
+862	SWORD	8225	8226	sword	swords	刀			
+863	SYRUP	8235	8236	syrup	syrups	糖浆			
+864	TAKER	8245	8246	taker	takers	夺取者			
+865	TAIL	8254	8255	tail	tails	尾部			
+866	TALON	8264	8265	talon	talons	爪			
+867	TAR	8274	8275	tar	tars	焦油			
+868	TARNISH	8284	8285	tarnish		失泽			
+869	TELL	8293							
+870	TEMPEST	8297	8298	tempest	tempests	暴风雨			
+871	TEAR	8307	8308	tear	tears	泪滴			
+872	TERROR	8317	8318	terror	terrors	恐怖	8327	terrible	可怕
+873	THIEF	8331	8332	thief	thieves	小偷			
+874	THIRST	8340	8341	thirst	thirsts	口渴			
+875	THORN	8351	8352	thorn	thorns	刺			
+876	THRALL	8361	8362	thrall	thralls	奴隶			
+877	THREE	8370							
+878	THROAT	8375	8376	throat	throats	咽喉			
+879	THRONE	8384	8385	throne	thrones	王座			
+880	THROWER	8393	8394	thrower	throwers	投掷者			
+881	THUNDER	8404	8405	thunder	thunders	雷			
+882	TICK_ANIMAL	8416	8417	tick	ticks	蜱虫			
+883	TICK_CLOCK	8426	8427	tick	ticks	滴答声			
+884	TIGHT	8440	8441	tightness	tightnesses	紧束	8448	tight	紧绷
+885	TIME	8451	8452	time	times	时间			
+886	TOAD	8461	8462	toad	toads	蟾蜍			
+887	TOE	8470	8471	toe	toes	足趾			
+888	TOMB	8480	8481	tomb	tombs	坟墓			
+889	TOME	8492	8493	tome	tomes	典籍			
+890	TONGUE	8504	8505	tongue	tongues	舌			
+891	TOOTH	8514	8515	tooth	teeth	牙齿			
+892	TORMENT	8526	8527	torment	torments	折磨			
+893	TOUCH	8538	8539	touch	touches	触碰			
+894	TOUCHY	8550					8551	touchy	易怒
+895	TOUR	8556	8557	tour	tours	巡游			
+896	TOWER	8566	8567	tower	towers	塔			
+897	TRAIL	8576	8577	trail	trails	踪迹			
+898	TRANCE	8588	8589	trance	trances	恍惚			
+899	TRAP	8598	8599	trap	traps	圈套			
+900	TRASH	8610	8611	trash	trashes	垃圾			
+901	TREASURE	8619	8620	treasure	treasures	宝物			
+902	TREAT	8630	8631	treat	treats	款待			
+903	TREATY	8642	8643	treaty	treaties	条约			
+904	TRENCH	8652	8653	trench	trenches	渠			
+905	TRIBE	8662	8663	tribe	tribes	宗族			
+906	TRICK	8671	8672	trick	tricks	诡计			
+907	TRICKERY	8685	8686	trickery	trickeries	欺骗			
+908	TRIM	8692	8693	trim	trims	整齐	8703	trim	整齐
+909	TROUBLE	8709	8710	trouble	troubles	烦恼			
+910	TUG	8721							
+911	TULIP	8725	8726	tulip	tulips	郁金香			
+912	TUMBLE	8736							
+913	TUMOR	8740	8741	tumor	tumors	肿大			
+914	TURMOIL	8751	8752	turmoil	turmoils	动荡			
+915	TUSK	8761	8762	tusk	tusks	长牙			
+916	TWEET	8771							
+917	TWILIGHT	8774	8775	twilight	twilights	暮光			
+918	TWINE	8783	8784	twine	twines	绞线			
+919	TWIST	8793	8794	twist	twists	扭曲			
+920	TWO	8803							
+921	UGLY	8808	8809	ugliness	uglinesses	丑陋	8810	ugly	丑陋
+922	ULCER	8816	8817	ulcer	ulcers	溃疡			
+923	ULTIMATE	8827					8828	ultimate	终极
+924	ULTRA	8831							
+925	UNBRIDLED	8836					8837	unbridled	狂放
+926	UNCLE	8840	8841	uncle	uncles	叔父			
+927	UNGODLY	8849					8850	ungodly	亵神
+928	UNHOLY	8853	8854	unholiness	unholinesses	不神圣	8855	unholy	不神圣
+929	UNKEMPT	8858					8859	unkempt	蓬乱
+930	UNSEEN	8862					8863	unseen	无形
+931	UNTOWARD	8866					8867	untoward	乖戾
+932	UNWELCOME	8871					8872	unwelcome	不受欢迎
+933	URN	8875	8876	urn	urns	瓮			
+934	USELESS	8885					8886	useless	无用
+935	VANDAL	8890	8891	vandal	vandals	破坏者			
+936	VEGETABLE	8900	8901	vegetable	vegetables	蔬菜			
+937	VEGETATE	8908							
+938	VEGETATION	8911	8912	vegetation	vegetations	植被			
+939	VELVET	8917	8918	velvet	velvets	天鹅绒	8925	velvety	柔绒
+940	VENOM	8929	8930	venom	venoms	毒液			
+941	VERMIN	8940	8941	vermin	vermins	害虫			
+942	VILE	8949	8950	vileness	vilenesses	卑劣	8951	vile	卑劣
+943	VIOLATOR	8957	8958	violator	violators	违反者			
+944	VIOLENCE	8963	8964	violence	violences	暴力	8970	violent	暴力
+945	VIOLET	8974					8975	violet	紫色
+946	VIPER	8979	8980	viper	vipers	蝰蛇			
+947	VOICE	8988	8989	voice	voices	声音			
+948	VOID	9001	9002	void	voids	虚空			
+949	VOLCANO	9012	9013	volcano	volcanos	火山			
+950	VOMIT	9018	9019	vomit	vomits	呕吐			
+951	VULTURE	9027	9028	vulture	vultures	秃鹫			
+952	WAIL	9036	9037	wail	wails	哀号			
+953	WANDER	9046	9047	wanderer	wanderers	漫游者			
+954	WAR	9054	9055	war	wars	战争			
+955	WARRIOR	9064	9065	warrior	warriors	战士			
+956	WASP	9070	9071	wasp	wasps	黄蜂			
+957	WASTE	9080	9081	waste	wastes	荒地			
+958	WATCH	9093	9094	watch	watches	守望			
+959	WATCHFUL	9105	9106	watchfulness	watchfulnesses	警觉	9110	watchful	警觉
+960	WAVE	9115	9116	wave	waves	波			
+961	WAVY	9127	9128	waviness	wavinesses	波状	9132	wavy	有波浪
+962	WEAR	9137							
+963	WEASEL	9141	9142	weasel	weasels	鼬鼠			
+964	WEAVER	9150	9151	weaver	weavers	织布者			
+965	WEED	9159	9160	weed	weeds	杂草			
+966	WEIGHT	9169	9170	weight	weights	重量			
+967	WEIRD	9179	9180	weird	weirds	命运			
+968	WERE	9188							
+969	WEST	9193					9194	west	西方
+970	WHEAT	9198	9199	wheat	wheats	小麦			
+971	WHEEL	9208	9209	wheel	wheels	轮			
+972	WHIP	9222	9223	whip	whips	鞭子			
+973	WHISK	9234							
+974	WHISKY	9238	9239	whisky	whiskies	威士忌酒			
+975	WHISPER	9247	9248	whisper	whispers	耳语			
+976	WHITE	9261	9262	whiteness	whitenesses	白	9263	white	白色
+977	WICKED	9269	9270	wickedness	wickednesses	邪恶	9274	wicked	坏
+978	WILD	9280	9281	wildness	wildnesses	野生	9287	wild	野性
+979	WILL	9293	9294	will	wills	意志	9302	willful	任性
+980	WING	9306	9307	wing	wings	翅膀			
+981	WINTER	9316	9317	winter	winters	冬季			
+982	WISP	9326	9327	wisp	wisps	缕	9335	wispy	小束状
+983	WITCH	9339	9340	witch	witches	巫婆			
+984	WONDER_NOUN	9348	9349	wonder	wonders	奇迹	9357	wondrous	奇妙
+985	WONDER_VERB	9361							
+986	WOOD	9365	9366	wood	woods	木材	9375	wooden	木制
+987	WORK	9379	9380	work	works	工作			
+988	WORM	9392	9393	worm	worms	虫			
+989	WRAITH	9402	9403	wraith	wraiths	幽灵			
+990	WRATH	9411	9412	wrath	wraths	愤怒			
+991	WRETCH	9420	9421	wretch	wretches	可怜虫	9428	wretched	悲惨
+992	YARN	9434	9435	yarn	yarns	纱			
+993	YEAR	9444	9445	year	years	年			
+994	YEARLING	9454	9455	yearling	yearlings	一岁幼兽			
+995	YELLOW	9463	9464	yellowness	yellownesses	黄色	9465	yellow	黄色
+996	YORE	9469	9470	yore	yore	从前			
+997	YOUNG	9482					9483	young	年轻
+998	YOUTH	9489	9490	youth	youths	青春	9498	youthful	年轻
+999	ZEAL	9502	9503	zeal	zeals	热忱			
+1000	ZEALOT	9511	9512	zealot	zealots	狂信徒			
+1001	ZEPHYR	9520	9521	zephyr	zephyrs	西风			
+1002	EARTH	9529	9530	earth	earths	大地	9537	earthen	土质
+1003	ARTIFACT	9543	9544	artifact	artifacts	造物			
+1004	BED	9548	9549	bed	beds	床			
+1005	BUD	9557	9558	bud	buds	芽			
+1006	CAVORT	9569							
+1007	COMMON	9572					9573	common	普通
+1008	DAUB	9579	9580	daub	daubs	污迹			
+1009	DESERT	9590	9591	desert	deserts	沙漠			
+1010	DESSERT	9599	9600	dessert	desserts	餐后甜点			
+1011	DIAMOND	9609	9610	diamond	diamonds	钻石	9619	diamond	钻石
+1012	DOMAIN	9623	9624	domain	domains	领域			
+1013	DREAM	9632	9633	dream	dreams	梦	9642	dreamy	空幻
+1014	TIN	9650	9651	tin	tin	锡	9655	tin	锡制
+1015	COPPER	9661	9662	copper	copper	铜	9666	copper	铜
+1016	BRONZE	9672	9673	bronze	bronze	青铜	9677	bronze	青铜色
+1017	GRANITE	9683	9684	granite	granite	花岗岩	9688	granite	花岗岩
+1018	FANCY	9694	9695	fanciness	fancinesses	幻想	9697	fancy	华丽
+1019	FARM	9702	9703	farm	farms	农场			
+1020	FIELD	9713	9714	field	fields	田野			
+1021	FROTH	9723	9724	froth	froths	泡沫	9733	frothy	泡沫
+1022	GENIUS	9741	9742	genius	geniuses	天才			
+1023	GLACIER	9750	9751	glacier	glaciers	冰川	9758	glacial	冰
+1024	GURGLE	9763							
+1025	IMPALE	9767							
+1026	JOIN	9771							
+1027	JADE	9775	9776	jade	jades	玉	9781	jade	绿色
+1028	IVORY	9787	9788	ivory	ivory	象牙	9792	ivory	象牙制
+1029	LAND	9798	9799	land	lands	陆地			
+1030	LATHER	9809							
+1031	LIMP	9813					9814	limp	松软
+1032	LUCID	9820	9821	lucidity	lucidities	明朗	9824	lucid	明晰
+1033	MOUNTAIN	9830	9831	mountain	mountains	山	9838	mountainous	多山
+1034	MUCUS	9841	9842	mucus	mucuses	粘液	9849	mucous	粘液
+1035	PATTERN	9854	9855	pattern	patterns	图案	9863	patterned	斑纹
+1036	PEBBLE	9870	9871	pebble	pebbles	小圆石			
+1037	BOULDER	9880	9881	boulder	boulders	大圆石			
+1038	PETAL	9890	9891	petal	petals	花瓣			
+1039	DROPLET	9900	9901	droplet	droplets	小滴			
+1040	PINNACLE	9910	9911	pinnacle	pinnacles	顶峰			
+1041	PLAIN	9917	9918	plain	plains	平原			
+1042	PLAINADJ	9929					9930	plain	简单
+1043	POINT	9933	9934	point	points	尖端	9942	pointy	尖锐
+1044	POT	9948	9949	pot	pots	罐			
+1045	PRAIRIE	9958	9959	prairie	prairies	大草原			
+1046	RUSH	9968							
+1047	SLAP	9972							
+1048	SLEEVE	9976	9977	sleeve	sleeves	袖子			
+1049	SPECK	9986	9987	speck	specks	斑点	9994	speckled	有斑点
+1050	STEPPE	10000	10001	steppe	steppes	大草原			
+1051	TENTACLE	10010	10011	tentacle	tentacles	触须			
+1052	TEST	10017	10018	test	tests	考验			
+1053	TROT	10029							
+1054	TUB	10033	10034	tub	tubs	桶			
+1055	TUBE	10043	10044	tube	tubes	管			
+1056	TUNDRA	10054	10055	tundra	tundras	苔原			
+1057	UN	10064							
+1058	WADDLE	10069							
+1059	WEALTH	10073	10074	wealth	wealths	财富	10084	wealthy	富有
+1060	WEEVIL	10090	10091	weevil	weevils	象甲			
+1061	WHIM	10099	10100	whim	whims	奇想	10109	whimsical	奇想
+1062	WHIRL	10113					10114	whirling	旋转
+1063	WORLD	10119	10120	world	worlds	世界			
+1064	DESERTVERB	10128							
+1065	FANCYVERB	10131							
+1066	LIMPVERB	10135							
+1067	POINTVERB	10139							
+1068	PANTOMIME	10143	10144	pantomime	pantomimes	手势			
+1069	SLUDGE	10150	10151	sludge	sludges	软泥			
+1070	GOO	10159	10160	goo	goos	粘性物			
+1071	REALM	10168	10169	realm	realms	领域			
+1072	PLANE	10179	10180	plane	planes	平面			
+1073	DIMENSION	10190	10191	dimension	dimensions	维度			
+1074	UNIVERSE	10197	10198	universe	universes	宇宙			
+1075	PLANET	10204	10205	planet	planets	行星			
+1076	LIVID	10211					10212	livid	铁青
+1077	TEPID	10218					10219	tepid	微温
+1078	HONEST	10225	10226	honesty	honesties	诚实	10231	honest	诚实
+1079	KINGDOM	10235	10236	kingdom	kingdoms	王国			
+1080	EMPIRE	10246	10247	empire	empires	帝国	10256	imperial	帝王
+1081	CONFEDERATION	10259	10260	confederation	confederations	同盟			
+1082	SIMPLE	10267	10268	simplicity	simplicities	单纯	10273	simple	简单
+1083	TROOPER	10279	10280	trooper	troopers	士兵			
+1084	CRIMSON	10287					10288	crimson	深红色
+1085	DUNE	10294	10295	dune	dunes	沙丘			
+1086	DIRECT	10305	10306	direction	directions	方向			
+1087	CLASH	10314	10315	clash	clashes	冲突			
+1088	FOREVER	10328	10329	forever	forever	永远			
+1089	SUBTLE	10333	10334	subtlety	subtleties	微妙	10340	subtle	敏锐
+1090	PUPPET	10346	10347	puppet	puppets	傀儡			
+1091	HEGEMON	10357	10358	hegemon	hegemons	霸主			
+1092	AMAZE	10363	10364	amazement	amazements	惊愕	10370	amazing	惊人
+1093	ALCHEMY	10376	10377	alchemy	alchemies	炼金术	10383	alchemical	炼金
+1094	INSIGHT	10387	10388	insight	insights	洞察	10398	insightful	洞察
+1095	UNION	10402	10403	union	unions	联盟			
+1096	CONFEDERACY	10415	10416	confederacy	confederacies	联盟			
+1097	SPEAK	10424	10425	speech	speeches	言语			
+1098	SPEAKER	10437	10438	speaker	speakers	说话人			
+1099	PERSUADE	10447	10448	persuasion	persuasions	说服	10453	persuasive	善辩
+1100	PERSUADER	10458	10459	persuader	persuaders	说服者			
+1101	CONTROL	10465	10466	control	controls	控制			
+1102	CONTROLLER	10479	10480	controller	controllers	控制者			
+1103	WORKER	10486	10487	worker	workers	工人			
+1104	BASIC	10496	10497	basis	bases	基础	10506	basic	基本
+1105	SYSTEM	10512	10513	system	systems	系统	10522	systemic	系统
+1106	RAY	10525	10526	ray	rays	光线			
+1107	TARGET	10536	10537	target	targets	目标			
+1108	BANK	10547	10548	bank	banks	河岸			
+1109	CLEAN	10557					10558	clean	干净
+1110	DRIVE	10566							
+1111	SOAR	10570							
+1112	GLORY	10574	10575	glory	glories	光荣	10585	glorious	光荣
+1113	DISMAL	10590					10591	dismal	阴沉
+1114	RADIANCE	10597	10598	radiance	radiances	光辉	10604	radiant	发光
+1115	PINE	10608	10609	pine	pines	松树			
+1116	MESSIAH	10620	10621	messiah	messiahs	救世主	10627	messianic	弥赛亚
+1117	CRAFT	10631	10632	craft	crafts	技艺			
+1118	LABOR	10645	10646	labor	labors	劳动	10655	laborious	艰苦
+1119	DISCOVER	10661	10662	discovery	discoveries	发现			
+1120	PROLIFERATE	10670	10671	proliferation	proliferations	增殖			
+1121	CHUNK	10678	10679	chunk	chunks	块	10687	chunky	矮胖
+1122	SLIP	10693					10694	slippery	湿滑
+1123	SLIDE	10700							
+1124	SINGLE	10704					10705	single	单一
+1125	PICK	10711	10712	pick	picks	鹤嘴锄			
+1126	TONGS	10721	10722	tongs	tongs	钳子			
+1127	PERMANENCY	10734	10735	permanency	permanencies	永恒	10741	permanent	永久
+1128	RESPONSIBLE	10745	10746	responsibility	responsibilities	责任	10752	responsible	有责任
+1129	REQUIRE	10756	10757	requirement	requirements	需求			
+1130	ROOTVERB	10764	10765	rooter	rooters	拔根者			
+1131	BLIZZARD	10776	10777	blizzard	blizzards	大风雪			
+1132	GENERAL	10786	10787	general	generals	将军			
+1133	MEMORY	10793	10794	memory	memories	记忆			
+1134	CONSTRUCT	10801	10802	construct	constructs	构成物	10810	constructive	建设性
+1135	LAMB	10815	10816	lamb	lambs	小羊			
+1136	TOAST	10826	10827	toast	toasts	吐司			
+1137	GROSS	10838					10839	gross	恶心
+1138	PADDLE	10845	10846	paddle	paddles	桨			
+1139	COUNCIL	10857	10858	council	councils	议会			
+1140	COUNSEL	10866	10867	counsellor	counsellors	顾问			
+1141	GNARLED	10875					10876	gnarled	多节
+1142	STUMP	10881	10882	stump	stumps	残株			
+1143	NAUGHTY	10890	10891	naughtiness		顽皮	10894	naughty	顽皮
+1144	PLAY FUN	10898	10899	play		游戏	10904	playful	爱打趣
+1145	PLAY PERFORM	10910	10911	play	plays	戏剧			
+1146	FLIMSY	10920	10921	flimsiness		脆弱	10924	flimsy	易坏
+1147	GREATER	10928					10929	greater	更伟大
+1148	GREATEST	10933					10934	greatest	最伟大
+1149	LESSER	10938					10939	lesser	较少
+1150	LEAST	10943					10944	least	最少
+1151	BEARD	10948	10949	beard	beards	胡须	10956	bearded	有须
+1152	DREAD	10961	10962	dread		恐惧	10968	dreadful	可怕
+1153	WALL	10973	10974	wall	walls	墙	10981	walled	有城墙
+1154	WALLOW	10986							
+1155	TAX	10990	10991	tax	taxes	税			
+1156	FRAGRANCE	11001	11002	fragrance	fragrances	芬芳	11008	fragrant	芬香
+1157	LANTERN	11012	11013	lantern	lanterns	灯笼			
+1158	TORCH	11021	11022	torch	torches	火把			
+1159	WATER	11030	11031	water	waters	水			
+1160	WINE	11040	11041	wine	wines	果酒			
+1161	LINE	11050	11051	line	lines	列	11058	lined	有内衬
+1162	MINE	11063	11064	mine	mines	矿			
+1163	WAX	11075	11076	wax	waxes	蜡	11084	waxy	蜡制
+1164	SHOVE	11090	11091	shove	shoves	推			
+1165	SHOVEL	11100	11101	shovel	shovels	铲			
+1166	MELT	11111							
+1167	WRACK	11115	11116	wrack		毁坏			
+1168	GLITTER	11123	11124	glitter		闪光	11129	glittery	闪光
+1169	SPARK	11134	11135	spark	sparks	火花			
+1170	SPARKLE	11143	11144	sparkle	sparkles	闪耀			
+1171	FLASH	11154	11155	flash	flashes	闪光			
+1172	GLEAM	11165	11166	gleam	gleams	光束			
+1173	RUN	11176							
+1174	DASH	11180							
+1175	SAVANT	11184	11185	savant	savants	学者			
+1176	ROAR	11193	11194	roar	roars	吼			
+1177	YELL	11205	11206	yell	yells	叫声			
+1178	ECHO	11217	11218	echo	echoes	回声			
+1179	HOLLOW	11228	11229	hollow	hollows	洞	11236	hollow	空
+1180	FULL	11242					11243	full	充满
+1181	EMPTY	11250	11251	emptiness		空虚	11253	empty	空
+1182	WORD	11261	11262	word	words	词	11270	wordy	罗唆
+1183	INTENSE	11275	11276	intensity		强烈	11279	intense	强烈
+1184	SAD	11284	11285	sadness	sadnesses	悲哀	11291	sad	忧愁
+1185	GLAD	11296	11297	gladness		欢乐	11302	glad	高兴
+1186	TRAGEDY	11307	11308	tragedy	tragedies	悲剧	11313	tragic	悲惨
+1187	BELL	11318	11319	bell	bells	铃			
+1188	BELLY	11328	11329	belly	bellies	腹部			
+1189	TUMMY	11337	11338	tummy	tummies	肚子			
+1190	SHOCK	11346	11347	shock	shocks	震撼			
+1191	PONDER	11357							
+1192	PONDEROUS	11361					11362	ponderous	沉重
+1193	HEAVEN	11365	11366	heaven	heavens	天堂	11375	heavenly	天上
+1194	ROUND	11378					11379	round	圆
+1195	ROUNDED	11384					11385	rounded	圆形
+1196	UNSPEAKABLE	11390					11391	unspeakable	难以言说
+1197	UNTHINKABLE	11394					11395	unthinkable	难以想象
+1198	UNNAMEABLE	11398					11399	unnameable	不可名状
+1199	CALAMITY	11402	11403	calamity	calamities	灾难	11407	calamitous	灾难性
+1200	CYCLOPEAN	11410					11411	cyclopean	巨石
+1201	TAME	11414					11415	tame	驯服
+1202	UNTAMED	11422					11423	untamed	野性
+1203	BURST	11426							
+1204	METEOR	11430	11431	meteor	meteors	流星			
+1205	TRITE	11436					11437	trite	老一套
+1206	TRIFLE	11442	11443	trifle	trifles	琐事	11449	trifling	微不足道
+1207	RANK	11453					11454	rank	腐臭
+1208	RANCOR	11460	11461	rancor		敌意	11466	rancorous	深恨
+1209	BITTER	11469	11470	bitterness		苦味	11473	bitter	苦
+1210	SOUR	11478	11479	sourness		酸味	11482	sour	酸
+1211	DANGER	11487	11488	danger	dangers	危险	11496	dangerous	危险
+1212	IMPERVIOUS	11499					11500	impervious	透不过
+1213	UNSWERVING	11503					11504	unswerving	不歪
+1214	SWAY	11507							
+1215	LUXURY	11511	11512	luxury	luxuries	奢侈	11517	luxurious	豪华
+1216	EUPHORIA	11520	11521	euphoria		兴奋	11524	euphoric	欣快症
+1217	SCINTILLATE	11527					11528	scintillating	闪耀
+1218	DIVINE	11532					11533	divine	神
+1219	DIVIDE	11538							
+1220	TAINT	11541					11542	tainted	腐坏
+1221	CORRUPT	11549	11550	corruption		腐败	11553	corrupt	腐败
+1222	MALIGN SLANDER V	11559					11560	maligned	被谤
+1223	MALIGN ADJ	11567					11568	malign	有害
+1224	MALIGNANT	11573					11574	malignant	有恶意
+1225	TRUST	11577	11578	trust		信任			
+1226	DISTRUST	11586	11587	distrust		不信任			
+1227	TRUSTWORTHY	11594					11595	trustworthy	可信赖
+1228	UNTRUSTWORTHY	11598					11599	untrustworthy	不可信
+1229	DISHONEST	11602					11603	dishonest	不诚实
+1230	BLIGHT	11606	11607	blight	blights	枯萎	11614	blighted	枯萎
+1231	CUNNING	11621					11622	cunning	狡猾
+1232	SLY	11627					11628	sly	狡猾
+1233	RUSTIC	11633					11634	rustic	乡村
+1234	HOMELY	11639					11640	homely	朴素
+1235	LONELY	11645					11646	lonely	孤单
+1236	LONESOME	11651					11652	lonesome	寂寞
+1237	CLOSE	11657					11658	closed	封闭
+1238	FORD	11663	11664	ford	fords	浅滩			
+1239	WAY	11674	11675	way	ways	路			
+1240	WAYWARD	11683					11684	wayward	任性
+1241	BANDIT	11689	11690	bandit	bandits	强盗			
+1242	BRIGAND	11699	11700	brigand	brigands	土匪			
+1243	MONSTER	11708	11709	monster	monsters	怪物	11717	monstrous	巨大
+1244	SENSE	11722	11723	sense	senses	感觉	11731	sensitive	敏感
+1245	INSENSITIVE	11736					11737	insensitive	麻木
+1246	SENSUAL	11740					11741	sensual	肉欲
+1247	ODOR	11745	11746	odor	odors	气味	11754	odorous	芬芳
+1248	MALODOROUS	11757	11758	malodor	malodors	恶臭	11763	malodorous	有恶臭
+1249	IGNORANT	11766	11767	ignorance		无知	11770	ignorant	无知识
+1250	IGNOBLE	11773					11774	ignoble	卑贱
+1251	HUMBLE	11777	11778	humility		谦逊	11781	humble	低下
+1252	MORAL	11784	11785	moral	morals	道德	11792	moral	道德
+1253	IMMORAL	11797					11798	immoral	不道德
+1254	SUPERIOR	11801					11802	superior	上级
+1255	INFERIOR	11805					11806	inferior	次等
+1256	INFINITE	11809					11810	infinite	无穷
+1257	SABLE COLOR	11813					11814	sable	深黑
+1258	FELL CRUEL	11819					11820	fell	凶猛
+1259	FELL HIDE	11826	11827	fell	fells	兽皮			
+1260	PELT HIDE	11835	11836	pelt	pelts	毛皮			
+1261	DIGNITY	11844	11845	dignity		尊严	11848	dignified	有尊严
+1262	UNDIGNIFIED	11851					11852	undignified	不庄严
+1263	INDIGNATION	11855	11856	indignation		愤怒			
+1264	RIGHT BETTER	11860	11861	right	rights	正义	11870	righteous	正义
+1265	ABSOLUTE	11875					11876	absolute	绝对
+1266	FAIR EVEN	11879					11880	fair	公平
+1267	FAIR COLOR	11885					11886	fair	白皙
+1268	SNARL	11891	11892	snarl	snarls	咆哮	11899	snarling	吠
+1269	LOYAL	11906	11907	loyalty		忠贞	11910	loyal	忠诚
+1270	DISLOYAL	11915	11916	disloyalty		不忠实	11919	disloyal	不实
+1271	HELP	11922	11923	help		帮忙	11927	helpful	有帮助
+1272	FRIEND	11934	11935	friend	friends	朋友	11942	friendly	友好
+1273	COURTESY	11947	11948	courtesy	courtesies	礼貌	11953	courteous	有礼
+1274	CHEERFUL	11956					11957	cheerful	快活
+1275	THRIFT	11962	11963	thrift		节约	11968	thrifty	节俭
+1276	BRAVERY	11973	11974	bravery		勇敢	11977	brave	勇敢
+1277	REVERE	11984	11985	reverence	reverences	尊敬	11990	revered	可敬
+1278	VENERATE	11997	11998	veneration		尊敬	12001	venerable	庄严
+1279	SALUTE	12005	12006	salute	salutes	敬礼			
+1280	NATION	12015	12016	nation	nations	国家	12024	national	国家
+1281	DRINK	12027	12028	drink	drinks	饮料			
+1282	CONSIDERATE	12039	12040	consideration		体谅	12043	considerate	体贴
+1283	CONVENIENT	12046	12047	convenience	conveniences	便利	12052	convenient	方便
+1284	INCONSIDERATE	12055					12056	inconsiderate	无情
+1285	INCONVENIENT	12059	12060	inconvenience	inconveniences	不便	12065	inconvenient	不便
+1286	CONTINENT	12068	12069	continent	continents	大陆			
+1287	FLIGHT	12075	12076	flight	flights	飞行			
+1288	FLIGHTY	12083					12084	flighty	轻浮
+1289	GILD	12089					12090	gilded	镀金
+1290	GUILD	12095	12096	guild	guilds	行会			
+1291	MERCHANT	12104	12105	merchant	merchants	商人			
+1292	TRADE	12113	12114	trade	trades	贸易			
+1293	PLAIT	12125	12126	plait	plaits	发辫	12133	plaited	编织
+1294	BRAID	12141	12142	braid	braids	辫子	12149	braided	编辫子
+1295	PLEAT	12157	12158	pleat	pleats	褶	12165	pleated	打褶裥
+1296	FOLD	12173	12174	fold	folds	折层	12181	folded	折叠
+1297	BUNION	12188	12189	bunion	bunions	拇囊炎			
+1298	UNCOMMON	12197					12198	uncommon	不寻常
+1299	RARE	12201					12202	rare	稀罕
+1300	SCARCE	12207					12208	scarce	难得
+1301	REMARKABLE	12213					12214	remarkable	不平常
+1302	UNREMARKABLE	12217					12218	unremarkable	不显著
+1303	SOLITARY	12221					12222	solitary	孤独
+1304	BEND	12225	12226	bend	bends	弯曲	12233	bent	弯曲
+1305	BLAME	12240	12241	blame	blames	过失			
+1306	BLAMELESS	12251					12252	blameless	无辜
+1307	TWIG	12257	12258	twig	twigs	小枝			
+1308	GIRDER	12266	12267	girder	girders	大梁			
+1309	TRUSS	12275	12276	truss	trusses	捆	12283	trussed	捆绑
+1310	SKEWER	12289	12290	skewer	skewers	串肉棒	12297	skewered	串起
+1311	SCULPT	12304	12305	sculpture	sculptures	雕刻	12313	sculpted	雕刻
+1312	TRESS	12320	12321	tress	tresses	发绺	12328	tressed	束发
+1313	LOCK HAIR	12333	12334	lock	locks	发绺			
+1314	CURL	12342	12343	curl	curls	拳曲	12350	curled	鬈发
+1315	TUFT	12356	12357	tuft	tufts	一簇	12364	tufted	植绒
+1316	MEAN NASTY	12369	12370	meanness		卑鄙	12374	mean	卑鄙
+1317	MEAN LOW	12379	12380	meanness		低贱	12384	mean	低贱
+1318	SHAME	12389	12390	shame	shames	羞耻	12398	shameful	可耻
+1319	ASHAMED	12405					12406	ashamed	惭愧
+1320	STEAM	12411	12412	steam		蒸汽	12417	steamy	蒸汽
+1321	FERN	12422	12423	fern	ferns	蕨			
+1322	FERRY	12431	12432	ferry	ferries	渡船			
+1323	GULLY	12442	12443	gully	gullies	小峡谷			
+1324	WORRY	12451	12452	worry	worries	担心	12460	worried	担心
+1325	LION	12467	12468	lion	lions	狮子			
+1326	CACTUS	12476	12477	cactus	cacti	仙人掌			
+1327	DESK	12485	12486	desk	desks	书桌			
+1328	BOTTLE	12494	12495	bottle	bottles	瓶子			
+1329	SHINGLE	12505	12506	shingle	shingles	木瓦			
+1330	BLANKET	12514	12515	blanket	blankets	毛毯	12522	blanketed	覆盖
+1331	CLOUD	12525	12526	cloud	clouds	云	12533	cloudy	多云
+1332	PLATE	12538	12539	plate	plates	盘	12546	plated	镀层
+1333	ROAD	12551	12552	road	roads	路			
+1334	HOUSE	12560	12561	house	houses	房子			
+1335	BEAN	12569	12570	bean	beans	豆子			
+1336	BLOCK DEFEND	12578							
+1337	BLOCK SQUARE	12582	12583	block	blocks	方块			
+1338	FOUNTAIN	12591	12592	fountain	fountains	喷泉			
+1339	PEARL	12600	12601	pearl	pearls	珍珠			
+1340	PEAR	12609	12610	pear	pears	梨子			
+1341	THIMBLE	12618	12619	thimble	thimbles	顶针			
+1342	BUNNY	12627	12628	bunny	bunnies	兔子			
+1343	ROPE	12636	12637	rope	ropes	绳			
+1344	STRING	12646	12647	string	strings	线			
+1345	WIRE	12656	12657	wire	wires	丝			
+1346	LASH	12666	12667	lash	lashes	鞭子			
+1347	SORCERY	12677	12678	sorcery		巫术	12681	sorcerous	巫术
+1348	SORCERER	12684	12685	sorcerer	sorcerers	男巫士			
+1349	ENSORCEL	12690							
+1350	BEWITCH	12693					12694	bewitched	中咒
+1351	MAGICIAN	12701	12702	magician	magicians	法师			
+1352	CONJURE	12707							
+1353	CONJURER	12711	12712	conjurer	conjurers	召唤师			
+1354	ENCHANT	12717	12718	enchantment	enchantments	魔法	12723	enchanted	附魔
+1355	ENCHANTER	12727	12728	enchanter	enchanters	附魔师			
+1356	LANCE	12733	12734	lance	lances	长矛			
+1357	LANCER	12744	12745	lancer	lancers	枪骑兵			
+1358	STINK	12753					12754	stinky	发恶臭
+1359	FRECKLE	12761	12762	freckle	freckles	雀斑			
+1360	PIMPLE	12770	12771	pimple	pimples	丘疹			
+1361	WART	12779	12780	wart	warts	疣			
+1362	BLOTCH	12788	12789	blotch	blotches	大斑点			
+1363	CALLUS	12797	12798	callus	calluses	老茧			
+1364	WIND STORM	12805	12806	wind	winds	风	12814	windy	多风
+1365	WIND CLOCK	12819							
+1366	HAZE	12823	12824	haze		薄雾	12829	hazy	朦胧
+1367	SKIN	12834	12835	skin	skins	皮肤			
+1368	SHIN	12843	12844	shin	shins	胫骨			
+1369	TORTURE	12852	12853	torture	tortures	拷问	12861	torturous	折磨人
+1370	TOOL	12866	12867	tool	tools	工具			
+1371	SCHOLAR	12875	12876	scholar	scholars	学者	12883	scholarly	博学
+1372	WEEP	12886							
+1373	MASSIVE	12890					12891	massive	大而重
+1374	LARGE	12896					12897	large	大
+1375	SMALL	12902					12903	small	小
+1376	LOAF	12908	12909	loaf	loaves	面包			
+1377	TILE	12917	12918	tile	tiles	砖瓦	12926	tiled	铺砖
+1378	SPORT	12931	12932	sport	sports	运动			
+1379	SEARCH	12941	12942	search	searches	搜寻			
+1380	STALE	12949					12950	stale	不新鲜
+1381	FRESH	12955					12956	fresh	新鲜
+1382	RUB	12961							
+1383	WORTHY	12965	12966	worth		价值	12971	worthy	有价值
+1384	WORTHLESS	12976					12977	worthless	无价值
+1385	FRIGHT	12982	12983	fright		惊骇	12988	frightful	可怕
+1386	REVOLTING	12995					12996	revolting	恶心
+1387	DISGUST	13000	13001	disgust		厌恶	13006	disgusting	恶心
+1388	OUTRAGE	13010	13011	outrage		暴行	13016	outrageous	暴虐
+1389	CRUEL	13019	13020	cruelty	cruelties	残酷	13026	cruel	残酷
+1390	DEVIANT	13031	13032	deviance		反常	13037	deviant	反常
+1391	DEVIOUS	13042					13043	devious	阴险
+1392	FABULOUS	13048					13049	fabulous	神奇
+1393	MORALITY	13052	13053	morality		道德			
+1394	IMMORALITY	13057	13058	immorality		不道德			
+1395	SKIN VERB	13062							
+1396	SKINNY	13066					13067	skinny	瘦削
+1397	NARROW	13072					13073	narrow	狭窄
+1398	GRIEF	13078	13079	grief		伤心	13084	grieving	悲恸
+1399	BELT	13091	13092	belt	belts	带子	13099	belted	束带
+1400	SANDAL	13104	13105	sandal	sandals	凉鞋	13112	sandaled	穿凉鞋
+1401	FUTURE	13116	13117	future		未来	13121	future	将来
+1402	PAST	13126	13127	past		过去	13131	past	过去
+1403	PRESENT	13136	13137	present		现在	13141	present	现在
+1404	BITE	13146	13147	bite	bites	咬			
+1405	SPLIT	13157					13158	split	劈开
+1406	BRASH	13165					13166	brash	性急
+1407	BRAZEN	13171					13172	brazen	厚颜
+1408	STRANGLE	13177	13178	strangulation		勒杀	13181	strangled	扼死
+1409	GALLOWS	13188	13189	gallows	gallows	绞架			
+1410	MUSCLE	13197	13198	muscle	muscles	肌肉	13206	muscular	强壮
+1411	DIM	13209					13210	dim	暗淡
+1412	SPURT	13217	13218	spurt	spurts	喷射	13225	spurting	喷射状
+1413	GRAVEL	13232	13233	gravel		砂砾			
+1414	RISK	13239	13240	risk	risks	冒险	13248	risky	危险
+1415	CHANCE	13255	13256	chance	chances	机会			
+1416	CHANNEL	13267	13268	channel	channels	渠道			
+1417	MIRTH	13278	13279	mirth		欢笑	13284	mirthful	愉快
+1418	GLEE	13289	13290	glee		欢乐	13295	gleeful	愉快
+1419	VICTIM	13300	13301	victim	victims	受害人			
+1420	STRANGER	13309	13310	stranger	strangers	陌生人			
+1421	DRAB	13318					13319	drab	土褐色
+1422	VISION	13324	13325	vision	visions	异象			
+1423	VISIONARY	13334	13335	visionary	visionaries	先知			
+1424	ORACLE	13339	13340	oracle	oracles	神谕	13345	oracular	神谕
+1425	UTTER	13348	13349	utterance	utterances	发声			
+1426	DECIDE	13356	13357	decision	decisions	决定			
+1427	DECISIVE	13363					13364	decisive	决定性
+1428	SPECIAL	13367					13368	special	特别
+1429	AUTHOR	13373	13374	author	authors	作家			
+1430	AUTHORITY	13383	13384	authority		权力			
+1431	PORTENT	13388	13389	portent	portents	前兆	13397	portentous	前兆
+1432	MOMENTOUS	13400					13401	momentous	重大
+1433	INFALLIBLE	13404					13405	infallible	无误
+1434	AMBIGUOUS	13408	13409	ambiguity		不明确	13412	ambiguous	不明确
+1435	CURIOUS	13415	13416	curiosity		好奇心	13419	curious	好奇
+1436	OBSCURE	13423	13424	obscurity		阴暗	13427	obscure	模糊
+1437	OBSCENE	13432	13433	obscenity		淫秽	13435	obscene	淫秽
+1438	OBSTACLE	13440	13441	obstacle	obstacles	障碍			
+1439	VULGAR	13446	13447	vulgarity	vulgarities	粗俗	13452	vulgar	粗俗
+1440	OMINOUS	13457					13458	ominous	恶兆
+1441	ISLAND	13461	13462	island	islands	岛			
+1442	CHURCH	13469	13470	church	churches	教堂			
+1443	TEMPLE	13479	13480	temple	temples	圣堂			
+1444	CULT	13488	13489	cult	cults	膜拜			
+1445	COVEN	13497	13498	coven	covens	女巫会			
+1446	SECT	13506	13507	sect	sects	宗派			
+1447	ORDER GROUP	13515	13516	order	orders	教团			
+1448	CREED	13524	13525	creed	creeds	信条			
+1449	COMMUNION	13533	13534	communion	communions	共融			
+1450	DOCTRINE	13539	13540	doctrine	doctrines	教条			
+1451	FAITH	13550	13551	faith	faiths	信心			
+1452	DENOMINATION	13559	13560	denomination	denominations	教派			
+1453	TEMPLE HEAD	13564	13565	temple	temples	太阳穴			
+1454	OCCULT	13574					13575	occult	神秘
+1455	ORDER CONCEPT	13579	13580	order		秩序	13586	ordered	有序
+1456	FAITH LOYALTY	13590	13591	faith		忠信	13597	faithful	忠诚
+1457	GUILT	13602	13603	guilt		罪行	13609	guilty	犯罪
+1458	BABY	13614	13615	baby	babies	婴孩			
+1459	BLEED	13623							
+1460	GIRL	13627	13628	girl	girls	女孩	13635	girlish	少女
+1461	BOY	13640	13641	boy	boys	男孩	13648	boyish	男孩
+1462	WOMAN	13653	13654	woman	women	女人			
+1463	FLAG	13663	13664	flag	flags	旗			
+1464	BANNER	13673	13674	banner	banners	旗帜			
+1465	WREATH	13683	13684	wreath	wreaths	花圈			
+1466	STANDARD FLAG	13693	13694	standard	standards	军旗			
+1467	TRUMPET	13703	13704	trumpet	trumpets	喇叭			
+1468	GOAL	13713	13714	goal	goals	目标			
+1469	JAIL	13722	13723	jail	jails	监牢			
+1470	PRISON	13732	13733	prison	prisons	监狱			
+1471	LIBRARY	13742	13743	library	libraries	图书馆			
+1472	AVALANCHE	13748	13749	avalanche	avalanches	雪崩			
+1473	STIGMA	13754	13755	stigma	stigmata	耻辱			
+1474	SLICK	13762					13763	slick	光滑
+1475	TALK	13768							
+1476	JAILER	13772	13773	jailer	jailers	狱卒			
+1477	STILL UNMOVING	13781					13782	still	静止
+1478	CALM	13789	13790	calm		平稳	13795	calm	平静
+1479	HUSH	13802							
+1480	LACONIC	13806					13807	laconic	简洁
+1481	LULL	13810	13811	lull	lulls	暂停			
+1482	MUTE	13820					13821	mute	哑
+1483	NOISELESS	13828	13829	noiselessness		无噪音	13831	noiseless	无声
+1484	QUIESCENT	13836	13837	quiescence		静止	13840	quiescent	静止
+1485	QUIET	13843	13844	quietness		平静	13847	quiet	安静
+1486	RETICENT	13853	13854	reticence		无言	13857	reticent	无言
+1487	SATURNINE	13860	13861	saturninity		忧郁	13864	saturnine	阴郁
+1488	SPEECHLESS	13867	13868	speechlessness		失语	13871	speechless	无言
+1489	TACITURN	13876					13877	taciturn	寡言
+1490	FORTUNE LUCK	13880	13881	fortune	fortunes	幸运	13889	fortunate	幸运
+1491	FORTUNE WEALTH	13892	13893	fortune	fortunes	财富			
+1492	ACCIDENT	13902	13903	accident	accidents	意外	13906	accidental	意外
+1493	CIRCUMSTANCE	13909	13910	circumstance	circumstances	境遇	13914	circumstantial	因势
+1494	CONTINGENT	13917	13918	contingent	contingents	偶发			
+1495	CONTINGENCY	13922	13923	contingency	contingencies	偶然性	13927	contingent	偶然
+1496	COINCIDENCE	13930	13931	coincidence	coincidences	巧合	13936	coincidental	巧合
+1497	FLUKE	13939	13940	fluke	flukes	偶然			
+1498	LUCK	13947	13948	luck		运气	13953	lucky	幸运
+1499	CERTAIN	13958	13959	certainty		确定	13962	certain	确定
+1500	UNCERTAIN	13967	13968	uncertainty		不确定	13971	uncertain	不确定
+1501	FORTUITOUS	13974					13975	fortuitous	偶然
+1502	INCIDENTAL	13978	13979	incident	incidents	事件	13982	incidental	附带
+1503	AMUSE	13985	13986	amusement		兴味	13989	amusing	有趣
+1504	PASTIME	13994	13995	pastime	pastimes	消遣			
+1505	DISTRACT ANNOY	14002	14003	distraction	distractions	打扰	14007	distracting	扰人
+1506	DISTRACTION GAME	14011	14012	distraction	distractions	消遣			
+1507	DIVERSION GAME	14017	14018	diversion	diversions	娱乐			
+1508	DIVERT DETOUR	14023	14024	diversion	diversions	改道			
+1509	RECREATION GAME	14030	14031	recreation	recreations	娱乐			
+1510	COMPETE	14036	14037	competition	competitions	竞争	14041	competitive	竞争
+1511	CONTEST	14045	14046	contest	contests	竞赛	14052	contested	争夺
+1512	MATCH CONTEST	14056	14057	match	matches	比赛	14063	matched	相配
+1513	MATCH EQUAL	14070	14071	match	matches	匹配	14078	matched	相配
+1514	TOURNAMENT	14085	14086	tournament	tournaments	比赛			
+1515	PLAN	14090	14091	plan	plans	计划			
+1516	SCENARIO	14100	14101	scenario	scenarios	场景			
+1517	STRATEGY	14105	14106	strategy	strategies	战略	14110	strategic	战略
+1518	TACTIC	14113	14114	tactic	tactics	战术	14121	tactical	战术
+1519	AUTONOMY	14124	14125	autonomy		自治	14128	autonomous	自治
+1520	EMANCIPATE	14131	14132	emancipation		释放	14135	emancipated	解放
+1521	EXTRICATE	14139	14140	extrication		救出			
+1522	IMPUNITY	14145	14146	impunity		免罚			
+1523	LIBERATE	14150	14151	liberation		释放			
+1524	LIBERTY	14156	14157	liberty	liberties	自由			
+1525	RELEASE	14162	14163	release		释放	14168	released	释放
+1526	RELIEVE	14175	14176	relief		减轻	14181	relieved	宽慰
+1527	EVEN	14188	14189	evenness		平均	14192	even	平坦
+1528	BALANCE	14199	14200	balance	balances	平衡	14205	balanced	公平
+1529	EQUITY	14212	14213	equity		公平			
+1530	EQUIVALENCE	14217	14218	equivalence		同等	14221	equivalent	相等
+1531	PARITY	14224	14225	parity		同等			
+1532	STASIS	14229	14230	stasis		停滞	14235	static	静态
+1533	SYMMETRY	14240	14241	symmetry	symmetries	对称	14245	symmetric	对称
+1534	EQUAL	14248	14249	equality		平等	14252	equal	相等
+1535	HARMONY	14259	14260	harmony	harmonies	协调	14265	harmonious	和睦
+1536	NEUTRALIZE	14269	14270	neutralization		中立化			
+1537	NEUTRAL	14275	14276	neutrality		中立	14279	neutral	中立
+1538	STABLE UNCHANGING	14284	14285	stability		安定	14288	stable	稳定
+1539	LULL MISLEAD	14294							
+1540	DOUR	14298	14299	dourness		严峻	14302	dour	阴沉
+1541	GLOOM	14307	14308	gloom		忧郁	14313	gloomy	抑沉
+1542	SEVERE	14318	14319	severity		严格	14322	severe	严格
+1543	GLUM	14327	14328	glumness		忧郁	14333	glum	愁闷
+1544	IMAGE	14338	14339	image	images	影像			
+1545	SHRINE	14346	14347	shrine	shrines	神龛			
+1546	SANCTUARY	14354	14355	sanctuary	sanctuaries	圣所			
+1547	MONASTERY	14360	14361	monastery	monasteries	修道院			
+1548	CONVENT	14365	14366	convent	convents	修道院			
+1549	CATHEDRAL	14373	14374	cathedral	cathedrals	大教堂			
+1550	CHAPEL	14378	14379	chapel	chapels	小教堂			
+1551	SANCTUM	14386	14387	sanctum	sanctums	圣所			
+1552	INFERNO	14394	14395	inferno	infernos	烈焰			
+1553	CONFLAGRATION	14399	14400	conflagration	conflagrations	大火灾			
+1554	FLARE	14405	14406	flare	flares	火光			
+1555	HEAT	14413	14414	heat		热	14419	hot	热
+1556	SAND	14426	14427	sand	sands	沙			
+1557	PILLAR	14436	14437	pillar	pillars	柱子			
+1558	COLUMN	14445	14446	column	columns	柱			
+1559	ARCH NOUN	14454	14455	arch	arches	拱门			
+1560	GROTTO	14463	14464	grotto	grottoes	洞穴			
+1561	CAVERN	14471	14472	cavern	caverns	巨穴	14478	cavernous	似巨穴
+1562	DEPTH	14481	14482	depth	depths	深度			
+1563	SHADE	14491	14492	shade	shades	阴影	14499	shady	荫凉
+1564	VEIL	14503	14504	veil	veils	面纱	14510	veiled	蒙面
+1565	RELIC	14517	14518	relic	relics	遗物			
+1566	UMBRA	14525	14526	umbra	umbras	阴影	14532	umbral	有荫影
+1567	PHANTOM	14537	14538	phantom	phantoms	幻影			
+1568	MURK	14545	14546	murk		阴霾	14551	murky	黑暗
+1569	FAINT INTENSITY	14555					14556	faint	模糊
+1570	FAINT VERB	14561							
+1571	SOMBER	14565					14566	somber	昏暗
+1572	TENEBROUS	14571					14572	tenebrous	黑暗
+1573	MOROSE	14575					14576	morose	郁闷
+1574	LOVER	14581	14582	lover	lovers	爱人			
+1575	BELOVED	14589					14590	beloved	心爱
+1576	ESCORT	14594	14595	escort	escorts	护送者	14601	escorted	护送
+1577	SUITOR	14605	14606	suitor	suitors	追求者			
+1578	PUNGENT	14613	14614	pungency		辛辣	14617	pungent	刺激性
+1579	MUSTY	14622					14623	musty	发霉
+1580	INFECT	14628	14629	infection		传染	14632	infected	感染
+1581	LESION	14636	14637	lesion	lesions	病灶			
+1582	AFFLICT	14645	14646	affliction	afflictions	苦恼	14650	afflicted	折磨
+1583	ACHE	14654	14655	ache	aches	疼痛	14661	aching	疼痛
+1584	EPIDEMIC	14668	14669	epidemic	epidemics	传染病	14672	epidemic	流行
+1585	FIGHT	14675	14676	fight	fights	打架			
+1586	SCUFFLE	14685	14686	scuffle	scuffles	扭打			
+1587	YAWN	14695	14696	yawn	yawns	哈欠	14702	yawning	呵欠
+1588	ACTION	14709	14710	action	actions	行动			
+1589	ASSAULT	14719	14720	assault	assaults	攻击	14728	assaulted	受袭
+1590	CARNAL	14732	14733	carnality		肉欲	14736	carnal	肉体
+1591	STRIFE	14741	14742	strife		争斗	14747	strifeful	纷争
+1592	COMBAT	14751	14752	combat	combats	争斗			
+1593	CITADEL	14760	14761	citadel	citadels	堡垒			
+1594	CITY	14765	14766	city	cities	城市			
+1595	TOWN	14773	14774	town	towns	城镇			
+1596	VILLAGE	14781	14782	village	villages	村庄			
+1597	MANOR	14788	14789	manor	manors	庄园			
+1598	MANSION	14796	14797	mansion	mansions	豪宅			
+1599	PALACE	14804	14805	palace	palaces	宫			
+1600	COTTAGE	14811	14812	cottage	cottages	小屋			
+1601	SHACK	14818	14819	shack	shacks	陋屋			
+1602	HUT	14826	14827	hut	huts	小屋			
+1603	HOVEL	14834	14835	hovel	hovels	陋屋			
+1604	BASTION	14842	14843	bastion	bastions	堡垒			
+1605	FURNACE	14850	14851	furnace	furnaces	火炉			
+1606	ANVIL	14858	14859	anvil	anvils	铁砧			
+1607	BRIDGE	14866	14867	bridge	bridges	桥			
+1608	SAFE	14876	14877	safety		安全	14882	safe	安全
+1609	GOAD	14889	14890	goad	goads	赶牛棒			
+1610	MACHINE	14899	14900	machine	machines	机器			
+1611	FLAY	14907	14908	flayer	flayers	剥皮者	14914	flayed	剥皮
+1612	OIL	14921	14922	oil	oils	油	14929	oily	油
+1613	SUICIDE	14935	14936	suicide	suicides	自杀	14939	suicidal	自杀
+1614	MARBLE BALL	14942	14943	marble	marbles	弹珠			
+1615	BAIT	14950	14951	bait	baits	饵			
+1616	LURE	14960	14961	lure	lures	饵			
+1617	REWARD	14970	14971	reward	rewards	报酬			
+1618	WARD	14980	14981	ward	wards	守护			
+1619	PRICE	14990	14991	price	prices	价格			
+1620	PRINCE	15000	15001	prince	princes	王子			
+1621	PRINCESS	15008	15009	princess	princesses	公主			
+1622	TEMPT	15015	15016	temptation		诱惑	15019	tempted	受诱
+1623	SPURN	15026	15027	spurn	spurns	踢开			
+1624	SCORN	15035	15036	scorn	scorns	轻蔑			
+1625	CONTEMPT	15045	15046	contempt		轻视	15051	contemptible	卑鄙
+1626	AFFECTION	15054	15055	affection		爱意			
+1627	COMPASSION	15058	15059	compassion		同情			
+1628	SACRIFICE	15062	15063	sacrifice	sacrifices	牺牲	15067	sacrificial	牺牲
+1629	CHARITY	15071	15072	charity		慈悲			
+1630	CHERISH	15076							
+1631	TRAMPLE	15080					15081	trampled	踩
+1632	MALICE	15088	15089	malice		恶意	15094	malicious	怀恶意
+1633	HATRED	15097	15098	hatred		憎恨			
+1634	SPITE	15104	15105	spite		恶意	15110	spiteful	怀恨
+1635	SHORE	15116	15117	shore	shores	海岸			
+1636	BEACH	15125	15126	beach	beaches	海滩			
+1637	COAST	15136	15137	coast	coasts	海岸	15144	coastal	海岸
+1638	INSECT	15149	15150	insect	insects	昆虫			
+1639	BUG	15157	15158	bug	bugs	虫			
+1640	CRITTER	15165	15166	critter	critters	小兽			
+1641	BRUTE	15173	15174	brute	brutes	野兽	15180	brutal	残暴
+1642	PET	15186	15187	pet	pets	宠物			
+1643	BARBARIAN	15194	15195	barbarian	barbarians	野蛮人			
+1644	HARSH	15199	15200	harshness		严酷	15205	harsh	严酷
+1645	PRISTINE	15210					15211	pristine	纯净
+1646	FEROCITY	15216	15217	ferocity		凶猛	15220	ferocious	残忍
+1647	BARBARITY	15223	15224	barbarity		野蛮	15227	barbarous	野蛮
+1648	FERAL	15230					15231	feral	野生
+1649	FURY	15236	15237	fury		愤怒	15242	furious	狂怒
+1650	RUTHLESS	15245	15246	ruthlessness		无情	15249	ruthless	无情
+1651	GORE NOUN	15254	15255	gore		鲜血	15260	gory	血腥
+1652	CHAMPION	15265	15266	champion	champions	勇士			
+1653	VIRTUE	15273	15274	virtue	virtues	德行	15281	virtuous	高尚
+1654	SCANDAL	15284	15285	scandal	scandals	丑闻	15292	scandalous	不体面
+1655	APOGEE	15295	15296	apogee	apogees	顶点			
+1656	SPIRE	15300	15301	spire	spires	尖塔			
+1657	SPIRAL	15309	15310	spiral	spirals	螺旋			
+1658	CLIMAX	15319	15320	climax	climaxes	顶峰	15325	climactic	顶点
+1659	CLIMATE	15328	15329	climate	climates	气候			
+1660	WEATHER	15336	15337	weather		天气			
+1661	CREST	15343	15344	crest	crests	冠	15350	crested	有顶饰
+1662	CULMINATE	15357	15358	culmination		顶点			
+1663	CUSP	15363	15364	cusp	cusps	尖端			
+1664	MOST	15371					15372	most	至高
+1665	PEAK	15377	15378	peak	peaks	山峰			
+1666	BLUNT	15388					15389	blunt	钝
+1667	ROOF	15396	15397	roof	roofs	屋顶			
+1668	CEILING	15404	15405	ceiling	ceilings	天花板			
+1669	FLOOR	15412	15413	floor	floors	地板			
+1670	SUMMIT	15420	15421	summit	summits	顶峰			
+1671	TIP	15428	15429	tip	tips	顶			
+1672	TOP	15436	15437	top	tops	顶部			
+1673	BOTTOM	15444	15445	bottom	bottoms	底部			
+1674	SIDE	15452	15453	side	sides	旁边			
+1675	ZENITH	15461	15462	zenith	zeniths	顶点			
+1676	FLANK VERB	15469							
+1677	PASS MOUNTAIN	15473	15474	pass	passes	山口			
+1678	PASS VERB	15481							
+1679	PASSAGE	15485	15486	passage	passages	通道			
+1680	CORRIDOR	15492	15493	corridor	corridors	走廊			
+1681	HALL	15498	15499	hall	halls	门厅			
+1682	GALLERY	15507	15508	gallery	galleries	走廊			
+1683	GALLEY	15512	15513	galley	galleys	桨帆船			
+1684	ARENA	15520	15521	arena	arenas	角斗场			
+1685	ARMORY	15525	15526	armory	armories	武库			
+1686	ASSEMBLE	15530	15531	assembly	assemblies	集会			
+1687	MEET	15536	15537	meeting	meetings	会面			
+1688	THEATER	15546	15547	theater	theaters	戏院			
+1689	ENTRANCE	15555	15556	entrance	entrances	入口			
+1690	EXIT	15562	15563	exit	exits	出口			
+1691	ENTRY	15571	15572	entry	entries	入口			
+1692	VESTIBULE	15581	15582	vestibule	vestibules	前庭			
+1693	FROST	15586	15587	frost		霜	15592	frosty	霜冻
+1694	FEVER	15596	15597	fever	fevers	发烧	15604	feverish	发热
+1695	HUMID	15607	15608	humidity		湿气	15610	humid	潮湿
+1696	HUMOR	15615	15616	humor		幽默	15621	humorous	幽默
+1697	COMEDY	15624	15625	comedy		喜剧	15628	comedic	喜剧
+1698	SIZZLE	15631					15632	sizzling	嘶响
+1699	SWELTER	15637					15638	sweltering	闷热
+1700	WARM	15643	15644	warmth		温暖	15649	warm	暖和
+1701	TORRID	15654					15655	torrid	晒热
+1702	ACRID	15660					15661	acrid	辛辣
+1703	DALE	15666	15667	dale	dales	小谷			
+1704	DELL	15674	15675	dell	dells	小谷			
+1705	GLADE	15682	15683	glade	glades	林间空地			
+1706	VALE	15690	15691	vale	vales	谷			
+1707	BASIN	15698	15699	basin	basins	盆			
+1708	BOWL	15706	15707	bowl	bowls	碗			
+1709	CAVITY	15714	15715	cavity	cavities	洞			
+1710	CRATER	15719	15720	crater	craters	火山口	15726	craterous	坑洼
+1711	DEN	15729	15730	den	dens	兽穴			
+1712	DENT	15737	15738	dent	dents	凹痕	15745	dented	凹陷
+1713	DEPRESS SAD	15752	15753	depression		沮丧	15756	depressed	沮丧
+1714	DEPRESSION LOW	15762	15763	depression	depressions	洼地			
+1715	DIMPLE	15767	15768	dimple	dimples	酒窝	15775	dimpled	带酒窝
+1716	DIP	15781	15782	dip	dips	凹陷	15788	dipped	浸
+1717	DISH	15795	15796	dish	dishes	盘子			
+1718	EXCAVATE	15803	15804	excavation	excavations	挖掘	15808	excavated	挖掘
+1719	GROOVE	15812	15813	groove	grooves	凹槽	15820	grooved	带纹道
+1720	GULF SEA	15827	15828	gulf	gulfs	海湾			
+1721	GULF PIT	15835	15836	gulf	gulfs	深渊			
+1722	GULF DISTANCE	15843	15844	gulf	gulfs	鸿沟			
+1723	DISTANCE	15850	15851	distance	distances	距离	15856	distant	远
+1724	NOTCH	15861	15862	notch	notches	刻痕	15868	notched	有凹口
+1725	SAG	15875					15876	sagging	下垂
+1726	SCOOP	15883	15884	scoop	scoops	铲子			
+1727	SOCKET	15893	15894	socket	sockets	凹窝	15901	socketed	嵌入
+1728	TROUGH	15905	15906	trough	troughs	槽			
+1729	VALLEY	15914	15915	valley	valleys	山谷			
+1730	FENCE	15922	15923	fence	fences	围墙	15930	fenced	围栏
+1731	BARRICADE	15935	15936	barricade	barricades	路障	15939	barricaded	街垒
+1732	BLOCKADE	15943	15944	blockade	blockades	阻塞	15950	blockaded	封锁
+1733	BOARD PLANK	15954	15955	board	boards	木板			
+1734	BOARD GET ON	15962							
+1735	PLANK	15966	15967	plank	planks	厚木板			
+1736	DEFEND	15974	15975	defender	defenders	防卫者	15978	defended	辩护
+1737	DEFENSE	15982	15983	defense	defenses	防卫	15989	defensive	防卫
+1738	DIKE	15992	15993	dike	dikes	堤防			
+1739	PALISADE	16000	16001	palisade	palisades	木栅			
+1740	POST	16005	16006	post	posts	柱			
+1741	RAMPART	16013	16014	rampart	ramparts	垒			
+1742	STAKE	16020	16021	stake	stakes	桩			
+1743	STOP	16028	16029	stop	stops	停止			
+1744	STOCKADE	16038	16039	stockade	stockades	栅栏			
+1745	ABYSS	16046	16047	abyss	abysses	深渊	16053	abyssal	深渊
+1746	CHASM	16056	16057	chasm	chasms	陷窟			
+1747	CREVICE	16065	16066	crevice	crevices	裂缝			
+1748	RIFT	16073	16074	rift	rifts	裂口			
+1749	FISSURE	16081	16082	fissure	fissures	裂缝			
+1750	UNDER	16089							
+1751	ABYSMAL	16094					16095	abysmal	深渊
+1752	SUBMERGE	16098					16099	submerged	水下
+1753	CYCLONE	16104	16105	cyclone	cyclones	旋风			
+1754	TYPHOON	16112	16113	typhoon	typhoons	台风			
+1755	HURRICANE	16120	16121	hurricane	hurricanes	飓风			
+1756	GALE	16125	16126	gale	gales	狂风			
+1757	TORNADO	16133	16134	tornado	tornados	旋风			
+1758	HAIL GREET	16138							
+1759	HAIL ICE	16142	16143	hail		冰雹			
+1760	HALE	16151					16152	hale	强壮
+1761	ROBUST	16157	16158	robustness		强健	16161	robust	健康
+1762	HARDY	16166	16167	hardiness		强壮	16170	hardy	坚韧
+1763	VIGOR	16174	16175	vigor		精力	16180	vigorous	健壮
+1764	AIR	16183	16184	air		空气			
+1765	SPLASH	16190	16191	splash	splashes	飞溅			
+1766	DABBLE	16200	16201	dabbler	dabblers	戏水者	16207	dabbling	涉猎
+1767	DOUSE	16214					16215	doused	浇灭
+1768	DRENCH	16222					16223	drenched	湿透
+1769	MOIST	16229	16230	moistness		湿	16235	moist	潮湿
+1770	PLUNGE	16242	16243	plunge	plunges	猛冲			
+1771	SHOWER	16252	16253	shower	showers	阵雨			
+1772	SLOP	16262	16263	slop		污水	16268	sloppy	泥泞
+1773	SLOSH	16275							
+1774	SOAK	16279					16280	soaked	湿透
+1775	SPATTER	16286					16287	spattered	溅
+1776	SPLATTER	16293					16294	splattered	溅泼
+1777	SPRAY	16300	16301	spray	sprays	水沫	16308	sprayed	喷雾
+1778	SPREAD	16314					16315	spread	展开
+1779	SPRINKLE	16321							
+1780	TWINKLE	16325	16326	twinkle	twinkles	闪烁	16332	twinkling	闪烁
+1781	SQUIRT	16339							
+1782	WAD	16343	16344	wad	wads	小软团			
+1783	WADE	16351							
+1784	WET	16355					16356	wet	湿
+1785	FADE	16363					16364	faded	褪色
+1786	COLORLESS	16370					16371	colorless	无色
+1787	BLANCH	16374							
+1788	BLEACH	16378							
+1789	BLENCH	16382							
+1790	FLINCH	16386							
+1791	APPEAR	16390	16391	appearance	appearances	出现			
+1792	DISAPPEAR	16398	16399	disappearance	disappearances	看不见			
+1793	DISSOLVE	16405							
+1794	DULL	16409					16410	dull	钝
+1795	EVAPORATE	16417	16418	evaporation		蒸发	16421	evaporated	浓缩
+1796	LUSTER	16425	16426	luster	lusters	光彩	16432	lustrous	有光泽
+1797	TONE	16437	16438	tone	tones	色调			
+1798	VANISH	16449	16450	vanishment		消失	16453	vanished	消逝
+1799	WASH	16459					16460	washed	洗过
+1800	ABATE	16466	16467	abatement		减少	16470	abated	减轻
+1801	DECLINE	16474	16475	decline	declines	衰退	16482	declining	倾斜
+1802	DETERIORATE	16487	16488	deterioration		恶化	16491	deteriorated	恶化
+1803	DIMINISH	16495	16496	diminishment		缩减	16499	diminished	减退了
+1804	DISPERSE	16503	16504	dispersal		散布	16507	dispersed	散布
+1805	DROOP	16513	16514	droopiness		萎靡	16517	droopy	下垂
+1806	DWINDLE	16524					16525	dwindling	衰减
+1807	KINDLE	16532	16533	kindling		点火	16538	kindled	燃烧
+1808	STOKE	16544	16545	stoker	stokers	司炉	16551	stoked	热烈
+1809	POKE	16557	16558	poker	pokers	戳刺者			
+1810	STIR	16567					16568	stirred	移动
+1811	FEED	16574	16575	feed		饲料	16580	fed	饱食
+1812	FAIL	16586	16587	failure	failures	失败	16594	failed	失败
+1813	LANGUISH	16601					16602	languishing	憔悴
+1814	LESSEN	16607					16608	lessened	减少
+1815	LESSON	16614	16615	lesson	lessons	课			
+1816	TEACH	16623	16624	teacher	teachers	教师			
+1817	MASTERY	16633	16634	mastery		精通			
+1818	PERISH	16638	16639	perishment		消亡			
+1819	SHRIVEL	16645					16646	shriveled	皱缩
+1820	SINK	16652					16653	sunken	沉没
+1821	TAPER	16660					16661	tapered	锥形
+1822	THIN	16667					16668	thin	薄
+1823	TIRE	16675	16676	tiredness		疲劳	16679	tired	疲累
+1824	WANE	16685	16686	wane	wanes	减少	16691	waning	减弱
+1825	WEAK	16698	16699	weakness	weaknesses	虚弱	16705	weak	虚弱
+1826	WILT	16712	16713	wilt	wilts	枯萎	16720	wilted	枯萎
+1827	WITHER	16725					16726	withered	枯萎了
+1828	HONOR	16732	16733	honor		荣誉	16738	honorable	光荣
+1829	ADORE	16743	16744	adoration		崇拜	16747	adorable	可崇拜
+1830	ADULATE	16752	16753	adulation		谄媚			
+1831	CELEBRATE	16757	16758	celebration	celebrations	庆典	16762	celebrated	驰名
+1832	CONFIDENT	16766	16767	confidence		信心	16770	confident	有信心
+1833	DEFERENCE	16773	16774	deference		敬意	16777	deferent	传送
+1834	DEITY	16780	16781	deity	deities	神			
+1835	DISTINCT	16785	16786	distinction	distinctions	区别	16790	distinct	清楚
+1836	ELEVATE	16796	16797	elevation		高位	16800	elevated	提高
+1837	ESTEEM	16804	16805	esteem		尊敬	16810	esteemed	受敬
+1838	EXALT	16815	16816	exaltation		提升	16819	exalted	高尚
+1839	FAME	16823	16824	fame		名望	16829	famous	出名
+1840	FEALTY	16834	16835	fealty	fealties	忠诚			
+1841	HOMAGE	16842	16843	homage	homages	尊崇			
+1842	MORTAL	16850	16851	mortal	mortals	凡人	16857	mortal	凡俗
+1843	IMMORTAL	16862	16863	immortal	immortals	不朽者	16866	immortal	不朽
+1844	LAUD	16869					16870	lauded	称赞
+1845	OBEISANCE	16876	16877	obeisance		敬礼	16880	obeisant	恭顺
+1846	PRAISE	16883	16884	praise	praises	赞美	16892	praised	受赞
+1847	PRESTIGE	16898	16899	prestige		声望	16904	prestigious	显赫
+1848	RENOWN	16907	16908	renown		名声	16913	renowned	有名
+1849	REPUTATION	16918	16919	reputation	reputations	名誉	16922	reputed	名誉好
+1850	TRIBUTE	16926	16927	tribute	tributes	贡物			
+1851	WORSHIP	16935	16936	worship		崇拜	16941	worshipful	崇拜
+1852	CHASTITY	16946	16947	chastity		纯洁	16950	chaste	贞洁
+1853	COURAGE	16955	16956	courage		勇气	16961	courageous	勇敢
+1854	DECENT	16964	16965	decency		得体	16968	decent	有分寸
+1855	GOOD	16973	16974	good		善行	16979	good	好
+1856	INNOCENT	16984	16985	innocence		无罪	16988	innocent	无罪
+1857	MODEST	16991	16992	modesty		谦逊	16995	modest	谦逊
+1858	PRINCIPLE	17000	17001	principle	principles	原则			
+1859	PURE	17006	17007	purity		纯净	17010	pure	纯
+1860	RIGHTEOUSNESS	17016	17017	righteousness		正义			
+1861	TRUTH	17021	17022	truth	truths	真理	17029	true	真实
+1862	TRUTHFUL	17034					17035	truthful	说真话
+1863	VIRGIN	17040	17041	virgin	virgins	处女	17047	virginal	处女
+1864	VIRGINITY	17050	17051	virginity		贞洁			
+1865	HOLD	17055	17056	hold	holds	握持	17062	held	持守
+1866	SCALD	17068					17069	scalded	烫伤
+1867	SCALE VERB	17075							
+1868	SCALE SKIN	17079	17080	scale	scales	鳞片	17087	scaly	覆鳞
+1869	CLAN	17092	17093	clan	clans	氏族			
+1870	LABYRINTH	17100	17101	labyrinth	labyrinths	迷宫	17104	labyrinthine	迷宫般
+1871	MAZE	17107	17108	maze	mazes	迷宫			
+1872	WEB	17115	17116	web	webs	网			
+1873	CROWD	17126	17127	crowd	crowds	群众	17133	crowded	拥挤
+1874	FAMILY	17139	17140	family	families	家庭	17143	familial	家族
+1875	KIN	17146	17147	kin		亲戚			
+1876	MOB	17153	17154	mob	mobs	暴民			
+1877	ORGAN	17163	17164	organ	organs	器官			
+1878	ORGANIZE	17171	17172	organization	organizations	组织	17176	organized	有组织
+1879	MESH	17180	17181	mesh	meshes	网孔			
+1880	TANGLE	17189	17190	tangle	tangles	缠结	17197	tangled	纠缠
+1881	ENTANGLE	17203	17204	entanglement		纠缠	17207	entangled	卷入
+1882	PUZZLE	17211	17212	puzzle	puzzles	难题	17218	puzzling	迷惑
+1883	PERPLEX	17225					17226	perplexing	费解
+1884	QUANDARY	17231	17232	quandary	quandaries	困惑			
+1885	COMBINE	17236	17237	combination	combinations	组合	17240	combined	结合
+1886	FLICKER	17246	17247	flicker	flickers	闪烁	17253	flickering	闪烁
+1887	BRAND	17258	17259	brand	brands	烙印	17266	branded	烙印
+1888	SINGE	17273					17274	singed	焦灼
+1889	SEAR	17280					17281	searing	灼热
+1890	SCORCH	17287					17288	scorching	灼热
+1891	ROAST	17295					17296	roasted	烤
+1892	PARCH	17302					17303	parched	炒过
+1893	IGNITE	17309	17310	ignition		点火	17313	ignited	点燃
+1894	INCINERATE	17317	17318	incineration		烧成灰	17321	incinerated	焚毁
+1895	GLOW	17325	17326	glow	glows	赤热	17332	glowing	白热
+1896	CREMATE	17339	17340	cremation	cremations	烧	17344	cremated	火葬
+1897	FACTION	17348	17349	faction	factions	小派系	17355	factional	派系
+1898	CREW	17358	17359	crew	crews	船员	17365	crewed	载员
+1899	VESSEL	17371	17372	vessel	vessels	船			
+1900	LEAGUE GROUP	17379	17380	league	leagues	同盟			
+1901	COOPERATE	17387	17388	cooperation		合作	17391	cooperative	合作
+1902	GROUP	17395	17396	group	groups	团体			
+1903	GANG	17405	17406	gang	gangs	队			
+1904	FELLOWSHIP	17413	17414	fellowship	fellowships	伙伴			
+1905	PARTNER	17419	17420	partner	partners	合伙人			
+1906	RIDDLE	17429	17430	riddle	riddles	谜			
+1907	ROUT	17440	17441	rout	routs	溃败	17447	routed	溃散
+1908	SCRAPE	17453	17454	scrape	scrapes	刮	17460	scraped	刮掉
+1909	SCRAP	17466	17467	scrap	scraps	碎片			
+1910	SCOUR	17475					17476	scoured	擦洗
+1911	SCRUB	17482					17483	scrubbed	擦净
+1912	SHAKE	17489					17490	shaken	动摇
+1913	SOAP	17497	17498	soap	soaps	肥皂	17504	soapy	皂洗
+1914	SPONGE	17509	17510	sponge	sponges	海绵	17516	spongy	海绵状
+1915	SWEEP	17521							
+1916	WHISKER	17525	17526	whisker	whiskers	腮须	17533	whiskered	有须
+1917	FASTEN	17538							
+1918	WINNOW	17542	17543	winnower	winnowers	扬场者			
+1919	WIPE	17549							
+1920	CLENCH	17553							
+1921	CLINCH	17557	17558	clinch	clinches	紧扣			
+1922	CLOUT	17567	17568	clout	clouts	敲击			
+1923	CLUTCH	17577	17578	clutch	clutches	抓紧			
+1924	DOMINATE	17588	17589	domination		支配	17592	dominant	主导
+1925	DOMINION	17596	17597	dominion	dominions	支配			
+1926	GRASP	17602	17603	grasp	grasps	抓握	17610	grasping	抓
+1927	INFLUENCE	17617	17618	influence	influences	影响力	17623	influential	有影响
+1928	OWN	17627	17628	owner	owners	拥有者			
+1929	OWNERSHIP	17637	17638	ownership		所有权			
+1930	TENACITY	17642	17643	tenacity		坚韧	17646	tenacious	坚韧
+1931	BIND	17649							
+1932	CARRY	17653							
+1933	CATCH	17657	17658	catch	catches	捕捉			
+1934	CONFINE	17667	17668	confinement		限制	17671	confining	受限
+1935	CONTAIN	17676	17677	container	containers	容器	17680	contained	克制
+1936	CRADLE	17686	17687	cradle	cradles	摇篮	17694	cradled	怀抱
+1937	EMBRACE	17699	17700	embrace	embraces	拥抱	17706	embraced	拥抱
+1938	POOL	17713	17714	pool	pools	池			
+1939	SOCIETY	17722	17723	society	societies	社群			
+1940	CIRCLE	17728	17729	circle	circles	圆周	17735	circular	圆形
+1941	SQUARE	17740	17741	square	squares	正方形	17747	square	正方形
+1942	TRIANGLE	17752	17753	triangle	triangles	三角形	17756	triangular	三角形
+1943	CONNECT	17759	17760	connection	connections	连接	17763	connected	连接
+1944	MERGE	17767					17768	merged	合并
+1945	CONFUSE	17775	17776	confusion		混乱	17779	confusing	混乱
+1946	COMPLEX	17784	17785	complexity		复杂	17788	complex	复杂
+1947	MEANDER	17792					17793	meandering	曲折
+1948	MUDDLE	17797					17798	muddled	混乱
+1949	BEWILDER	17804	17805	bewilderment		困惑	17808	bewildering	迷惑
+1950	MORASS	17812	17813	morass	morasses	沼泽			
+1951	PROBLEM	17819	17820	problem	problems	问题	17826	problematic	成问题
+1952	INTRICATE	17829	17830	intricacy	intricacies	纷乱	17835	intricate	复杂
+1953	FLUSH	17838							
+1954	MOP	17842	17843	mop	mops	拖把			
+1955	POLISH	17852	17853	polish		光泽	17858	polished	光亮
+1956	PURGE	17864	17865	purge	purges	净化	17871	purged	净化
+1957	RASP	17877	17878	rasp	rasps	粗锉刀			
+1958	RINSE	17888							
+1959	BAND OBJECT	17892	17893	band	bands	带子	17900	banded	条纹
+1960	BAND GROUP	17905	17906	band	bands	团伙			
+1961	TALL	17913					17914	tall	高
+1962	SHORT	17919					17920	short	短
+1963	BULBOUS	17925					17926	bulbous	球茎
+1964	BULB	17931	17932	bulb	bulbs	球茎			
+1965	ALLY	17939	17940	ally	allies	同盟者	17946	allied	联盟
+1966	ALLIANCE	17953	17954	alliance	alliances	联盟			
+1967	ALLEGIANCE	17959	17960	allegiance	allegiances	效忠			
+1968	COALITION	17965	17966	coalition	coalitions	联盟			
+1969	COAL	17970	17971	coal		煤			
+1970	ENJOY	17977	17978	enjoyment		享乐	17981	enjoyable	愉悦
+1971	FONDLE	17986					17987	fondled	爱抚
+1972	HANDLE OBJECT	17993	17994	handle	handles	柄			
+1973	HANDLE VERB	18002							
+1974	IMPRISON	18006	18007	imprisonment		监禁	18010	imprisoned	下狱
+1975	NOURISH	18014	18015	nourishment		滋养品	18018	nourishing	有营养
+1976	SQUEEZE	18023					18024	squeezing	挤压
+1977	TRAMMEL	18030	18031	trammel	trammels	鱼网			
+1978	VICE	18040	18041	vice		恶德			
+1979	VISE	18047	18048	vise	vises	虎钳			
+1980	DEFECT FAULT	18058	18059	defect	defects	缺点	18066	defective	有缺陷
+1981	PERFECT	18069	18070	perfection		完美	18073	perfect	完美
+1982	GEM	18079	18080	gem	gems	宝石			
+1983	JEWEL	18087	18088	jewel	jewels	珠宝	18095	bejeweled	饰宝
+1984	WIELD	18099							
+1985	WRING	18102							
+1986	CONJUNCTION	18106	18107	conjunction	conjunctions	结合			
+1987	BLOT	18111	18112	blot	blots	污迹	18118	blotted	涂污
+1988	BLOW	18123					18124	blowing	吹
+1989	BRUSH	18131	18132	brush	brushes	刷子	18138	brushed	刷过
+1990	CLARIFY	18144	18145	clarity		清楚			
+1991	CLEANSE	18150							
+1992	DREDGE	18154							
+1993	ERASE	18158	18159	erasure		擦除	18162	erased	抹除
+1994	MORSEL	18168	18169	morsel	morsels	食物			
+1995	MONGREL	18177	18178	mongrel	mongrels	杂种			
+1996	TENDER	18185	18186	tenderness		温柔	18189	tender	温柔
+1997	URGE	18194	18195	urge	urges	冲动			
+1998	MECHANISM	18205	18206	mechanism	mechanisms	机理	18210	mechanical	机械
+1999	SMEAR	18213	18214	smear	smears	污点	18220	smeared	弄脏
+2000	TATTOO	18226	18227	tattoo	tattoos	纹身	18234	tattooed	纹身
+2001	WEATHER VERB	18240	18241	weathering		风化	18244	weathered	风化
+2002	CRUX	18250	18251	crux	cruxes	关键			
+2003	PEEK	18258	18259	peek	peeks	偷看			
+2004	SNEAK	18268							
+2005	ATTIC	18272	18273	attic	attics	阁楼			
+2006	BASEMENT	18280	18281	basement	basements	地下室			
+2007	DEARTH	18288	18289	dearth		缺乏			
+2008	APEX	18294	18295	apex	apexes	顶			
+2009	NADIR	18301	18302	nadir	nadirs	天底			
+2010	TUNNEL	18309	18310	tunnel	tunnels	隧道			
+2011	ENTRANCE VERB	18319					18320	entrancing	迷人
+2012	DELIGHT	18325	18326	delight	delights	高兴	18334	delightful	愉快
+2013	JOY	18338	18339	joy	joys	欢喜	18347	joyous	快乐
+2014	FRIGID	18352	18353	frigidity		寒冷	18356	frigid	寒冷
+2015	ANKLE	18361	18362	ankle	ankles	踝			
+2016	ELBOW	18370	18371	elbow	elbows	手肘			
+2017	PASSION	18379	18380	passion	passions	激情	18388	passionate	热情
+2018	ARDENT	18392					18393	ardent	炽烈
+2019	STREAM	18398	18399	stream	streams	水流			
+2020	BOWEL GUT	18406	18407	bowel	bowels	肠			
+2021	BOWEL INTERIOR	18415	18416	bowel	bowels	内部			
+2022	DRILL BORE	18424							
+2023	DRILL ROUTINE	18428	18429	drill	drills	训练			
+2024	BORE DRILL	18438							
+2025	BOREDOM	18442	18443	boredom		厌烦	18448	boring	烦人
+2026	FLECK	18455	18456	fleck	flecks	斑点	18463	flecked	有斑点
+2027	SPOT	18467	18468	spot	spots	污点	18475	spotted	有斑点
+2028	DOT	18480	18481	dot	dots	点			
+2029	CREATE	18489	18490	creation	creations	创造	18494	creative	创造
+2030	POEM	18498	18499	poem	poems	诗			
+2031	POETRY	18506	18507	poetry		诗	18510	poetic	诗
+2032	POET	18513	18514	poet	poets	诗人			
+2033	SCRIBE	18521	18522	scribe	scribes	文书			
+2034	MONK	18531	18532	monk	monks	修道士			
+2035	HERMIT	18539	18540	hermit	hermits	隐士	18546	hermitic	遁世
+2036	RECLUSE	18549	18550	recluse	recluses	隐遁者	18556	reclusive	隐遁
+2037	NAME	18559	18560	name	names	名字	18566	named	命名
+2038	LANGUAGE	18572	18573	language	languages	语言			
+2039	PHRASE	18580	18581	phrase	phrases	惯用语			
+2040	RHYME	18591	18592	rhyme	rhymes	韵	18600	rhyming	押韵
+2041	RHYTHM	18607	18608	rhythm	rhythms	节奏	18614	rhythmic	有韵律
+2042	VERSE	18619	18620	verse	verses	诗			
+2043	DRUM VERB	18629							
+2044	CREATURE	18633	18634	creature	creatures	生物			
+2045	SNAIL	18641	18642	snail	snails	蜗牛			
+2046	VINE	18649	18650	vine	vines	藤			
+2047	SQUASH	18658					18659	squashed	压碎
+2048	NEVER	18665							
+2049	DWELL	18670	18671	dweller	dwellers	居民			
+2050	HABIT	18680	18681	habit	habits	习惯	18688	habitual	习惯
+2051	CHEW	18691							
+2052	SWALLOW	18695	18696	swallow	swallows	燕子			
+2053	DISEMBOWEL	18705	18706	disemboweler	disembowelers	剖腹者	18709	disemboweled	剖腹
+2054	EVISCERATE	18713	18714	eviscerator	eviscerators	开膛者	18717	eviscerated	开膛
+2055	RAPID	18721	18722	rapidity		迅速	18725	rapid	迅速
+2056	MEDICINE	18730	18731	medicine		药			
+2057	HEAL	18735	18736	healer	healers	医者	18742	healing	治愈
+2058	SELL	18748							
+2059	MARKET	18752	18753	market	markets	市场			
+2060	SLOW	18759					18760	slow	慢
+2061	MIRE	18767	18768	mire	mires	泥沼	18774	mired	微倒度
+2062	ADMIRE	18780	18781	admirer	admirers	仰慕者	18784	admired	仰慕
+2063	DIRGE	18790	18791	dirge	dirges	挽歌			
+2064	LAMENT	18798	18799	lamentation		悲叹	18802	lamented	哀悼
+2065	FUNERAL	18806	18807	funeral	funerals	葬礼			
+2066	QUEST	18811	18812	quest	quests	探索			
+2067	ADVENTURE	18821	18822	adventure	adventures	冒险	18826	adventurous	冒险
+2068	MOURN	18830					18831	mournful	悲恸
+2069	MORNING	18838	18839	morning	mornings	早晨			
+2070	BULWARK	18847	18848	bulwark	bulwarks	壁垒			
+2071	COSMOS	18855	18856	cosmos		宇宙			
+2072	ANGUISH	18861	18862	anguish		剧痛	18867	anguished	痛苦
+2073	TAUT	18873					18874	taut	拉紧
+2074	DEIFY	18879	18880	deification		奉为神	18883	deified	神化
+2075	INFAMY	18887	18888	infamy		恶名	18891	infamous	无耻
+2076	MORTALITY	18894	18895	mortality		必死			
+2077	IMMORTALITY	18899	18900	immortality		不朽			
+2078	MORTIFY	18904	18905	mortification		屈辱	18908	mortified	受辱
+2079	OBEY	18912							
+2080	WORSHIPPER	18916	18917	worshipper	worshippers	信徒			
+2081	RIDDLE HOLES	18921					18922	riddled	穿孔
+2082	DWELLING	18928	18929	dwelling	dwellings	住处			
+2083	DISEMBOWELMENT	18936	18937	disembowelment		剖腹			
+2084	EVISCERATION	18941	18942	evisceration		开膛			
+2085	HEALING	18946	18947	healing		疗愈			
+2086	ADMIRATION	18951	18952	admiration		赞赏			
+2087	CONFLICT	18956	18957	conflict	conflicts	战斗			
+2088	ATTACK	18964	18965	attack	attacks	攻击			
+2089	ONSLAUGHT	18973	18974	onslaught	onslaughts	突击			
+2090	TREE	18981	18982	tree	trees	树			
+2091	AMBER	18989	18990	amber	ambers	琥珀	18997	amber	琥珀色
+2092	AMETHYST	19002	19003	amethyst	amethysts	紫水晶	19007	amethyst	紫晶
+2093	AQUA	19010					19011	aqua	水色
+2094	AQUAMARINE	19016	19017	aquamarine	aquamarines	海蓝宝石	19021	aquamarine	海蓝
+2095	GRAY	19024	19025	grayness	graynesses	灰色	19026	gray	灰色
+2096	AUBURN	19031					19032	auburn	赤褐色
+2097	AZURE	19037					19038	azure	蔚蓝
+2098	BEIGE	19043					19044	beige	淡棕色
+2099	BRASS	19049	19050	brass		黄铜	19054	brass	黄铜色
+2100	BROWN	19059					19060	brown	褐色
+2101	BUFF	19065					19066	buff	暗黄色
+2102	SIENNA	19071					19072	sienna	赭褐
+2103	UMBER	19075					19076	umber	棕色
+2104	CARDINAL_COLOR	19081					19082	cardinal	鲜红
+2105	CARMINE	19085					19086	carmine	胭脂红
+2106	CERULEAN	19091					19092	cerulean	蔚蓝
+2107	CHARCOAL	19095	19096	charcoal		木炭	19101	charcoal	炭灰
+2108	CHARTREUSE	19106					19107	chartreuse	黄绿色
+2109	CHESTNUT	19110	19111	chestnut	chestnuts	栗子	19116	chestnut	栗色
+2110	CHOCOLATE	19120	19121	chocolate	chocolates	巧克力	19124	chocolate	巧克力色
+2111	CINNAMON	19127	19128	cinnamon		肉桂	19131	cinnamon	肉桂色
+2112	COBALT	19134	19135	cobalt		钴	19139	cobalt	钴蓝
+2113	INDIGO	19144					19145	indigo	靛蓝色
+2114	OLIVE	19149	19150	olive	olives	橄榄	19156	olive	黄绿色
+2115	PINK	19161					19162	pink	粉红
+2116	SCARLET	19167					19168	scarlet	绯红色
+2117	TAN	19173					19174	tan	黄褐色
+2118	ECRU	19179					19180	ecru	本色
+2119	EMERALD	19185	19186	emerald	emeralds	翡翠	19192	emerald	翡翠绿
+2120	FLAX	19197	19198	flax		亚麻	19203	flaxen	亚麻
+2121	FUCHSIA	19208					19209	fuchsia	品红
+2122	GOLDENROD	19214					19215	goldenrod	金黄
+2123	HELIOTROPE	19218					19219	heliotrope	紫红
+2124	LAVENDER	19222					19223	lavender	淡紫色
+2125	BLUSH	19226	19227	blush	blushes	红晕			
+2126	LEMON	19236	19237	lemon	lemons	柠檬黄			
+2127	LILAC	19244	19245	lilac	lilacs	淡紫			
+2128	LIME	19252	19253	lime	limes	黄绿			
+2129	MAHOGANY	19260					19261	mahogany	红褐
+2130	MAROON_COLOR	19264					19265	maroon	褐紫红色
+2131	MAUVE	19270					19271	mauve	淡紫色
+2132	TAUPE	19276					19277	taupe	褐灰色
+2133	MINT	19282					19283	mint	薄荷绿
+2134	MOSS	19288	19289	moss	mosses	苔藓			
+2135	OCHRE	19296					19297	ochre	赭黄
+2136	ORANGE	19302	19303	orange	oranges	橙色			
+2137	PERIWINKLE	19310	19311	periwinkle	periwinkles	长春花蓝			
+2138	PLUM	19315	19316	plum	plums	梅紫			
+2139	PUCE	19323					19324	puce	紫褐色
+2140	PUMPKIN	19329	19330	pumpkin	pumpkins	南瓜橙			
+2141	RUSSET	19337					19338	russet	枯叶色
+2142	SAFFRON	19343	19344	saffron		藏红花黄	19349	saffron	藏红花黄
+2143	SEPIA	19354					19355	sepia	乌贼墨色
+2144	TEAL	19358					19359	teal	青绿
+2145	TURQUOISE	19364	19365	turquoise	turquoises	绿松石	19368	turquoise	绿松石色
+2146	VERMILION	19371					19372	vermilion	朱红
+2147	PATH	19375	19376	path	paths	路径			
+2148	THREAT	19383	19384	threat	threats	威胁			
+2149	WARNING	19392	19393	warning	warnings	警告			
+2150	FATE	19402	19403	fate	fates	命运	19409	fated	宿命
+2151	DESTINY	19414	19415	destiny	destinies	命运	19418	destined	预定
+2152	HORROR	19423	19424	horror	horrors	惊骇			
+2153	LITTLE	19431					19432	little	小
+2154	EARLY	19437					19438	early	早
+2155	LATE	19443					19444	late	迟
+2156	LIFE	19449	19450	life	lives	生命	19456	living	活
+2157	CHEESE	19462	19463	cheese	cheeses	乳酪			
+2158	FIGURE_OBJECT	19470	19471	figure	figures	人像			
+2159	HOPE	19478	19479	hope	hopes	希望	19485	hopeful	有希望
+2160	BODY	19491	19492	body	bodies	身体			
+2161	WALK	19499	19500	walk	walks	步行			
+2162	HOUR	19509	19510	hour	hours	小时			
+2163	SIT	19517							
+2164	MOMENT	19520	19521	moment	moments	片刻			
+2165	BEAUTY	19528	19529	beauty		美	19534	beautiful	美丽
+2166	JUDGE	19537	19538	judge	judges	审判者			
+2167	WISH	19547	19548	wish	wishes	希望			
+2168	RESPECT	19556	19557	respect		尊敬	19562	respectful	敬重
+2169	MARK	19566	19567	mark	marks	标志			
+2170	HEAVY	19575	19576	heaviness		重	19579	heavy	重
+2171	TRIAL	19584	19585	trial	trials	审判			
+2172	PRACTICE	19592	19593	practice		练习			
+2173	END	19601	19602	end	ends	结束			
+2174	START	19612	19613	start	starts	开端			
+2175	BEGIN	19618	19619	beginning	beginnings	开始			
+2176	BIRTH	19625	19626	birth	births	诞生	19633	born	天生
+2177	LEARN	19639	19640	learning		学问	19644	learned	有学问
+2178	MISCHIEF	19651	19652	mischief		恶作剧	19657	mischievous	淘气
+2179	WISDOM	19660	19661	wisdom		智慧	19666	wise	明智
+2180	KNOW	19671	19672	knower	knowers	智者	19675	knowing	博学
+2181	KNOWLEDGE	19682	19683	knowledge		知识			
+2182	CRACK	19689	19690	crack	cracks	裂缝	19696	cracked	破碎
+2183	SHATTER	19703					19704	shattered	破碎
+2184	LEAP	19710	19711	leap	leaps	跳跃			
+2185	JUMP	19719	19720	jump	jumps	跳跃			
+2186	DIVE	19728	19729	dive	dives	潜水			
+2187	VAULT VERB	19737							
+2188	VAULT PLACE	19741	19742	vault	vaults	秘库			
+2189	TREASURY	19749	19750	treasury	treasuries	国库			
+2190	BETRAY	19754	19755	betrayal	betrayals	背叛			
+2191	TREASON	19760	19761	treason		叛国			
+2192	REASON	19767	19768	reason	reasons	理由			
+2193	SQUAT	19775					19776	squat	蹲着
+2194	FESTIVAL	19782	19783	festival	festivals	节	19786	festive	庆祝
+2195	COMPANY	19790	19791	company	companies	团体			

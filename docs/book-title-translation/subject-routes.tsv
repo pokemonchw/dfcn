@@ -1,0 +1,26 @@
+provider	selector	english_candidates	zh_resolver	source
+none	已知无主引用	把两个主题标记改作独立 NOUN	按各自的 WORD 名词义处理	creation.tsv,word-forms.tsv
+unknown	引用信息未取得	同时保留词对、动态主题和无引用三类候选	同级异译须消歧，不能据此认定无引用	subject-index.tsv,word-forms.tsv
+clear	取名槽指向清空实现	整题为空，不取普通模板	空题交回外层	providers.tsv,pe/clear.asm
+knowledge	flag_type + 32 位单标志 + 抽中词面	组内可达的词对或 Knowledge	按知识点内印出的词选义，后备为知识	knowledge.tsv
+values	value_type_id + 有符号 level + 抽中词面	级别为 any 或命中对应分支的词对，另有 Values	按实际词面，保留褒贬，后备为价值观	values.tsv
+event	事件类型 + 分支字段 + 参与者 ID	事件别称或一个被委派对象的候选，二者择一	事件题词或对应对象的译名，不拼两者	events-aliases.tsv,events-delegation.tsv,events-participants.tsv
+interaction	互动 ID + 来源 ID + 两个文本集	来源给定模板与主题的组合	原版按死亡秘术主题词和教学模板，不用能力显示名	secret-death.tsv,templates.tsv
+sphere	领域 ID	该领域的大写词对或 No Sphere	用领域术语，越界后备为无领域	spheres.tsv
+language	语言 ID	语言标识变形后套入 the … Language 或 … Language	按语言 ID 取完整中文语名，保留下划线，避免重复加语	raw/languages.tsv
+figure	人物 ID + 可见身份 + 名称词位	人名、单数职衔、人物或种族领域、幽灵或不死者别称、种族或亚种	按实际命中的名字、职衔、领域或种族译，昵称原样	aliases.tsv,raw/positions.tsv,raw/creatures.tsv,raw/creature-spheres.tsv
+entity	实体 ID + 类别 + 种族	团体本名、种族领域、种族单复数、类别别称	按团体名称、领域、生物、通称分别处理	aliases.tsv,raw/entity-links.tsv,raw/creatures.tsv
+site	地点 ID + 类型 + 旗标或子类型	本名或该地点条件下的别称	名称用地点译名，别称只译印出的通称	aliases.tsv
+building	地点 ID + 建筑 ID + 类别或子类	本名或对应建筑别称	不跨地点复用建筑 ID，不用地址补全通称	aliases.tsv
+region	区域 ID + 善恶 + 地貌	本名、善恶组、通用组或地貌组	善恶及通用组的第二槽为空，不可补词	aliases.tsv
+layer	地下层 ID + 类别	本名或地下层别称	按地下层自己的词对，不能继承地表空槽	aliases.tsv
+artifact	神器 ID + 物品类型与子类 + 材料来源	本名、通称、物品名或材料完整名	走对应名字或物品词库，材料可含所有者和前缀	aliases.tsv,raw/item-types.tsv,raw/item-subtypes.tsv,raw/solid-materials.tsv
+written	被引用的作品 ID + 所存原题	先处理开头 The，再派生两种词面	用旧作自己的类型和引用译完整旧题，再作为一个主题嵌入	pe/written.c
+poetry	被引用的诗体 ID	形式名或 the Words、the Verse、the Poem、the Poetry	形式译名或词、诗篇、诗歌、诗歌	aliases.tsv
+music	被引用的音乐形式 ID	形式名或 the Music、the Notes、the Rhythm、the Voice	形式译名或音乐、音符、节奏、声音	aliases.tsv
+dance	被引用的舞蹈形式 ID	形式名或 the Dance、the Steps、the Moves、the Rhythm	形式译名或舞蹈、舞步、舞步、节奏	aliases.tsv
+art-image	固定	the Art / Art	艺术	aliases.tsv
+coins	固定	the Coins / Coins	钱币	aliases.tsv
+creature	固定	the Creature / Creature	生物	aliases.tsv
+population	固定	the Creatures / Creatures	生物	aliases.tsv
+item-type	固定	the Treasure / Treasure	宝藏	aliases.tsv

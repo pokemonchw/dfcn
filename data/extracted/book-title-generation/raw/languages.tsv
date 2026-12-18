@@ -1,0 +1,6 @@
+token	name	no_art_name	definition	entity_bindings
+DWARF	the Dwarf Language	Dwarf Language	vanilla_languages/objects/language_DWARF.txt:5	vanilla_entities/objects/entity_default.txt:9
+ELF	the Elf Language	Elf Language	vanilla_languages/objects/language_ELF.txt:5	vanilla_entities/objects/entity_default.txt:978
+GOBLIN	the Goblin Language	Goblin Language	vanilla_languages/objects/language_GOBLIN.txt:5	vanilla_entities/objects/entity_default.txt:1708
+HUMAN	the Human Language	Human Language	vanilla_languages/objects/language_HUMAN.txt:5	vanilla_entities/objects/entity_default.txt:1283
+GEN_DIVINE	the Gen_divine Language	Gen_divine Language	vanilla_procedural/scripts/generators/language.lua:1	vanilla_procedural/scripts/generators/entities.lua:1367|vanilla_procedural/scripts/generators/entities.lua:1385

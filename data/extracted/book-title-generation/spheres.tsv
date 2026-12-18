@@ -1,0 +1,132 @@
+id	enum	literal	NAME	NO_ART_NAME	project_zh	load_rva	string_rva
+0	AGRICULTURE	agriculture	Agriculture	Agriculture		0x772765	0x16c7590
+1	ANIMALS	animals	Animals	Animals	动物	0x77277a	0x16c6d58
+2	ART	art	Art	Art	艺术	0x77278f	0x16c6d54
+3	BALANCE	balance	Balance	Balance		0x7727a4	0x16c6d68
+4	BEAUTY	beauty	Beauty	Beauty	美	0x7727b9	0x16c6d60
+5	BIRTH	birth	Birth	Birth		0x7727ce	0x16c6d78
+6	BLIGHT	blight	Blight	Blight		0x7727e3	0x16c6d70
+7	BOUNDARIES	boundaries	Boundaries	Boundaries		0x7727f8	0x16c6c88
+8	CAVERNS	caverns	Caverns	Caverns	洞窟	0x77280d	0x16c6c80
+9	CHAOS	chaos	Chaos	Chaos		0x772822	0x16c6ca0
+10	CHARITY	charity	Charity	Charity		0x772837	0x16c6c98
+11	CHILDREN	children	Children	Children		0x77284c	0x16c6cb0
+12	COASTS	coasts	Coasts	Coasts		0x772861	0x16c6ca8
+13	CONSOLATION	consolation	Consolation	Consolation		0x772876	0x16c6cc8
+14	COURAGE	courage	Courage	Courage		0x77288b	0x16c6cc0
+15	CRAFTS	crafts	Crafts	Crafts	工艺	0x7728a0	0x16c6ce4
+16	CREATION	creation	Creation	Creation	创造	0x7728b5	0x16c6cd8
+17	DANCE	dance	Dance	Dance	舞蹈	0x7728ca	0x160e268
+18	DARKNESS	darkness	Darkness	Darkness	黑暗	0x7728df	0x16c6d00
+19	DAWN	dawn	Dawn	Dawn		0x7728f4	0x169fe2c
+20	DAY	day	Day	Day		0x772909	0x169fe34
+21	DEATH	death	Death	Death	死亡	0x77291e	0x160e020
+22	DEFORMITY	deformity	Deformity	Deformity		0x772933	0x16c6cf0
+23	DEPRAVITY	depravity	Depravity	Depravity		0x772948	0x16c6d20
+24	DISCIPLINE	discipline	Discipline	Discipline		0x77295d	0x16c6d10
+25	DISEASE	disease	Disease	Disease		0x772972	0x16c6d38
+26	DREAMS	dreams	Dreams	Dreams		0x772987	0x16c6d2c
+27	DUSK	dusk	Dusk	Dusk		0x77299c	0x16c6f9c
+28	DUTY	duty	Duty	Duty		0x7729b1	0x168bcd0
+29	EARTH	earth	Earth	Earth		0x7729c6	0x16c6f94
+30	FAMILY	family	Family	Family	家庭	0x7729db	0x1662dc0
+31	FAME	fame	Fame	Fame		0x7729f0	0x16c6fac
+32	FATE	fate	Fate	Fate		0x772a05	0x16c6fa4
+33	FERTILITY	fertility	Fertility	Fertility		0x772a1a	0x16c6fc8
+34	FESTIVALS	festivals	Festivals	Festivals		0x772a2f	0x16c6fb8
+35	FIRE	fire	Fire	Fire	火	0x772a44	0x16c6fe0
+36	FISH	fish	Fish	Fish		0x772a59	0x16c6c58
+37	FISHING	fishing	Fishing	Fishing		0x772a6e	0x16c6fd8
+38	FOOD	food	Food	Food		0x772a83	0x16c6ff4
+39	FORGIVENESS	forgiveness	Forgiveness	Forgiveness		0x772a98	0x16c6fe8
+40	FORTRESSES	fortresses	Fortresses	Fortresses		0x772aad	0x16c7008
+41	FREEDOM	freedom	Freedom	Freedom	自由	0x772ac2	0x16c7000
+42	GAMBLING	gambling	Gambling	Gambling	赌博	0x772ad7	0x16c6c60
+43	GAMES	games	Games	Games		0x772aec	0x16c7024
+44	GENEROSITY	generosity	Generosity	Generosity		0x772b01	0x16c7018
+45	HAPPINESS	happiness	Happiness	Happiness	幸福	0x772b16	0x16a01b0
+46	HEALING	healing	Healing	Healing	医治	0x772b2b	0x16c6c38
+47	HOSPITALITY	hospitality	Hospitality	Hospitality		0x772b40	0x16c7040
+48	HUNTING	hunting	Hunting	Hunting		0x772b55	0x16c6c40
+49	INSPIRATION	inspiration	Inspiration	Inspiration	灵感	0x772b6a	0x16c7030
+50	JEALOUSY	jealousy	Jealousy	Jealousy	嫉妒	0x772b7f	0x16c6ef8
+51	JEWELS	jewels	Jewels	Jewels		0x772b94	0x16c6eec
+52	JUSTICE	justice	Justice	Justice		0x772ba9	0x16c6f10
+53	LABOR	labor	Labor	Labor		0x772bbe	0x160e0d4
+54	LAKES	lakes	Lakes	Lakes		0x772bd3	0x16c6f04
+55	LAWS	laws	Laws	Laws	法律	0x772be8	0x16c6f20
+56	LIES	lies	Lies	Lies	谎言	0x772bfd	0x16c6f18
+57	LIGHT	light	Light	Light		0x772c12	0x168d190
+58	LIGHTNING	lightning	Lightning	Lightning		0x772c27	0x16c6f38
+59	LONGEVITY	longevity	Longevity	Longevity		0x772c3c	0x16c6f28
+60	LOVE	love	Love	Love	爱	0x772c51	0x1623504
+61	LOYALTY	loyalty	Loyalty	Loyalty	忠诚	0x772c66	0x1662db8
+62	LUCK	luck	Luck	Luck		0x772c7b	0x16c6f54
+63	LUST	lust	Lust	Lust		0x772c90	0x16a0704
+64	MARRIAGE	marriage	Marriage	Marriage		0x772ca5	0x16c6f48
+65	MERCY	mercy	Mercy	Mercy		0x772cba	0x16c6f64
+66	METALS	metals	Metals	Metals	金属	0x772ccf	0x16c6f5c
+67	MINERALS	minerals	Minerals	Minerals	矿物	0x772ce4	0x16c6f78
+68	MISERY	misery	Misery	Misery		0x772cf9	0x16a06dc
+69	MIST	mist	Mist	Mist		0x772d0e	0x16c6f6c
+70	MOON	moon	Moon	Moon	月亮	0x772d23	0x16c6f8c
+71	MOUNTAINS	mountains	Mountains	Mountains	山峦	0x772d38	0x1673c60
+72	MUCK	muck	Muck	Muck		0x772d4d	0x16c6f84
+73	MURDER	murder	Murder	Murder	谋杀	0x772d62	0x160e124
+74	MUSIC	music	Music	Music	音乐	0x772d77	0x160b7ac
+75	NATURE	nature	Nature	Nature	自然	0x772d8c	0x1662c58
+76	NIGHT	night	Night	Night		0x772da1	0x169fe54
+77	NIGHTMARES	nightmares	Nightmares	Nightmares		0x772db6	0x16c6e40
+78	OATHS	oaths	Oaths	Oaths		0x772dcb	0x16c6e38
+79	OCEANS	oceans	Oceans	Oceans		0x772de0	0x16c6e5c
+80	ORDER	order	Order	Order		0x772df5	0x160e09c
+81	PAINTING	painting	Painting	Painting		0x772e0a	0x16c6e50
+82	PEACE	peace	Peace	Peace	和平	0x772e1f	0x160e344
+83	PERSUASION	persuasion	Persuasion	Persuasion		0x772e34	0x16c6e70
+84	PLANTS	plants	Plants	Plants		0x772e49	0x16c6e64
+85	POETRY	poetry	Poetry	Poetry	诗歌	0x772e5e	0x163c56c
+86	PREGNANCY	pregnancy	Pregnancy	Pregnancy		0x772e73	0x16c6e90
+87	RAIN	rain	Rain	Rain		0x772e88	0x1673850
+88	RAINBOWS	rainbows	Rainbows	Rainbows	彩虹	0x772e9d	0x16c6e80
+89	REBIRTH	rebirth	Rebirth	Rebirth	重生	0x772eb2	0x16c6ea8
+90	REVELRY	revelry	Revelry	Revelry		0x772ec7	0x16c6ea0
+91	REVENGE	revenge	Revenge	Revenge		0x772edc	0x16c6eb8
+92	RIVERS	rivers	Rivers	Rivers		0x772ef1	0x16c6eb0
+93	RULERSHIP	rulership	Rulership	Rulership		0x772f06	0x16c6ec8
+94	RUMORS	rumors	Rumors	Rumors		0x772f1b	0x16c6ec0
+95	SACRIFICE	sacrifice	Sacrifice	Sacrifice	牺牲	0x772f30	0x1662c70
+96	SALT	salt	Salt	Salt		0x772f45	0x16c6ee4
+97	SCHOLARSHIP	scholarship	Scholarship	Scholarship		0x772f5a	0x16c6ed8
+98	SEASONS	seasons	Seasons	Seasons		0x772f6f	0x16c6da0
+99	SILENCE	silence	Silence	Silence		0x772f84	0x16c6d98
+100	SKY	sky	Sky	Sky		0x772f99	0x1673c84
+101	SONG	song	Song	Song		0x772fae	0x16097a0
+102	SPEECH	speech	Speech	Speech		0x772fc3	0x16c6db0
+103	STARS	stars	Stars	Stars	星辰	0x772fd8	0x16c6da8
+104	STORMS	storms	Storms	Storms		0x772fed	0x16c6dc0
+105	STRENGTH	strength	Strength	Strength		0x773002	0x16881b0
+106	SUICIDE	suicide	Suicide	Suicide		0x773017	0x16c6db8
+107	SUN	sun	Sun	Sun		0x77302c	0x16c6dd4
+108	THEFT	theft	Theft	Theft	盗窃	0x773041	0x160e164
+109	THRALLDOM	thralldom	Thralldom	Thralldom		0x773056	0x16c6dc8
+110	THUNDER	thunder	Thunder	Thunder		0x77306b	0x16c6de8
+111	TORTURE	torture	Torture	Torture		0x773080	0x1664238
+112	TRADE	trade	Trade	Trade	贸易	0x773095	0x1675abc
+113	TRAVELERS	travelers	Travelers	Travelers		0x7730aa	0x16c6dd8
+114	TREACHERY	treachery	Treachery	Treachery		0x7730bf	0x16c6df8
+115	TREES	trees	Trees	Trees	树木	0x7730d4	0x16c6df0
+116	TRICKERY	trickery	Trickery	Trickery	诡计	0x7730e9	0x16c6e10
+117	TRUTH	truth	Truth	Truth	真理	0x7730fe	0x1662d98
+118	TWILIGHT	twilight	Twilight	Twilight	曙暮光	0x773113	0x16c6d88
+119	VALOR	valor	Valor	Valor		0x773128	0x16c6e04
+120	VICTORY	victory	Victory	Victory		0x77313d	0x16c6e30
+121	VOLCANOS	volcanos	Volcanos	Volcanos		0x773152	0x16c6e20
+122	WAR	war	War	War	战争	0x773167	0x166ae2c
+123	WATER	water	Water	Water		0x77317c	0x1672ff0
+124	WEALTH	wealth	Wealth	Wealth		0x773191	0x16c755c
+125	WEATHER	weather	Weather	Weather		0x7731a6	0x168bff0
+126	WIND	wind	Wind	Wind	风	0x7731bb	0x16c7554
+127	WISDOM	wisdom	Wisdom	Wisdom		0x7731d0	0x16c756c
+128	WRITING	writing	Writing	Writing		0x7731e5	0x160df98
+129	YOUTH	youth	Youth	Youth		0x7731fa	0x16c7564
+other	other	no sphere	No Sphere	No Sphere		0x77320f	0x16c6d48

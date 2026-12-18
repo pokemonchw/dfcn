@@ -820,7 +820,8 @@ TranslationResult Overlay::translate_dance_form_paragraph_result(
                 if (music.empty()) {
                     accompaniment = composition ? "体式未注明的乐曲" : "题名未注明的乐曲";
                 } else {
-                    const auto translated = translate_creative_title(music);
+                    const auto translated = composition ? translate_creative_title(music)
+                        : translate_legends_book(music, 0, -1, 12);
                     if (!translated) return std::nullopt;
                     accompaniment = composition
                         ? "按“" + *translated + "”曲式谱写的" +
@@ -862,6 +863,7 @@ TranslationResult Overlay::translate_dance_form_paragraph_result(
                     if (kind == "的故事") work = translate_announcement_combat(acted, "$historical-actor");
                     else {
                         if (kind.empty()) work = translate_legends_event(acted, 0, false);
+                        if (!work && kind.empty()) work = translate_known_book_title(acted);
                         if (!work) work = translate_creative_title(acted);
                         if (!work) work = translate_reference(acted);
                     }
