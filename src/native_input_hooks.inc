@@ -146,7 +146,6 @@ static bool install_native_input_hooks() {
     g_native_editor_assign = profile.assign;
     g_native_editor_text_buffer = profile.text_buffer;
 #endif
-    g_real_start_text_input = &SDL_StartTextInput;
     bind_native_arena_context(profile.arena.picker, profile.arena.raws, profile.arena.filter);
     auto failed = [] {
         uninstall_native_input_hooks();

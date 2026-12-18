@@ -1,8 +1,9 @@
 # DFCN：渲染阶段文本映射
 
 Windows 词表、TOML 规则、内置字体与汉化日志按实际加载的 DLL
-目录定位，用户配置优先读取游戏根目录的 `dfcn_config.ini`。工坊安装可以让完整运行文件留在订阅目录，只将 `dfhooks.dll` 和
-`dfhooks_dfcn.ini` 复制到游戏根目录；引导 INI 的第一行填写订阅目录内
+目录定位，用户配置优先读取游戏根目录的 `dfcn_config.ini`。工坊安装把核心与数据留在订阅目录，
+将 `dfhooks.dll` 和 `dfhooks_dfcn.ini` 安装到游戏根目录。两份 SDL 运行库保留在订阅目录的 `DFCN/dfcn/sdl/`。
+引导 INI 的第一行填写订阅目录内
 `dfhooks_dfcn.dll` 的路径。该加载器读取同目录的 `dfcn_core.dll`，核心使用
 自身目录下的配套数据。游戏根目录缺少 `dfcn_config.ini` 时，核心从自身目录下的
 `data/runtime/config.ini` 复制生成后读取，已有文件不会覆盖；该文件同时保留为
@@ -133,7 +134,7 @@ Mod 汉化数据扩展目前公开提供
 脚本、源码及编译依赖分别保留在 `tools/`、`src/` 与 `third_party/`。
 精简运行包仅收录运行所需数据及合并许可说明，使用相同的目录结构。
 
-DFCN 将游戏写入字符网格、即将通过 SDL2 显示的英文文本映射为 UTF-8 中文，
+DFCN 将游戏写入字符网格、即将显示的英文文本映射为 UTF-8 中文，
 在原位置覆盖绘制。游戏自带的加载点负责启动驻留加载器，加载器再加载汉化核心；
 翻译规则、名称解析、字形测量和界面排版共用一套流程。Linux 与 Windows 使用
 相同的捕获、翻译、布局、漏译采集及热重载策略，操作系统差异只由本机适配层处理。
@@ -558,8 +559,19 @@ Windows 脚本固定使用以下已安装依赖，隔离外部编译变量，不
 `dfhooks_dfcn.ini` 统一指向游戏目录内的 `dfcn/dfhooks_dfcn.dll`。
 
 Windows 入口内部调用现有 `tools/build.py` 完成数据生成、核心及驻留加载器编译，自动部署
-`dfcn/dfcn_core.dll` 和 `dfcn/dfhooks_dfcn.dll`。Windows 游戏根目录只保留引导用的
-`dfhooks.dll` 和 `dfhooks_dfcn.ini`，入口清理旧版遗留的根目录 `dfhooks_dfcn.dll`。
+`dfcn/dfcn_core.dll` 和 `dfcn/dfhooks_dfcn.dll`。除引导用的 `dfhooks.dll` 和
+`dfhooks_dfcn.ini` 外，入口将 `third_party/sdl/windows-x64` 中的 `SDL3.dll` 和
+`SDL2.dll` 部署到加载器旁的 `sdl/` 子目录，清理根目录遗留的 `dfhooks_dfcn.dll`。
+游戏根目录中的原版 SDL 文件保持原样。加载器用绝对路径加载私有运行库。
+普通启动时，游戏先创建窗口并载入贴图。插件初始化期间，核心按游戏自身的表长调用
+兼容库的 `SDL_DYNAPI_entry`，取得完整的 SDL 函数分发表。窗口、渲染目标、图集和
+独立缓存的贴图全部迁移后，核心切换进程内的分发表，再接管游戏的绘制和输入导入。
+SDL2_image、DFHack 和后续加载的插件经原版 SDL2 导出调用时也使用该表。
+通过 `launch.py` 启动时，子进程从首次调用起就使用该入口，跳过重复迁移。
+游戏画面、汉化文字和 DFHack 图层共用 SDL3 的窗口、渲染器和纹理。输入法按 SDL3 窗口管理
+启停、输入区、组合文字和候选列表。图层分别保存逻辑尺寸、缩放、视口和裁剪区域。
+游戏和外部插件仍按固定布局交换事件、图像表面与文件流。官方 sdl2-compat 以游戏要求的
+`SDL2.dll` 文件名提供这些接口，底层使用同一份 `SDL3.dll`。关闭汉化后仍使用 SDL3。
 无需单独生成数据或复制 DLL，也不要绕过入口直接调用构建工具。固定参数会重建核心
 和加载器；依赖缺失或构建失败时，按明确错误修复固定路径或入口配置，再执行同一命令。
 完整执行约定以 `AGENTS.md` 为准，旧文档和历史对话中的其他构建命令不能替代本入口。

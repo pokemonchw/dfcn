@@ -1,6 +1,9 @@
 #include "core_api.h"
 #include "core_module.h"
 #include "runtime_paths.h"
+#ifdef _WIN32
+#include "windows_sdl_modules.h"
+#endif
 #include "dfhack_toggle.h"
 #include "classic_audio_guard.h"
 #include <SDL2/SDL.h>
@@ -73,6 +76,32 @@ std::jthread reload_wakeup_worker;
 bool reload_enable = true;
 
 static void loader_anchor() {}
+
+#ifdef _WIN32
+// The game has already imported its own SDL2. Keep separate references to
+// both private libraries for the rest of the process: game and plug-in
+// imports still need them after the reloadable core has been detached.
+static bool load_private_sdl() {
+    static const bool ready = [] {
+        const auto sdl3 = dfcn::runtime::path("sdl/SDL3.dll");
+        const auto adapter = dfcn::runtime::path("sdl/SDL2.dll");
+        constexpr DWORD flags = LOAD_LIBRARY_SEARCH_DLL_LOAD_DIR | LOAD_LIBRARY_SEARCH_DEFAULT_DIRS;
+        // sdl2-compat requests SDL3 by basename during library initialization.
+        // Never let a different module of that name supply its backend.
+        auto existing = GetModuleHandleW(L"SDL3.dll");
+        if (existing && existing != dfcn::sdl::backend()) return false;
+        const auto backend = LoadLibraryExW(sdl3.c_str(), nullptr, flags);
+        if (!backend) return false;
+        const auto compat = LoadLibraryExW(adapter.c_str(), nullptr, flags);
+        if (compat && compat != dfcn::sdl::original() && compat == dfcn::sdl::compat() &&
+                backend == dfcn::sdl::backend()) return true;
+        if (compat) FreeLibrary(compat);
+        FreeLibrary(backend);
+        return false;
+    }();
+    return ready;
+}
+#endif
 
 static bool bind_api(CoreImage &image) {
     if (!image.module) return false;
@@ -276,6 +305,12 @@ DFCN_EXPORT int dfcn_get_dfhack_command_context_v2(void *requested_console,
     return dfcn::dfhack::Toggle::query_command_context_v2(requested_console, result);
 }
 
+#ifdef _WIN32
+// dfhooks orders initializers by descending priority. Transfer the startup
+// assets before DFHack initializes DFSDL and starts creating plug-in assets.
+DFCN_EXPORT const int dfhooks_priority = 101;
+#endif
+
 DFCN_EXPORT void dfhooks_init() {
     if (initialized) return;
     if (!dfcn::module::acquire_guard(log)) return;
@@ -283,6 +318,12 @@ DFCN_EXPORT void dfhooks_init() {
     classic_audio_guard.initialize(log);
     try {
         log("INFO", "Resident hot-reload loader initialized");
+#ifdef _WIN32
+        if (!load_private_sdl()) {
+            log("ERROR", "Could not load the private dfcn/sdl runtime; leaving the game SDL bindings intact");
+            return;
+        }
+#endif
         dfhack_toggle.initialize(log);
         finish_reload_request(load_core(false), false);
     } catch (...) {

@@ -273,69 +273,17 @@ static bool install_native_help_layer_hook() {
     return true;
 }
 
-struct NativeUiLayerSdlState {
-    SDL_Renderer *renderer;
-    SDL_Texture *target;
-    SDL_Rect viewport{}, clip{};
-    float scale_x = 1, scale_y = 1;
-    int logical_width = 0, logical_height = 0;
-    SDL_bool integer_scale;
-    SDL_BlendMode blend;
-    Uint8 r = 0, g = 0, b = 0, a = 255;
-    bool clipped, restored = false;
-    explicit NativeUiLayerSdlState(SDL_Renderer *value)
-        : renderer(value), target(SDL_GetRenderTarget(value)),
-          integer_scale(SDL_RenderGetIntegerScale(value)), clipped(SDL_RenderIsClipEnabled(value)) {
-        SDL_RenderGetViewport(renderer, &viewport);
-        SDL_RenderGetClipRect(renderer, &clip);
-        SDL_RenderGetScale(renderer, &scale_x, &scale_y);
-        SDL_RenderGetLogicalSize(renderer, &logical_width, &logical_height);
-        SDL_GetRenderDrawBlendMode(renderer, &blend);
-        SDL_GetRenderDrawColor(renderer, &r, &g, &b, &a);
-    }
-    bool bind(SDL_Texture *texture, int width, int height) {
-        restored = false;
-        const SDL_Rect full{0, 0, width, height};
-        return SDL_SetRenderTarget(renderer, texture) == 0 &&
-            SDL_RenderSetLogicalSize(renderer, 0, 0) == 0 &&
-            SDL_RenderSetIntegerScale(renderer, SDL_FALSE) == 0 &&
-            SDL_RenderSetViewport(renderer, &full) == 0 &&
-            SDL_RenderSetScale(renderer, 1, 1) == 0 &&
-            SDL_RenderSetClipRect(renderer, nullptr) == 0;
-    }
-    bool bind_composite(int width, int height) {
-        if (width <= 0 || height <= 0) return false;
-        restored = false;
-        // The complete layer owns logical-screen coordinates. Recompute the
-        // viewport/scale for the entry window or texture target, preserving
-        // logical letterboxing but discarding a native widget's local clip.
-        return SDL_SetRenderTarget(renderer, target) == 0 &&
-            SDL_RenderSetIntegerScale(renderer, integer_scale) == 0 &&
-            SDL_RenderSetLogicalSize(renderer, width, height) == 0 &&
-            SDL_RenderSetClipRect(renderer, nullptr) == 0;
-    }
-    void restore() {
-        if (restored) return;
-        if (SDL_SetRenderTarget(renderer, target) != 0) return;
-        SDL_RenderSetLogicalSize(renderer, logical_width, logical_height);
-        SDL_RenderSetIntegerScale(renderer, integer_scale);
-        SDL_RenderSetScale(renderer, scale_x, scale_y);
-        SDL_RenderSetViewport(renderer, &viewport);
-        SDL_RenderSetClipRect(renderer, clipped ? &clip : nullptr);
-        SDL_SetRenderDrawBlendMode(renderer, blend);
-        SDL_SetRenderDrawColor(renderer, r, g, b, a);
-        restored = true;
-    }
-    ~NativeUiLayerSdlState() { restore(); }
-};
-
 #include "native_ui_frame_cache.inc"
 
 struct NativeUiLayerTarget {
+    enum class Content { Overlay, OpaqueBackground };
+    Content content = Content::Overlay;
     SDL_Renderer *renderer = nullptr;
     SDL_Texture *texture = nullptr;
     int width = 0, height = 0;
     NativeUiLayerFrameCache frame_cache;
+    NativeUiLayerTarget() = default;
+    explicit NativeUiLayerTarget(Content kind) : content(kind) {}
     void release() {
         frame_cache.clear();
         if (texture) SDL_DestroyTexture(texture);
@@ -345,9 +293,11 @@ struct NativeUiLayerTarget {
         if (texture && renderer == value && width == w && height == h) return true;
         release();
         if (!value || w <= 0 || h <= 0) return false;
-        texture = SDL_CreateTexture(value, SDL_PIXELFORMAT_RGBA8888, SDL_TEXTUREACCESS_TARGET, w, h);
+        const bool opaque = content == Content::OpaqueBackground;
+        texture = SDL_CreateTexture(value, kNativeLayerPixelFormat,
+            SDL_TEXTUREACCESS_TARGET, w, h);
         if (!texture) return false;
-        const auto blend = SDL_ComposeCustomBlendMode(SDL_BLENDFACTOR_ONE,
+        const auto blend = opaque ? SDL_BLENDMODE_NONE : SDL_ComposeCustomBlendMode(SDL_BLENDFACTOR_ONE,
             SDL_BLENDFACTOR_ONE_MINUS_SRC_ALPHA, SDL_BLENDOPERATION_ADD,
             SDL_BLENDFACTOR_ONE, SDL_BLENDFACTOR_ONE_MINUS_SRC_ALPHA, SDL_BLENDOPERATION_ADD);
         if (SDL_SetTextureBlendMode(texture, blend) != 0) { release(); return false; }

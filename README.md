@@ -22,15 +22,17 @@ Windows 与 Linux 共用汉化数据载入优化：TOML 规则图按节点及引
 
 当前运行包适用于 **Windows x64 的 Dwarf Fortress Steam 版与官网免费版 53.18 / 53.17 / 53.16**，无需编译，也无需安装 DFHack 或其他外部 Mod。
 
+Windows 包保留游戏自带的 `SDL2.dll`。加载器从汉化目录 `dfcn/sdl/` 加载官方 [sdl2-compat](https://github.com/libsdl-org/sdl2-compat) 和 `SDL3.dll`，在游戏进程内把 SDL2 调用转给兼容入口。游戏、中文输入法和 DFHack 共用 SDL3。详见[安装说明](docs/install-windows.zh-CN.txt)。
+
 **Steam 创意工坊：**订阅 [DFCN 汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3811193379) 并下载完成后，运行订阅目录 `你的 Steam 库目录/steamapps/workshop/content/975370/3811193379/` 中的 [`install.bat`](workshop/content/install.bat)。脚本使用 Windows 自带 PowerShell，自动查找 Steam 游戏目录，安装 `dfhooks.dll` 并生成指向订阅目录的 `dfhooks_dfcn.ini`，无需手动复制文件或编辑路径，支持跨 Steam 库和中文路径。也可单独下载该 BAT 运行，它会查找已经下载的汉化订阅内容。
 
-脚本优先选择与订阅内容同库的游戏，无法唯一确定时显示目录供选择；官网版或未被自动找到的安装，可将游戏文件夹或 `Dwarf Fortress.exe` 拖到 BAT 上。已有引导文件被替换前会备份，旧版游戏根目录的 `dfhooks_dfcn.dll` 会改名备份以避免重复加载，`dfcn_config.ini` 保持原样。核心与词表留在完整的订阅目录，后续由 Steam 更新；移动目录后重新运行脚本即可。
+脚本优先选择与订阅内容同库的游戏，无法唯一确定时显示目录供选择。官网版或未被自动找到的安装，可将游戏文件夹或 `Dwarf Fortress.exe` 拖到 BAT 上。脚本保留已有的 `dfhooks.dll` 和 `dfcn_config.ini`，更新前备份引导配置。游戏根目录中遗留的 `dfhooks_dfcn.dll` 会改名备份以避免重复加载。核心、运行库与词表留在订阅目录，后续由 Steam 更新。移动目录后重新运行脚本即可。
 
 汉化启动时优先读取游戏根目录的 `dfcn_config.ini`；文件不存在时，从订阅目录的 `DFCN/dfcn/data/runtime/config.ini` 复制生成，已有文件不会覆盖。订阅目录中的 `config.ini` 保留为默认模板，复制失败时作为回退配置。手动安装、路径示例与卸载方法见 [安装说明](workshop/content/INSTALL.txt)。
 
 **GitHub Release：**从 [v53.18-20261218.2](https://github.com/byayoi-org/dfcn/releases/tag/v53.18-20261218.2) 下载 `DFCN-Windows-x64-minimal.zip`，解压后将全部内容按原有目录结构复制到游戏根目录，包括 `dfhooks.dll`、`dfhooks_dfcn.ini` 和整个 `dfcn` 文件夹。汉化设置同样使用游戏根目录的 `dfcn_config.ini`，首次启动时由 `dfcn/data/runtime/config.ini` 复制生成，已有文件不会覆盖；复制失败时读取默认模板。完整变化见 Release 更新日志。
 
-Windows 汉化核心与翻译数据按汉化模块所在目录定位，支持将运行文件保留在工坊目录；用户配置统一使用游戏根目录的 `dfcn_config.ini`。游戏中按 **Shift+F10** 开启或关闭汉化，保留当前核心与数据；按 **Shift+F5** 关闭再开启汉化时，重新加载核心与数据。数据仅在启动、**Shift+F5** 重新开启或 **Ctrl+Shift+F10** 显式刷新时加载，不自动检查文件变化。安装仅添加汉化自身文件，不改写磁盘上的游戏本体、RAW 或存档；取消订阅不会删除已复制的入口文件和 `dfcn_config.ini`，卸载时需手动移除自己安装的汉化文件。
+Windows 汉化核心与翻译数据按汉化模块所在目录定位，支持将运行文件保留在工坊目录。用户配置统一使用游戏根目录的 `dfcn_config.ini`。游戏中按 **Shift+F10** 开启或关闭汉化，保留当前核心与数据。按 **Shift+F5** 关闭再开启汉化时，重新加载核心与数据。数据仅在启动、**Shift+F5** 重新开启或 **Ctrl+Shift+F10** 显式刷新时加载，不自动检查文件变化。安装会保留游戏自带的 SDL 文件、EXE、RAW 和存档。取消订阅不会删除已复制的入口文件和 `dfcn_config.ini`。
 
 Windows 本版提供 **Shift+F6**：扩展默认启用，首次按下停用全部扩展 TSV 词表与 TOML 规则，立即重新载入本体汉化并开启显示；再次按下恢复扩展并重新载入汉化。左右 Shift 均可，长按不重复切换。扩展开关只影响本次运行，跨 **Shift+F5** 核心重载保留，不写入配置文件。
 
@@ -136,20 +138,21 @@ Windows 宿主上的 Windows 游戏使用 `build-deploy.ps1`。
 扫描或自动切换工具链，缺少依赖时直接报告具体路径。
 
 脚本固定使用 C++20、`-O2`，不添加调试信息，静态链接 GCC、C++ 和 winpthreads
-运行库，SDL2 仍通过导入库动态链接；核心版本号与 PE 校验和使用现有构建逻辑。
+运行库。Windows 核心接管游戏的 SDL 导入，直接调用 SDL3 绘制游戏、汉化和 DFHack 图层。
+游戏与插件间共享的事件、表面和文件流由 sdl2-compat 保持原有内存布局。
 相关链接选项见 [GCC 文档](https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html)。
 两个 DLL 均编译完成后才替换输出目录中的已有产物，临时源码与候选文件在结束时清理。
 
 交叉编译使用当前仓库已有的 `.inc`、生成头文件和 Windows 绑定，不运行数据生成器，
 也不读取 Windows 游戏映像来重新提取绑定。生成文件需与当前源码配套。
-输出仅包含两个 DLL，不是完整安装包；运行时仍需现有 Windows 安装的加载入口、
-SDL2 与配套汉化数据。退出码 `0` 表示 DLL 编译输出完成，非零表示失败，
+运行时还需 Windows 安装的加载入口、SDL3、sdl2-compat 与配套汉化数据。
+退出码 `0` 表示 DLL 编译输出完成，非零表示失败，
 不代表已在 Windows 游戏内观察到运行效果。
 
 ## 技术栈
 
 - **C++20**：原生加载器、汉化核心、文本捕获与界面排版。
-- **SDL2 与字体渲染**：中文绘制；Linux 使用 FreeType / Fontconfig，Windows 使用 GDI。
+- **图形与字体**。Windows 使用 SDL3 和 GDI，Linux 使用 SDL2 和 FreeType / Fontconfig。
 - **TSV / TOML + [toml++](https://github.com/marzer/tomlplusplus)**：维护词表、配置和递归翻译规则，处理动态名称与组合句式。
 - **Python**：原文提取、翻译数据整理、原生绑定生成及构建部署工具。
 

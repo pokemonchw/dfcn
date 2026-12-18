@@ -79,6 +79,10 @@
 #include "riding_api.h"
 #include "journal_action_api.h"
 #include "runtime_paths.h"
+#ifdef _WIN32
+#include "windows_sdl_modules.h"
+#include "windows_sdl_startup.h"
+#endif
 #include "dfhack_switch_client.h"
 #include "search_semantic_model.h"
 #include "translation_extensions.h"
@@ -274,6 +278,7 @@ static std::mutex g_log_mutex;
 // game's logical compositing order and must never be fed back into the next
 // frame's visibility detector.
 static thread_local bool g_drawing_overlay = false;
+#include "native_sdl_render.inc"
 static thread_local bool g_native_ui_input_masked = false;
 static thread_local bool g_drawing_replacement_text = false;
 static std::atomic_bool g_logged_direct_utf8_input{false};
@@ -1681,9 +1686,6 @@ struct ImePopupSnapshot {
 static std::mutex g_ime_popup_mutex;
 static ImePopupSnapshot g_ime_popup_snapshot;
 static std::atomic_bool g_logged_ime_composition{false};
-static std::atomic_bool g_logged_ime_candidates{false};
-
-
 
 static void update_ime_composition(std::string composition) {
     const bool has_composition = !composition.empty();
@@ -37151,8 +37153,11 @@ void Overlay::capture_embark_pre_pause_snapshot(SDL_Renderer *renderer) {
     // previous valid signature. Keep no old-page fallback after a scroll.
     embark_pre_pause_snapshot_signature_ = 0;
     embark_pre_pause_upload_signature_ = 0;
+    // A logical frame may be smaller than the physical SDL3 backbuffer.
+    // Never request an unbounded read into the logical-size snapshot.
+    const SDL_Rect bounds{0, 0, width, height};
     embark_pre_pause_pixels_.resize(static_cast<size_t>(width) * height * 4);
-    if (SDL_RenderReadPixels(renderer, nullptr, SDL_PIXELFORMAT_RGBA32,
+    if (SDL_RenderReadPixels(renderer, &bounds, SDL_PIXELFORMAT_RGBA32,
                              embark_pre_pause_pixels_.data(), width * 4) != 0) {
         log_line("WARN", std::string(
             "Cannot cache translated prepare-for-embark frame: ") +
@@ -37621,14 +37626,11 @@ void Overlay::draw_embark_background_matches(SDL_Renderer *renderer,
         ? embark_pause_pixel_bounds_.y + embark_pause_pixel_bounds_.h
         : std::clamp(origin_y + embark_pause_bottom_ * tile_h, 0, height);
 
-    SDL_Rect old_viewport{};
     SDL_Rect old_clip{};
-    SDL_RenderGetViewport(renderer, &old_viewport);
     SDL_RenderGetClipRect(renderer, &old_clip);
     const bool old_clip_enabled =
         SDL_RenderIsClipEnabled(renderer) == SDL_TRUE;
-    const SDL_Rect full_viewport{0, 0, width, height};
-    SDL_RenderSetViewport(renderer, &full_viewport);
+    NativeFullViewport viewport(renderer, width, height);
 
     auto draw_with_clip = [&](const Match &source, SDL_Rect clip) {
         if (clip.w <= 0 || clip.h <= 0) return;
@@ -37691,7 +37693,7 @@ void Overlay::draw_embark_background_matches(SDL_Renderer *renderer,
         }
     }
 
-    SDL_RenderSetViewport(renderer, &old_viewport);
+    viewport.restore();
     SDL_RenderSetClipRect(
         renderer, old_clip_enabled ? &old_clip : nullptr);
 }
@@ -38157,19 +38159,16 @@ void Overlay::restore_embark_pause_edge_patch(SDL_Renderer *renderer) {
     // outside the modal and is silently clipped.  Perform this one absolute
     // back-buffer copy with full-screen state, then restore the game's exact
     // renderer state before Present continues.
-    SDL_Rect old_viewport{};
     SDL_Rect old_clip{};
-    SDL_RenderGetViewport(renderer, &old_viewport);
     SDL_RenderGetClipRect(renderer, &old_clip);
     const bool old_clip_enabled =
         SDL_RenderIsClipEnabled(renderer) == SDL_TRUE;
-    const SDL_Rect full_viewport{0, 0, screen_width, screen_height};
-    SDL_RenderSetViewport(renderer, &full_viewport);
+    NativeFullViewport viewport(renderer, screen_width, screen_height);
     SDL_RenderSetClipRect(renderer, nullptr);
     const int copy_status = SDL_RenderCopy(
         renderer, embark_pause_edge_patch_, nullptr, &destination);
     if (copy_status != 0) {
-        SDL_RenderSetViewport(renderer, &old_viewport);
+        viewport.restore();
         SDL_RenderSetClipRect(
             renderer, old_clip_enabled ? &old_clip : nullptr);
         log_line("WARN", std::string(
@@ -38206,7 +38205,7 @@ void Overlay::restore_embark_pause_edge_patch(SDL_Renderer *renderer) {
     }
     SDL_SetRenderDrawColor(renderer, old_r, old_g, old_b, old_a);
     SDL_SetRenderDrawBlendMode(renderer, old_draw_blend);
-    SDL_RenderSetViewport(renderer, &old_viewport);
+    viewport.restore();
     SDL_RenderSetClipRect(
         renderer, old_clip_enabled ? &old_clip : nullptr);
     static std::atomic_bool logged_live_escape_gutter{false};
@@ -42196,12 +42195,18 @@ GlyphTexture *Overlay::get_glyph_texture(SDL_Renderer *renderer, const std::stri
     }
 }
 
+static bool native_text_input_active() noexcept;
+
 void Overlay::render_ime_popup(SDL_Renderer *renderer) {
-    DisplayLanguageScope authored_input(nullptr, true);
-    TranslationStateScope translation_scope;
-    if (!config_.enabled || !renderer || !face_ || SDL_IsTextInputActive() != SDL_TRUE) return;
+    if (!renderer || !face_) return;
+#ifndef _WIN32
+    if (!config_.enabled) return;
+#endif
     const ImePopupSnapshot snapshot = current_ime_popup_snapshot();
     if (snapshot.composition.empty() && snapshot.candidates.empty()) return;
+    if (!native_text_input_active()) return;
+    DisplayLanguageScope authored_input(nullptr, true);
+    TranslationStateScope translation_scope;
 
     struct PopupLine {
         std::string text;
@@ -42228,7 +42233,7 @@ void Overlay::render_ime_popup(SDL_Renderer *renderer) {
     int logical_height = 0;
     SDL_RenderGetLogicalSize(renderer, &logical_width, &logical_height);
     if (logical_width <= 0 || logical_height <= 0) {
-        SDL_GetRendererOutputSize(renderer, &logical_width, &logical_height);
+        native_render_output_size(renderer, logical_width, logical_height);
     }
     if (logical_width <= 0 || logical_height <= 0) return;
 
@@ -42253,11 +42258,23 @@ void Overlay::render_ime_popup(SDL_Renderer *renderer) {
     const int box_width = std::min(logical_width, content_width + padding * 2);
     const int box_height = std::min(
         logical_height, content_height + padding * 2);
-    int box_x = std::clamp(snapshot.anchor.x, 0,
+    SDL_Rect anchor = snapshot.anchor;
+#ifdef _WIN32
+    // SDL_SetTextInputArea takes window units. The popup is painted in the
+    // renderer's logical units, including its DPI scale and letterboxing.
+    NativeFullViewport viewport(renderer, logical_width, logical_height);
+    float left = 0, top = 0, bottom = 0;
+    SDL_RenderWindowToLogical(renderer, anchor.x, anchor.y, &left, &top);
+    SDL_RenderWindowToLogical(renderer, anchor.x, anchor.y + anchor.h, nullptr, &bottom);
+    anchor.x = static_cast<int>(std::lround(left));
+    anchor.y = static_cast<int>(std::lround(top));
+    anchor.h = std::max(1, static_cast<int>(std::lround(bottom - top)));
+#endif
+    int box_x = std::clamp(anchor.x, 0,
                            std::max(0, logical_width - box_width));
-    int box_y = snapshot.anchor.y + snapshot.anchor.h + 4;
+    int box_y = anchor.y + anchor.h + 4;
     if (box_y + box_height > logical_height) {
-        box_y = snapshot.anchor.y - box_height - 4;
+        box_y = anchor.y - box_height - 4;
     }
     box_y = std::clamp(box_y, 0, std::max(0, logical_height - box_height));
 
@@ -42445,7 +42462,7 @@ GlyphTexture Overlay::rasterize(SDL_Renderer *renderer, const std::string &text,
     for (int tile_x = 0; tile_x < raster_width; tile_x += texture_width_limit) {
     const int surface_width = std::min(raster_width - tile_x, texture_width_limit);
     const int surface_height = std::min(raster_height - tile_y, texture_height_limit);
-    SDL_Surface *surface = SDL_CreateRGBSurfaceWithFormat(0, surface_width, surface_height, 32,
+    auto *surface = SDL_CreateRGBSurfaceWithFormat(0, surface_width, surface_height, 32,
                                                           SDL_PIXELFORMAT_RGBA32);
     if (!surface) {
         log_line("ERROR", std::string("SDL_CreateRGBSurfaceWithFormat failed: ") + SDL_GetError());
@@ -42488,7 +42505,7 @@ GlyphTexture Overlay::rasterize(SDL_Renderer *renderer, const std::string &text,
     }
     auto *pixels = static_cast<unsigned char *>(surface->pixels);
     const int pitch = surface->pitch;
-    const unsigned alpha_shift = surface->format->Ashift;
+    constexpr unsigned alpha_shift = SDL_BYTEORDER == SDL_BIG_ENDIAN ? 0u : 24u;
     // Partition the destination, not the glyph list: kerning/combining marks
     // can overlap. Each row keeps the original last-nonzero-coverage order.
     // A batch must contain enough pixels to amortize waking persistent workers.
@@ -43918,14 +43935,15 @@ void Overlay::collect_untranslated_fragments() {
 
 void Overlay::capture(SDL_Renderer *renderer) {
     int width = 0, height = 0;
-    if (SDL_GetRendererOutputSize(renderer, &width, &height) != 0 || width <= 0 || height <= 0) {
+    if (!native_render_output_size(renderer, width, height)) {
         log_line("ERROR", std::string("Cannot get renderer size for capture: ") + SDL_GetError());
         return;
     }
-    SDL_Surface *surface = SDL_CreateRGBSurfaceWithFormat(0, width, height, 32,
+    auto *surface = SDL_CreateRGBSurfaceWithFormat(0, width, height, 32,
                                                           SDL_PIXELFORMAT_ARGB8888);
     if (!surface) return;
-    if (SDL_RenderReadPixels(renderer, nullptr, SDL_PIXELFORMAT_ARGB8888,
+    const SDL_Rect bounds{0, 0, width, height};
+    if (SDL_RenderReadPixels(renderer, &bounds, SDL_PIXELFORMAT_ARGB8888,
                              surface->pixels, surface->pitch) != 0) {
         log_line("ERROR", std::string("SDL_RenderReadPixels failed: ") + SDL_GetError());
         SDL_FreeSurface(surface);
@@ -44866,25 +44884,18 @@ void Overlay::render(SDL_Renderer *renderer) {
         return;
     }
     SDL_Texture *old_target = SDL_GetRenderTarget(renderer);
-    SDL_Rect old_overlay_viewport{};
     SDL_Rect old_overlay_clip{};
-    bool normalized_embark_renderer = false;
     bool old_overlay_clip_enabled = false;
+    NativeFullViewport overlay_viewport(renderer, logical_w, logical_h);
     {
         // Popup widgets can leave their own viewport/clip active at Present.
         // Every coordinate in Match and in the cached page is already an
         // absolute logical-screen coordinate; drawing through that widget
         // viewport shifts one caption and clips page labels unpredictably.
-        SDL_RenderGetViewport(renderer, &old_overlay_viewport);
         SDL_RenderGetClipRect(renderer, &old_overlay_clip);
         old_overlay_clip_enabled =
             SDL_RenderIsClipEnabled(renderer) == SDL_TRUE;
-        const SDL_Rect full_viewport{
-            0, 0, gps_->screen_pixel_x, gps_->screen_pixel_y,
-        };
-        SDL_RenderSetViewport(renderer, &full_viewport);
         SDL_RenderSetClipRect(renderer, nullptr);
-        normalized_embark_renderer = true;
         if (embark_pause_menu_active_) {
             refine_embark_pause_pixel_bounds(renderer);
             // Foreground captions skipped background layout. Use the same
@@ -45014,12 +45025,8 @@ void Overlay::render(SDL_Renderer *renderer) {
         restore_embark_pause_edge_patch(renderer);
     }
     g_drawing_overlay = false;
-    if (normalized_embark_renderer) {
-        SDL_RenderSetViewport(renderer, &old_overlay_viewport);
-        SDL_RenderSetClipRect(
-            renderer,
-            old_overlay_clip_enabled ? &old_overlay_clip : nullptr);
-    }
+    overlay_viewport.restore();
+    SDL_RenderSetClipRect(renderer, old_overlay_clip_enabled ? &old_overlay_clip : nullptr);
     draw_timing.stop();
     {
         RenderTimingScope snapshot_timing(render_timings_, config_.trace_render_timing, RenderTimingStage::Snapshot);
@@ -45249,6 +45256,9 @@ static PresentFn g_real_present = nullptr;
 static RenderCopyFn g_real_copy = nullptr;
 #include "native_hook_state.inc"
 static uintptr_t g_base_glyph_return = 0;
+#ifdef _WIN32
+static uintptr_t g_lower_tile_return = 0;
+#endif
 static uintptr_t g_top_glyph_return = 0;
 static uintptr_t g_full_top_glyph_return = 0;
 bool g_copy_hook_active = false;
@@ -45436,6 +45446,22 @@ extern "C" void dfcn_render_present(SDL_Renderer *renderer) {
 
 extern "C" int dfcn_render_copy(SDL_Renderer *renderer, SDL_Texture *texture,
                                  const SDL_Rect *source, const SDL_Rect *dest) {
+    const uintptr_t caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
+#ifdef _WIN32
+    // update_tile submits the lower image, then the bottom/right/corner
+    // margin tiles, then the foreground. All three margin calls set ldst.x/y
+    // but write w/h into dst instead. Never read the other two stack words:
+    // SDL3 can rasterize a negative extent back across the whole screen.
+    // This must precede private grid, DFHack, unmasked and passthrough draws.
+    if (caller > g_lower_tile_return && caller < g_base_glyph_return) {
+        if (!dest || g_native_process_exiting.load(std::memory_order_acquire)) return 0;
+        const auto *grid = native_graphics();
+        if (!grid || grid->tile_pixel_x <= 0 || grid->tile_pixel_y <= 0) return 0;
+        const SDL_Rect margin{dest->x, dest->y, grid->tile_pixel_x, grid->tile_pixel_y};
+        return g_real_copy ? g_real_copy(renderer, texture, source, &margin) : -1;
+    }
+    if (dfcn_sdl3_draw::empty_copy(source, dest)) return 0;
+#endif
     if (g_native_process_exiting.load(std::memory_order_acquire) ||
             g_drawing_overlay || g_native_resolution_write_graphics) {
         return g_real_copy ? g_real_copy(renderer, texture, source, dest) : -1;
@@ -45451,7 +45477,6 @@ extern "C" int dfcn_render_copy(SDL_Renderer *renderer, SDL_Texture *texture,
     // Covered background copies have no visible pixels and must not
     // feed the main sweep's glyph/occlusion/suppression registries.
     if (native_info_background_copy_hidden(renderer, dest)) return 0;
-    const uintptr_t caller = reinterpret_cast<uintptr_t>(__builtin_return_address(0));
     if (caller == g_base_glyph_return) {
         return g_overlay.intercept_glyph_copy(renderer, texture, source, dest, false, g_real_copy);
     }
@@ -45507,6 +45532,15 @@ DFCN_EXPORT void dfhooks_init() {
     dfcn::log_line("INFO", "========== DFCN loaded ==========");
     if (auto error = dfcn::runtime::sync_game_config_defaults())
         dfcn::log_line("WARN", *error);
+#ifdef _WIN32
+    if (!dfcn::sdl::compat() || !dfcn::sdl3_render.bind() || !dfcn::dfcn_sdl3_draw::bind() ||
+            !dfcn::sdl::activate()) {
+        dfcn::log_line("ERROR", "Cannot transfer the startup renderer and graphics to dfcn/sdl");
+        dfcn::stop_reloadable_core();
+        return;
+    }
+    dfcn::configure_sdl3_ime();
+#else
     const SDL_bool native_ui = SDL_SetHintWithPriority(
         SDL_HINT_IME_SHOW_UI, "1", SDL_HINT_OVERRIDE);
     const SDL_bool internal_editing = SDL_SetHintWithPriority(
@@ -45516,6 +45550,7 @@ DFCN_EXPORT void dfhooks_init() {
     } else {
         dfcn::log_line("WARN", "SDL rejected one or more native IME UI hints");
     }
+#endif
     if (!dfcn::native_validate_game() || !dfcn::g_overlay.initialize()) {
         dfcn::stop_reloadable_core();
         return;
@@ -45547,6 +45582,7 @@ DFCN_EXPORT void dfhooks_sdl_loop() {}
 DFCN_EXPORT bool dfhooks_sdl_event(void *raw_event) {
     if (!raw_event || !dfcn::g_plugin_active.load()) return false;
 #ifdef _WIN32
+    dfcn::ensure_sdl3_ime_filter();
     if (dfcn::dfhack::switch_client::event(raw_event)) return true;
 #endif
     const SDL_Event *event = static_cast<const SDL_Event *>(raw_event);
@@ -45635,6 +45671,9 @@ DFCN_EXPORT bool dfhooks_sdl_event(void *raw_event) {
         }
     }
     if (event->type == SDL_TEXTEDITING) {
+#ifdef _WIN32
+        if (dfcn::g_sdl3_ime.attached) return false;
+#endif
         size_t length = 0;
         while (length < SDL_TEXTEDITINGEVENT_TEXT_SIZE &&
                event->edit.text[length]) {
@@ -45643,7 +45682,10 @@ DFCN_EXPORT bool dfhooks_sdl_event(void *raw_event) {
         dfcn::update_ime_composition(
             std::string(event->edit.text, length));
     } else if (event->type == SDL_TEXTINPUT) {
-        dfcn::update_ime_composition({});
+#ifdef _WIN32
+        if (!dfcn::g_sdl3_ime.attached)
+#endif
+            dfcn::update_ime_composition({});
         size_t length = 0;
         while (length < SDL_TEXTINPUTEVENT_TEXT_SIZE &&
                event->text.text[length]) {

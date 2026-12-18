@@ -11,14 +11,28 @@ static bool native_prepare_render_bindings() {
     if (!copy_slot || !present_slot || !mouse_slot) return false;
     g_real_copy = reinterpret_cast<RenderCopyFn>(*copy_slot);
     g_real_present = reinterpret_cast<PresentFn>(*present_slot);
+    // The import descriptor still names SDL2.dll. Only bypass our own
+    // resident adapter for direct SDL3 calls. Keep third-party wrappers
+    // in the chain and restore the resident route when the core unloads.
+    const auto compat = dfcn::sdl::compat();
+    if (dfcn::sdl::routed_owner(compat, "SDL_RenderCopy", *copy_slot))
+        g_real_copy = native_sdl3_copy;
+    if (dfcn::sdl::routed_owner(compat, "SDL_RenderPresent", *present_slot))
+        g_real_present = native_sdl3_present;
     g_real_get_mouse_state = reinterpret_cast<GetMouseStateFn>(*mouse_slot);
+    if (dfcn::sdl::routed_owner(compat, "SDL_GetMouseState", *mouse_slot))
+        g_real_get_mouse_state = native_sdl3_mouse_state;
     const uintptr_t base = reinterpret_cast<uintptr_t>(executable);
+    // The three margin copies in update_tile lie strictly between its
+    // regular lower-tile and base-glyph copies on both Windows builds.
+    g_lower_tile_return = native_pe_address(base, 0x008ddd11);
     g_base_glyph_return = native_pe_address(base, 0x008ddfb1);
     g_top_glyph_return = native_pe_address(base, 0x008de151);
     // update_all dispatches through the same base/top vtable entries, so it
     // reuses these two call sites instead of emitting an inline third call.
     g_full_top_glyph_return = 0;
-    if (!validate_indirect_call(g_base_glyph_return, copy_slot) ||
+    if (!validate_indirect_call(g_lower_tile_return, copy_slot) ||
+        !validate_indirect_call(g_base_glyph_return, copy_slot) ||
         !validate_indirect_call(g_top_glyph_return, copy_slot)) {
         log_line("ERROR", "Native glyph SDL_RenderCopy call identity mismatch");
         return false;
@@ -61,10 +75,13 @@ static bool native_prepare_render_bindings() {
         log_line("ERROR", "Cannot resolve required SDL render/mouse bindings");
         return false;
     }
-    g_render_hooks = {{
+    g_render_hooks = {
         {copy_slot, nullptr, reinterpret_cast<void *>(&dfcn_render_copy)},
         {present_slot, nullptr, reinterpret_cast<void *>(&dfcn_render_present)},
         {mouse_slot, nullptr, reinterpret_cast<void *>(&dfcn_get_mouse_state)},
-    }};
+    };
+#ifdef _WIN32
+    if (!native_sdl3_game::prepare(executable, compat, g_render_hooks)) return false;
+#endif
     return true;
 }

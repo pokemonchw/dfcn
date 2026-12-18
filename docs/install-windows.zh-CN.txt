@@ -9,9 +9,14 @@ Release：https://github.com/byayoi-org/dfcn/releases
 
 一、GitHub 整包安装
 
-将压缩包中的全部内容按原有目录结构解压到游戏根目录，也就是包含
-Dwarf Fortress.exe 的目录。安装后的主要文件位置为：
+将压缩包中的全部内容按原有目录结构解压到包含 Dwarf Fortress.exe 的游戏根目录。
+请保留游戏自带的 SDL2.dll。加载器从 dfcn/sdl/ 加载官方 sdl2-compat 和 SDL3，
+在进程内转发游戏和 DFHack 的调用。两份运行库始终随汉化目录一起安装。
 
+安装后的主要文件位置如下。
+
+游戏根目录/dfcn/sdl/SDL3.dll
+游戏根目录/dfcn/sdl/SDL2.dll
 游戏根目录/dfhooks.dll
 游戏根目录/dfhooks_dfcn.ini
 游戏根目录/dfcn/dfhooks_dfcn.dll
@@ -73,9 +78,10 @@ data/installed_mods 中的本地数据包。数据包无需加入创建世界的
 
 四、卸载与许可
 
-安装添加汉化自身文件，不修改游戏 RAW 或存档。
-卸载时移除自己安装的 dfhooks.dll、dfhooks_dfcn.ini、dfcn_config.ini 及 dfcn 文件夹；
-保留游戏本体、RAW、存档和个人资料。需要保留的汉化设置先自行保存。
+卸载时先保存需要保留的汉化设置，移除自己安装的 dfhooks_dfcn.ini、
+dfcn_config.ini 和 dfcn 文件夹。其他插件仍使用 dfhooks.dll 时请保留该引导文件。
+保留游戏根目录中的原版 SDL 文件、游戏本体、RAW、存档和个人资料。
 
 原创内容采用 CC BY-NC-SA 4.0，完整条款见 dfcn/LICENSE。
 第三方代码与数据保留各自许可及署名，见 dfcn/THIRD_PARTY_NOTICES.md。
+SDL3 和 sdl2-compat 的许可原文位于 dfcn/third_party/sdl/。

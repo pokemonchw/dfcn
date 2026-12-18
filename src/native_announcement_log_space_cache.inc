@@ -15,19 +15,28 @@ class NativeAnnouncementLogSpaceCache {
 #ifdef _WIN32
     using DescribeFn = DescribedTile *(*)(void *, DescribedTile *, int, int);
     static constexpr size_t raster_offset = 0x168;
+    struct Vertex { SDL_FPoint position, uv; };
+    struct FloatColor { float r, g, b, a; }; // SDL3 SDL_FColor
+    using GeometryFn = bool (SDLCALL *)(SDL_Renderer *, SDL_Texture *, const float *, int,
+        const FloatColor *, int, const float *, int, int, const void *, int, int);
 #else
     // SysV returns Either<texture_fullid,int32_t> through an implicit first
     // result argument, ahead of this; let the native return ABI supply it.
     using DescribeFn = DescribedTile (*)(void *, int, int);
     static constexpr size_t raster_offset = 0x160;
-#endif
-    using TextureFn = SDL_Texture *(*)(void *, const TextureId *);
+    using Vertex = SDL_Vertex;
     using GeometryFn = int (SDLCALL *)(SDL_Renderer *, SDL_Texture *,
         const SDL_Vertex *, int, const int *, int);
+#endif
+    using TextureFn = SDL_Texture *(*)(void *, const TextureId *);
     struct Binding {
         DescribeFn base = nullptr, top = nullptr;
         TextureFn texture = nullptr;
         GeometryFn geometry = nullptr;
+#ifdef _WIN32
+        bool (SDLCALL *get_color)(SDL_Texture *, float *, float *, float *) = nullptr;
+        bool (SDLCALL *get_alpha)(SDL_Texture *, float *) = nullptr;
+#endif
         uintptr_t base_draw = 0, top_draw = 0;
     };
     static Binding binding() noexcept {
@@ -36,10 +45,12 @@ class NativeAnnouncementLogSpaceCache {
             try {
 #ifdef _WIN32
                 const auto executable = reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr));
-                const auto sdl = GetModuleHandleW(L"SDL2.dll");
-                result.geometry = sdl ? reinterpret_cast<GeometryFn>(
-                    GetProcAddress(sdl, "SDL_RenderGeometry")) : nullptr;
-                if (!result.geometry || !native_pe_supported()) return Binding{};
+                const auto sdl = dfcn::sdl::backend();
+                if (!sdl || !native_pe_supported() ||
+                        !bind_sdl3_function(sdl, result.geometry, "SDL_RenderGeometryRaw") ||
+                        !bind_sdl3_function(sdl, result.get_color, "SDL_GetTextureColorModFloat") ||
+                        !bind_sdl3_function(sdl, result.get_alpha, "SDL_GetTextureAlphaModFloat"))
+                    return Binding{};
                 const unsigned char base_prefix[]{0x40,0x55,0x48,0x8b,0xec,0x48,0x83,0xec,0x20};
                 const unsigned char top_prefix[]{0x48,0x83,0xec,0x28,0x44,0x0f,0xaf,0x05};
                 const unsigned char texture_prefix[]{0x40,0x53,0x56,0x57,0x41,0x54,0x41,0x56};
@@ -83,7 +94,7 @@ class NativeAnnouncementLogSpaceCache {
     }
     Binding binding_;
     std::array<int32_t, 4> raster_{};
-    std::vector<SDL_Vertex> vertices_;
+    std::vector<Vertex> vertices_;
     std::vector<int> indices_;
     bool ready_ = false;
     static bool repeat_tile(const NativeUiLayerGrid::Plane &plane, size_t at,
@@ -168,11 +179,19 @@ public:
         tile.image.flags = top && !bytes[4] && !bytes[5] && !bytes[6] ? 7u : 6u;
         SDL_Texture *texture = binding_.texture(native_renderer, &tile.image);
         if (!texture) return x;
+        // Geometry ignores texture modulation. SDL3 accepts a shared float
+        // color with stride zero, so only positions and UVs vary by vertex.
+#ifdef _WIN32
+        FloatColor color;
+        if (!binding_.get_color(texture, &color.r, &color.g, &color.b) ||
+                !binding_.get_alpha(texture, &color.a)) return x;
+        const auto make_vertex = [](SDL_FPoint p, SDL_FPoint uv) { return Vertex{p, uv}; };
+#else
         SDL_Color color{255, 255, 255, 255};
-        // Geometry ignores texture modulation; reproduce RenderCopy's
-        // current modulation explicitly in the vertices.
         if (SDL_GetTextureColorMod(texture, &color.r, &color.g, &color.b) != 0 ||
                 SDL_GetTextureAlphaMod(texture, &color.a) != 0) return x;
+        const auto make_vertex = [color](SDL_FPoint p, SDL_FPoint uv) { return Vertex{p, color, uv}; };
+#endif
         const float top_y = static_cast<float>(int64_t(raster_[3]) + int64_t(y) * raster_[1]);
         const float bottom_y = top_y + raster_[1];
         for (int index = 0; index < count; ++index) {
@@ -180,18 +199,25 @@ public:
                 int64_t(x + index) * raster_[0]);
             const float right = left + raster_[0];
             const int vertex = index * 4, triangle = index * 6;
-            vertices_[vertex] = {{left, top_y}, color, {0, 0}};
-            vertices_[vertex + 1] = {{right, top_y}, color, {1, 0}};
-            vertices_[vertex + 2] = {{right, bottom_y}, color, {1, 1}};
-            vertices_[vertex + 3] = {{left, bottom_y}, color, {0, 1}};
+            vertices_[vertex] = make_vertex({left, top_y}, {0, 0});
+            vertices_[vertex + 1] = make_vertex({right, top_y}, {1, 0});
+            vertices_[vertex + 2] = make_vertex({right, bottom_y}, {1, 1});
+            vertices_[vertex + 3] = make_vertex({left, bottom_y}, {0, 1});
             indices_[triangle] = vertex; indices_[triangle + 1] = vertex + 1;
             indices_[triangle + 2] = vertex + 2; indices_[triangle + 3] = vertex;
             indices_[triangle + 4] = vertex + 2; indices_[triangle + 5] = vertex + 3;
         }
         // Submit now, before any other native call can retire its texture.
         // No texture pointer is retained across runs or resource generations.
-        if (binding_.geometry(renderer, texture, vertices_.data(), count * 4,
-                indices_.data(), count * 6) != 0) {
+#ifdef _WIN32
+        const bool submitted = binding_.geometry(renderer, texture,
+            &vertices_[0].position.x, sizeof(Vertex), &color, 0,
+            &vertices_[0].uv.x, sizeof(Vertex), count * 4, indices_.data(), count * 6, sizeof(int));
+#else
+        const bool submitted = binding_.geometry(renderer, texture, vertices_.data(), count * 4,
+            indices_.data(), count * 6) == 0;
+#endif
+        if (!submitted) {
             ready_ = false;
             return x;
         }

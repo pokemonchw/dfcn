@@ -169,7 +169,7 @@ static bool install_native_dfhack_messagebox_hook() {
     if (!current) return true; // DFSDL has not bound SDL yet; retry normally.
     constexpr const char *label = "DFHack local error message translation";
 #ifdef _WIN32
-    const auto sdl = GetModuleHandleW(L"SDL2.dll");
+    const auto sdl = dfcn::sdl::routed_owner(dfcn::sdl::compat(), "SDL_ShowSimpleMessageBox", current);
     const auto expected = sdl ? reinterpret_cast<void *>(
         GetProcAddress(sdl, "SDL_ShowSimpleMessageBox")) : nullptr;
 #else
@@ -188,8 +188,12 @@ static bool install_native_dfhack_messagebox_hook() {
     g_native_dfhack_messagebox_hook.replacement =
         reinterpret_cast<void *>(&native_dfhack_show_simple_messagebox);
     // Forwarding and origin policy precede publication of the callable slot.
-    g_native_dfhack_messagebox_original.store(
-        reinterpret_cast<NativeDfhackMessageBoxFn>(current), std::memory_order_release);
+#ifdef _WIN32
+    const NativeDfhackMessageBoxFn forward = native_sdl3_video::show_simple_message_box;
+#else
+    const auto forward = reinterpret_cast<NativeDfhackMessageBoxFn>(current);
+#endif
+    g_native_dfhack_messagebox_original.store(forward, std::memory_order_release);
     g_native_dfhack_messagebox_module.store(module, std::memory_order_release);
     if (!g_native_dfhack_messagebox_hook.install(label)) return false;
     g_native_dfhack_messagebox_translation.store(true, std::memory_order_release);

@@ -67,7 +67,6 @@ _SEARCH_ELEMENT = {
     'native_stockpile_search_profile.inc': None,
 }
 _EXCLUDED = {
-    'native_ime_adapter.inc',  # The fixed image coordinates belong to SDL2.dll.
     'native_pe_binding.h',    # Relocation interface and image metadata, not owners.
     'native_pe_call_aliases.inc',  # Read as paired coordinates below.
     'native_pe_resolver.h',   # Runtime seed/cache parsing uses numeric metadata.

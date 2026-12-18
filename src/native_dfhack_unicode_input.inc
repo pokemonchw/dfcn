@@ -204,33 +204,38 @@ static void capture_native_dfhack_unicode_widgets(NativeDfhackLuaState *state) {
     storage.planes[plane].unicode[static_cast<size_t>(x) * storage.dimy + y] = decoded->first;
 }
 
-static bool g_native_dfhack_ime_started = false;
+static std::optional<NativeTextInputSession> g_native_dfhack_ime_session;
 static bool g_native_dfhack_ime_positioned = false;
 static uint64_t g_native_dfhack_ime_start_request = 0;
 
 static void release_native_dfhack_ime() {
-    if (g_native_dfhack_ime_started &&
+    if (g_native_dfhack_ime_session &&
             g_native_dfhack_ime_start_request == g_native_ime_start_requests.load(std::memory_order_relaxed))
-        SDL_StopTextInput();
+        g_native_dfhack_ime_session->stop();
     if (g_native_dfhack_ime_positioned) update_ime_composition({});
-    g_native_dfhack_ime_started = false;
+    g_native_dfhack_ime_session.reset();
     g_native_dfhack_ime_positioned = false;
 }
 
 static void update_native_dfhack_ime(SDL_Renderer *renderer) {
     const auto frame = native_dfhack_published_frame();
+    auto *window = native_keyboard_focus();
     if (!frame || frame->page_revision != native_dfhack_layer_page_revision() ||
-            !frame->text_cursor || !frame->graphics || !SDL_GetKeyboardFocus() ||
+            !frame->text_cursor || !frame->graphics || !window ||
             native_dfhack_switch_disabled()) {
         release_native_dfhack_ime();
         return;
     }
+    if (g_native_dfhack_ime_session && !g_native_dfhack_ime_session->owns(window))
+        release_native_dfhack_ime();
     const auto &gps = *frame->graphics;
     if (gps.tile_pixel_x <= 0 || gps.tile_pixel_y <= 0) return;
-    if (!SDL_IsTextInputActive()) {
-        SDL_StartTextInput();
-        g_native_dfhack_ime_started = true;
+    if (!native_text_input_active()) {
+        release_native_dfhack_ime();
         g_native_dfhack_ime_start_request = g_native_ime_start_requests.load(std::memory_order_relaxed);
+        NativeTextInputSession session;
+        if (!session.start(window)) return;
+        g_native_dfhack_ime_session = session;
     }
     const auto cursor = *frame->text_cursor;
     const int logical_x = (gps.screen_pixel_x - gps.dimx * gps.tile_pixel_x) / 2 +
@@ -243,9 +248,6 @@ static void update_native_dfhack_ime(SDL_Renderer *renderer) {
         logical_y + gps.tile_pixel_y, &right, &bottom);
     const SDL_Rect rect{x, y, std::max(1, right - x), std::max(1, bottom - y)};
     update_ime_popup_anchor(rect);
-    SDL_SetTextInputRect(&rect);
-#ifdef _WIN32
-    position_native_ime(focused_sdl_window_handle(), rect);
-#endif
+    position_sdl_ime_area(rect);
     g_native_dfhack_ime_positioned = true;
 }

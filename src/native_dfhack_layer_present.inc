@@ -48,7 +48,7 @@ struct NativeDfhackLayerTarget {
         if (texture && renderer == current && width == w && height == h) return true;
         release();
         if (!current || w <= 0 || h <= 0) return false;
-        auto *made = SDL_CreateTexture(current, SDL_PIXELFORMAT_RGBA8888,
+        auto *made = SDL_CreateTexture(current, kNativeLayerPixelFormat,
             SDL_TEXTUREACCESS_TARGET, w, h);
         if (!made) return false;
         if (SDL_SetTextureBlendMode(made, native_dfhack_layer_composite_blend()) != 0) {
@@ -99,64 +99,6 @@ static bool native_dfhack_gpu_translation_content_active() noexcept {
         g_native_dfhack_gpu_content_page.load(std::memory_order_relaxed) ==
             native_dfhack_layer_page_revision();
 }
-
-struct NativeDfhackLayerSdlState {
-    SDL_Renderer *renderer;
-    SDL_Texture *target;
-    SDL_Rect viewport{}, clip{};
-    float scale_x = 1.0f, scale_y = 1.0f;
-    int logical_width = 0, logical_height = 0;
-    SDL_bool integer_scale = SDL_FALSE;
-    SDL_BlendMode blend = SDL_BLENDMODE_NONE;
-    Uint8 r = 0, g = 0, b = 0, a = 255;
-    bool clipped = false, restored = false;
-
-    explicit NativeDfhackLayerSdlState(SDL_Renderer *current) noexcept
-        : renderer(current), target(SDL_GetRenderTarget(current)) {
-        SDL_RenderGetViewport(renderer, &viewport);
-        SDL_RenderGetScale(renderer, &scale_x, &scale_y);
-        SDL_RenderGetLogicalSize(renderer, &logical_width, &logical_height);
-        integer_scale = SDL_RenderGetIntegerScale(renderer);
-        clipped = SDL_RenderIsClipEnabled(renderer) == SDL_TRUE;
-        SDL_RenderGetClipRect(renderer, &clip);
-        SDL_GetRenderDrawBlendMode(renderer, &blend);
-        SDL_GetRenderDrawColor(renderer, &r, &g, &b, &a);
-    }
-    bool bind(SDL_Texture *foreign, int width, int height) noexcept {
-        if (SDL_SetRenderTarget(renderer, foreign) != 0) return false;
-        restored = false;
-        const SDL_Rect full{0, 0, width, height};
-        return SDL_RenderSetLogicalSize(renderer, 0, 0) == 0 &&
-            SDL_RenderSetIntegerScale(renderer, SDL_FALSE) == 0 &&
-            SDL_RenderSetViewport(renderer, &full) == 0 &&
-            SDL_RenderSetScale(renderer, 1.0f, 1.0f) == 0 &&
-            SDL_RenderSetClipRect(renderer, nullptr) == 0;
-    }
-    bool bind_composite(int width, int height) noexcept {
-        if (width <= 0 || height <= 0) return false;
-        restored = false;
-        // Rebuild the full logical-screen transform for the entry target.
-        // SDL handles window letterboxing and texture target dimensions;
-        // a native widget's retained viewport/clip cannot trim this layer.
-        return SDL_SetRenderTarget(renderer, target) == 0 &&
-            SDL_RenderSetIntegerScale(renderer, integer_scale) == 0 &&
-            SDL_RenderSetLogicalSize(renderer, width, height) == 0 &&
-            SDL_RenderSetClipRect(renderer, nullptr) == 0;
-    }
-    void restore() noexcept {
-        if (restored) return;
-        if (SDL_SetRenderTarget(renderer, target) != 0) return;
-        SDL_RenderSetLogicalSize(renderer, logical_width, logical_height);
-        SDL_RenderSetIntegerScale(renderer, integer_scale);
-        SDL_RenderSetScale(renderer, scale_x, scale_y);
-        SDL_RenderSetViewport(renderer, &viewport);
-        SDL_RenderSetClipRect(renderer, clipped ? &clip : nullptr);
-        SDL_SetRenderDrawBlendMode(renderer, blend);
-        SDL_SetRenderDrawColor(renderer, r, g, b, a);
-        restored = true;
-    }
-    ~NativeDfhackLayerSdlState() noexcept { restore(); }
-};
 
 struct NativeDfhackLayerRendererGrid {
     void *renderer;
@@ -245,13 +187,20 @@ struct NativeDfhackLayerNativeRenderer {
 };
 
 static bool native_dfhack_layer_target_size(SDL_Renderer *renderer,
-        const NativeDfhackLayerSdlState &state, int &width, int &height,
+        const NativeUiLayerSdlState &state, int &width, int &height,
         const graphicst *gps = nullptr) noexcept {
     width = state.logical_width > 0 ? state.logical_width : gps ? gps->screen_pixel_x : 0;
     height = state.logical_height > 0 ? state.logical_height : gps ? gps->screen_pixel_y : 0;
     return (width > 0 && height > 0) ||
-        (SDL_GetRendererOutputSize(renderer, &width, &height) == 0 && width > 0 && height > 0);
+        native_render_output_size(renderer, width, height);
 }
+
+#ifdef _WIN32
+namespace native_dfhack_sdl3 {
+static bool enter() noexcept;
+static void leave() noexcept;
+}
+#endif
 
 // This scope is entered only from DFHack's SDL render-thread callback boundary.
 // Redirecting the renderer once also isolates Clear, Fill, Copy and Geometry;
@@ -259,7 +208,7 @@ static bool native_dfhack_layer_target_size(SDL_Renderer *renderer,
 class NativeDfhackLayerGpuScope {
     inline static thread_local NativeDfhackLayerGpuScope *active_ = nullptr;
     NativeDfhackLayerGpuScope *previous_ = nullptr, *owner_ = nullptr;
-    std::optional<NativeDfhackLayerSdlState> game_state_, paused_gpu_state_;
+    std::optional<NativeUiLayerSdlState> game_state_, paused_gpu_state_;
     SDL_Renderer *renderer_ = nullptr;
     uint64_t page_revision_ = 0;
     unsigned paused_ = 0;
@@ -339,6 +288,15 @@ public:
         SDL_SetRenderDrawBlendMode(renderer_, game_state_->blend);
         SDL_SetRenderDrawColor(renderer_, game_state_->r, game_state_->g,
             game_state_->b, game_state_->a);
+#ifdef _WIN32
+        // The outermost batch owns the compat dispatch slots. This also
+        // covers nested callbacks while the outer renderer is suspended.
+        if (!previous_ && !native_dfhack_sdl3::enter()) {
+            g_native_dfhack_gpu_known_graphical = false;
+            game_state_->restore();
+            return;
+        }
+#endif
         owner_ = this;
         entered_ = true;
         active_ = this;
@@ -347,11 +305,14 @@ public:
     NativeDfhackLayerGpuScope(const NativeDfhackLayerGpuScope &) = delete;
     NativeDfhackLayerGpuScope &operator=(const NativeDfhackLayerGpuScope &) = delete;
     ~NativeDfhackLayerGpuScope() noexcept {
-        // The SetRenderTarget export is intercepted too. Leave the foreign
+        // SetRenderTarget is intercepted too. Leave the foreign
         // boundary before restoring its entry target, so restoration cannot
         // redirect itself back into the private target.
         if (entered_) active_ = previous_;
         if (owner_ == this) {
+#ifdef _WIN32
+            if (!previous_) native_dfhack_sdl3::leave();
+#endif
             // A still-paused scope already has the original target active.
             // Discard its saved GPU state without rebinding it during unwind.
             if (paused_gpu_state_) {
@@ -415,6 +376,7 @@ public:
 static void native_dfhack_gpu_suspend() noexcept { NativeDfhackLayerGpuScope::suspend(); }
 static void native_dfhack_gpu_resume() noexcept { NativeDfhackLayerGpuScope::resume(); }
 
+#ifndef _WIN32
 static NativeEntryHook g_native_dfhack_gpu_target_entry;
 enum NativeDfhackGpuDrawExport : size_t {
     NativeDfhackGpuCopy, NativeDfhackGpuCopyEx,
@@ -430,6 +392,7 @@ static constexpr std::array<const char *, NativeDfhackGpuDrawExportCount>
         "SDL_RenderGeometry", "SDL_RenderGeometryRaw"
     }};
 using NativeDfhackLayerSetTarget = int (SDLCALL *)(SDL_Renderer *, SDL_Texture *);
+#endif
 static std::atomic<uintptr_t> g_native_dfhack_render_callback_queue{0};
 
 static void native_dfhack_bind_render_callbacks_probe() noexcept {
@@ -508,6 +471,9 @@ static bool native_dfhack_render_callbacks_pending() noexcept {
     return first != last;
 }
 
+#ifdef _WIN32
+#include "native_dfhack_sdl3_draw.inc"
+#else
 static int SDLCALL native_dfhack_gpu_set_target(SDL_Renderer *renderer,
         SDL_Texture *target) {
     NativeInputCallbackScope callback;
@@ -575,31 +541,6 @@ static int SDLCALL native_dfhack_gpu_geometry_raw(SDL_Renderer *renderer, SDL_Te
 static bool native_dfhack_install_sdl_export(NativeEntryHook &hook,
         const char *name, const void *wrapper, const char *label) {
     if (!hook.original) {
-#ifdef _WIN32
-        const auto module = GetModuleHandleW(L"SDL2.dll");
-        auto *entry = module ? reinterpret_cast<unsigned char *>(
-            GetProcAddress(module, name)) : nullptr;
-        if (!entry) return false;
-        constexpr std::array<unsigned char, 16> expected{{
-            0x48,0xff,0x25,0xf1,0x65,0x13,0x00,
-            0x66,0x0f,0x1f,0x84,0x00,0x00,0x00,0x00,0x00
-        }};
-        std::array<unsigned char, expected.size()> actual{};
-        if (!native_history_copy(reinterpret_cast<uintptr_t>(entry), actual) ||
-                !std::equal(actual.begin(), actual.begin() + 3, expected.begin()) ||
-                !std::equal(actual.begin() + 7, actual.end(), expected.begin() + 7)) {
-            report_native_patch_error("ERROR", label, "SDL export signature mismatch");
-            return false;
-        }
-        int32_t relative = 0;
-        std::memcpy(&relative, actual.data() + 3, sizeof(relative));
-        const std::vector<NativeRelativeFixup> fixups{{3, 7,
-            reinterpret_cast<uintptr_t>(entry + 7 + relative)}};
-        // Preserve the indirect jump through SDL's live dynapi slot. SDL can
-        // initialize or replace that table after our export hook is installed.
-        if (!hook.prepare(entry, std::vector<unsigned char>(actual.begin(), actual.end()),
-                wrapper, fixups, label)) return false;
-#else
         auto *entry = static_cast<unsigned char *>(dlsym(RTLD_DEFAULT, name));
         std::array<unsigned char, 10> bytes{};
         if (!entry || !native_history_copy(reinterpret_cast<uintptr_t>(entry), bytes)) return false;
@@ -612,7 +553,6 @@ static bool native_dfhack_install_sdl_export(NativeEntryHook &hook,
         const std::vector<NativeRelativeFixup> fixups{{at + 2, length,
             reinterpret_cast<uintptr_t>(entry + length + relative)}};
         if (!hook.prepare(entry, {bytes.begin(), bytes.begin() + length}, wrapper, fixups, label)) return false;
-#endif
     }
     return hook.install(label);
 }
@@ -673,6 +613,7 @@ static bool native_dfhack_gpu_target_hook_active() noexcept {
         std::any_of(g_native_dfhack_gpu_draw_entries.begin(), g_native_dfhack_gpu_draw_entries.end(),
             [](const NativeEntryHook &hook) { return hook.active(); });
 }
+#endif
 
 static bool native_dfhack_graphical_gpu_ready(SDL_Renderer *renderer) noexcept {
     const auto &gpu = g_native_dfhack_gpu_target;
@@ -909,7 +850,7 @@ static void native_dfhack_present_layer(SDL_Renderer *renderer,
         g_native_dfhack_paint_source.reset();
         if (native_dfhack_graphical_gpu_ready(renderer) &&
                 NativeDfhackLayerNativeRenderer::current().sdl == renderer) {
-            NativeDfhackLayerSdlState state(renderer);
+            NativeUiLayerSdlState state(renderer);
             int width = 0, height = 0;
             const auto *layout = latest &&
                 latest->page_revision == native_dfhack_layer_page_revision()
@@ -930,7 +871,7 @@ static void native_dfhack_present_layer(SDL_Renderer *renderer,
 
     const auto native = NativeDfhackLayerNativeRenderer::current();
     if (native.sdl != renderer) return;
-    NativeDfhackLayerSdlState state(renderer);
+    NativeUiLayerSdlState state(renderer);
     int width = 0, height = 0;
     if (!native_dfhack_layer_target_size(renderer, state, width, height, gps)) return;
     auto &target = g_native_dfhack_layer_target;

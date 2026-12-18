@@ -5,9 +5,16 @@
 static NativeUiLayerGrid g_native_ui_input;
 static NativeEntryHook g_native_map_ui_draw_hook;
 
+#ifdef _WIN32
+// The first pass owns the entire logical screen, including the native
+// black clear. Keep its pixels across incremental displays on SDL3.
+static NativeUiLayerTarget g_native_map_target{NativeUiLayerTarget::Content::OpaqueBackground};
+static bool g_native_map_direct = false;
+#else
 static NativeUiLayerTarget g_native_map_target;
-static NativeUiLayerTarget g_native_map_glyph_target;
 static NativeEntryHook g_native_map_clear_hook;
+#endif
+static NativeUiLayerTarget g_native_map_glyph_target;
 static uint64_t g_native_map_target_serial = 0;
 static uint64_t g_native_map_target_layout = 0;
 
@@ -65,6 +72,12 @@ public:
         if (!native_map_background_view(gps) ||
                 g_native_map_layer.foreground.dimx != gps->dimx ||
                 g_native_map_layer.foreground.dimy != gps->dimy) {
+#ifdef _WIN32
+            // A producer/buffer transition may leave this display without a
+            // retained map. Incremental drawing cannot rebuild a swap image.
+            if (gps && native_gameplay_map_screen(true))
+                gps->force_full_display_count = std::max<int16_t>(gps->force_full_display_count, 1);
+#endif
             g_native_map_target_serial = g_native_map_target_layout = 0;
             return;
         }
@@ -79,18 +92,37 @@ public:
         layer.native_renderer = native_renderer;
         layer.renderer = renderer_;
         width_ = gps->screen_pixel_x; height_ = gps->screen_pixel_y;
-        state_.emplace(renderer_);
         const bool new_target = !g_native_map_target.texture ||
             g_native_map_target.renderer != renderer_ ||
             g_native_map_target.width != width_ || g_native_map_target.height != height_;
+#ifdef _WIN32
+        if (new_target) g_native_map_direct = false;
+        if (g_native_map_direct) {
+            gps->force_full_display_count = std::max<int16_t>(gps->force_full_display_count, 1);
+            return;
+        }
+#endif
+        state_.emplace(renderer_);
         const auto layout = native_map_layout_signature(*gps);
-        const bool new_layout = new_target || layout != g_native_map_target_layout ||
+        const bool new_layout = new_target || !g_native_map_target_serial ||
+            layout != g_native_map_target_layout ||
             (g_native_map_target_serial != g_native_map_frame_serial &&
                 g_native_map_frame_serial != g_native_map_target_serial + 1);
         // Includes allocation failure: native map copies still bypass text
         // capture, and its private ASCII grid is painted before the UI.
         bound_ = g_native_map_target.prepare(renderer_, width_, height_) &&
             state_->bind(g_native_map_target.texture, width_, height_);
+#ifdef _WIN32
+        // Let display clear and draw on the same target. Switching back to
+        // the window mid-pass would separate the clear from the dirty tiles.
+        // A window backbuffer has no guaranteed history after SDL3 Present.
+        if (new_layout || !bound_)
+            gps->force_full_display_count = std::max<int16_t>(gps->force_full_display_count, 2);
+        if (!bound_) {
+            state_->restore();
+            g_native_map_direct = true;
+        }
+#else
         if (bound_ && new_layout) {
             SDL_SetRenderDrawBlendMode(renderer_, SDL_BLENDMODE_NONE);
             SDL_SetRenderDrawColor(renderer_, 0, 0, 0, 0);
@@ -108,6 +140,7 @@ public:
         } else if (!bound_) {
             state_->restore();
         }
+#endif
         if (bound_) {
             g_native_map_target_serial = g_native_map_frame_serial;
             g_native_map_target_layout = layout;
@@ -118,6 +151,7 @@ public:
         }
     }
 
+#ifndef _WIN32
     template<typename Clear>
     static bool clear_native_target(void *renderer, Clear &&clear) {
         auto *frame = active_;
@@ -154,15 +188,33 @@ public:
         // never enter here and retain their existing map pixels unchanged.
         return true;
     }
+#endif
 
     void finish() {
         if (!entered_) return;
         if (bound_) {
+#ifdef _WIN32
+            // Copy the full base image before the native UI pass.
+            const SDL_FRect destination{0, 0, float(width_), float(height_)};
+            const bool copied = state_->bind_composite(width_, height_) &&
+                sdl3_render.render_texture(renderer_, g_native_map_target.texture,
+                    nullptr, &destination);
+            state_->restore();
+            if (!copied) {
+                // Do not keep submitting a failed target every frame.
+                // Resume retained drawing on resize or renderer reset.
+                g_native_map_direct = true;
+                g_native_map_target_serial = g_native_map_target_layout = 0;
+                if (auto *gps = native_graphics())
+                    gps->force_full_display_count = std::max<int16_t>(gps->force_full_display_count, 2);
+            }
+#else
             if (state_->bind_composite(width_, height_)) {
                 const SDL_Rect destination{0, 0, width_, height_};
                 SDL_RenderCopy(renderer_, g_native_map_target.texture, nullptr, &destination);
             }
             state_->restore();
+#endif
         }
         if (source_isolated_ && renderer_ && g_native_map_classic) {
             // ASCII is a complete fresh grid each producer frame. Give it a
@@ -186,6 +238,7 @@ public:
     NativeMapGpuFrame &operator=(const NativeMapGpuFrame &) = delete;
 };
 
+#ifndef _WIN32
 static void native_map_clear(void *renderer) {
     NativeInputCallbackScope callback;
     TranslationStateScope translation;
@@ -194,6 +247,7 @@ static void native_map_clear(void *renderer) {
     const auto clear = [&] { callback.call_native([&] { original(renderer); }); };
     if (!NativeMapGpuFrame::clear_native_target(renderer, clear)) clear();
 }
+#endif
 
 #ifdef _WIN32
 void Overlay::draw_native_embark_item_text(SDL_Renderer *renderer) {
@@ -284,10 +338,7 @@ static bool install_native_map_layer_hook() {
         }
         return hook.prepare(entry, prefix, callback, {}, label) && hook.install(label);
     };
-    return install(g_native_map_clear_hook, 0x8e1c40,
-            {0x40,0x53,0x48,0x83,0xec,0x30},
-            reinterpret_cast<const void *>(&native_map_clear), "Native map clear ownership") &&
-        install(g_native_map_ui_draw_hook, 0x8e1c80,
+    return install(g_native_map_ui_draw_hook, 0x8e1c80,
             {0x48,0x89,0x5c,0x24,0x10},
             reinterpret_cast<const void *>(&native_map_ui_draw), "Native map/interface raster boundary");
 #else
@@ -308,12 +359,21 @@ static bool install_native_map_layer_hook() {
 #endif
 }
 
+static bool native_map_layer_hook_active() {
+    return native_map_producer_hook_active() || g_native_map_ui_draw_hook.active()
+#ifndef _WIN32
+        || g_native_map_clear_hook.active()
+#endif
+        ;
+}
+
 static void uninstall_native_map_layer_hook() {
     uninstall_native_map_producer_hook();
     g_native_map_ui_draw_hook.uninstall("Native map/interface raster restore");
+#ifndef _WIN32
     g_native_map_clear_hook.uninstall("Native map clear ownership restore");
-    if (!g_native_map_ui_draw_hook.active() && !g_native_map_clear_hook.active() &&
-            !native_map_producer_hook_active()) {
+#endif
+    if (!native_map_layer_hook_active()) {
         g_native_map_target.release();
         g_native_map_glyph_target.release();
         g_native_map_target_serial = g_native_map_target_layout = 0;
@@ -321,9 +381,4 @@ static void uninstall_native_map_layer_hook() {
         g_native_map_layer = {};
         native_map_begin_frame();
     }
-}
-static bool native_map_layer_hook_active() {
-    return native_map_producer_hook_active() || g_native_map_ui_draw_hook.active()
-        || g_native_map_clear_hook.active()
-        ;
 }

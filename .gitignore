@@ -25,6 +25,8 @@ __pycache__/
 *.o
 *.obj
 *.dll
+!/third_party/sdl/windows-x64/SDL2.dll
+!/third_party/sdl/windows-x64/SDL3.dll
 *.so
 *.pdb
 *.publish

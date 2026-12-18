@@ -69,6 +69,13 @@ try {
     $archiveStream = [IO.File]::Open($stagingPath, [IO.FileMode]::CreateNew, [IO.FileAccess]::Write, [IO.FileShare]::None)
     $archive = [IO.Compression.ZipArchive]::new($archiveStream, [IO.Compression.ZipArchiveMode]::Create, $true)
 
+    # These private DLLs live beneath the loader and are never stripped.
+    foreach ($library in @('SDL3.dll', 'SDL2.dll')) {
+        Add-RuntimeFile (Join-Path $projectRoot "third_party/sdl/windows-x64/$library") "dfcn/sdl/$library"
+    }
+    foreach ($license in @('SDL3.LICENSE', 'sdl2-compat.LICENSE')) {
+        Add-RuntimeFile (Join-Path $projectRoot "third_party/sdl/$license") "dfcn/third_party/sdl/$license"
+    }
     Add-RuntimeFile $bootstrapPath 'dfhooks.dll'
     # Exactly one loader path; no second root-level copy of dfhooks_dfcn.dll.
     Add-RuntimeText 'dfhooks_dfcn.ini' "dfcn/dfhooks_dfcn.dll`n"

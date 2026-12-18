@@ -1,8 +1,11 @@
 void Overlay::render_native_editor(SDL_Renderer *renderer) {
     try {
+#ifdef _WIN32
+        service_native_ime_requests();
+#endif
         if (!g_native_editor_has_target.load(std::memory_order_relaxed) ||
                 !renderer || !gps_ || gps_->tile_pixel_x <= 0 || gps_->tile_pixel_y <= 0 ||
-                !SDL_GetKeyboardFocus()) return;
+                !native_keyboard_focus()) return;
         SDL_Rect field{};
         size_t caret = 0, anchor = 0;
         NativeString *target = nullptr;
@@ -132,15 +135,14 @@ void Overlay::render_native_editor(SDL_Renderer *renderer) {
         }
 #ifdef _WIN32
         if (burrow_focused) {
-            if (!SDL_IsTextInputActive()) dfcn_start_text_input();
+            if (!native_text_input_active()) dfcn_start_text_input();
             int x = 0, y = 0, bottom = 0;
             caret_x = std::min(caret_x, field.x + field.w - 1);
             SDL_RenderLogicalToWindow(renderer, caret_x, field.y, &x, &y);
             SDL_RenderLogicalToWindow(renderer, caret_x, field.y + field.h, &x, &bottom);
             const SDL_Rect rect{x, y, 1, std::max(1, bottom - y)};
             update_ime_popup_anchor(rect);
-            SDL_SetTextInputRect(&rect);
-            position_native_ime(focused_sdl_window_handle(), rect);
+            position_sdl_ime_area(rect);
         }
 #endif
         if (SDL_GetTicks64() % 1000 < 650) {

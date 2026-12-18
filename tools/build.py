@@ -31,6 +31,9 @@ DATA = ROOT / "data"
 EXTRACTED = DATA / "extracted"
 UPSTREAM = DATA / "upstream"
 RUNTIME = DATA / "runtime"
+WINDOWS_SDL = ROOT / "third_party" / "sdl" / "windows-x64"
+# The loader resolves these two libraries relative to its own directory.
+WINDOWS_SDL_FILES = ("SDL3.dll", "SDL2.dll")
 SCRIPT = Path(__file__).resolve()
 TEMP = Path(tempfile.gettempdir())
 
@@ -577,6 +580,8 @@ def module_inputs(source: str) -> list[Path]:
 def checked_path(path: Path) -> Path:
     absolute = path.absolute()
     allowed = absolute.parent in (ROOT, GAME, *native_game_directories(), *edition_destinations())
+    if not allowed and absolute.parent.name == "sdl" and absolute.parent.parent in (ROOT, *edition_destinations()):
+        allowed = absolute.parent.resolve() == absolute.parent
     if not allowed and absolute.parent in local_survey_directories():
         allowed = absolute.parent.resolve() == absolute.parent
     if not allowed or absolute.is_symlink():
@@ -759,6 +764,25 @@ def publish(candidate: Path, destination: Path, *, keep_candidate: bool = False)
         atomic_replace(candidate, destination)
 
 
+def deploy_windows_sdl(loader_directory: Path, publisher) -> None:
+    """Keep the private SDL runtime with the loader, including linked project deployments."""
+    directory = loader_directory / "sdl"
+    for name in WINDOWS_SDL_FILES:
+        destination = checked_path(directory / name)
+        content = (WINDOWS_SDL / name).read_bytes()
+        if destination.is_file() and destination.read_bytes() == content:
+            continue
+        directory.mkdir(parents=True, exist_ok=True)
+        staged = destination.with_name(name + ".publish")
+        remove_file(staged)
+        try:
+            with staged.open("xb") as output:
+                output.write(content)
+            publisher(staged, destination)
+        finally:
+            remove_file(staged)
+
+
 def stamp_core_version(candidate: Path, build_hour: str, *, target_platform: str | None = None) -> None:
     """Embed the compilation hour and fingerprint, excluding their own bytes."""
     image = bytearray(candidate.read_bytes())
@@ -934,6 +958,7 @@ def build_windows_cross(args: argparse.Namespace) -> int:
                               mouse_candidate, preview_candidate, survey_candidate, riding_candidate):
                 os.replace(candidate, output / candidate.name)
         if args.deploy_project:
+            deploy_windows_sdl(ROOT, publish)
             # Native publish() only accepts inputs in native destination
             # directories. Keep the cross-build outputs, then stage the copy
             # in ROOT so the normal atomic replacement can own publication.
@@ -1043,6 +1068,10 @@ def main() -> int:
             remove_file(path)
         sources = native_edition_sources(ROOT)
         pe_sources = sources if sys.platform == "win32" else {}
+        if sys.platform == "win32":
+            for name in WINDOWS_SDL_FILES:
+                if not (WINDOWS_SDL / name).is_file():
+                    raise RuntimeError(f"Missing Windows SDL runtime: {WINDOWS_SDL / name}")
         missing_bootstraps = [directory for directory in native_game_directories()
                               if sys.platform == "win32"
                               if not (directory / "dfhooks.dll").is_file()]
@@ -1225,6 +1254,9 @@ def main() -> int:
                     print("Building the independent fortress riding mod...", flush=True)
                     run([*compiler, *compile_flags, "-o", str(riding_candidate),
                          "src/mods/riding.cpp", *link_flags], env, cwd=snapshot)
+        if sys.platform == "win32":
+            for directory in (ROOT, *edition_destinations()):
+                deploy_windows_sdl(directory, publish_ready)
         for directory in edition_destinations():
             deploy_runtime_data(directory)
         for directory in native_game_directories():

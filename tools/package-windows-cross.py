@@ -62,6 +62,12 @@ def package():
             shutil.copyfile(source, target)
             return target
 
+        # Keep the upstream runtime and ABI bridge intact, outside the set of
+        # DFCN-built libraries that are stripped below.
+        for library in ("SDL3.dll", "SDL2.dll"):
+            copy(ROOT / "third_party/sdl/windows-x64" / library, "dfcn/sdl/" + library)
+        for license_name in ("SDL3.LICENSE", "sdl2-compat.LICENSE"):
+            copy(ROOT / "third_party/sdl" / license_name, "dfcn/third_party/sdl/" + license_name)
         copy(BOOTSTRAP, "dfhooks.dll")
         (runtime / "dfhooks_dfcn.ini").write_text("dfcn/dfhooks_dfcn.dll\n", encoding="utf-8")
         for source, destination in (

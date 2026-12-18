@@ -147,7 +147,7 @@ try {
     $payload = $null
     foreach ($directory in $payloads) {
         $complete = $true
-        foreach ($relative in @('dfhooks.dll', 'dfcn\dfhooks_dfcn.dll',
+        foreach ($relative in @('dfcn\sdl\SDL3.dll', 'dfcn\sdl\SDL2.dll', 'dfhooks.dll', 'dfcn\dfhooks_dfcn.dll',
                 'dfcn\dfcn_core.dll', 'dfcn\data\runtime\config.ini')) {
             if (-not [IO.File]::Exists((Join-Path $directory $relative))) { $complete = $false; break }
         }
@@ -198,13 +198,16 @@ try {
         [IO.File]::Move($legacy, $backup)
         $changes.Add([pscustomobject]@{Path=$legacy; Backup=$backup; Moved=$true})
     }
-    Install-File (Join-Path $target 'dfhooks.dll') $bootstrap
+    $bootstrapPath = Join-Path $target 'dfhooks.dll'
+    if (-not [IO.File]::Exists($bootstrapPath)) {
+        Install-File $bootstrapPath $bootstrap
+    }
     # Absolute UTF-8 path works across Steam libraries; never add quotes or a BOM.
     Install-File (Join-Path $target 'dfhooks_dfcn.ini') ($utf8.GetBytes($loader.Replace('\', '/') + "`n"))
 
-    Write-Host '安装完成。以后正常启动游戏即可使用汉化。' -ForegroundColor Green
-    Write-Host '已有 dfcn_config.ini 保持原样；核心和词表继续保留在汉化目录。'
-    Write-Host '工坊订阅目录中的核心和词表由 Steam 更新，无需再次复制。'
+    Write-Host '安装完成。汉化加载器从 dfcn\sdl 加载兼容库和 SDL3，游戏自带的 SDL 文件保持原样。' -ForegroundColor Green
+    Write-Host '已有 dfcn_config.ini 保持原样，核心和词表继续保留在汉化目录。'
+    Write-Host 'Steam 自动更新订阅目录中的核心、词表和兼容库。'
     Write-Host '请保留上述汉化目录；如果移动了游戏或汉化目录，重新运行本脚本即可。'
     foreach ($change in $changes) {
         if ($change.Backup) { Write-Host ('原文件备份：' + $change.Backup) }

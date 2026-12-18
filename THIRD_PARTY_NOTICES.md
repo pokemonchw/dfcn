@@ -6,6 +6,13 @@ DFCN 的原创内容采用知识共享署名—非商业性使用—相同方式
 
 第三方代码、译文及其他上游资源保留各自许可与署名；本项目许可不替代这些资源的原有许可。下文及各资源随附文件中的许可声明继续适用。
 
+## Windows 图形与输入运行库
+
+Windows x64 包随附 Sam Lantinga 与 SDL 项目发布的两个未修改的动态库，均采用 zlib 许可。
+
+- [SDL3](https://github.com/libsdl-org/SDL/releases) 提供窗口、输入、渲染和其他 SDL 服务。许可原文见 `third_party/sdl/SDL3.LICENSE`。
+- [sdl2-compat](https://github.com/libsdl-org/sdl2-compat/releases) 位于 `dfcn/sdl/SDL2.dll`，将游戏所需的二进制接口转交给同目录的 SDL3。许可原文见 `third_party/sdl/sdl2-compat.LICENSE`。
+
 ## 第三方翻译数据
 
 `data/runtime/translations.tsv` 除 `data/runtime/local-overrides.tsv` 中的本地修订外，由

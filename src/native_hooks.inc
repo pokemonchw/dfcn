@@ -146,6 +146,9 @@ static NativeString *native_burrow_edit_draw(uintptr_t caller, const graphicst *
 #include "native_dfhack_console_hooks.inc"
 #include "native_dfhack_lua_output_hooks.inc"
 #include "native_dfhack_sitemap_hooks.inc"
+#ifdef _WIN32
+#include "native_sdl3_video.inc"
+#endif
 #include "native_dfhack_messagebox_hooks.inc"
 #include "native_dfhack_texture_hooks.inc"
 #include "native_dfhack_prompt_hooks.inc"
@@ -156,7 +159,10 @@ static NativeProcessGuard g_process_instance_guard{NativeGuardRole::Core};
 static bool acquire_process_instance_guard() { return g_process_instance_guard.acquire(log_line); }
 static void release_process_instance_guard() { g_process_instance_guard.release(); }
 
-static std::array<NativeImportHook, 3> g_render_hooks;
+static std::vector<NativeImportHook> g_render_hooks;
+#ifdef _WIN32
+#include "native_sdl3_game.inc"
+#endif
 #include "native_render_profile.inc"
 
 static bool install_sdl_hooks() {
@@ -249,7 +255,7 @@ static bool install_sdl_hooks() {
     (void)install_native_dfhack_prompt_hook();
     (void)install_native_dfhack_stonesense_hook();
     for (auto &hook : g_render_hooks) {
-        if (!hook.install("SDL render/mouse binding")) return false;
+        if (!hook.install("Game SDL import")) return false;
     }
     g_copy_hook_active = true;
     g_legends_mouse_hook_active = true;
@@ -295,8 +301,8 @@ static void uninstall_sdl_hooks() {
     uninstall_native_dfhack_graphics_ownership();
     g_legends_mouse_hook_active = false;
     for (auto it = g_render_hooks.rbegin(); it != g_render_hooks.rend(); ++it)
-        it->uninstall("SDL render/mouse binding");
-    g_copy_hook_active = g_render_hooks[0].active();
+        it->uninstall("Game SDL import");
+    g_copy_hook_active = !g_render_hooks.empty() && g_render_hooks.front().active();
     uninstall_native_history_hooks();
     uninstall_native_announcement_hook();
     uninstall_native_adventure_hover_hook();

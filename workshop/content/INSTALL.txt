@@ -6,7 +6,7 @@ Releases：https://github.com/byayoi-org/dfcn/releases
 当前工坊版本：53.18-20261218.2（2026-12-18）。完整更新日志见本目录 CHANGELOG.txt。
 适用：Windows x64，Dwarf Fortress Steam 版与官网免费版 53.18 / 53.17 / 53.16。
 运行文件位于 DFCN/。Shift+F6 可临时停用或恢复扩展数据；Shift+F5 再次开启时重新读取核心与数据。
-首次订阅后运行 install.bat 自动安装引导；无需在创建世界时启用本工坊项目。
+首次订阅后运行 install.bat 自动安装引导。无需在创建世界时启用本工坊项目。
 汉化数据扩展与可选语义搜索模型均为独立 mod，会在启动时自动识别；模型不包含在本工坊核心包内。
 可选模型订阅：https://steamcommunity.com/sharedfiles/filedetails/?id=3823451988
 
@@ -19,9 +19,13 @@ Releases：https://github.com/byayoi-org/dfcn/releases
 你的 Steam 库目录\steamapps\common\Dwarf Fortress\
 
 1. 订阅并等待下载完成后，双击订阅目录中的 install.bat。
-2. 脚本自动查找 Steam 游戏目录，复制引导文件并填写汉化路径。显示“安装完成”后即可正常启动游戏。
+2. 脚本自动查找 Steam 游戏目录，安装引导文件并填写汉化路径。显示“安装完成”后即可正常启动游戏。
    不用手动复制文件或编辑 INI，不依赖 DFHack；使用 Windows 自带 PowerShell。
 3. 完整 DFCN 文件夹继续保留在订阅目录，后续核心与词表由 Steam 更新。
+
+游戏自带的 SDL2.dll 保持原样。加载器从订阅目录 DFCN/dfcn/sdl/ 加载
+SDL2.dll（官方 sdl2-compat）和 SDL3.dll，在进程内转发游戏与 DFHack 的调用。
+两份运行库随工坊内容更新。
 
 脚本支持中文路径和多个 Steam 库，优先选择与订阅内容同库的游戏。
 如果发现多个游戏目录且无法唯一确定，会显示目录供选择。
@@ -29,12 +33,13 @@ Releases：https://github.com/byayoi-org/dfcn/releases
 官网版或其他未被自动找到的游戏，可将游戏文件夹或 Dwarf Fortress.exe 拖到 install.bat 上，
 或使用：install.bat "D:\Games\Dwarf Fortress"
 脚本仍需要已下载的工坊汉化内容，或与脚本相邻的完整 DFCN 文件夹。
-已有 dfcn_config.ini 不会改写。被替换的引导文件保留为 .dfcn-backup- 开头后缀的备份，
+已有 dfcn_config.ini 和 dfhooks.dll 会保留。被替换的引导配置会以 .dfcn-backup- 开头的后缀备份，
 旧版根目录 dfhooks_dfcn.dll 同样改名备份以避免重复加载，不删除旧 dfcn 目录。
 安装失败会尝试恢复本次已经改动的文件，并显示具体错误与无法恢复的备份位置。
 如果使用解压到其他位置的 DFCN 文件夹，该文件夹也必须保留；移动目录后重新运行脚本。
 
-手动安装备用方式：将 DFCN 中的 dfhooks.dll 和 dfhooks_dfcn.ini 复制到游戏根目录，
+如需手动安装，将 DFCN 中的 dfhooks_dfcn.ini 复制到游戏根目录。若该目录缺少
+dfhooks.dll，一并复制此文件。
 再将游戏根目录 dfhooks_dfcn.ini 的第一行改为实际加载器路径。以下示例仅供手动安装参考；
 install.bat 会自动填写绝对路径，无需再修改。
 
@@ -74,7 +79,7 @@ install.bat 会将游戏根目录中旧版汉化的 dfhooks_dfcn.dll 改名备�
 
 https://github.com/byayoi-org/dfcn/releases
 下载 DFCN-Windows-x64-minimal.zip，将全部内容按原目录结构解压到包含 Dwarf Fortress.exe 的游戏根目录。
-包括 dfhooks.dll、dfhooks_dfcn.ini 和整个 dfcn 文件夹；汉化设置优先读取游戏根目录的 dfcn_config.ini。
+包括 dfhooks.dll、dfhooks_dfcn.ini 和整个 dfcn 文件夹。两份运行库应留在 dfcn/sdl/。汉化设置优先读取游戏根目录的 dfcn_config.ini。
 首次启动时若文件不存在，从 dfcn/data/runtime/config.ini 复制生成；已有文件不会覆盖，复制失败时读取该默认模板。
 此包的入口配置指向游戏目录中的 dfcn/dfhooks_dfcn.dll，不使用工坊相对路径。
 
@@ -138,8 +143,9 @@ Windows 工坊安装：删除自己添加到游戏根目录的 dfhooks.dll、dfh
 Windows GitHub 整包安装：移除自己安装的入口文件、dfcn_config.ini 及 dfcn 汉化目录。
 旧版整包安装遗留的汉化文件也需自行移除。无需删除游戏本体或存档。
 
-本项目不会破坏或改写磁盘上的游戏本体文件，不修改游戏 RAW 或存档。
+保留游戏自带的 SDL 文件、EXE、RAW 和存档。若其他插件依赖 dfhooks.dll，请保留该引导文件。
 没有 DFHack 或其他外部 Mod 依赖。
 
 原创内容采用 CC BY-NC-SA 4.0；第三方代码与数据保留各自许可及署名。
 详见 GitHub README、LICENSE、THIRD_PARTY_NOTICES.md，以及 DFCN/dfcn/THIRD_PARTY_NOTICES.md。
+SDL3 和 sdl2-compat 的许可原文位于 DFCN/dfcn/third_party/sdl/。

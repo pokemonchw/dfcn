@@ -15,7 +15,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 
 # Native filenames and loader search variables only; preparation, launch and
-# cleanup use the same implementation. Never invoke a compatibility layer.
+# cleanup use the same implementation. Never launch a foreign executable.
 NATIVE_IMAGES = {
     b"\x7fELF": ("linux", "libdfhooks.so", "libdfcn_core.so", "libdfhooks.so", "LD_LIBRARY_PATH"),
     b"MZ": ("win32", "dfhooks_dfcn.dll", "dfcn_core.dll", "dfhooks.dll", "PATH"),
@@ -107,15 +107,33 @@ def launch(game: Path, arguments: list[str]) -> int:
         link("data", game.parent / "data")
         link(game.name, game)
         link(entry, ROOT / loader)
+        search = [str(run), str(game.parent)]
+        if host == "win32":
+            private_sdl = ROOT / "sdl"
+            for name in ("SDL3.dll", "SDL2.dll"):
+                if not (private_sdl / name).is_file():
+                    raise RuntimeError(f"缺少 SDL3 运行文件 {private_sdl / name}")
+            # SDL2 reads a comma-separated ANSI list and uses LoadLibraryA.
+            # The dfcn link in the child's working directory is ASCII even
+            # when the project directory cannot be represented in that list.
+            override = str(private_sdl / "SDL2.dll")
+            if not override.isascii() or "," in override or len(override) >= 260:
+                override = r"dfcn\sdl\SDL2.dll"
+            environment["SDL_DYNAMIC_API"] = override
+            search.insert(0, str(private_sdl))
+
         # Only the current loader is an autoload entry; do not mirror old
         # plugins or other copies of the translation core into this session.
         for library in sorted(game.parent.iterdir()):
+            # Keep the original SDL2 import. An application-local SDL3
+            # would take precedence over the child's private PATH entry.
+            if host == "win32" and library.name.lower() == "sdl3.dll":
+                continue
             if (library.is_file() and
                     (".so" in library.suffixes or library.suffix.lower() in (".dll", ".dylib")) and
                     not library.name.lower().startswith(("dfhooks", "libdfhooks", "dfcn", "libdfcn"))):
                 link(library.name, library)
 
-        search = [str(run), str(game.parent)]
         if environment.get(search_variable):
             search.append(environment[search_variable])
         environment[search_variable] = os.pathsep.join(search)
