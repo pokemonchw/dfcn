@@ -121,12 +121,25 @@ local function squad_row(view, y)
     end
 end
 
-function project.squad_title(view, y, source)
-    local row = squad_row(view, y)
-    local squad = row and df.squad.find(row.id)
-    if not squad or squad.alias ~= '' or source ~= row.name then return utf(source) end
+local function squad_name(id, source)
+    local squad = id and id >= 0 and df.squad.find(id)
+    if not squad or squad.alias ~= '' then return utf(source) end
     if dfhack.translation.translateName(squad.name, true) ~= source then return utf(source) end
     return painter.lookup(source, 'squadname', squad.name) or utf(source)
+end
+
+function project.squad_title(view, y, source)
+    local row = squad_row(view, y)
+    return squad_name(row and row.name == source and row.id, source)
+end
+
+function project.summary_squad(view, source)
+    local rec = view.rec
+    local unit = rec and rec.id and rec.id >= 0 and df.unit.find(rec.id)
+    if not unit then return utf(source) end
+    local id = unit.military.squad_id
+    if id < 0 then return rec.military and '已入队' or '未入队' end
+    return squad_name(id, source)
 end
 
 local care_titles = {'Diagnosis', 'Surgery', 'Bone setting', 'Suturing', 'Wound dressing'}
@@ -225,6 +238,20 @@ local function selected_people(source, people)
     return table.concat(result, '、')
 end
 
+local grades = {Poor=true, Low=true, Average=true, High=true, Exceptional=true, Legendary=true}
+local function potential(text)
+    local sign, label = text:match('^([+%-] )(.+)$')
+    if not sign then
+        label = text:match('^(.+) potential$')
+        if not label then return end
+    end
+    if sign and catalog.text[label] then return sign .. catalog.text[label] end
+    local grade, stat = label:match('^(%a+) (.+)$')
+    if grades[grade] and catalog.text[stat] then
+        return (sign or '') .. catalog.text[stat] .. '潜力' .. catalog.text[grade]
+    end
+end
+
 function project.text(text, kind, names, activity, people)
     if activity then
         return catalog.words[text] or painter.lookup(text, 'activity') or term(text)
@@ -236,6 +263,14 @@ function project.text(text, kind, names, activity, people)
     if clean == 'Misc' and kind == 'jobs' then return '其他' end
     if catalog.text[clean] then return catalog.text[clean] end
     if not clean:find('%a') then return end
+    if kind == 'summary' or kind == 'table' then
+        local rating = potential(clean)
+        if rating then return rating end
+        local day, month, year = clean:match('^(%d+) (%a+) (%d+)$')
+        if month and catalog.months[month] then
+            return year .. '年' .. catalog.months[month] .. day .. '日'
+        end
+    end
     if kind == 'display' and #clean > 26 then
         local key = clean:sub(1, 26):gsub('%s+$', '')
         local label, value = catalog.settings[key], clean:sub(27)
@@ -432,6 +467,7 @@ local function attach(drawing_path)
         bind_dialog(env.OverviewScreen, kinds, 32773, 'overview')
         bind_dialog(env.CustomColorScreen, kinds, 32774, 'colors')
         bind_dialog(env.WhispererDisplay, kinds, 32775, 'display')
+        bind_dialog(env.ColourHelpScreen, kinds, 32776, 'colour-help')
         bind(env.GhostBar, kinds)
         dfhack.internal.dfcn_whisperer_bind = {
             unit_name=project.unit_name, attach=attach, render=bound[env.Whisperer],

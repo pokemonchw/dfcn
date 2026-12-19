@@ -112,7 +112,8 @@ function recorder(project)
                         local decorate = project.artwork[file]
                         if decorate then
                             decorate(draw_cells, context.caption, dc, x, y, file, ...)
-                        elseif file == 'whisperer_jobs_huge18.png' or file == 'whisperer_skill_ui_nb.png' then
+                        elseif file == 'whisperer_jobs_huge18.png' or file == 'whisperer_jobs_huge20.png'
+                                or file == 'whisperer_skill_ui_nb.png' then
                             -- These tiles are painted directly over earlier text
                             -- (hovered portrait and the current sort arrow).
                             local _, _, _, w, h = ...
@@ -239,6 +240,17 @@ function recorder(project)
                 end
             end
             local kind = context.kind
+            -- The military summary draws the label and the fitted squad name
+            -- separately. Do not send the name through ordinary UI lookup.
+            if p and kind == 'summary' then
+                local squad_value = context.squad_x == x and context.squad_y == y
+                context.squad_x = full == 'Squad: ' and x + #source or nil
+                context.squad_y = y
+                if squad_value then
+                    add_field(x, y, left, right, source, project.summary_squad(context.view, full), pen, fitted_left)
+                    return
+                end
+            end
             if p and kind == 'squads' and x == p.x1 and y - p.y1 >= 5 and
                     not context.view.err and #(context.view.data or {}) > 0 then
                 -- This column belongs to the squad itself. Never feed an

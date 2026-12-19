@@ -6,6 +6,6 @@
   "preview_file": "workshop/dwarf-whisperer-zh-hans/preview.png",
   "tags": ["mod", "translation", "Chinese"],
   "visibility": 0,
-  "changelog": "修复工作列表较窄时，分派人数、熟练人数和分派范围仍显示英文的问题。将工作组的“所有人都做”改为“所有人都可做”。",
+  "changelog": "补充军事总览中的招募建议、近战与远程属性、心理状态和未读警报译文。汉化小队筛选、警报按钮、颜色与数值说明及新增显示设置，修正只有一支小队时的装备统计译文。",
   "required_items": [3851402010, 3811193379]
 }

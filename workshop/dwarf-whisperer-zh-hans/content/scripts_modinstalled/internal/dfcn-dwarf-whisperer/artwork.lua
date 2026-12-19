@@ -58,6 +58,43 @@ function handlers(rows)
         strip(draw, dc, x + 13, y + 1, file, cols, 31, 1, 18, 2)
         caption(dc, x + 13, y + 1, 18, 'Job Overview', gold, true)
     end
+    images['whisperer_jobview_list_v6.png'] = images['whisperer_jobview_list_v5.png']
+    images['whisperer_mil_banners_v4.png'] = function(draw, caption, dc, x, y, file, cols, cx, cy)
+        local title = cy < 8 and 'Military Overview' or 'Squads'
+        strip(draw, dc, x + 12, y + 1, file, cols, 11, cy + 1, 23, 2)
+        caption(dc, x + 12, y + 1, 23, title, cy % 8 == 0 and gold or dim, true)
+    end
+
+    -- Only replace the middle row. The first and last rows carry the
+    -- selection border, and the leftmost cells may contain an icon.
+    local function plate(titles, inset, selected_row, sample)
+        return function(draw, caption, dc, x, y, file, cols, cx, cy, w)
+            local title = titles[cx // w + 1]
+            if not title then return end
+            local width = w - inset - 1
+            if sample then
+                strip(draw, dc, x + inset, y + 1, file, cols, sample, cy + 1, width, 1)
+            else
+                -- The icon and text leave no blank tile on these buttons.
+                strip(draw, dc, x + inset, y + 1, 'whisperer_mil_tabs_v10.png', 56, 43, 1, width, 1)
+            end
+            caption(dc, x + inset, y + 1, width, title, cy == selected_row and gold or dim)
+        end
+    end
+    images['whisperer_mil_tabs_v10.png'] = plate({'Recruitment', 'Attributes', 'Psychology'}, 3, 3, 43)
+    images['whisperer_mil_squadbtn_v4.png'] = plate({'No squad', 'With squads', 'Squads only'}, 1, 0, 10)
+    images['whisperer_mil_potential_v10.png'] = plate({'Melee', 'Ranged'}, 3, 0)
+    images['whisperer_mil_modes_v5.png'] = plate({'Current', 'Potential'}, 1, 0, 8)
+    images['whisperer_mil_colours_v5.png'] = plate({'Colours & stats'}, 3, 0)
+    images['whisperer_mil_markread_v1.png'] = plate({'[Mark all read]'}, 1, 0, 1)
+    local alert_pens = {dim, dfhack.pen.parse{fg=COLOR_LIGHTRED}, dfhack.pen.parse{fg=COLOR_RED}, gold}
+    images['whisperer_mil_alerts_v2.png'] = function(draw, caption, dc, x, y, file, cols, cx, cy)
+        local group = cy // 30
+        local count = cy // 3 % 10 * 10 + cx // 16
+        local label = group == 3 and 'Alerts only: ' or 'Alerts: '
+        strip(draw, dc, x + 1, y + 1, file, cols, 1, cy + 1, 14, 1)
+        caption(dc, x + 1, y + 1, 14, label .. (count == 99 and '99+' or count), alert_pens[group + 1])
+    end
     images['whisperer_jobview_head_v3.png'] = function(draw, caption, dc, x, y, file, cols)
         strip(draw, dc, x + 27, y + 2, file, cols, 51, 2, 24, 3)
         caption(dc, x + 27, y + 2, 24, 'Job Overview', gold, true)
