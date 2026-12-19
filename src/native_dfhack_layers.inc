@@ -141,6 +141,8 @@ struct NativeDfhackLayerStorage {
     std::shared_ptr<const NativeDfhackTextFrame> text_frame;
     // Bilingual fields submitted by the mod's widgets in this draw only.
     std::vector<std::string> realms_draws;
+    // A Lua overlay may supply one foreground per quality for this frame only.
+    std::optional<std::array<int, 7>> stocks_palette;
     std::optional<SDL_Point> text_cursor;
     struct Popup {
         uint16_t id = 0;
@@ -226,6 +228,7 @@ struct NativeDfhackLayerStorage {
         copy->translation_has_content = translation_has_content;
         copy->translation_content_ready = translation_content_ready;
         copy->realms_draws = realms_draws;
+        copy->stocks_palette = stocks_palette;
         copy->text_cursor = text_cursor;
         copy->realms_popups = realms_popups;
 #ifdef _WIN32
@@ -372,6 +375,7 @@ struct NativeDfhackLayerStorage {
         const bool resized = !ready || dimx != gps.dimx || dimy != gps.dimy;
         if (begin || resized) {
             realms_draws.clear();
+            stocks_palette.reset();
             realms_popups.clear();
             realms_drawing_popup.reset();
         }
@@ -518,6 +522,7 @@ static void native_dfhack_apply_render_schedule(graphicst &graphics) noexcept {
         graphics.force_full_display_count = std::max(graphics.force_full_display_count, force);
 }
 
+static bool native_dfhack_switch_disabled() noexcept;
 static std::shared_ptr<const NativeDfhackLayerStorage> native_dfhack_published_frame() noexcept {
     return g_native_dfhack_layer_published.load(std::memory_order_acquire);
 }

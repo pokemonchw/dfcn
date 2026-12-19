@@ -52,6 +52,19 @@ rulesets = "dfcn/rulesets/zh-Hans"
 
 维护者将数据包放在 `workshop/<包目录>/content`，使用 `package-workshop.cmd` 打包公开扩展；入口按 `publish.json` 的公开状态选择数据包，以 `info.txt` 中的 mod ID 命名 ZIP，根目录保留同名 mod 文件夹与其完整资源。仅修改汉化数据无需编译或运行生成器。本地安装与 Steam 上传分别处理；发布身份文件按各包的发布配置目录保存，不共用本体的 Workshop ID。
 
+## DFHack 库存物品名配色
+
+DFHack 模组可在库存页的覆盖层绘制回调中，每帧通过空字符串提交一次配色。第六个参数为 `stockrgb` 和按品质 0 到 6 排列的七个 `0xRRGGBB` 整数。示例中的最后一项为神器色，可随动画改变。
+
+```lua
+if dfhack.gui.getCurFocus()[1] == 'dwarfmode/Stocks' then
+    dfhack.screen.paintString(COLOR_WHITE, 0, 0, '', false,
+        {'stockrgb', 0xffffff, 0x4ade80, 0x60a5fa, 0xc084fc, 0xfbbf24, 0xf87171, 0x22d3ee})
+end
+```
+
+只改变已识别的具体物品名的前景色，按物品本体品质取色，神器标志优先。分类、分组标题和搜索文字保留原色。每帧采用最后一份有效配色。停止提交或关闭汉化扩展即可恢复默认显示。
+
 ## DFHack 界面与动态正文
 
 扩展 TSV 可以直接使用本体既有的 `DFHack GUI ...`、`DFHack output: ...`、`DFHack help: ...`、日期和死因专用键。核心在资源更新时将这些记录加入对应的界面及输出词表；扩展移除后也会移除其记录，不需要将它们复制进本体的专用 TSV。
