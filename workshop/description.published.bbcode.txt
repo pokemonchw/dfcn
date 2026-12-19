@@ -3,7 +3,7 @@
 DFCN 是 Byayoi 同人社区的《Dwarf Fortress（矮人要塞）》汉化作品，结合社区译文与本地修订，翻译游戏界面、人物信息、物品描述和传说故事，支持简体中文与台湾正体中文。
 
 [b]适配 Windows x64 的 Dwarf Fortress Steam 版与官网免费版 53.18 / 53.17 / 53.16。[/b]
-当前工坊版本 [b]53.18-20261218.2[/b]（2026-12-18）。
+当前工坊版本 [b]53.18-20261219[/b]（2026-12-19）。
 按 [b]Shift+F1[/b] 打开汉化设置，可切换语言、繁简体和音译，开关 DFHack、重载汉化或导出游戏与模组信息。
 更新内容见 CHANGELOG.txt。
 
@@ -17,13 +17,13 @@ DFCN 是 Byayoi 同人社区的《Dwarf Fortress（矮人要塞）》汉化作�
 [olist]
 [*]订阅并下载完成，打开订阅目录：[code]你的 Steam 库目录/steamapps/workshop/content/975370/3811193379/[/code]
 [*]双击 [b]install.bat[/b]，自动寻找游戏目录、安装引导文件并填写汉化路径。
-[*]显示安装完成后正常启动游戏。完整 [b]DFCN[/b] 文件夹保留在订阅目录，核心与词表继续由 Steam 更新。
+[*]显示安装完成后正常启动游戏。完整 [b]DFCN[/b] 文件夹保留在订阅目录，核心、词表和 SDL 运行库由 Steam 更新。
 [/olist]
 脚本使用 Windows 自带 PowerShell，支持中文路径和多个 Steam 库。官网版可将游戏文件夹或 Dwarf Fortress.exe 拖到 BAT 上。移动安装目录后重新运行脚本；手动安装见 INSTALL.txt。
 
 汉化优先读取游戏根目录的 [b]dfcn_config.ini[/b]。首次启动时若文件不存在，会从 [code]DFCN/dfcn/data/runtime/config.ini[/code] 复制生成。复制失败时直接读取该模板。
 Steam 更新时会保留个人设置。
-脚本备份被替换的引导文件及旧版根目录 [b]dfhooks_dfcn.dll[/b]，保留已有 dfcn_config.ini 与旧 dfcn 文件夹。
+安装脚本保留已有的 [b]dfhooks.dll[/b]、[b]dfcn_config.ini[/b]、旧 dfcn 文件夹和游戏自带的 SDL 文件，并备份被替换的引导配置与旧版根目录下的 [b]dfhooks_dfcn.dll[/b]。
 
 [h1]简体与正体切换[/h1]
 
